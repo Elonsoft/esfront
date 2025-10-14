@@ -1,3 +1,5 @@
+@use '../helpers/typography';
+
 @mixin include() {
   .es-phone-field {
     &.es-form-field {
@@ -37,6 +39,27 @@
         & .es-svg-icon {
           color: var(--es-mono-a-a500);
         }
+      }
+    }
+
+    &__mask {
+      @include typography.level('subtitle1');
+
+      .es-form-field--size--400 &,
+      .es-form-field--size--500 & {
+        @include typography.level('body100');
+      }
+
+      color: var(--es-mono-a-a400);
+      left: var(--es-form-field-adornment-width, var(--es-form-field-padding));
+      overflow: hidden;
+      pointer-events: none;
+      position: absolute;
+      right: var(--es-form-field-padding);
+      user-select: none;
+
+      & span:first-of-type {
+        visibility: hidden;
       }
     }
 

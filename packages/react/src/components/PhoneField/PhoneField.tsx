@@ -11,6 +11,7 @@ import {
   adjustSelection,
   deleteContentBackward,
   deleteSelection,
+  getNationalPattern,
   insertFromPaste,
   insertText,
   PhoneFieldPatch,
@@ -34,7 +35,14 @@ import { FormFieldAdornment, FormFieldInputElement } from '../FormField';
 import { TextField } from '../TextField';
 import { Tooltip } from '../Tooltip';
 
-import { AsYouType, CountryCode, getCountryCallingCode, parsePhoneNumber } from 'libphonenumber-js/core';
+import {
+  AsYouType,
+  CountryCode,
+  getCountryCallingCode,
+  getExampleNumber,
+  parsePhoneNumber,
+} from 'libphonenumber-js/core';
+import examples from 'libphonenumber-js/mobile/examples';
 
 const regionNames = new Intl.DisplayNames([], { type: 'region' });
 
@@ -159,28 +167,71 @@ export const PhoneField = memo(function PhoneField({
       .map((e) => e.country);
   }, [countriesData, search]);
 
-  const asYouType = useMemo(() => {
+  const countryCode = useMemo(() => {
+    if (country) {
+      return country;
+    }
+
     const asYouType = new AsYouType(undefined, metadata);
-    return asYouType;
-  }, []);
+    asYouType.input(value);
+
+    return asYouType.getCountry() || metadata.country_calling_codes[asYouType.getCallingCode() ?? '']?.[0] || null;
+  }, [country, value, metadata]);
+
+  const nationalTemplate = useMemo(() => {
+    if (!countryCode) {
+      return null;
+    }
+
+    const exampleNumber = getExampleNumber(countryCode, examples, metadata);
+
+    if (!exampleNumber) {
+      return null;
+    }
+
+    const callingCode = getCountryCallingCode(countryCode, metadata);
+    const pattern = getNationalPattern(exampleNumber, callingCode);
+
+    return { callingCode, pattern: ` ${pattern.replace(/\d/g, 'x')}` };
+  }, [countryCode, metadata]);
 
   const format = useCallback(
     (value: string) => {
-      asYouType.reset();
-      const text = asYouType.input(value);
-      const template = asYouType.getTemplate();
+      if (!nationalTemplate) {
+        const asYouType = new AsYouType(undefined, metadata);
+        return { text: asYouType.input(value), mask: '' };
+      }
 
-      return { text, template };
+      if (!value) {
+        return { text: '', mask: '' };
+      }
+
+      const { callingCode, pattern } = nationalTemplate;
+      const digits = value.replace(/\D/g, '');
+      const hasCallingCode = value.startsWith('+') && digits.startsWith(callingCode);
+      let remaining = hasCallingCode ? digits.slice(callingCode.length) : digits;
+      let text = hasCallingCode ? `+${callingCode}` : '';
+      let mask = '';
+
+      for (const char of pattern) {
+        if (char === 'x') {
+          if (remaining) {
+            text += remaining[0];
+            remaining = remaining.slice(1);
+          } else {
+            mask += '0';
+          }
+        } else if (remaining) {
+          text += char;
+        } else {
+          mask += char;
+        }
+      }
+
+      return { text: text + remaining, mask };
     },
-    [asYouType]
+    [metadata, nationalTemplate]
   );
-
-  if (value) {
-    format(value);
-  }
-
-  const countryCode =
-    country || asYouType.getCountry() || metadata.country_calling_codes[asYouType.getCallingCode() || '']?.[0] || null;
 
   const onBeforeInput = useEvent((event: InputEvent) => {
     onBeforeInputProp?.(event);
@@ -359,9 +410,9 @@ export const PhoneField = memo(function PhoneField({
   const [visible, onEnter, onExited] = useMenuVisibility();
   const latestVisible = useLatest(visible);
 
-  const formatted = format(
+  const { text: formatted, mask } = format(
     value || (focused || visible ? `+${country ? getCountryCallingCode(country, metadata) : ''}` : '')
-  ).text;
+  );
 
   const onCheckCaretPosition = useEvent((e: React.SyntheticEvent<HTMLElement>) => {
     const input = inputRef.current;
@@ -459,7 +510,17 @@ export const PhoneField = memo(function PhoneField({
         className={clsx('es-phone-field', className)}
         inputRef={setInputRef}
         name={name}
-        startAdornment={!!start && <FormFieldAdornment position="start">{start}</FormFieldAdornment>}
+        startAdornment={
+          !!start && (
+            <FormFieldAdornment position="start">
+              {start}
+              <div aria-hidden="true" className="es-phone-field__mask">
+                <span>{formatted}</span>
+                <span>{mask}</span>
+              </div>
+            </FormFieldAdornment>
+          )
+        }
         type="tel"
         value={formatted}
         {...props}

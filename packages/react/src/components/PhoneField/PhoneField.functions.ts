@@ -1,4 +1,10 @@
-import { CountryCode, getCountryCallingCode, MetadataJson, validatePhoneNumberLength } from 'libphonenumber-js/core';
+import {
+  CountryCode,
+  getCountryCallingCode,
+  MetadataJson,
+  PhoneNumber,
+  validatePhoneNumberLength,
+} from 'libphonenumber-js/core';
 
 export interface PhoneFieldPatch {
   selectionStart: number;
@@ -158,4 +164,35 @@ export const adjustSelection = (
     data,
     metadata,
   };
+};
+
+export const getNationalPattern = (exampleNumber: PhoneNumber, callingCode: string) => {
+  const national = exampleNumber.formatNational();
+  const nationalNumber = exampleNumber.nationalNumber;
+  const prefixLength = national.replace(/\D/g, '').length - nationalNumber.length;
+
+  if (prefixLength <= 0) {
+    return national;
+  }
+
+  let seen = 0;
+  let end = 0;
+
+  for (let i = 0; i < national.length && seen < prefixLength; i++) {
+    if (isNumber(national[i])) {
+      seen += 1;
+      end = i + 1;
+    }
+  }
+
+  const stripped = national.slice(end).trimStart();
+
+  if (/^\d/.test(national) && stripped.replace(/\D/g, '') === nationalNumber) {
+    return stripped;
+  }
+
+  return exampleNumber
+    .formatInternational()
+    .slice(callingCode.length + 1)
+    .trimStart();
 };
