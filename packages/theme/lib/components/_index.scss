@@ -26,6 +26,7 @@
 @use './drawer';
 @use './dropzone';
 @use './dropzone-compact';
+@use './dropzone-overlay';
 @use './empty-state-compact';
 @use './empty-state';
 @use './error-page';
@@ -111,6 +112,7 @@
   @include drawer.include;
   @include dropzone.include;
   @include dropzone-compact.include;
+  @include dropzone-overlay.include;
   @include empty-state-compact.include;
   @include empty-state.include;
   @include error-page.include;

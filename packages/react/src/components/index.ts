@@ -31,6 +31,7 @@ export * from './Divider';
 export * from './Drawer';
 export * from './Dropzone';
 export * from './DropzoneCompact';
+export * from './DropzoneOverlay';
 export * from './EmptyState';
 export * from './EmptyStateCompact';
 export * from './ErrorPage';
