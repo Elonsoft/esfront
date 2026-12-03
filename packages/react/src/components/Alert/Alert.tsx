@@ -53,8 +53,7 @@ export const Alert = ({ ref, ...inProps }: AlertProps & RefAttributes<HTMLDivEle
       <div
         className={clsx(
           'es-alert__content',
-          breakpointContent && `es-alert__content--breakpoint--${breakpointContent}`,
-          className
+          breakpointContent && `es-alert__content--breakpoint--${breakpointContent}`
         )}
       >
         <div className="es-alert__message body100">{children}</div>
