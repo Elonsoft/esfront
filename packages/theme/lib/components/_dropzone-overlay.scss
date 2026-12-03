@@ -1,0 +1,55 @@
+@mixin include() {
+  .es-dropzone-overlay {
+    align-items: center;
+    display: flex;
+    justify-content: center;
+
+    &__content-wrapper {
+      background-color: var(--es-surface-600);
+      border-radius: 8px;
+      box-shadow: var(--es-shadow-down-900);
+      padding: 16px;
+      width: 288px;
+    }
+
+    &__content {
+      border-radius: 6px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      outline: 1px dashed var(--es-mono-a-a300);
+      outline-offset: -1px;
+      padding: 24px;
+      width: 100%;
+    }
+
+    &__heading {
+      align-items: center;
+      color: var(--es-primary-300);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      justify-content: center;
+    }
+
+    &__heading-text {
+      color: var(--es-mono-a-a900);
+      padding-bottom: 4px;
+      padding-top: 4px;
+    }
+
+    &__subheading {
+      color: var(--es-mono-a-a550);
+      display: flex;
+      justify-content: center;
+      margin-top: 4px;
+      text-align: center;
+    }
+
+    &__icon {
+      align-items: center;
+      display: flex;
+      justify-content: center;
+    }
+  }
+}

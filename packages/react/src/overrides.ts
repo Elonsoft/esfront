@@ -38,6 +38,7 @@ import { DividerProps } from './components/Divider';
 import { DrawerProps } from './components/Drawer';
 import { DropzoneProps } from './components/Dropzone';
 import { DropzoneCompactProps } from './components/DropzoneCompact';
+import { DropzoneOverlayProps } from './components/DropzoneOverlay';
 import { EmptyStateProps } from './components/EmptyState';
 import { EmptyStateCompactProps } from './components/EmptyStateCompact';
 import {
@@ -229,6 +230,7 @@ declare module './theming/DefaultPropsProvider/DefaultPropsProvider.types' {
     ESDrawer: DrawerProps;
     ESDropzone: DropzoneProps;
     ESDropzoneCompact: DropzoneCompactProps;
+    ESDropzoneOverlay: DropzoneOverlayProps;
     ESEmptyState: EmptyStateProps;
     ESEmptyStateCompact: EmptyStateCompactProps;
     ESErrorPage: ErrorPageProps;
