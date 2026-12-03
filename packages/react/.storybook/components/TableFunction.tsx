@@ -11,8 +11,7 @@ import {
 
 import { Theme } from '../../src/testing';
 import json from '../../src/typedoc.json';
-
-import { useDarkMode } from 'storybook-dark-mode';
+import { useDarkMode } from '../useDarkMode';
 
 interface TableFunctionProps {
   name: string;

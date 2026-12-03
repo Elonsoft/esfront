@@ -46,7 +46,6 @@ const meta: Meta<Args> = {
       table: {
         category: 'FiltersFooter',
       },
-      defaultValue: false,
       control: {
         type: 'boolean',
       },

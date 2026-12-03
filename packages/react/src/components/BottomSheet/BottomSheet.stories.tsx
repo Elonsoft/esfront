@@ -38,11 +38,9 @@ const meta: Meta<typeof BottomSheet> = {
       control: { type: 'select' },
     },
     maxWidth: {
-      defaultValue: '100%',
       control: { type: 'text' },
     },
     hideBackdrop: {
-      defaultValue: false,
       control: {
         type: 'boolean',
       },

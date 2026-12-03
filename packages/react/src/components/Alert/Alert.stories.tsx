@@ -41,7 +41,6 @@ const meta: Meta<Args> = {
       },
     },
     icon: {
-      defaultValue: true,
       control: {
         type: 'boolean',
       },

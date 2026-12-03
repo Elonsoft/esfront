@@ -13,7 +13,7 @@ export const ReferencesList = ({ of }: { of?: Parameters<typeof useOf>[0] }) => 
         <ul>
           {resolvedOf.story.parameters.references.map((reference: string) => (
             <li key={reference}>
-              <LinkTo kind={`components-api-${reference}`} story="docs">
+              <LinkTo name="docs" title={`components-api-${reference}`}>
                 <code>{reference}</code>
               </LinkTo>
             </li>

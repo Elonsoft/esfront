@@ -43,7 +43,6 @@ const meta: Meta<Args> = {
       control: { type: 'select' },
     },
     icon: {
-      defaultValue: true,
       control: {
         type: 'boolean',
       },

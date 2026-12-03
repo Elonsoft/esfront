@@ -28,5 +28,7 @@ html {
   &.mode-dark {
     @include colorsPresets.dark;
     @include shadowsPresets.dark;
+
+    background-color: var(--es-surface-background);
   }
 }
