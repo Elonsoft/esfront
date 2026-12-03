@@ -1,10 +1,10 @@
-import { Controls, Description, Markdown, Primary, Stories, Subtitle, Title } from '@storybook/addon-docs/blocks';
+import { Markdown } from '@storybook/addon-docs/blocks';
 import { Meta, StoryObj } from '@storybook/react-vite';
 
 import requirements from './FormatDate.stories.requirements.md?raw';
 import { FormatDate } from '.';
 
-import { ReferencesList } from '../../../.storybook/components/ReferencesList';
+import { DocsPage } from '../../../.storybook/components/DocsPage';
 
 const meta: Meta<typeof FormatDate> = {
   tags: ['autodocs'],
@@ -26,21 +26,11 @@ const meta: Meta<typeof FormatDate> = {
   parameters: {
     references: ['DateAdapterProvider', 'FormatDate'],
     docs: {
-      page: () => {
-        // TODO: Simplify this part / make it generic.
-        return (
-          <>
-            <Title />
-            <Subtitle />
-            <Description />
-            <Primary />
-            <Controls />
-            <Stories includePrimary={false} />
-            <Markdown>{requirements}</Markdown>
-            <ReferencesList />
-          </>
-        );
-      },
+      page: () => (
+        <DocsPage>
+          <Markdown>{requirements}</Markdown>
+        </DocsPage>
+      ),
     },
   },
 };

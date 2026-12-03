@@ -18,7 +18,15 @@ const meta: Meta<typeof ErrorPage> = {
   tags: ['autodocs'],
   component: ErrorPage,
   parameters: {
-    references: ['ErrorPage'],
+    references: [
+      'ErrorPage',
+      'ErrorPageActions',
+      'ErrorPageDescription',
+      'ErrorPageFooter',
+      'ErrorPageHeading',
+      'ErrorPageLogo',
+      'ErrorPageStatus',
+    ],
   },
 };
 

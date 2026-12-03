@@ -40,6 +40,7 @@ const meta: Meta<Args> = {
       'DialogActions',
       'DialogArrow',
       'DialogClose',
+      'DialogContent',
       'DialogTitle',
       'DialogStack',
       'DialogStackProvider',

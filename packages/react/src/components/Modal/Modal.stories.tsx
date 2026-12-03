@@ -15,7 +15,7 @@ const meta: Meta<typeof Modal> = {
   tags: ['autodocs'],
   component: Modal,
   parameters: {
-    references: ['Modal'],
+    references: ['Modal', 'FocusTrap', 'Portal'],
   },
   argTypes: {
     children: {

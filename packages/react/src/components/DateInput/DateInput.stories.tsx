@@ -2,7 +2,7 @@ import { useState } from 'react';
 
 import { DateInputProps } from './DateInput.types';
 
-import { Controls, Description, Markdown, Primary, Stories, Subtitle, Title } from '@storybook/addon-docs/blocks';
+import { Markdown } from '@storybook/addon-docs/blocks';
 import { Meta, StoryContext, StoryObj } from '@storybook/react-vite';
 
 import clsx from 'clsx';
@@ -10,7 +10,7 @@ import clsx from 'clsx';
 import setup from './DateInput.stories.setup.md?raw';
 import { DateInput } from '.';
 
-import { ReferencesList } from '../../../.storybook/components/ReferencesList';
+import { DocsPage } from '../../../.storybook/components/DocsPage';
 import { useId } from '../../hooks';
 import { FormField, FormFieldField, FormFieldHelperText, FormFieldLabel, useFormFieldContext } from '../FormField';
 
@@ -28,21 +28,11 @@ const meta: Meta<typeof DateInput> = {
   parameters: {
     references: ['DateInput', 'FormField', 'FormFieldField', 'FormFieldHelperText', 'FormFieldLabel'],
     docs: {
-      page: () => {
-        // TODO: Simplify this part / make it generic.
-        return (
-          <>
-            <Title />
-            <Subtitle />
-            <Description />
-            <Primary />
-            <Controls />
-            <Stories includePrimary={false} />
-            <Markdown>{setup}</Markdown>
-            <ReferencesList />
-          </>
-        );
-      },
+      page: () => (
+        <DocsPage>
+          <Markdown>{setup}</Markdown>
+        </DocsPage>
+      ),
     },
   },
   argTypes: {

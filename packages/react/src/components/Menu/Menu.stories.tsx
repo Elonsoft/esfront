@@ -37,9 +37,10 @@ const getErrorActionText = (context: StoryContext<unknown>) => {
 type Args = ComponentProps<typeof ListItem>;
 
 const meta: Meta<Args> = {
+  tags: ['autodocs'],
   title: 'Menu',
   parameters: {
-    references: ['Menu', 'MenuList'],
+    references: ['Menu', 'MenuList', 'MenuItem', 'ListItem', 'ListItemIcon', 'ListItemText'],
   },
   argTypes: {
     size: {
