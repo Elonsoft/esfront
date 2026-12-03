@@ -50,7 +50,6 @@ const meta: Meta<Args> = {
       table: {
         category: 'General',
       },
-      defaultValue: true,
     },
     snapStop: {
       table: {
@@ -63,7 +62,6 @@ const meta: Meta<Args> = {
       table: {
         category: 'General',
       },
-      defaultValue: true,
     },
     gap: {
       table: {

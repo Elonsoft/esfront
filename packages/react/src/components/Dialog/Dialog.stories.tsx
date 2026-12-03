@@ -52,7 +52,6 @@ const meta: Meta<Args> = {
       table: {
         category: 'DialogTitle',
       },
-      defaultValue: true,
       control: {
         type: 'boolean',
       },
@@ -63,7 +62,6 @@ const meta: Meta<Args> = {
       table: {
         category: 'DialogActions',
       },
-      defaultValue: true,
       control: {
         type: 'boolean',
       },

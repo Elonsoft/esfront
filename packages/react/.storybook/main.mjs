@@ -37,7 +37,7 @@ export default {
     },
     getAbsolutePath('@storybook/addon-links'),
     getAbsolutePath('@storybook/addon-a11y'),
-    getAbsolutePath('storybook-dark-mode'),
+    getAbsolutePath('@storybook-community/storybook-dark-mode'),
   ],
 
   async viteFinal(config) {
@@ -57,10 +57,20 @@ export default {
     disableTelemetry: true,
   },
 
-  // https://github.com/storybookjs/storybook/issues/26496
-  typescript: {
-    reactDocgen: 'react-docgen-typescript',
-  },
+  storySorts: [
+    {
+      order: [
+        'Getting Started',
+        ['Installation', 'Usage', 'Theming', 'Localization', 'Icons', 'Scrollbars'],
+        'Discover More',
+        'Components',
+        'Hooks',
+        'Overrides',
+        'Components API',
+        'Hooks API',
+      ],
+    },
+  ],
 
   framework: {
     name: getAbsolutePath('@storybook/react-vite'),

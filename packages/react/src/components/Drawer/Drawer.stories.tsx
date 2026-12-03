@@ -38,7 +38,6 @@ const meta: Meta<typeof Drawer> = {
       control: { type: 'select' },
     },
     hideBackdrop: {
-      defaultValue: false,
       control: { type: 'boolean' },
     },
   },

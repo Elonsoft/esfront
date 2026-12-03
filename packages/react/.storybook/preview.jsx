@@ -8,7 +8,7 @@ import { themeDark, themeLight } from './themes';
 import { Theme } from '../src/testing';
 import '../src/testing/theme.scss';
 
-import { useDarkMode } from 'storybook-dark-mode';
+import { useDarkMode } from './useDarkMode';
 
 export const parameters = {
   actions: { argTypesRegex: '^on[A-Z].*' },
@@ -24,20 +24,6 @@ export const parameters = {
   darkMode: {
     light: themeLight,
     dark: themeDark,
-  },
-  options: {
-    storySort: {
-      order: [
-        'Getting Started',
-        ['Installation', 'Usage', 'Theming', 'Localization', 'Icons', 'Scrollbars'],
-        'Discover More',
-        'Components',
-        'Hooks',
-        'Overrides',
-        'Components API',
-        'Hooks API',
-      ],
-    },
   },
   docs: {
     container: function Container(props) {
@@ -101,11 +87,14 @@ export const argTypes = {
 
 const isRussian = window.navigator.language === 'ru-RU';
 
+export const initialGlobals = {
+  locale: isRussian ? 'ru' : 'en',
+};
+
 export const globalTypes = {
   locale: {
     name: 'Locale',
     description: 'Set the locale of the components',
-    defaultValue: isRussian ? 'ru' : 'en',
     toolbar: {
       icon: 'globe',
       items: [

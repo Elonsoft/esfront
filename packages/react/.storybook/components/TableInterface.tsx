@@ -7,8 +7,7 @@ import { getDefault, getDescription, getField, TableCode, TableContainer, TableD
 
 import { Theme } from '../../src/testing';
 import json from '../../src/typedoc.json';
-
-import { useDarkMode } from 'storybook-dark-mode';
+import { useDarkMode } from '../useDarkMode';
 
 interface TableInterfaceProps {
   name: string;
