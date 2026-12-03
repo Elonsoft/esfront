@@ -20,7 +20,7 @@ const meta: Meta<Args> = {
   tags: ['autodocs'],
   component: Button,
   parameters: {
-    references: ['Button', 'ButtonBase'],
+    references: ['Button', 'ButtonBase', 'TouchRipple'],
   },
   argTypes: {
     variant: {

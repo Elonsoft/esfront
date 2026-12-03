@@ -10,7 +10,7 @@ const meta: Meta<Args> = {
   tags: ['autodocs'],
   component: Checkbox,
   parameters: {
-    references: ['Checkbox'],
+    references: ['Checkbox', 'CheckboxIcon', 'SwitchBase'],
   },
   argTypes: {
     checkedIcon: {

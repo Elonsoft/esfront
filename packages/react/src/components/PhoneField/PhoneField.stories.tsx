@@ -1,12 +1,12 @@
 import { useState } from 'react';
 
-import { Controls, Description, Markdown, Primary, Stories, Subtitle, Title } from '@storybook/addon-docs/blocks';
+import { Markdown } from '@storybook/addon-docs/blocks';
 import { Meta, StoryContext, StoryObj } from '@storybook/react-vite';
 
 import requirements from './PhoneField.stories.requirements.md?raw';
 import { PhoneField } from '.';
 
-import { ReferencesList } from '../../../.storybook/components/ReferencesList';
+import { DocsPage } from '../../../.storybook/components/DocsPage';
 import { IconGlobalLineW500 } from '../../icons';
 import { capitalize } from '../../utils';
 import { Button } from '../Button';
@@ -22,21 +22,11 @@ const meta: Meta<typeof PhoneField> = {
   parameters: {
     references: ['PhoneField'],
     docs: {
-      page: () => {
-        // TODO: Simplify this part / make it generic.
-        return (
-          <>
-            <Title />
-            <Subtitle />
-            <Description />
-            <Primary />
-            <Controls />
-            <Stories includePrimary={false} />
-            <Markdown>{requirements}</Markdown>
-            <ReferencesList />
-          </>
-        );
-      },
+      page: () => (
+        <DocsPage>
+          <Markdown>{requirements}</Markdown>
+        </DocsPage>
+      ),
     },
   },
   argTypes: {

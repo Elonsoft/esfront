@@ -1,8 +1,8 @@
 import React from 'react';
 
-import { Controls, Description, DocsContainer, Primary, Stories, Subtitle, Title } from '@storybook/addon-docs/blocks';
+import { DocsContainer } from '@storybook/addon-docs/blocks';
 
-import { ReferencesList } from './components/ReferencesList';
+import { DocsPage } from './components/DocsPage';
 import { themeDark, themeLight } from './themes';
 
 import { Theme } from '../src/testing';
@@ -37,19 +37,7 @@ export const parameters = {
         </div>
       );
     },
-    page: () => {
-      return (
-        <>
-          <Title />
-          <Subtitle />
-          <Description />
-          <Primary />
-          <Controls />
-          <Stories includePrimary={false} />
-          <ReferencesList />
-        </>
-      );
-    },
+    page: DocsPage,
   },
 };
 

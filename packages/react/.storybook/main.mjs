@@ -11,7 +11,8 @@ const getAbsolutePath = (value) => dirname(require.resolve(join(value, 'package.
 
 export default {
   stories: [
-    '../src/**/*.mdx',
+    '../src/documentation/**/*.mdx',
+    '../src/hooks/**/!(*.api).mdx',
     '../src/documentation/**/*.stories.tsx',
     '../src/hooks/**/*.stories.tsx',
     '../src/theming/**/*.stories.tsx',
@@ -66,8 +67,6 @@ export default {
         'Components',
         'Hooks',
         'Overrides',
-        'Components API',
-        'Hooks API',
       ],
     },
   ],

@@ -33,7 +33,7 @@ const meta: Meta<Args> = {
       'FiltersContent',
       'FiltersFilter',
       'FiltersFooter',
-      'FiltersFormCOntrolLabel',
+      'FiltersFormControlLabel',
       'FiltersFormGroup',
       'FiltersHeader',
       'Search',

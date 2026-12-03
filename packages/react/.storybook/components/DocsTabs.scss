@@ -1,0 +1,59 @@
+.sb-docs-page__title h1 {
+  font-family: monospace;
+}
+
+.sb-docs-tabs__list {
+  border-bottom: 1px solid rgb(128 128 128 / 30%);
+  display: flex;
+  gap: 24px;
+}
+
+.sb-docs-tabs__tab {
+  appearance: none;
+  background: none;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  color: inherit;
+  cursor: pointer;
+  font: inherit;
+  margin: 0 0 -1px;
+  padding: 8px 0;
+}
+
+.sb-docs-tabs__tab[aria-selected='true'] {
+  border-bottom-color: currentcolor;
+  font-weight: 700;
+}
+
+.sb-docs-tabs__references {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.sb-docs-tabs__reference {
+  appearance: none;
+  background: none;
+  border: 1px solid currentcolor;
+  border-radius: 2px;
+  color: inherit;
+  cursor: pointer;
+  font-family: monospace;
+  font-size: 14px;
+  opacity: 0.6;
+  padding: 4px 12px;
+}
+
+.sb-docs-tabs__reference[aria-pressed='true'] {
+  font-weight: 400;
+  opacity: 1;
+}
+
+.sb-docs-tabs__loading {
+  opacity: 0.6;
+}
+
+.docs-container .sb-docs-tabs__list,
+.docs-container .sb-docs-tabs__references {
+  margin-bottom: 16px;
+}
