@@ -25,6 +25,7 @@ import { ClearButtonProps } from './components/ClearButton';
 import { ClickAwayListenerProps } from './components/ClickAwayListener';
 import { CollapseProps } from './components/Collapse';
 import { ConfirmationDialogProps } from './components/ConfirmationDialog';
+import { CrossLineProps } from './components/CrossLine';
 import { DateInputProps } from './components/DateInput';
 import {
   DialogActionsProps,
@@ -219,6 +220,7 @@ declare module './theming/DefaultPropsProvider/DefaultPropsProvider.types' {
     ESClickAwayListener: ClickAwayListenerProps;
     ESCollapse: CollapseProps;
     ESConfirmationDialog: ConfirmationDialogProps;
+    ESCrossLine: CrossLineProps;
     ESDateInput: DateInputProps;
     ESDialog: DialogProps;
     ESDialogActions: DialogActionsProps;

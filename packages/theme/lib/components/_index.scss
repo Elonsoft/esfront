@@ -20,6 +20,7 @@
 @use './clear-button';
 @use './collapse';
 @use './confirmation-dialog';
+@use './cross-line';
 @use './date-input';
 @use './dialog';
 @use './divider';
@@ -106,6 +107,7 @@
   @include clear-button.include;
   @include collapse.include;
   @include confirmation-dialog.include;
+  @include cross-line.include;
   @include date-input.include;
   @include dialog.include;
   @include divider.include;

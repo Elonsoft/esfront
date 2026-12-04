@@ -10,7 +10,10 @@ export interface PriceProps {
   /** Style applied to the root element. */
   style?: CSSProperties;
 
-  /** If true, the price is old. */
+  /**
+   * If true, the price is old.
+   * @deprecated Use the `CrossLine` component instead.
+   */
   old?: boolean;
 
   /** A string with a BCP 47 language tag, or an array of such strings. */
