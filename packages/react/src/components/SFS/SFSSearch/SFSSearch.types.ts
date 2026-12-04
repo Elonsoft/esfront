@@ -1,5 +1,7 @@
 import { CSSProperties, ReactNode } from 'react';
 
+import { TooltipProps } from '../../Tooltip';
+
 export interface SFSSearchProps {
   /** Class applied to the root element. */
   className?: string;
@@ -21,4 +23,6 @@ export interface SFSSearchProps {
   iconClear?: ReactNode;
   /** The icon placed in before the search input. */
   iconSearch?: ReactNode;
+  /** Props applied to the clear button Tooltip component. */
+  TooltipProps?: Partial<Omit<TooltipProps, 'children'>>;
 }

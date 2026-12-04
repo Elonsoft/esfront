@@ -11,6 +11,7 @@ import { useDefaultProps } from '../../../theming';
 import { Button } from '../../Button';
 import { FormFieldAdornment } from '../../FormField';
 import { TextField } from '../../TextField';
+import { Tooltip } from '../../Tooltip';
 
 /**
  * @see `SFS`
@@ -25,6 +26,7 @@ export const SFSSearch = memo(function SFSSearch({ ref, ...inProps }: SFSSearchP
     placeholder,
     iconClear = <IconCloseLineW350 />,
     iconSearch = <IconMagnify2LineW400 />,
+    TooltipProps,
     ...props
   } = useDefaultProps({
     props: inProps,
@@ -41,16 +43,18 @@ export const SFSSearch = memo(function SFSSearch({ ref, ...inProps }: SFSSearchP
         endAdornment={
           onClear && (
             <FormFieldAdornment position="end">
-              <Button
-                disableTouchRipple
-                aria-label={labelClear}
-                className="es-sfs-search__clear"
-                color="mono-a"
-                size="300"
-                onClick={onClear}
-              >
-                {iconClear}
-              </Button>
+              <Tooltip disableInteractive enterDelay={300} enterNextDelay={300} title={labelClear} {...TooltipProps}>
+                <Button
+                  disableTouchRipple
+                  aria-label={labelClear}
+                  className="es-sfs-search__clear"
+                  color="mono-a"
+                  size="300"
+                  onClick={onClear}
+                >
+                  {iconClear}
+                </Button>
+              </Tooltip>
             </FormFieldAdornment>
           )
         }

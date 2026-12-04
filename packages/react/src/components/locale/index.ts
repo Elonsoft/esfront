@@ -598,7 +598,7 @@ export const ru: Localization = {
       defaultProps: {
         ariaLabel: 'Поиск',
         placeholder: 'Поиск',
-        labelClear: 'Сбросить',
+        labelClear: 'Очистить',
       },
     },
     ESSFSSorting: {
