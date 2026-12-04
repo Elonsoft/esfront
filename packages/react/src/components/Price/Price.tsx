@@ -22,6 +22,7 @@ const getCurrencySymbol = (locales: Intl.LocalesArgument, currency: string) => {
 
 /**
  * Display price of the product.
+ * @deprecated Render the price yourself and wrap it in `CrossLine` to show an old price.
  */
 export const Price = ({ ref, ...inProps }: PriceProps & RefAttributes<HTMLDivElement>) => {
   const {

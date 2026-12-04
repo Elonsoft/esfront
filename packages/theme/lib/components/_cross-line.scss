@@ -1,0 +1,19 @@
+@mixin include() {
+  .es-cross-line {
+    position: relative;
+    width: fit-content;
+
+    &::after {
+      background-color: var(--es-error-a800);
+      border-radius: 4px;
+      content: '';
+      height: 2px;
+      left: -1px;
+      pointer-events: none;
+      position: absolute;
+      right: -1px;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+  }
+}
