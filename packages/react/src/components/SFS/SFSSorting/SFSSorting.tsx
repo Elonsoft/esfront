@@ -9,6 +9,7 @@ import clsx from 'clsx';
 import { IconSortAscending2LineW100, IconSortDescending2LineW100, IconSortOffLineW200 } from '../../../icons';
 import { useDefaultProps } from '../../../theming';
 import { SortingMenu } from '../../SortingMenu';
+import { Tooltip } from '../../Tooltip';
 import { SFSButton } from '../SFSButton';
 
 /**
@@ -28,6 +29,8 @@ export const SFSSorting = memo(function SFSSorting({
     iconSort = <IconSortOffLineW200 />,
     iconAsc = <IconSortAscending2LineW100 container containerSize="16px" />,
     iconDesc = <IconSortDescending2LineW100 container containerSize="16px" />,
+
+    TooltipProps,
 
     ...props
   } = useDefaultProps({
@@ -49,20 +52,33 @@ export const SFSSorting = memo(function SFSSorting({
 
   return (
     <div ref={ref} className={clsx('es-sfs-sorting', className)} style={style}>
-      <SFSButton active={!!values[0]} className="es-sfs-sorting__button" onClick={onMenuOpen}>
-        <span className="body100">
-          {values.length === 1 ? options.find((o) => o.value === values[0].value)?.label : labelButton}
-        </span>
-        {iconSort}
-        {values.length === 1 && (
-          <span className="es-sfs-button-badge es-sfs-sorting__button-badge">
-            {values[0].direction === 'asc' ? iconAsc : iconDesc}
+      <Tooltip
+        disableInteractive
+        title={labelButton}
+        {...TooltipProps}
+        slotProps={{
+          ...TooltipProps?.slotProps,
+          popper: {
+            ...TooltipProps?.slotProps?.popper,
+            className: clsx('sm:hidden', TooltipProps?.slotProps?.popper?.className),
+          },
+        }}
+      >
+        <SFSButton active={!!values[0]} className="es-sfs-sorting__button" onClick={onMenuOpen}>
+          <span className="body100">
+            {values.length === 1 ? options.find((o) => o.value === values[0].value)?.label : labelButton}
           </span>
-        )}
-        {values.length > 1 && (
-          <span className="es-sfs-button-badge  es-sfs-sorting__button-badge mini200">{values.length}</span>
-        )}
-      </SFSButton>
+          {iconSort}
+          {values.length === 1 && (
+            <span className="es-sfs-button-badge es-sfs-sorting__button-badge">
+              {values[0].direction === 'asc' ? iconAsc : iconDesc}
+            </span>
+          )}
+          {values.length > 1 && (
+            <span className="es-sfs-button-badge  es-sfs-sorting__button-badge mini200">{values.length}</span>
+          )}
+        </SFSButton>
+      </Tooltip>
       <SortingMenu
         PopoverProps={{
           anchorEl: menuAnchor,

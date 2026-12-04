@@ -1,5 +1,7 @@
 import { CSSProperties, Dispatch, ReactNode, SetStateAction } from 'react';
 
+import { TooltipProps } from '../../Tooltip';
+
 export interface SFSFiltersProps {
   children?: ReactNode;
 
@@ -15,7 +17,7 @@ export interface SFSFiltersProps {
   /** Callback fired when user clicks reset button. */
   onReset?: () => void;
 
-  /** Text for the menu button. */
+  /** Text for the menu button and its mobile tooltip. */
   labelButton?: string;
   /** Text for the header label. */
   labelHeader?: string;
@@ -31,4 +33,7 @@ export interface SFSFiltersProps {
 
   /** Props applied to the footer component. */
   FooterProps?: { children?: ReactNode };
+
+  /** Props applied to the button Tooltip component. */
+  TooltipProps?: Partial<Omit<TooltipProps, 'children'>>;
 }

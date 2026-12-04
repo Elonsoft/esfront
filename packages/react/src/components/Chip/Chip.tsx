@@ -122,7 +122,14 @@ export const Chip = (({ ref, ...inProps }: ChipProps) => {
 
   if (onDelete) {
     deleteIcon = (
-      <Tooltip distance={2} enterDelay={300} enterNextDelay={300} title={labelDelete} {...TooltipProps}>
+      <Tooltip
+        disableInteractive
+        distance={2}
+        enterDelay={300}
+        enterNextDelay={300}
+        title={labelDelete}
+        {...TooltipProps}
+      >
         <div className="es-chip__delete-icon-wrapper">
           {inIconDelete && isValidElement<ChipIconProps>(inIconDelete) ? (
             cloneElement(inIconDelete, {
