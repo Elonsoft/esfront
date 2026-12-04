@@ -105,7 +105,7 @@ export const Demo: Story = {
         <SFSRow>
           <SFSSearch value={search} onChange={onSearchChange} onClear={search ? onClearSearch : undefined} />
           {!!search && (
-            <Divider flexItem orientation="vertical" style={{ color: 'var(--es-mono-a-a20)', margin: '8px 0' }} />
+            <Divider flexItem orientation="vertical" style={{ color: 'var(--es-mono-a-a200)', margin: '8px 0' }} />
           )}
           {args.SFSSortingMultiple ? (
             <SFSSorting
