@@ -10,6 +10,7 @@ import { IconCloseLineW600, IconFilterLineW300 } from '../../../icons';
 import { useDefaultProps } from '../../../theming';
 import { Button } from '../../Button';
 import { Drawer } from '../../Drawer';
+import { Tooltip } from '../../Tooltip';
 import { SFSButton } from '../SFSButton';
 
 /**
@@ -38,6 +39,8 @@ export const SFSFilters = memo(function SFSFilters({
     iconClose = <IconCloseLineW600 />,
 
     FooterProps,
+
+    TooltipProps,
   } = useDefaultProps({
     props: inProps,
     name: 'ESSFSFilters',
@@ -53,17 +56,30 @@ export const SFSFilters = memo(function SFSFilters({
     setOpen(true);
   };
 
+  const filtersButton = (
+    <Tooltip
+      disableInteractive
+      title={labelButton}
+      {...TooltipProps}
+      slotProps={{
+        ...TooltipProps?.slotProps,
+        popper: {
+          ...TooltipProps?.slotProps?.popper,
+          className: clsx('sm:hidden', TooltipProps?.slotProps?.popper?.className),
+        },
+      }}
+    >
+      <SFSButton active={!!count} className="es-sfs-filters__button" onClick={onOpen}>
+        <span className="body100">{labelButton}</span>
+        {iconFilters}
+        {!!count && <span className="es-sfs-button-badge es-sfs-filters__button-badge mini200">{count}</span>}
+      </SFSButton>
+    </Tooltip>
+  );
+
   return (
     <div ref={ref} className={clsx(className, 'es-sfs-filters')} style={style}>
-      {button ? (
-        button({ open: isOpen, setOpen })
-      ) : (
-        <SFSButton active={!!count} className="es-sfs-filters__button" onClick={onOpen}>
-          <span className="body100">{labelButton}</span>
-          {iconFilters}
-          {!!count && <span className="es-sfs-button-badge es-sfs-filters__button-badge mini200">{count}</span>}
-        </SFSButton>
-      )}
+      {button ? button({ open: isOpen, setOpen }) : filtersButton}
       <Drawer anchor="right" className="es-sfs-filters__drawer" open={isOpen} onClose={onClose}>
         <div className="es-sfs-filters__header h5">
           {labelHeader}

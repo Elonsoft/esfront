@@ -1,6 +1,7 @@
 import { CSSProperties, ReactNode } from 'react';
 
 import { SortingMenuOption, SortingMenuValue } from '../../SortingMenu';
+import { TooltipProps } from '../../Tooltip';
 
 export type SFSSortingProps = {
   /** Class applied to the root element. */
@@ -11,8 +12,11 @@ export type SFSSortingProps = {
   /** The sorting options. */
   options: SortingMenuOption[];
 
-  /** Text for the menu open button. */
+  /** Text for the menu button and its mobile tooltip. */
   labelButton?: string;
+
+  /** Props applied to the button Tooltip component. */
+  TooltipProps?: Partial<Omit<TooltipProps, 'children'>>;
 
   /** Icon for the menu button. */
   iconSort?: ReactNode;

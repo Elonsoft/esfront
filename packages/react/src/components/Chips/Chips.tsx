@@ -152,6 +152,7 @@ export const Chips = ({ ref: inRef, ...inProps }: ChipsProps & RefAttributes<HTM
 
   const button = (
     <Tooltip
+      disableInteractive
       TransitionProps={{ timeout: { enter: 225, exit: 0 } }}
       distance={2}
       open={isTooltipOpen && !open}
