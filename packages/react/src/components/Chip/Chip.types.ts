@@ -3,6 +3,7 @@
 import { ElementType, ReactNode } from 'react';
 
 import { OverridableStringUnion, OverrideProps } from '../../types';
+import { TooltipProps } from '../Tooltip';
 
 export interface ChipPropsSizeOverrides {}
 
@@ -60,6 +61,12 @@ export interface ChipTypeMap<P = {}, D extends React.ElementType = 'div'> {
 
     /** Icon for the delete button. */
     iconDelete?: ReactNode;
+
+    /** Text for the delete button tooltip. */
+    labelDelete?: string;
+
+    /** Props applied to the delete button Tooltip component. */
+    TooltipProps?: Partial<Omit<TooltipProps, 'children'>>;
   };
   defaultComponent: D;
 }
