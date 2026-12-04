@@ -52,7 +52,14 @@ const meta: Meta<Args> = {
   tags: ['autodocs'],
   component: AutocompleteField,
   parameters: {
-    references: ['Autocomplete', 'AutocompleteMenu', 'AutocompleteMenuFooter', 'AutocompleteMenuHeader', 'MenuGroup'],
+    references: [
+      'Autocomplete',
+      'AutocompleteField',
+      'AutocompleteMenu',
+      'AutocompleteMenuFooter',
+      'AutocompleteMenuHeader',
+      'MenuGroup',
+    ],
   },
   argTypes: {
     MenuGroupPaddingBottom: {
