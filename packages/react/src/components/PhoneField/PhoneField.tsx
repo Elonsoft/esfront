@@ -22,6 +22,7 @@ import {
   useElementEventListener,
   useEvent,
   useForkRef,
+  useInputBlink,
   useLatest,
   useMenu,
   useMenuVisibility,
@@ -115,6 +116,8 @@ export const PhoneField = memo(function PhoneField({
   const setInputRef = useCallback((node: FormFieldInputElement | null) => {
     setInputRefState(node as HTMLInputElement | null);
   }, []);
+
+  const blink = useInputBlink(inputRef);
 
   const codes = useMemo(() => {
     return countries.map((country) => getCountryCallingCode(country, metadata));
@@ -289,6 +292,7 @@ export const PhoneField = memo(function PhoneField({
           const phone = newData.value.replace(/ /g, '');
 
           if (!codesPartialRegExp.test(phone)) {
+            blink();
             return;
           }
         }
@@ -296,9 +300,20 @@ export const PhoneField = memo(function PhoneField({
         break;
       }
       case 'insertText': {
+        if (!event.data || !/^\d+$/.test(event.data)) {
+          blink();
+          return;
+        }
+
         newData = insertText(data);
 
         if (whitelist && !codesPartialRegExp.test(newData.value)) {
+          blink();
+          return;
+        }
+
+        if (newData.value === data.value) {
+          blink();
           return;
         }
 
@@ -400,6 +415,7 @@ export const PhoneField = memo(function PhoneField({
       ) &&
       !(e.ctrlKey || e.altKey || e.metaKey)
     ) {
+      blink();
       e.preventDefault();
     }
   };

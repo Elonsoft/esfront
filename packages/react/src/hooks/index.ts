@@ -14,6 +14,7 @@ export { useForceUpdate } from './useForceUpdate';
 export { useForkRef } from './useForkRef';
 export { useGeolocation } from './useGeolocation';
 export { useId } from './useId';
+export { useInputBlink } from './useInputBlink';
 export { useIntersectionObserver } from './useIntersectionObserver';
 export type { UseIsFocusVisibleResult } from './useIsFocusVisible';
 export { useIsFocusVisible } from './useIsFocusVisible';
