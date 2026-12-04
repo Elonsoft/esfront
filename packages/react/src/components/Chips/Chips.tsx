@@ -37,7 +37,7 @@ export const Chips = ({ ref: inRef, ...inProps }: ChipsProps & RefAttributes<HTM
 
   const [open, toggleOpen] = useBoolean(false);
 
-  const [isCollapsed, setCollapsed] = useState(false);
+  const [isButtonVisible, setButtonVisible] = useState(false);
   const [hiddenCount, setHiddenCount] = useState(0);
 
   const maxLines = inMaxLines < 1 ? 1 : inMaxLines;
@@ -72,20 +72,20 @@ export const Chips = ({ ref: inRef, ...inProps }: ChipsProps & RefAttributes<HTM
         const chipWidth = chip.getBoundingClientRect().width;
         const reserve = reserveButton && index < chips.length - 1 && lineCount >= maxLines;
 
-        if (totalWidth + chipWidth + (reserve ? columnGap + buttonWidth : 0) > containerWidth) {
+        if (totalWidth > 0 && totalWidth + chipWidth + (reserve ? columnGap + buttonWidth : 0) > containerWidth) {
           lineCount += 1;
           totalWidth = chipWidth + columnGap;
-
-          if (
-            reserveButton &&
-            index < chips.length - 1 &&
-            lineCount >= maxLines &&
-            totalWidth + buttonWidth > containerWidth
-          ) {
-            lineCount += 1;
-          }
         } else {
           totalWidth += chipWidth + columnGap;
+        }
+
+        if (
+          reserveButton &&
+          index < chips.length - 1 &&
+          lineCount >= maxLines &&
+          totalWidth + buttonWidth > containerWidth
+        ) {
+          lineCount += 1;
         }
 
         lines.push(lineCount);
@@ -95,7 +95,13 @@ export const Chips = ({ ref: inRef, ...inProps }: ChipsProps & RefAttributes<HTM
     };
 
     const plainLines = getChipLines(false);
-    const shouldCollapse = !open && (plainLines[plainLines.length - 1] ?? 1) > maxLines;
+    const fits = (plainLines[plainLines.length - 1] ?? 1) <= maxLines;
+
+    if (open && fits) {
+      toggleOpen(false);
+    }
+
+    const shouldCollapse = !open && !fits;
 
     if (shouldCollapse) {
       const collapsedLines = getChipLines(true);
@@ -111,8 +117,8 @@ export const Chips = ({ ref: inRef, ...inProps }: ChipsProps & RefAttributes<HTM
       setHiddenCount(0);
     }
 
-    setCollapsed(open || shouldCollapse);
-    button.style.display = open || shouldCollapse ? 'flex' : 'none';
+    setButtonVisible(!fits);
+    button.style.display = fits ? 'none' : 'flex';
   };
 
   const rootRef = useForkRef(ref, inRef);
@@ -133,7 +139,7 @@ export const Chips = ({ ref: inRef, ...inProps }: ChipsProps & RefAttributes<HTM
       color="mono-a"
       endIcon={open ? iconHide : iconShow}
       size="300"
-      style={{ display: isCollapsed ? 'flex' : 'none' }}
+      style={{ display: isButtonVisible ? 'flex' : 'none' }}
       onClick={toggleOpen}
     >
       {open ? labelHide : `+${hiddenCount}`}
