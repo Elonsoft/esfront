@@ -1,5 +1,7 @@
 import { CSSProperties, ReactNode } from 'react';
 
+import { TooltipProps } from '../Tooltip';
+
 export interface ChipsProps {
   children?: ReactNode;
 
@@ -15,11 +17,14 @@ export interface ChipsProps {
 
   /** Text for the hide button. */
   labelHide?: ReactNode;
-  /** Text for the show button aria-label. */
+  /** Text for the show button aria-label and tooltip. */
   labelShow?: string;
 
   /** Icon for the hide button. */
   iconHide?: ReactNode;
   /** Icon for the show button. */
   iconShow?: ReactNode;
+
+  /** Props applied to the button Tooltip component. */
+  TooltipProps?: Partial<Omit<TooltipProps, 'children'>>;
 }

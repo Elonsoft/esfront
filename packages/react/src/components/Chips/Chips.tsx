@@ -10,6 +10,7 @@ import { useBoolean, useEnhancedEffect, useForkRef, useResizeObserver } from '..
 import { IconChevronDownLineW200, IconChevronUpLineW200 } from '../../icons';
 import { useDefaultProps } from '../../theming';
 import { Button } from '../Button';
+import { Tooltip } from '../Tooltip';
 
 /**
  * Lays out a collection of chips clamped to a number of lines, with a button that reveals the hidden ones.
@@ -28,6 +29,8 @@ export const Chips = ({ ref: inRef, ...inProps }: ChipsProps & RefAttributes<HTM
 
     iconHide = <IconChevronUpLineW200 container containerSize="16px" />,
     iconShow = <IconChevronDownLineW200 container containerSize="16px" />,
+
+    TooltipProps,
   } = useDefaultProps({
     props: inProps,
     name: 'ESChips',
@@ -39,6 +42,7 @@ export const Chips = ({ ref: inRef, ...inProps }: ChipsProps & RefAttributes<HTM
 
   const [isButtonVisible, setButtonVisible] = useState(false);
   const [hiddenCount, setHiddenCount] = useState(0);
+  const [isTooltipOpen, setTooltipOpen] = useState(false);
 
   const maxLines = inMaxLines < 1 ? 1 : inMaxLines;
 
@@ -129,21 +133,46 @@ export const Chips = ({ ref: inRef, ...inProps }: ChipsProps & RefAttributes<HTM
     onResize();
   }, [open]);
 
+  const onTooltipOpen = () => {
+    if (!open) {
+      setTooltipOpen(true);
+    }
+  };
+
+  const onTooltipClose = () => {
+    setTooltipOpen(false);
+  };
+
+  const onClickToggle = () => {
+    onTooltipClose();
+    toggleOpen();
+  };
+
   const items = Children.toArray(children);
 
   const button = (
-    <Button
-      key={`${open}`}
-      aria-label={open ? undefined : labelShow}
-      className="es-chips__button"
-      color="mono-a"
-      endIcon={open ? iconHide : iconShow}
-      size="300"
-      style={{ display: isButtonVisible ? 'flex' : 'none' }}
-      onClick={toggleOpen}
+    <Tooltip
+      TransitionProps={{ timeout: { enter: 225, exit: 0 } }}
+      distance={2}
+      open={isTooltipOpen && !open}
+      title={labelShow}
+      onClose={onTooltipClose}
+      onOpen={onTooltipOpen}
+      {...TooltipProps}
     >
-      {open ? labelHide : `+${hiddenCount}`}
-    </Button>
+      <Button
+        key={`${open}`}
+        aria-label={open ? undefined : labelShow}
+        className="es-chips__button"
+        color="mono-a"
+        endIcon={open ? iconHide : iconShow}
+        size="300"
+        style={{ display: isButtonVisible ? 'flex' : 'none' }}
+        onClick={onClickToggle}
+      >
+        {open ? labelHide : `+${hiddenCount}`}
+      </Button>
+    </Tooltip>
   );
 
   return (

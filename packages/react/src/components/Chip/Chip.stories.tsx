@@ -50,7 +50,7 @@ export const Demo: Story = {
     const size = ICON_SIZE_MAP[args.size || '100'];
 
     return (
-      <div style={{ display: 'flex', gap: '16px' }}>
+      <div style={{ display: 'flex', gap: '16px', paddingTop: '32px' }}>
         <Chip component="button" {...args}>
           {locale === 'ru' ? 'Иванов Иван Иванович' : 'John Doe'}
         </Chip>

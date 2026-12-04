@@ -3,6 +3,7 @@ import { AudioPlayerProps } from '../AudioPlayer';
 import { AutocompleteMenuProps } from '../AutocompleteMenu';
 import { BreadcrumbsProps } from '../Breadcrumbs';
 import { CalendarHeadProps } from '../Calendar';
+import { ChipProps } from '../Chip';
 import { ChipsProps } from '../Chips';
 import { ClearButtonProps } from '../ClearButton';
 import { DateInputProps } from '../DateInput';
@@ -55,6 +56,9 @@ export interface Localization {
     };
     ESCalendarHead: {
       defaultProps: Pick<CalendarHeadProps, 'getWeekDays'>;
+    };
+    ESChip: {
+      defaultProps: Pick<ChipProps, 'labelDelete'>;
     };
     ESChips: {
       defaultProps: Pick<ChipsProps, 'labelHide' | 'labelShow'>;
@@ -206,10 +210,15 @@ export const en: Localization = {
         getWeekDays: () => ['S', 'M', 'T', 'W', 'T', 'F', 'S'],
       },
     },
+    ESChip: {
+      defaultProps: {
+        labelDelete: 'Reset',
+      },
+    },
     ESChips: {
       defaultProps: {
         labelHide: 'Hide',
-        labelShow: 'More',
+        labelShow: 'Show all',
       },
     },
     ESClearButton: {
@@ -450,10 +459,15 @@ export const ru: Localization = {
         getWeekDays: () => ['Вс', 'Пн', 'Вт', 'Ср', 'Чт', 'Пт', 'Сб'],
       },
     },
+    ESChip: {
+      defaultProps: {
+        labelDelete: 'Сбросить',
+      },
+    },
     ESChips: {
       defaultProps: {
         labelHide: 'Скрыть',
-        labelShow: 'Ещё',
+        labelShow: 'Показать все',
       },
     },
     ESClearButton: {

@@ -12,6 +12,7 @@ import { useDefaultProps } from '../../theming';
 import { OverridableComponent } from '../../types';
 import { Button } from '../Button';
 import { ButtonBase } from '../ButtonBase';
+import { Tooltip } from '../Tooltip';
 
 type ChipIconProps = {
   className?: string;
@@ -40,6 +41,8 @@ export const Chip = (({ ref, ...inProps }: ChipProps) => {
     startIcon: inStartIcon,
     endIcon: inEndIcon,
     iconDelete: inIconDelete,
+    labelDelete,
+    TooltipProps,
     clickable: inClickable,
     onKeyDown,
     onKeyUp,
@@ -119,26 +122,28 @@ export const Chip = (({ ref, ...inProps }: ChipProps) => {
 
   if (onDelete) {
     deleteIcon = (
-      <div className="es-chip__delete-icon-wrapper">
-        {inIconDelete && isValidElement<ChipIconProps>(inIconDelete) ? (
-          cloneElement(inIconDelete, {
-            className: clsx(inIconDelete.props.className, 'es-chip__delete-icon'),
-            onClick: handleDeleteIconClick,
-            onPointerDown: onStopRipple,
-          })
-        ) : (
-          <Button
-            className="es-chip__delete-icon"
-            component="div"
-            size="300"
-            tabIndex={-1}
-            onClick={handleDeleteIconClick}
-            onPointerDown={onStopRipple}
-          >
-            <IconCloseLineW350 />
-          </Button>
-        )}
-      </div>
+      <Tooltip distance={2} enterDelay={300} enterNextDelay={300} title={labelDelete} {...TooltipProps}>
+        <div className="es-chip__delete-icon-wrapper">
+          {inIconDelete && isValidElement<ChipIconProps>(inIconDelete) ? (
+            cloneElement(inIconDelete, {
+              className: clsx(inIconDelete.props.className, 'es-chip__delete-icon'),
+              onClick: handleDeleteIconClick,
+              onPointerDown: onStopRipple,
+            })
+          ) : (
+            <Button
+              className="es-chip__delete-icon"
+              component="div"
+              size="300"
+              tabIndex={-1}
+              onClick={handleDeleteIconClick}
+              onPointerDown={onStopRipple}
+            >
+              <IconCloseLineW350 />
+            </Button>
+          )}
+        </div>
+      </Tooltip>
     );
   }
 
