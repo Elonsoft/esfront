@@ -1,0 +1,1 @@
+export { useInputBlink } from './useInputBlink';
