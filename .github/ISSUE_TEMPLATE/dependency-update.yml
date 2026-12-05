@@ -1,0 +1,37 @@
+name: Dependency Update
+description: Propose updating a package or dependency.
+labels: ['dependencies']
+body:
+  - type: input
+    id: packages
+    attributes:
+      label: Package(s)
+      placeholder: '@storybook/react-vite, vite'
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Current and Target Version
+      placeholder: 6.3.5 -> 7.0.0
+  - type: textarea
+    id: reason
+    attributes:
+      label: Reason
+      description: Why should this dependency be updated?
+    validations:
+      required: true
+  - type: textarea
+    id: breaking
+    attributes:
+      label: Breaking Changes
+      description: Link to the changelog and list any required migration work.
+  - type: textarea
+    id: verification
+    attributes:
+      label: Verification
+      description: Checks, builds, or tests that should be run after the update.
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional Context

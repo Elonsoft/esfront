@@ -1,0 +1,40 @@
+name: Refactor
+description: Propose an internal cleanup with no intended behavior change.
+labels: ['enhancement']
+body:
+  - type: textarea
+    id: area
+    attributes:
+      label: Affected Area
+      description: Packages, components, hooks, build config, or documentation involved.
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: Current State
+      description: What is awkward, duplicated, outdated, or hard to maintain?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Refactor
+    validations:
+      required: true
+  - type: textarea
+    id: risks
+    attributes:
+      label: Risks and Compatibility
+      description: Public API changes, compatibility concerns, or migration notes.
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      placeholder: |
+        - [ ] ...
+        - [ ] ...
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional Context

@@ -1,0 +1,34 @@
+name: Documentation
+description: Suggest documentation improvements.
+labels: ['documentation']
+body:
+  - type: textarea
+    id: area
+    attributes:
+      label: Affected Area
+      description: Page, package, README, JSDoc, Storybook example, or migration guide.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What Is Missing, Outdated, or Confusing?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Documentation Change
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      placeholder: |
+        - [ ] ...
+        - [ ] ...
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional Context

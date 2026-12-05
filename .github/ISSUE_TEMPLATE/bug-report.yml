@@ -1,0 +1,63 @@
+name: Bug Report
+description: Create a bug report with a component, hook, or package.
+labels: ['bug']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug. Please include a minimal reproduction if possible.
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What happened?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction
+      description: Steps or a minimal example that reproduces the problem.
+      placeholder: |
+        1. ...
+        2. ...
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: Current Behavior
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behavior
+    validations:
+      required: true
+  - type: dropdown
+    id: package
+    attributes:
+      label: Affected Package
+      options:
+        - '@esfront/react'
+        - '@esfront/theme'
+        - '@esfront/date-fns'
+        - '@esfront/claude-plugin'
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Package Version
+      placeholder: 0.18.5
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: Browser, OS, React version.
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional Context
