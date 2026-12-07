@@ -3,6 +3,19 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [0.4.3](https://github.com/Elonsoft/esfront/compare/@esfront/theme@0.4.2...@esfront/theme@0.4.3) (2026-12-07)
+
+
+### Features
+
+* **react,Chips:** add sticky toggle button ([59ebb31](https://github.com/Elonsoft/esfront/commit/59ebb31627e32148be22228bc260cb3a3905d0f2))
+* **react,CrossLine:** add new component ([cbc751d](https://github.com/Elonsoft/esfront/commit/cbc751da6c087f91ce4dc6a1f300db85ca61cdfd))
+* **react,DropzoneOverlay:** add new component ([e040aa3](https://github.com/Elonsoft/esfront/commit/e040aa376ca17066bfa2ff8b090c6e773b0945dd))
+* **react,FiltersFooter:** add sticky option ([d489ef2](https://github.com/Elonsoft/esfront/commit/d489ef2e3831792b15519ded0606811a93a98c9d))
+* **react,PhoneField:** add national formatting and mask ([68318d5](https://github.com/Elonsoft/esfront/commit/68318d5fdc978f7cb7d3b636066c8f7ca3df5223))
+
+
+
 ## [0.4.2](https://github.com/Elonsoft/esfront/compare/@esfront/theme@0.4.1...@esfront/theme@0.4.2) (2026-11-26)
 
 

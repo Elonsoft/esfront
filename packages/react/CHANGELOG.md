@@ -3,6 +3,29 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [0.18.6](https://github.com/Elonsoft/esfront/compare/@esfront/react@0.18.5...@esfront/react@0.18.6) (2026-12-07)
+
+
+### Features
+
+* **react,Chips:** add sticky toggle button ([59ebb31](https://github.com/Elonsoft/esfront/commit/59ebb31627e32148be22228bc260cb3a3905d0f2))
+* **react,CrossLine:** add new component ([cbc751d](https://github.com/Elonsoft/esfront/commit/cbc751da6c087f91ce4dc6a1f300db85ca61cdfd))
+* **react,DropzoneOverlay:** add new component ([e040aa3](https://github.com/Elonsoft/esfront/commit/e040aa376ca17066bfa2ff8b090c6e773b0945dd))
+* **react,FiltersFooter:** add sticky option ([d489ef2](https://github.com/Elonsoft/esfront/commit/d489ef2e3831792b15519ded0606811a93a98c9d))
+* **react,PhoneField:** add national formatting and mask ([68318d5](https://github.com/Elonsoft/esfront/commit/68318d5fdc978f7cb7d3b636066c8f7ca3df5223))
+* **react,SFS:** add mobile tooltips to sorting and filters buttons ([b4aa44b](https://github.com/Elonsoft/esfront/commit/b4aa44b404ce9b5140f123c2b8117a2df80e0665))
+* **react,SFSSearch:** add clear button tooltip ([fb58e05](https://github.com/Elonsoft/esfront/commit/fb58e05234ff3fe4ab7462c253732a79a23b737f))
+* **react:** add tooltips to chip controls ([10620bf](https://github.com/Elonsoft/esfront/commit/10620bffa87d6588554d83f8410057923312f507))
+
+
+### Bug Fixes
+
+* **react,Alert:** apply className only to root element ([0a66f37](https://github.com/Elonsoft/esfront/commit/0a66f37d583bd5894cc6c4849d97b963c27c41c7))
+* **react,Chips:** hide toggle button when chips fit ([6c4797a](https://github.com/Elonsoft/esfront/commit/6c4797ab58cc47c60c5aa73827b8e6ac01e44acd))
+* **react,ToggleButton:** remove default aria-label ([034ebcb](https://github.com/Elonsoft/esfront/commit/034ebcb63355504187bf72ed27cc50af0041b97d))
+
+
+
 ## [0.18.5](https://github.com/Elonsoft/esfront/compare/@esfront/react@0.18.4...@esfront/react@0.18.5) (2026-11-26)
 
 
