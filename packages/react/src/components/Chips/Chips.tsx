@@ -6,7 +6,7 @@ import { ChipsProps } from './Chips.types';
 
 import clsx from 'clsx';
 
-import { useBoolean, useEnhancedEffect, useForkRef, useResizeObserver } from '../../hooks';
+import { useBoolean, useEnhancedEffect, useForkRef, useId, useResizeObserver } from '../../hooks';
 import { IconChevronDownLineW200, IconChevronUpLineW200 } from '../../icons';
 import { useDefaultProps } from '../../theming';
 import { Button } from '../Button';
@@ -35,6 +35,8 @@ export const Chips = ({ ref: inRef, ...inProps }: ChipsProps & RefAttributes<HTM
     props: inProps,
     name: 'ESChips',
   });
+
+  const id = useId();
 
   const ref = useRef<HTMLDivElement | null>(null);
 
@@ -163,7 +165,9 @@ export const Chips = ({ ref: inRef, ...inProps }: ChipsProps & RefAttributes<HTM
     >
       <Button
         key={`${open}`}
-        aria-label={open ? undefined : labelShow}
+        aria-controls={id}
+        aria-expanded={open}
+        aria-label={open ? labelHide : labelShow}
         className="es-chips__button"
         color="mono-a"
         endIcon={open ? iconHide : iconShow}
@@ -177,7 +181,7 @@ export const Chips = ({ ref: inRef, ...inProps }: ChipsProps & RefAttributes<HTM
   );
 
   return (
-    <div ref={rootRef} className={clsx('es-chips', className)} style={style}>
+    <div ref={rootRef} className={clsx('es-chips', className)} id={id} style={style}>
       {items.map((child, i) => {
         const isLastChild = i === items.length - 1;
 

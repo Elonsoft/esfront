@@ -16,7 +16,7 @@ export interface ChipsProps {
   maxLines?: number;
 
   /** Text for the hide button. */
-  labelHide?: ReactNode;
+  labelHide?: string;
   /** Text for the show button aria-label and tooltip. */
   labelShow?: string;
 
