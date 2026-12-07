@@ -1,0 +1,17 @@
+{
+  "components": {
+    "discover-more-changelog--docs": {
+      "id": "discover-more-changelog--docs",
+      "name": "discover-more-changelog--docs",
+      "docs": {
+        "discover-more-changelog--docs": {
+          "id": "discover-more-changelog--docs",
+          "name": "Docs",
+          "path": "./src/documentation/CHANGELOG.mdx",
+          "title": "Discover More/CHANGELOG",
+          "content": "import { Meta, Markdown } from '@storybook/addon-docs/blocks';\n\nimport Changelog from '/CHANGELOG.md?raw';\n\n<Meta title=\"Discover More/CHANGELOG\" />\n\n<Markdown>{Changelog}</Markdown>\n"
+        }
+      }
+    }
+  }
+}

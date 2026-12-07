@@ -1,0 +1,21 @@
+{
+  "components": {
+    "hooks-usemenu": {
+      "id": "hooks-usemenu",
+      "name": "useMenu",
+      "path": "./src/hooks/useMenu/useMenu.stories.tsx",
+      "import": "import { Button, Menu, MenuItem } from '@esfront/react';",
+      "stories": {
+        "hooks-usemenu--demo": {
+          "id": "hooks-usemenu--demo",
+          "name": "Demo",
+          "snippet": "const Demo = function Render() {\n  const [anchorEl, onOpen, onClose] = useMenu();\n\n  return (\n    <>\n      <Button color=\"primary\" variant=\"contained\" onClick={onOpen}>\n        Menu\n      </Button>\n      <Menu anchorEl={anchorEl} open={!!anchorEl} onClose={onClose}>\n        <MenuItem>Item 1</MenuItem>\n        <MenuItem>Item 2</MenuItem>\n      </Menu>\n    </>\n  );\n};",
+          "template": [
+            "const Demo = function Render() {\n  const [anchorEl, onOpen, onClose] = useMenu();\n\n  return (\n    <>\n      <Button color=\"primary\" variant=\"contained\" onClick={onOpen}>\n        Menu\n      </Button>\n      <Menu anchorEl={anchorEl} open={!!anchorEl} onClose={onClose}>\n        <MenuItem>Item 1</MenuItem>\n        <MenuItem>Item 2</MenuItem>\n      </Menu>\n    </>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

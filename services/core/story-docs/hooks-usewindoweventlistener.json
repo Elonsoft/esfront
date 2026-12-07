@@ -1,0 +1,20 @@
+{
+  "components": {
+    "hooks-usewindoweventlistener": {
+      "id": "hooks-usewindoweventlistener",
+      "name": "useWindowEventListener",
+      "path": "./src/hooks/useWindowEventListener/useWindowEventListener.stories.tsx",
+      "stories": {
+        "hooks-usewindoweventlistener--demo": {
+          "id": "hooks-usewindoweventlistener--demo",
+          "name": "Demo",
+          "snippet": "const Demo = function Render() {\n  const [count, setCount] = useState(0);\n\n  useWindowEventListener('click', () => {\n    setCount(count + 1);\n  });\n\n  return (\n    <div className=\"body100\">\n      Count of clicks on this page: <b>{count}</b>.\n    </div>\n  );\n};",
+          "template": [
+            "const Demo = function Render() {\n  const [count, setCount] = useState(0);\n\n  useWindowEventListener('click', () => {\n    setCount(count + 1);\n  });\n\n  return (\n    <div className=\"body100\">\n      Count of clicks on this page: <b>{count}</b>.\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

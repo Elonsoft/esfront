@@ -1,0 +1,699 @@
+{
+  "components": {
+    "components-swiper": {
+      "id": "components-swiper",
+      "path": "./src/components/Swiper/Swiper.stories.tsx",
+      "name": "Swiper",
+      "description": "`Swiper` is a component for cycling through elements - images or slides of text - like a carousel.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Swiper",
+        "exportName": "Swiper",
+        "filePath": "src/components/Swiper/index.ts",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SwiperProps",
+              "fileName": "src/components/Swiper/Swiper.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SwiperProps",
+                "fileName": "src/components/Swiper/Swiper.types.ts"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLDivElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SwiperProps",
+              "fileName": "src/components/Swiper/Swiper.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SwiperProps",
+                "fileName": "src/components/Swiper/Swiper.types.ts"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Class applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SwiperProps",
+              "fileName": "src/components/Swiper/Swiper.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SwiperProps",
+                "fileName": "src/components/Swiper/Swiper.types.ts"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Style applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SwiperProps",
+              "fileName": "src/components/Swiper/Swiper.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SwiperProps",
+                "fileName": "src/components/Swiper/Swiper.types.ts"
+              }
+            ]
+          },
+          "direction": {
+            "name": "direction",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"horizontal\" | \"vertical\"",
+              "value": [
+                {
+                  "value": "\"horizontal\""
+                },
+                {
+                  "value": "\"vertical\""
+                }
+              ]
+            },
+            "description": "The swiper direction.",
+            "defaultValue": {
+              "value": "'horizontal'"
+            },
+            "parent": {
+              "name": "SwiperProps",
+              "fileName": "src/components/Swiper/Swiper.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SwiperProps",
+                "fileName": "src/components/Swiper/Swiper.types.ts"
+              }
+            ]
+          },
+          "alignment": {
+            "name": "alignment",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"center\" | \"start\"",
+              "value": [
+                {
+                  "value": "\"center\""
+                },
+                {
+                  "value": "\"start\""
+                }
+              ]
+            },
+            "description": "Alignment of the slides.",
+            "defaultValue": {
+              "value": "'center'"
+            },
+            "parent": {
+              "name": "SwiperProps",
+              "fileName": "src/components/Swiper/Swiper.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SwiperProps",
+                "fileName": "src/components/Swiper/Swiper.types.ts"
+              }
+            ]
+          },
+          "gap": {
+            "name": "gap",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "The gap between slides.",
+            "defaultValue": {
+              "value": "16"
+            },
+            "parent": {
+              "name": "SwiperProps",
+              "fileName": "src/components/Swiper/Swiper.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SwiperProps",
+                "fileName": "src/components/Swiper/Swiper.types.ts"
+              }
+            ]
+          },
+          "snap": {
+            "name": "snap",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Whether CSS Scroll Snap is enabled.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SwiperProps",
+              "fileName": "src/components/Swiper/Swiper.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SwiperProps",
+                "fileName": "src/components/Swiper/Swiper.types.ts"
+              }
+            ]
+          },
+          "snapStop": {
+            "name": "snapStop",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"normal\" | \"always\"",
+              "value": [
+                {
+                  "value": "\"normal\""
+                },
+                {
+                  "value": "\"always\""
+                }
+              ]
+            },
+            "description": "Specifies when to stop on snap positions during scrolling.\n- `normal`: Scroll stops only if a snap point is reached.\n- `always`: Scroll stops on snap points even if they are not exactly reached.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SwiperProps",
+              "fileName": "src/components/Swiper/Swiper.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SwiperProps",
+                "fileName": "src/components/Swiper/Swiper.types.ts"
+              }
+            ]
+          },
+          "draggable": {
+            "name": "draggable",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Whether the swiper can be scrolled by mouse drag. Not working well with snap mode.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SwiperProps",
+              "fileName": "src/components/Swiper/Swiper.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SwiperProps",
+                "fileName": "src/components/Swiper/Swiper.types.ts"
+              }
+            ]
+          },
+          "loop": {
+            "name": "loop",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Whether the swiper will be reset into beginning if there are no more slides.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SwiperProps",
+              "fileName": "src/components/Swiper/Swiper.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SwiperProps",
+                "fileName": "src/components/Swiper/Swiper.types.ts"
+              }
+            ]
+          },
+          "autoPlay": {
+            "name": "autoPlay",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Whether the auto play mode is enabled and the interval between slides change.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SwiperProps",
+              "fileName": "src/components/Swiper/Swiper.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SwiperProps",
+                "fileName": "src/components/Swiper/Swiper.types.ts"
+              }
+            ]
+          },
+          "autoPlayCount": {
+            "name": "autoPlayCount",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Slides count to be auto played.",
+            "defaultValue": {
+              "value": "1"
+            },
+            "parent": {
+              "name": "SwiperProps",
+              "fileName": "src/components/Swiper/Swiper.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SwiperProps",
+                "fileName": "src/components/Swiper/Swiper.types.ts"
+              }
+            ]
+          },
+          "actions": {
+            "name": "actions",
+            "required": false,
+            "type": {
+              "name": "Ref<SwiperImperativeActions> | undefined"
+            },
+            "description": "A ref for imperative actions.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SwiperProps",
+              "fileName": "src/components/Swiper/Swiper.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SwiperProps",
+                "fileName": "src/components/Swiper/Swiper.types.ts"
+              }
+            ]
+          },
+          "onActiveSlideChange": {
+            "name": "onActiveSlideChange",
+            "required": false,
+            "type": {
+              "name": "(index: number) => void"
+            },
+            "description": "Callback fired when active slide (closest to the center) changes.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SwiperProps",
+              "fileName": "src/components/Swiper/Swiper.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SwiperProps",
+                "fileName": "src/components/Swiper/Swiper.types.ts"
+              }
+            ]
+          },
+          "onPaginationRangeChange": {
+            "name": "onPaginationRangeChange",
+            "required": false,
+            "type": {
+              "name": "(from: number, to: number) => void"
+            },
+            "description": "Callback fired when pagination range changes.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SwiperProps",
+              "fileName": "src/components/Swiper/Swiper.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SwiperProps",
+                "fileName": "src/components/Swiper/Swiper.types.ts"
+              }
+            ]
+          },
+          "buttonPrev": {
+            "name": "buttonPrev",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The component used for the prev button.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SwiperProps",
+              "fileName": "src/components/Swiper/Swiper.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SwiperProps",
+                "fileName": "src/components/Swiper/Swiper.types.ts"
+              }
+            ]
+          },
+          "buttonNext": {
+            "name": "buttonNext",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The component used for the next button.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SwiperProps",
+              "fileName": "src/components/Swiper/Swiper.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SwiperProps",
+                "fileName": "src/components/Swiper/Swiper.types.ts"
+              }
+            ]
+          },
+          "pagination": {
+            "name": "pagination",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The component used for the pagination.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SwiperProps",
+              "fileName": "src/components/Swiper/Swiper.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SwiperProps",
+                "fileName": "src/components/Swiper/Swiper.types.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLDivElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLDivElement> | undefined"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "Class applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Style applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "direction": {
+          "name": "direction",
+          "description": "The swiper direction.",
+          "type": {
+            "required": false,
+            "raw": "\"horizontal\" | \"vertical\"",
+            "name": "enum",
+            "value": [
+              "horizontal",
+              "vertical"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"horizontal\" | \"vertical\""
+            },
+            "defaultValue": {
+              "summary": "'horizontal'"
+            }
+          }
+        },
+        "alignment": {
+          "name": "alignment",
+          "description": "Alignment of the slides.",
+          "type": {
+            "required": false,
+            "raw": "\"center\" | \"start\"",
+            "name": "enum",
+            "value": [
+              "center",
+              "start"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"center\" | \"start\""
+            },
+            "defaultValue": {
+              "summary": "'center'"
+            }
+          }
+        },
+        "gap": {
+          "name": "gap",
+          "description": "The gap between slides.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "16"
+            }
+          }
+        },
+        "snap": {
+          "name": "snap",
+          "description": "Whether CSS Scroll Snap is enabled.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "snapStop": {
+          "name": "snapStop",
+          "description": "Specifies when to stop on snap positions during scrolling.\n- `normal`: Scroll stops only if a snap point is reached.\n- `always`: Scroll stops on snap points even if they are not exactly reached.",
+          "type": {
+            "required": false,
+            "raw": "\"normal\" | \"always\"",
+            "name": "enum",
+            "value": [
+              "normal",
+              "always"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"normal\" | \"always\""
+            }
+          }
+        },
+        "draggable": {
+          "name": "draggable",
+          "description": "Whether the swiper can be scrolled by mouse drag. Not working well with snap mode.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "loop": {
+          "name": "loop",
+          "description": "Whether the swiper will be reset into beginning if there are no more slides.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "autoPlay": {
+          "name": "autoPlay",
+          "description": "Whether the auto play mode is enabled and the interval between slides change.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "autoPlayCount": {
+          "name": "autoPlayCount",
+          "description": "Slides count to be auto played.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "1"
+            }
+          }
+        },
+        "actions": {
+          "name": "actions",
+          "description": "A ref for imperative actions.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<SwiperImperativeActions> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<SwiperImperativeActions> | undefined"
+            }
+          }
+        },
+        "onActiveSlideChange": {
+          "name": "onActiveSlideChange",
+          "description": "Callback fired when active slide (closest to the center) changes.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(index: number) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(index: number) => void"
+            }
+          }
+        },
+        "onPaginationRangeChange": {
+          "name": "onPaginationRangeChange",
+          "description": "Callback fired when pagination range changes.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(from: number, to: number) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(from: number, to: number) => void"
+            }
+          }
+        },
+        "buttonPrev": {
+          "name": "buttonPrev",
+          "description": "The component used for the prev button.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "buttonNext": {
+          "name": "buttonNext",
+          "description": "The component used for the next button.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "pagination": {
+          "name": "pagination",
+          "description": "The component used for the pagination.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

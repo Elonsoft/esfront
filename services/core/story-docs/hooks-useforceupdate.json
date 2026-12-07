@@ -1,0 +1,21 @@
+{
+  "components": {
+    "hooks-useforceupdate": {
+      "id": "hooks-useforceupdate",
+      "name": "useForceUpdate",
+      "path": "./src/hooks/useForceUpdate/useForceUpdate.stories.tsx",
+      "import": "import { Button } from '@esfront/react';",
+      "stories": {
+        "hooks-useforceupdate--demo": {
+          "id": "hooks-useforceupdate--demo",
+          "name": "Demo",
+          "snippet": "const Demo = function Render() {\n  const update = useForceUpdate();\n\n  const date = useRef(new Date(0).getTime());\n  const isFirst = useRef(true);\n\n  if (isFirst.current) {\n    isFirst.current = false;\n  } else {\n    date.current = new Date().getTime();\n  }\n\n  return (\n    <>\n      <Button color=\"primary\" size=\"400\" variant=\"contained\" onClick={update}>\n        Update\n      </Button>\n      <div className=\"body200 mt-8\">Time: {date.current}</div>\n    </>\n  );\n};",
+          "template": [
+            "const Demo = function Render() {\n  const update = useForceUpdate();\n\n  const date = useRef(new Date(0).getTime());\n  const isFirst = useRef(true);\n\n  if (isFirst.current) {\n    isFirst.current = false;\n  } else {\n    date.current = new Date().getTime();\n  }\n\n  return (\n    <>\n      <Button color=\"primary\" size=\"400\" variant=\"contained\" onClick={update}>\n        Update\n      </Button>\n      <div className=\"body200 mt-8\">Time: {date.current}</div>\n    </>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

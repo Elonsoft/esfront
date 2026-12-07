@@ -1,0 +1,18 @@
+{
+  "components": {
+    "getting-started-usage--docs": {
+      "id": "getting-started-usage--docs",
+      "name": "getting-started-usage--docs",
+      "docs": {
+        "getting-started-usage--docs": {
+          "id": "getting-started-usage--docs",
+          "name": "Docs",
+          "path": "./src/documentation/usage.mdx",
+          "title": "Getting Started/Usage",
+          "content": "import { Meta, Story, Canvas, Controls } from '@storybook/addon-docs/blocks';\n\n<Meta\n  title=\"Getting Started/Usage\"\n  parameters={{\n    viewMode: 'docs',\n  }}\n/>\n\n# Usage\n\nYou can use any of the components as demonstrated in the documentation. Please refer to each component's demo page.\n\n## Quick start\n\nHere's a quick example to get you started:\n\n```scss\n@use '@esfront/theme/settings';\n\n@use '@esfront/theme/baseline';\n@use '@esfront/theme/components';\n@use '@esfront/theme/utilities';\n\n@use '@esfront/theme/presets/colors' as colorsPresets;\n@use '@esfront/theme/presets/shadows' as shadowsPresets;\n\n@include settings.include;\n\n@include baseline.include;\n@include components.include;\n@include utilities.include;\n\nhtml {\n  @include colorsPresets.common;\n\n  @include colorsPresets.light;\n  @include shadowsPresets.light;\n}\n```\n\nThe `baseline` layer is an opt-in set of global element styles. It does not set a font family, so declare the one your\ntheme uses yourself:\n\n```scss\nbody {\n  font-family: 'Nunito Sans', sans-serif;\n}\n```\n\n```tsx\nimport { createRoot } from 'react-dom/client';\n\nimport { DefaultPropsProvider, en, EmptyState } from '@esfront/react';\n\nimport './theme.scss';\n\nconst Application = () => {\n  return (\n    <DefaultPropsProvider value={en.components}>\n      <EmptyState heading=\"There are no entities yet\" subheading=\"Do you want to create the first entity?\" />\n    </DefaultPropsProvider>\n  );\n};\n\ncreateRoot(document.querySelector('#root')).render(<Application />);\n```\n\n## Default props\n\nEvery component falls back to the default props supplied by the closest `DefaultPropsProvider`, keyed by the component\nname. Props passed to a component always win over the ones coming from the provider.\n\n```tsx\n<DefaultPropsProvider\n  value={{\n    ...en.components,\n    ESDrawer: { defaultProps: { anchor: 'right' } },\n  }}\n>\n  <Application />\n</DefaultPropsProvider>\n```\n\nA nested provider replaces the value of the outer one rather than merging with it, so a subtree has to restate every\ndefault it needs. The value is passed to the context as is, therefore it should be memoized.\n\nThe localization objects, `en` and `ru`, are ordinary provider values. Spread the one you need before your own defaults,\nas shown above.\n\n## Typescript\n\nThe default props of every component are typed through the `ComponentsPropsList` interface, which is loaded for you when\nyou import from `@esfront/react`. To register a component of your own, augment the module that declares the interface:\n\n```ts\nimport { MyButtonProps } from './MyButton';\n\ndeclare module '@esfront/react/lib/theming/DefaultPropsProvider/DefaultPropsProvider.types' {\n  interface ComponentsPropsList {\n    MyButton: MyButtonProps;\n  }\n}\n```\n\n`MyButton` then becomes a valid key of the `DefaultPropsProvider` value, and `useDefaultProps` accepts it as a name. The\naugmentation only needs to appear once, anywhere in the project.\n",
+          "summary": "# Usage You can use any of the components as demonstrated in the documentation. Please ref..."
+        }
+      }
+    }
+  }
+}

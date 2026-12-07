@@ -1,0 +1,47 @@
+{
+  "components": {
+    "components-alert": {
+      "id": "components-alert",
+      "name": "Alert",
+      "path": "./src/components/Alert/Alert.stories.tsx",
+      "import": "import { Alert, AlertActions, AlertClose, AlertTitle, Button } from '@esfront/react';",
+      "stories": {
+        "components-alert--demo": {
+          "id": "components-alert--demo",
+          "name": "Demo",
+          "snippet": "const Demo = (args, context) => {\n  return (\n    <Alert\n      action={args.action ? <AlertClose /> : null}\n      actions={\n        !!args.actions && (\n          <AlertActions>\n            <Button className=\"mr-8\" color=\"tertiary\" size=\"400\" variant=\"contained\">\n              {getButtonText(context)}\n            </Button>\n            <Button color=\"tertiary\" size=\"400\" variant=\"text\">\n              {getCancelButtonText(context)}\n            </Button>\n          </AlertActions>\n        )\n      }\n      breakpoint={args.breakpoint}\n      breakpointContent={args.breakpointContent}\n      color={args.color}\n      icon={args.icon ? undefined : false}\n      severity={args.severity}\n    >\n      {!!args.title && <AlertTitle>{args.title}</AlertTitle>}\n      {args.text || getText(context)}\n    </Alert>\n  );\n};",
+          "template": [
+            "const Demo = (args, context) => {\n  return (\n    <Alert\n      action={args.action ? <AlertClose /> : null}\n      actions={\n        !!args.actions && (\n          <AlertActions>\n            <Button className=\"mr-8\" color=\"tertiary\" size=\"400\" variant=\"contained\">\n              {getButtonText(context)}\n            </Button>\n            <Button color=\"tertiary\" size=\"400\" variant=\"text\">\n              {getCancelButtonText(context)}\n            </Button>\n          </AlertActions>\n        )\n      }",
+            {
+              "kind": "attr",
+              "arg": "breakpoint",
+              "text": "\n      breakpoint={args.breakpoint}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "breakpointContent",
+              "text": "\n      breakpointContent={args.breakpointContent}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "color",
+              "text": "\n      color={args.color}",
+              "space": "\n      "
+            },
+            "\n      icon={args.icon ? undefined : false}",
+            {
+              "kind": "attr",
+              "arg": "severity",
+              "text": "\n      severity={args.severity}",
+              "space": "\n      "
+            },
+            "\n    >\n      {!!args.title && <AlertTitle>{args.title}</AlertTitle>}\n      {args.text || getText(context)}\n    </Alert>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

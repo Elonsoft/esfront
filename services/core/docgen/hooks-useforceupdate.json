@@ -1,0 +1,14 @@
+{
+  "components": {
+    "hooks-useforceupdate": {
+      "id": "hooks-useforceupdate",
+      "path": "./src/hooks/useForceUpdate/useForceUpdate.stories.tsx",
+      "name": "useForceUpdate",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nsrc/hooks/useForceUpdate/useForceUpdate.stories.tsx: (9:0)\n> 9 | const meta: Meta = {\n    | ^\n\n./src/hooks/useForceUpdate/useForceUpdate.stories.tsx:\nimport { useRef } from 'react';\n\nimport { Meta, StoryObj } from '@storybook/react-vite';\n\nimport { useForceUpdate } from './useForceUpdate';\n\nimport { Button } from '../../components/Button';\n\nconst meta: Meta = {\n  tags: ['autodocs'],\n  title: 'Hooks/useForceUpdate',\n  parameters: {\n    references: ['useForceUpdate'],\n  },\n};\n\nexport default meta;\n\ntype Story = StoryObj;\n\nexport const Demo: Story = {\n  render: function Render() {\n    const update = useForceUpdate();\n\n    const date = useRef(new Date(0).getTime());\n    const isFirst = useRef(true);\n\n    if (isFirst.current) {\n      isFirst.current = false;\n    } else {\n      date.current = new Date().getTime();\n    }\n\n    return (\n      <>\n        <Button color=\"primary\" size=\"400\" variant=\"contained\" onClick={update}>\n          Update\n        </Button>\n        <div className=\"body200 mt-8\">Time: {date.current}</div>\n      </>\n    );\n  },\n};\n"
+      }
+    }
+  }
+}

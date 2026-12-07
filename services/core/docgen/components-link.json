@@ -1,0 +1,378 @@
+{
+  "components": {
+    "components-link": {
+      "id": "components-link",
+      "path": "./src/components/Link/Link.stories.tsx",
+      "name": "Link",
+      "description": "The Link component allows you to easily customize anchor elements with your theme colors and typography styles.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Link",
+        "exportName": "Link",
+        "filePath": "src/components/Link/index.ts",
+        "props": {
+          "component": {
+            "name": "component",
+            "required": true,
+            "type": {
+              "name": "\"a\""
+            },
+            "description": "The component used for the root node. Either a string to use an HTML element or a component.",
+            "defaultValue": null,
+            "parent": {
+              "name": "OverridableComponent",
+              "fileName": "src/types/OverridableComponent.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/types/OverridableComponent.types.ts"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The content of the component.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LinkTypeMap",
+              "fileName": "src/components/Link/Link.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/Link/Link.types.ts"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Class applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LinkTypeMap",
+              "fileName": "src/components/Link/Link.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/Link/Link.types.ts"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Style applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LinkTypeMap",
+              "fileName": "src/components/Link/Link.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/Link/Link.types.ts"
+              }
+            ]
+          },
+          "color": {
+            "name": "color",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The color of the link.",
+            "defaultValue": {
+              "value": "'var(--es-common-link)'"
+            },
+            "parent": {
+              "name": "LinkTypeMap",
+              "fileName": "src/components/Link/Link.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/Link/Link.types.ts"
+              }
+            ]
+          },
+          "startIcon": {
+            "name": "startIcon",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Element placed before the children.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LinkTypeMap",
+              "fileName": "src/components/Link/Link.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/Link/Link.types.ts"
+              }
+            ]
+          },
+          "endIcon": {
+            "name": "endIcon",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Element placed after the children.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LinkTypeMap",
+              "fileName": "src/components/Link/Link.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/Link/Link.types.ts"
+              }
+            ]
+          },
+          "underline": {
+            "name": "underline",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"none\" | \"hover\" | \"always\"",
+              "value": [
+                {
+                  "value": "\"none\""
+                },
+                {
+                  "value": "\"hover\""
+                },
+                {
+                  "value": "\"always\""
+                }
+              ]
+            },
+            "description": "Controls when the link should have an underline.",
+            "defaultValue": {
+              "value": "'always'"
+            },
+            "parent": {
+              "name": "LinkTypeMap",
+              "fileName": "src/components/Link/Link.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/Link/Link.types.ts"
+              }
+            ]
+          },
+          "showVisited": {
+            "name": "showVisited",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Whether the link should show visited state.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LinkTypeMap",
+              "fileName": "src/components/Link/Link.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/Link/Link.types.ts"
+              }
+            ]
+          },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Applies the theme typography styles.",
+            "defaultValue": {
+              "value": "'inherit'"
+            },
+            "parent": {
+              "name": "LinkTypeMap",
+              "fileName": "src/components/Link/Link.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/Link/Link.types.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "component": {
+          "name": "component",
+          "description": "The component used for the root node. Either a string to use an HTML element or a component.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "\"a\""
+          },
+          "table": {
+            "type": {
+              "summary": "\"a\""
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "The content of the component.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "Class applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Style applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "color": {
+          "name": "color",
+          "description": "The color of the link.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'var(--es-common-link)'"
+            }
+          }
+        },
+        "startIcon": {
+          "name": "startIcon",
+          "description": "Element placed before the children.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "endIcon": {
+          "name": "endIcon",
+          "description": "Element placed after the children.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "underline": {
+          "name": "underline",
+          "description": "Controls when the link should have an underline.",
+          "type": {
+            "required": false,
+            "raw": "\"none\" | \"hover\" | \"always\"",
+            "name": "enum",
+            "value": [
+              "none",
+              "hover",
+              "always"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"none\" | \"hover\" | \"always\""
+            },
+            "defaultValue": {
+              "summary": "'always'"
+            }
+          }
+        },
+        "showVisited": {
+          "name": "showVisited",
+          "description": "Whether the link should show visited state.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "Applies the theme typography styles.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'inherit'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

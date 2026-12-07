@@ -1,0 +1,75 @@
+{
+  "components": {
+    "components-spinner": {
+      "id": "components-spinner",
+      "name": "SpinnerDashRing",
+      "path": "./src/components/Spinner/Spinner.stories.tsx",
+      "import": "import {\n  SpinnerDashRing,\n  SpinnerFadingBars,\n  SpinnerFadingDots,\n  SpinnerFadingDoubleRing,\n  SpinnerFadingRing,\n  SpinnerRing,\n} from '@esfront/react';",
+      "stories": {
+        "components-spinner--demo": {
+          "id": "components-spinner--demo",
+          "name": "Demo",
+          "snippet": "const Demo = () => {\n  return (\n    <div\n      style={{\n        display: 'grid',\n        gap: '24px',\n        gridAutoFlow: 'column',\n        justifyContent: 'flex-start',\n      }}\n    >\n      <SpinnerFadingRing />\n      <SpinnerFadingDots />\n      <SpinnerFadingBars />\n      <SpinnerRing />\n      <SpinnerDashRing />\n      <SpinnerFadingDoubleRing />\n    </div>\n  );\n};",
+          "template": [
+            "const Demo = () => {\n  return (\n    <div\n      style={{\n        display: 'grid',\n        gap: '24px',\n        gridAutoFlow: 'column',\n        justifyContent: 'flex-start',\n      }}\n    >\n      <SpinnerFadingRing",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n      <SpinnerFadingDots",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n      <SpinnerFadingBars",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n      <SpinnerRing",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n      <SpinnerDashRing",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n      <SpinnerFadingDoubleRing",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

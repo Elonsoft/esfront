@@ -1,0 +1,30 @@
+{
+  "components": {
+    "components-tabbar": {
+      "id": "components-tabbar",
+      "name": "TabBar",
+      "path": "./src/components/TabBar/TabBar.stories.tsx",
+      "import": "import { IconAtLineW500, TabBar, TabBarItem } from '@esfront/react';",
+      "stories": {
+        "components-tabbar--demo": {
+          "id": "components-tabbar--demo",
+          "name": "Demo",
+          "snippet": "const Demo = function Render(_args, { globals: { locale } }) {\n  const [index, setIndex] = useState(0);\n  const label = locale === 'en' ? 'Menu' : 'Меню';\n\n  return (\n    <TabBar\n      style={{\n        position: 'fixed',\n        bottom: 0,\n        left: 0,\n        right: 0,\n        zIndex: 1,\n      }}\n    >\n      <TabBarItem aria-label={label} icon={<IconAtLineW500 />} selected={index === 0} onClick={() => setIndex(0)} />\n      <TabBarItem aria-label={label} icon={<IconAtLineW500 />} selected={index === 1} onClick={() => setIndex(1)} />\n      <TabBarItem aria-label={label} icon={<IconAtLineW500 />} selected={index === 2} onClick={() => setIndex(2)} />\n    </TabBar>\n  );\n};",
+          "template": [
+            "const Demo = function Render(_args, { globals: { locale } }) {\n  const [index, setIndex] = useState(0);\n  const label = locale === 'en' ? 'Menu' : 'Меню';\n\n  return (\n    <TabBar\n      style={{\n        position: 'fixed',\n        bottom: 0,\n        left: 0,\n        right: 0,\n        zIndex: 1,\n      }}\n    >\n      <TabBarItem aria-label={label} icon={<IconAtLineW500 />} selected={index === 0} onClick={() => setIndex(0)} />\n      <TabBarItem aria-label={label} icon={<IconAtLineW500 />} selected={index === 1} onClick={() => setIndex(1)} />\n      <TabBarItem aria-label={label} icon={<IconAtLineW500 />} selected={index === 2} onClick={() => setIndex(2)} />\n    </TabBar>\n  );\n};"
+          ]
+        },
+        "components-tabbar--with-labels": {
+          "id": "components-tabbar--with-labels",
+          "name": "With Labels",
+          "snippet": "const WithLabels = function Render(_args, { globals: { locale } }) {\n  const [index, setIndex] = useState(0);\n  const label = locale === 'en' ? 'Menu' : 'Меню';\n\n  return (\n    <TabBar\n      style={{\n        position: 'fixed',\n        bottom: 0,\n        left: 0,\n        right: 0,\n        zIndex: 1,\n      }}\n    >\n      <TabBarItem icon={<IconAtLineW500 />} label={label} selected={index === 0} onClick={() => setIndex(0)} />\n      <TabBarItem icon={<IconAtLineW500 />} label={label} selected={index === 1} onClick={() => setIndex(1)} />\n      <TabBarItem icon={<IconAtLineW500 />} label={label} selected={index === 2} onClick={() => setIndex(2)} />\n    </TabBar>\n  );\n};",
+          "template": [
+            "const WithLabels = function Render(_args, { globals: { locale } }) {\n  const [index, setIndex] = useState(0);\n  const label = locale === 'en' ? 'Menu' : 'Меню';\n\n  return (\n    <TabBar\n      style={{\n        position: 'fixed',\n        bottom: 0,\n        left: 0,\n        right: 0,\n        zIndex: 1,\n      }}\n    >\n      <TabBarItem icon={<IconAtLineW500 />} label={label} selected={index === 0} onClick={() => setIndex(0)} />\n      <TabBarItem icon={<IconAtLineW500 />} label={label} selected={index === 1} onClick={() => setIndex(1)} />\n      <TabBarItem icon={<IconAtLineW500 />} label={label} selected={index === 2} onClick={() => setIndex(2)} />\n    </TabBar>\n  );\n};"
+          ],
+          "description": "We can use `label` prop to add labels to `TabBarItem`."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

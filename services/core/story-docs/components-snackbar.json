@@ -1,0 +1,54 @@
+{
+  "components": {
+    "components-snackbar": {
+      "id": "components-snackbar",
+      "name": "Snackbar",
+      "path": "./src/components/Snackbar/Snackbar.stories.tsx",
+      "import": "import { Button, IconCloseLineW350, Snackbar, SnackbarClose } from '@esfront/react';",
+      "stories": {
+        "components-snackbar--demo": {
+          "id": "components-snackbar--demo",
+          "name": "Demo",
+          "snippet": "const Demo = (args, context) => {\n  return (\n    <Snackbar\n      action={\n        <>\n          <Button color=\"mono-b\" size={args.size === 's' ? '300' : '400'} variant=\"text\">\n            {getCancelText(context)}\n          </Button>\n          <SnackbarClose\n            icon={args.size === 's' ? <IconCloseLineW350 container containerSize=\"20px\" /> : undefined}\n            progress={!!args.autoHideDuration}\n            size={args.size === 's' ? '300' : undefined}\n          />\n        </>\n      }\n      message={args.message || getMessage(context)}\n    />\n  );\n};",
+          "template": [
+            "const Demo = (args, context) => {\n  return (\n    <Snackbar",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "action",
+                "message"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n      action={\n        <>\n          <Button color=\"mono-b\" size={args.size === 's' ? '300' : '400'} variant=\"text\">\n            {getCancelText(context)}\n          </Button>\n          <SnackbarClose\n            icon={args.size === 's' ? <IconCloseLineW350 container containerSize=\"20px\" /> : undefined}\n            progress={!!args.autoHideDuration}\n            size={args.size === 's' ? '300' : undefined}\n          />\n        </>\n      }\n      message={args.message || getMessage(context)}\n    />\n  );\n};"
+          ]
+        },
+        "components-snackbar--progress-on-container": {
+          "id": "components-snackbar--progress-on-container",
+          "name": "Progress On Container",
+          "snippet": "const ProgressOnContainer = (args, context) => {\n  return (\n    <Snackbar\n      action={\n        <>\n          <Button color=\"mono-b\" size={args.size === 's' ? '300' : '400'} variant=\"text\">\n            {getCancelText(context)}\n          </Button>\n          <SnackbarClose\n            icon={args.size === 's' ? <IconCloseLineW350 container containerSize=\"20px\" /> : undefined}\n            size={args.size === 's' ? '300' : undefined}\n          />\n        </>\n      }\n      message={args.message || getMessage(context)}\n      progress={!!args.autoHideDuration}\n    />\n  );\n};",
+          "template": [
+            "const ProgressOnContainer = (args, context) => {\n  return (\n    <Snackbar",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "action",
+                "message",
+                "progress"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n      action={\n        <>\n          <Button color=\"mono-b\" size={args.size === 's' ? '300' : '400'} variant=\"text\">\n            {getCancelText(context)}\n          </Button>\n          <SnackbarClose\n            icon={args.size === 's' ? <IconCloseLineW350 container containerSize=\"20px\" /> : undefined}\n            size={args.size === 's' ? '300' : undefined}\n          />\n        </>\n      }\n      message={args.message || getMessage(context)}\n      progress={!!args.autoHideDuration}\n    />\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

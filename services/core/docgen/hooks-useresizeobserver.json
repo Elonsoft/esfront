@@ -1,0 +1,14 @@
+{
+  "components": {
+    "hooks-useresizeobserver": {
+      "id": "hooks-useresizeobserver",
+      "path": "./src/hooks/useResizeObserver/useResizeObserver.stories.tsx",
+      "name": "useResizeObserver",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nsrc/hooks/useResizeObserver/useResizeObserver.stories.tsx: (7:0)\n> 7 | const meta: Meta = {\n    | ^\n\n./src/hooks/useResizeObserver/useResizeObserver.stories.tsx:\nimport { useRef, useState } from 'react';\n\nimport { Meta, StoryObj } from '@storybook/react-vite';\n\nimport { useResizeObserver } from './useResizeObserver';\n\nconst meta: Meta = {\n  tags: ['autodocs'],\n  title: 'Hooks/useResizeObserver',\n  parameters: {\n    references: ['useResizeObserver'],\n  },\n};\n\nexport default meta;\n\ntype Story = StoryObj;\n\nexport const Demo: Story = {\n  render: function Render() {\n    const [height, setHeight] = useState(0);\n    const ref = useRef<HTMLDetailsElement | null>(null);\n\n    useResizeObserver(ref, () => {\n      if (ref.current) {\n        setHeight(ref.current.clientHeight);\n      }\n    });\n\n    return (\n      <div className=\"body100\">\n        <div className=\"mb-8\">Height of the element is {height} PX.</div>\n        <details ref={ref}>\n          <summary>Click here in order to change element&apos;s height.</summary>\n          <div>\n            <code>ResizeObserver</code> is triggered upon this text&apos;s visibility change.\n          </div>\n        </details>\n      </div>\n    );\n  },\n};\n"
+      }
+    }
+  }
+}

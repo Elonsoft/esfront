@@ -1,0 +1,183 @@
+{
+  "components": {
+    "components-breadcrumbs": {
+      "id": "components-breadcrumbs",
+      "path": "./src/components/Breadcrumbs/Breadcrumbs.stories.tsx",
+      "name": "Breadcrumbs",
+      "description": "Breadcrumbs consist of a list of links that help a user visualize a page's location\nwithin the hierarchical structure of a website, and allow navigation up to any of its \"ancestors\".",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Breadcrumbs",
+        "exportName": "Breadcrumbs",
+        "filePath": "src/components/Breadcrumbs/Breadcrumbs.tsx",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BreadcrumbsProps",
+              "fileName": "src/components/Breadcrumbs/Breadcrumbs.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BreadcrumbsProps",
+                "fileName": "src/components/Breadcrumbs/Breadcrumbs.types.ts"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Class applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BreadcrumbsProps",
+              "fileName": "src/components/Breadcrumbs/Breadcrumbs.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BreadcrumbsProps",
+                "fileName": "src/components/Breadcrumbs/Breadcrumbs.types.ts"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Style applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BreadcrumbsProps",
+              "fileName": "src/components/Breadcrumbs/Breadcrumbs.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BreadcrumbsProps",
+                "fileName": "src/components/Breadcrumbs/Breadcrumbs.types.ts"
+              }
+            ]
+          },
+          "iconButtonMore": {
+            "name": "iconButtonMore",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Icon for the button more.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BreadcrumbsProps",
+              "fileName": "src/components/Breadcrumbs/Breadcrumbs.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BreadcrumbsProps",
+                "fileName": "src/components/Breadcrumbs/Breadcrumbs.types.ts"
+              }
+            ]
+          },
+          "labelButtonMore": {
+            "name": "labelButtonMore",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Text for the button more aria-label.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BreadcrumbsProps",
+              "fileName": "src/components/Breadcrumbs/Breadcrumbs.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BreadcrumbsProps",
+                "fileName": "src/components/Breadcrumbs/Breadcrumbs.types.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "Class applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Style applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "iconButtonMore": {
+          "name": "iconButtonMore",
+          "description": "Icon for the button more.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "labelButtonMore": {
+          "name": "labelButtonMore",
+          "description": "Text for the button more aria-label.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

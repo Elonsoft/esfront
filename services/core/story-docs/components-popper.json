@@ -1,0 +1,59 @@
+{
+  "components": {
+    "components-popper": {
+      "id": "components-popper",
+      "name": "Popper",
+      "path": "./src/components/Popper/Popper.stories.tsx",
+      "import": "import { Button, Grow, Popper } from '@esfront/react';",
+      "stories": {
+        "components-popper--demo": {
+          "id": "components-popper--demo",
+          "name": "Demo",
+          "snippet": "const Demo = () => {\n  const [anchorEl, setAnchorEl] = useState<HTMLElement | null>(null);\n\n  return (\n    <div style={{ display: 'flex', justifyContent: 'center', padding: '80px' }}>\n      <Button\n        color=\"primary\"\n        variant=\"contained\"\n        onClick={(event) => setAnchorEl(anchorEl ? null : event.currentTarget)}\n      >\n        Toggle\n      </Button>\n      <Popper\n        anchorEl={anchorEl}\n        middleware={[offset(8), flip(), shift({ padding: 8 })]}\n        open={!!anchorEl}\n      >\n        {content}\n      </Popper>\n    </div>\n  );\n};",
+          "template": [
+            "const Demo = () => {\n  const [anchorEl, setAnchorEl] = useState<HTMLElement | null>(null);\n\n  return (\n    <div style={{ display: 'flex', justifyContent: 'center', padding: '80px' }}>\n      <Button\n        color=\"primary\"\n        variant=\"contained\"\n        onClick={(event) => setAnchorEl(anchorEl ? null : event.currentTarget)}\n      >\n        Toggle\n      </Button>\n      <Popper",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "anchorEl",
+                "middleware",
+                "open",
+                "children"
+              ],
+              "separator": "\n        ",
+              "text": "",
+              "space": "\n        "
+            },
+            "\n        anchorEl={anchorEl}\n        middleware={[offset(8), flip(), shift({ padding: 8 })]}\n        open={!!anchorEl}\n      >\n        {content}\n      </Popper>\n    </div>\n  );\n};"
+          ]
+        },
+        "components-popper--placements": {
+          "id": "components-popper--placements",
+          "name": "Placements",
+          "snippet": "const Placements = function Render() {\n  const [anchorEl, setAnchorEl] = useState<HTMLElement | null>(null);\n\n  return (\n    <div style={{ display: 'flex', justifyContent: 'center', padding: '120px' }}>\n      <Button ref={setAnchorEl} variant=\"outlined\">\n        Anchor\n      </Button>\n      {(['top', 'right', 'bottom', 'left', 'top-start', 'bottom-end'] as const).map((placement) => (\n        <Popper key={placement} anchorEl={anchorEl} middleware={[offset(8)]} open={!!anchorEl} placement={placement}>\n          <div\n            style={{\n              background: 'var(--es-surface-100)',\n              border: '1px solid var(--es-mono-a-300)',\n              padding: '2px 6px',\n            }}\n          >\n            {placement}\n          </div>\n        </Popper>\n      ))}\n    </div>\n  );\n};",
+          "template": [
+            "const Placements = function Render() {\n  const [anchorEl, setAnchorEl] = useState<HTMLElement | null>(null);\n\n  return (\n    <div style={{ display: 'flex', justifyContent: 'center', padding: '120px' }}>\n      <Button ref={setAnchorEl} variant=\"outlined\">\n        Anchor\n      </Button>\n      {(['top', 'right', 'bottom', 'left', 'top-start', 'bottom-end'] as const).map((placement) => (\n        <Popper key={placement} anchorEl={anchorEl} middleware={[offset(8)]} open={!!anchorEl} placement={placement}>\n          <div\n            style={{\n              background: 'var(--es-surface-100)',\n              border: '1px solid var(--es-mono-a-300)',\n              padding: '2px 6px',\n            }}\n          >\n            {placement}\n          </div>\n        </Popper>\n      ))}\n    </div>\n  );\n};"
+          ]
+        },
+        "components-popper--transition": {
+          "id": "components-popper--transition",
+          "name": "Transition",
+          "snippet": "const Transition = function Render() {\n  const [anchorEl, setAnchorEl] = useState<HTMLElement | null>(null);\n\n  return (\n    <div style={{ display: 'flex', justifyContent: 'center', padding: '80px' }}>\n      <Button\n        color=\"primary\"\n        variant=\"contained\"\n        onClick={(event) => setAnchorEl(anchorEl ? null : event.currentTarget)}\n      >\n        Toggle\n      </Button>\n      <Popper transition anchorEl={anchorEl} middleware={[offset(8), flip()]} open={!!anchorEl}>\n        {({ TransitionProps }) => (\n          <Grow\n            in={TransitionProps?.in}\n            timeout={200}\n            onEnter={TransitionProps?.onEnter}\n            onExited={TransitionProps?.onExited}\n          >\n            {content}\n          </Grow>\n        )}\n      </Popper>\n    </div>\n  );\n};",
+          "template": [
+            "const Transition = function Render() {\n  const [anchorEl, setAnchorEl] = useState<HTMLElement | null>(null);\n\n  return (\n    <div style={{ display: 'flex', justifyContent: 'center', padding: '80px' }}>\n      <Button\n        color=\"primary\"\n        variant=\"contained\"\n        onClick={(event) => setAnchorEl(anchorEl ? null : event.currentTarget)}\n      >\n        Toggle\n      </Button>\n      <Popper transition anchorEl={anchorEl} middleware={[offset(8), flip()]} open={!!anchorEl}>\n        {({ TransitionProps }) => (\n          <Grow\n            in={TransitionProps?.in}\n            timeout={200}\n            onEnter={TransitionProps?.onEnter}\n            onExited={TransitionProps?.onExited}\n          >\n            {content}\n          </Grow>\n        )}\n      </Popper>\n    </div>\n  );\n};"
+          ]
+        },
+        "components-popper--virtual-anchor": {
+          "id": "components-popper--virtual-anchor",
+          "name": "Virtual Anchor",
+          "snippet": "const VirtualAnchor = function Render() {\n  const positionRef = useRef({ x: 0, y: 0 });\n  const popperRef = useRef<{ update: () => void } | null>(null);\n  const [open, setOpen] = useState(false);\n\n  return (\n    <div\n      style={{ background: 'var(--es-surface-200)', height: '240px' }}\n      onMouseEnter={() => setOpen(true)}\n      onMouseLeave={() => setOpen(false)}\n      onMouseMove={(event) => {\n        positionRef.current = { x: event.clientX, y: event.clientY };\n        popperRef.current?.update();\n      }}\n    >\n      Move the cursor here\n      <Popper\n        anchorEl={{ getBoundingClientRect: () => new DOMRect(positionRef.current.x, positionRef.current.y, 0, 0) }}\n        middleware={[offset(12)]}\n        open={open}\n        popperRef={popperRef}\n      >\n        {content}\n      </Popper>\n    </div>\n  );\n};",
+          "template": [
+            "const VirtualAnchor = function Render() {\n  const positionRef = useRef({ x: 0, y: 0 });\n  const popperRef = useRef<{ update: () => void } | null>(null);\n  const [open, setOpen] = useState(false);\n\n  return (\n    <div\n      style={{ background: 'var(--es-surface-200)', height: '240px' }}\n      onMouseEnter={() => setOpen(true)}\n      onMouseLeave={() => setOpen(false)}\n      onMouseMove={(event) => {\n        positionRef.current = { x: event.clientX, y: event.clientY };\n        popperRef.current?.update();\n      }}\n    >\n      Move the cursor here\n      <Popper\n        anchorEl={{ getBoundingClientRect: () => new DOMRect(positionRef.current.x, positionRef.current.y, 0, 0) }}\n        middleware={[offset(12)]}\n        open={open}\n        popperRef={popperRef}\n      >\n        {content}\n      </Popper>\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

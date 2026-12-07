@@ -1,0 +1,33 @@
+{
+  "components": {
+    "components-zoom": {
+      "id": "components-zoom",
+      "name": "Zoom",
+      "path": "./src/components/Zoom/Zoom.stories.tsx",
+      "import": "import { Button, Zoom } from '@esfront/react';",
+      "stories": {
+        "components-zoom--demo": {
+          "id": "components-zoom--demo",
+          "name": "Demo",
+          "snippet": "const Demo = () => {\n  const [isVisible, setVisible] = useState(true);\n\n  const onToggle = () => {\n    setVisible((value) => !value);\n  };\n\n  return (\n    <div style={{ alignItems: 'flex-start', display: 'flex', flexDirection: 'column', gap: '16px' }}>\n      <Button color=\"primary\" variant=\"contained\" onClick={onToggle}>\n        {getToggleButtonText(context)}\n      </Button>\n      <Zoom in={isVisible}>\n        <div style={{ backgroundColor: 'var(--es-primary-500)', height: '120px', width: '120px' }} />\n      </Zoom>\n    </div>\n  );\n};",
+          "template": [
+            "const Demo = () => {\n  const [isVisible, setVisible] = useState(true);\n\n  const onToggle = () => {\n    setVisible((value) => !value);\n  };\n\n  return (\n    <div style={{ alignItems: 'flex-start', display: 'flex', flexDirection: 'column', gap: '16px' }}>\n      <Button color=\"primary\" variant=\"contained\" onClick={onToggle}>\n        {getToggleButtonText(context)}\n      </Button>\n      <Zoom",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "in",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " in={isVisible}>\n        <div style={{ backgroundColor: 'var(--es-primary-500)', height: '120px', width: '120px' }} />\n      </Zoom>\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

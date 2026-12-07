@@ -1,0 +1,20 @@
+{
+  "components": {
+    "components-flags": {
+      "id": "components-flags",
+      "name": "Flags",
+      "path": "./src/components/Flags/Flags.stories.tsx",
+      "stories": {
+        "components-flags--demo": {
+          "id": "components-flags--demo",
+          "name": "Demo",
+          "snippet": "const Demo = () => {\n  return (\n    <div style={{ display: 'flex', flexWrap: 'wrap', gap: '16px' }}>\n      {Object.keys(Flags).map((flag) => {\n        const Component = Flags[flag as keyof typeof Flags];\n        return <Component key={flag} title={flag.replace('Flag', '')} />;\n      })}\n    </div>\n  );\n};",
+          "template": [
+            "const Demo = () => {\n  return (\n    <div style={{ display: 'flex', flexWrap: 'wrap', gap: '16px' }}>\n      {Object.keys(Flags).map((flag) => {\n        const Component = Flags[flag as keyof typeof Flags];\n        return <Component key={flag} title={flag.replace('Flag', '')} />;\n      })}\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

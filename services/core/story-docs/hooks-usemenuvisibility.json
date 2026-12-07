@@ -1,0 +1,21 @@
+{
+  "components": {
+    "hooks-usemenuvisibility": {
+      "id": "hooks-usemenuvisibility",
+      "name": "useMenuVisibility",
+      "path": "./src/hooks/useMenuVisibility/useMenuVisibility.stories.tsx",
+      "import": "import { Button, Menu, MenuItem } from '@esfront/react';",
+      "stories": {
+        "hooks-usemenuvisibility--demo": {
+          "id": "hooks-usemenuvisibility--demo",
+          "name": "Demo",
+          "snippet": "const Demo = function Render() {\n  const [anchorEl, onOpen, onClose] = useMenu();\n  const [visible, onEnter, onExited] = useMenuVisibility();\n\n  return (\n    <>\n      <Button color=\"primary\" variant=\"contained\" onClick={onOpen}>\n        Menu {!visible && 'not'} visible\n      </Button>\n      <Menu TransitionProps={{ onEnter, onExited }} anchorEl={anchorEl} open={!!anchorEl} onClose={onClose}>\n        <MenuItem>Item 1</MenuItem>\n        <MenuItem>Item 2</MenuItem>\n      </Menu>\n    </>\n  );\n};",
+          "template": [
+            "const Demo = function Render() {\n  const [anchorEl, onOpen, onClose] = useMenu();\n  const [visible, onEnter, onExited] = useMenuVisibility();\n\n  return (\n    <>\n      <Button color=\"primary\" variant=\"contained\" onClick={onOpen}>\n        Menu {!visible && 'not'} visible\n      </Button>\n      <Menu TransitionProps={{ onEnter, onExited }} anchorEl={anchorEl} open={!!anchorEl} onClose={onClose}>\n        <MenuItem>Item 1</MenuItem>\n        <MenuItem>Item 2</MenuItem>\n      </Menu>\n    </>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,21 @@
+{
+  "components": {
+    "hooks-uselocalstorage": {
+      "id": "hooks-uselocalstorage",
+      "name": "useLocalStorage",
+      "path": "./src/hooks/useLocalStorage/useLocalStorage.stories.tsx",
+      "import": "import { Button, TextField } from '@esfront/react';",
+      "stories": {
+        "hooks-uselocalstorage--demo": {
+          "id": "hooks-uselocalstorage--demo",
+          "name": "Demo",
+          "snippet": "const Demo = function Render() {\n  const [value, update, remove] = useLocalStorage('useLocalStorage', '');\n\n  return (\n    <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', maxWidth: '360px' }}>\n      <TextField\n        fullWidth\n        aria-label=\"LocalStorage\"\n        helperText=\"This input's value is saved inside the localStorage in 'useLocalStorage' key.\"\n        size=\"500\"\n        value={value || ''}\n        variant=\"outlined\"\n        onChange={(event) => update(event.target.value)}\n      />\n      <Button color=\"primary\" size=\"400\" variant=\"contained\" onClick={() => remove()}>\n        Remove\n      </Button>\n    </div>\n  );\n};",
+          "template": [
+            "const Demo = function Render() {\n  const [value, update, remove] = useLocalStorage('useLocalStorage', '');\n\n  return (\n    <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', maxWidth: '360px' }}>\n      <TextField\n        fullWidth\n        aria-label=\"LocalStorage\"\n        helperText=\"This input's value is saved inside the localStorage in 'useLocalStorage' key.\"\n        size=\"500\"\n        value={value || ''}\n        variant=\"outlined\"\n        onChange={(event) => update(event.target.value)}\n      />\n      <Button color=\"primary\" size=\"400\" variant=\"contained\" onClick={() => remove()}>\n        Remove\n      </Button>\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

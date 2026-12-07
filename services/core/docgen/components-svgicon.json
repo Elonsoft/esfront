@@ -1,0 +1,427 @@
+{
+  "components": {
+    "components-svgicon": {
+      "id": "components-svgicon",
+      "path": "./src/components/SvgIcon/SvgIcon.stories.tsx",
+      "name": "SvgIcon",
+      "description": "Wrapper component for the svg icons.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "SvgIcon",
+        "exportName": "SvgIcon",
+        "filePath": "src/components/SvgIcon/index.ts",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SvgIconProps",
+              "fileName": "src/components/SvgIcon/SvgIcon.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/SvgIcon/SvgIcon.types.ts"
+              },
+              {
+                "name": "DOMAttributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Class applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SvgIconProps",
+              "fileName": "src/components/SvgIcon/SvgIcon.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/SvgIcon/SvgIcon.types.ts"
+              },
+              {
+                "name": "SVGAttributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Style applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SvgIconProps",
+              "fileName": "src/components/SvgIcon/SvgIcon.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/SvgIcon/SvgIcon.types.ts"
+              },
+              {
+                "name": "SVGAttributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The width and height of the icon.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SvgIconProps",
+              "fileName": "src/components/SvgIcon/SvgIcon.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/SvgIcon/SvgIcon.types.ts"
+              }
+            ]
+          },
+          "width": {
+            "name": "width",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The width of the icon.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SvgIconProps",
+              "fileName": "src/components/SvgIcon/SvgIcon.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/SvgIcon/SvgIcon.types.ts"
+              },
+              {
+                "name": "SVGAttributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "height": {
+            "name": "height",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The height of the icon.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SvgIconProps",
+              "fileName": "src/components/SvgIcon/SvgIcon.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/SvgIcon/SvgIcon.types.ts"
+              },
+              {
+                "name": "SVGAttributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "container": {
+            "name": "container",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If true, allows to set the container size, without resizing the svg element itself.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SvgIconProps",
+              "fileName": "src/components/SvgIcon/SvgIcon.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/SvgIcon/SvgIcon.types.ts"
+              }
+            ]
+          },
+          "containerSize": {
+            "name": "containerSize",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The width and height of the icon container.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SvgIconProps",
+              "fileName": "src/components/SvgIcon/SvgIcon.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/SvgIcon/SvgIcon.types.ts"
+              }
+            ]
+          },
+          "containerWidth": {
+            "name": "containerWidth",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The width of the icon container.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SvgIconProps",
+              "fileName": "src/components/SvgIcon/SvgIcon.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/SvgIcon/SvgIcon.types.ts"
+              }
+            ]
+          },
+          "containerHeight": {
+            "name": "containerHeight",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The height of the icon container.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SvgIconProps",
+              "fileName": "src/components/SvgIcon/SvgIcon.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/SvgIcon/SvgIcon.types.ts"
+              }
+            ]
+          },
+          "title": {
+            "name": "title",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Provides a human-readable title for the element that contains it.\nhttps://www.w3.org/TR/SVG-access/#Equivalent",
+            "defaultValue": null,
+            "parent": {
+              "name": "SvgIconProps",
+              "fileName": "src/components/SvgIcon/SvgIcon.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/SvgIcon/SvgIcon.types.ts"
+              }
+            ]
+          },
+          "ContainerProps": {
+            "name": "ContainerProps",
+            "required": false,
+            "type": {
+              "name": "DetailedHTMLProps<HTMLAttributes<HTMLSpanElement>, HTMLSpanElement>"
+            },
+            "description": "Props applied to the container element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SvgIconProps",
+              "fileName": "src/components/SvgIcon/SvgIcon.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/SvgIcon/SvgIcon.types.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "Class applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Style applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "The width and height of the icon.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "width": {
+          "name": "width",
+          "description": "The width of the icon.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "height": {
+          "name": "height",
+          "description": "The height of the icon.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "container": {
+          "name": "container",
+          "description": "If true, allows to set the container size, without resizing the svg element itself.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "containerSize": {
+          "name": "containerSize",
+          "description": "The width and height of the icon container.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "containerWidth": {
+          "name": "containerWidth",
+          "description": "The width of the icon container.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "containerHeight": {
+          "name": "containerHeight",
+          "description": "The height of the icon container.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "title": {
+          "name": "title",
+          "description": "Provides a human-readable title for the element that contains it.\nhttps://www.w3.org/TR/SVG-access/#Equivalent",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "ContainerProps": {
+          "name": "ContainerProps",
+          "description": "Props applied to the container element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "DetailedHTMLProps<HTMLAttributes<HTMLSpanElement>, HTMLSpanElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "DetailedHTMLProps<HTMLAttributes<HTMLSpanElement>, HTMLSpanElement>"
+            }
+          }
+        }
+      }
+    }
+  }
+}

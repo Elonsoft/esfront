@@ -1,0 +1,48 @@
+{
+  "components": {
+    "components-bottomsheet": {
+      "id": "components-bottomsheet",
+      "name": "BottomSheet",
+      "path": "./src/components/BottomSheet/BottomSheet.stories.tsx",
+      "import": "import { BottomSheet, Button, DialogActions, DialogContent, DialogTitle } from '@esfront/react';",
+      "stories": {
+        "components-bottomsheet--demo": {
+          "id": "components-bottomsheet--demo",
+          "name": "Demo",
+          "snippet": "const Demo = () => {\n  const [isOpen, setOpen] = useState(false);\n\n  const onOpen = () => {\n    setOpen(true);\n  };\n\n  const onClose = () => {\n    setOpen(false);\n  };\n\n  return (\n    <>\n      <Button color=\"primary\" variant=\"contained\" onClick={onOpen}>\n        {getOpenButtonText(context)}\n      </Button>\n      <BottomSheet\n        snapPoints={[\n          {\n            point: '60vh',\n            dragThresholds: { up: '15vh', down: '15vh' },\n            activeWhen: { screen: { minHeight: 400 }, paperOverflow: true },\n          },\n          { point: '100vh', dragThresholds: { up: '0px', down: '15vh' } },\n        ]}\n        align=\"flex-end\"\n        open={isOpen}\n        onClose={onClose}\n      >\n        <DialogTitle sticky>{getHeadingText(context)}</DialogTitle>\n        <DialogContent>\n          <div className=\"body200\">\n            Cras mattis consectetur purus sit amet fermentum. Cras justo odio, dapibus ac facilisis in, egestas eget\n            quam. Morbi leo risus, porta ac consectetur ac, vestibulum at eros. Cras mattis consectetur purus sit amet\n            fermentum. Cras justo odio, dapibus ac facilisis in, egestas eget quam. Morbi leo risus, porta ac\n            consectetur ac, vestibulum at eros. Cras mattis consectetur purus sit amet fermentum. Cras justo odio,\n            dapibus ac facilisis in, egestas eget quam. Morbi leo risus, porta ac consectetur ac, vestibulum at eros.\n            Cras mattis consectetur purus sit amet fermentum. Cras justo odio, dapibus ac facilisis in, egestas eget\n            quam. Morbi leo risus, porta ac consectetur ac, vestibulum at eros. Cras mattis consectetur purus sit amet\n            fermentum. Cras justo odio, dapibus ac facilisis in, egestas eget quam. Morbi leo risus, porta ac\n            consectetur ac, vestibulum at eros. Cras mattis consectetur purus sit amet fermentum. Cras justo odio,\n            dapibus ac facilisis in, egestas eget quam. Morbi leo risus, porta ac consectetur ac, vestibulum at eros.\n            Cras mattis consectetur purus sit amet fermentum. Cras justo odio, dapibus ac facilisis in, egestas eget\n            quam. Morbi leo risus, porta ac consectetur ac, vestibulum at eros. Cras mattis consectetur purus sit amet\n            fermentum. Cras justo odio, dapibus ac facilisis in, egestas eget quam. Morbi leo risus, porta ac\n            consectetur ac, vestibulum at eros. Cras mattis consectetur purus sit amet fermentum. Cras justo odio,\n            dapibus ac facilisis in, egestas eget quam. Morbi leo risus, porta ac consectetur ac, vestibulum at eros.\n            Cras mattis consectetur purus sit amet fermentum. Cras justo odio, dapibus ac facilisis in, egestas eget\n            quam. Morbi leo risus, porta ac consectetur ac, vestibulum at eros. Cras mattis consectetur purus sit amet\n            fermentum. Cras justo odio, dapibus ac facilisis in, egestas eget quam. Morbi leo risus, porta ac\n            consectetur ac, vestibulum at eros. Cras mattis consectetur purus sit amet fermentum. Cras justo odio,\n            dapibus ac facilisis in, egestas eget quam. Morbi leo risus, porta ac consectetur ac, vestibulum at eros.\n            Cras mattis consectetur purus sit amet fermentum. Cras justo odio, dapibus ac facilisis in, egestas eget\n            quam.\n          </div>\n        </DialogContent>\n        <DialogActions sticky>\n          <Button color=\"mono-a\" size=\"500\" variant=\"outlined\" onClick={onClose}>\n            {getCancelButtonText(context)}\n          </Button>\n          <Button color=\"primary\" size=\"500\" variant=\"contained\">\n            {getCreateButtonText(context)}\n          </Button>\n        </DialogActions>\n      </BottomSheet>\n    </>\n  );\n};",
+          "template": [
+            "const Demo = () => {\n  const [isOpen, setOpen] = useState(false);\n\n  const onOpen = () => {\n    setOpen(true);\n  };\n\n  const onClose = () => {\n    setOpen(false);\n  };\n\n  return (\n    <>\n      <Button color=\"primary\" variant=\"contained\" onClick={onOpen}>\n        {getOpenButtonText(context)}\n      </Button>\n      <BottomSheet",
+            {
+              "kind": "attr",
+              "arg": "snapPoints",
+              "text": "\n        snapPoints={[\n          {\n            point: '60vh',\n            dragThresholds: { up: '15vh', down: '15vh' },\n            activeWhen: { screen: { minHeight: 400 }, paperOverflow: true },\n          },\n          { point: '100vh', dragThresholds: { up: '0px', down: '15vh' } },\n        ]}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "align",
+              "text": "\n        align=\"flex-end\"",
+              "space": "\n        "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "open",
+                "onClose",
+                "snapPoints",
+                "align",
+                "children"
+              ],
+              "separator": "\n        ",
+              "text": "",
+              "space": "\n        "
+            },
+            "\n        open={isOpen}\n        onClose={onClose}\n      >\n        <DialogTitle sticky>{getHeadingText(context)}</DialogTitle>\n        <DialogContent>\n          <div className=\"body200\">\n            Cras mattis consectetur purus sit amet fermentum. Cras justo odio, dapibus ac facilisis in, egestas eget\n            quam. Morbi leo risus, porta ac consectetur ac, vestibulum at eros. Cras mattis consectetur purus sit amet\n            fermentum. Cras justo odio, dapibus ac facilisis in, egestas eget quam. Morbi leo risus, porta ac\n            consectetur ac, vestibulum at eros. Cras mattis consectetur purus sit amet fermentum. Cras justo odio,\n            dapibus ac facilisis in, egestas eget quam. Morbi leo risus, porta ac consectetur ac, vestibulum at eros.\n            Cras mattis consectetur purus sit amet fermentum. Cras justo odio, dapibus ac facilisis in, egestas eget\n            quam. Morbi leo risus, porta ac consectetur ac, vestibulum at eros. Cras mattis consectetur purus sit amet\n            fermentum. Cras justo odio, dapibus ac facilisis in, egestas eget quam. Morbi leo risus, porta ac\n            consectetur ac, vestibulum at eros. Cras mattis consectetur purus sit amet fermentum. Cras justo odio,\n            dapibus ac facilisis in, egestas eget quam. Morbi leo risus, porta ac consectetur ac, vestibulum at eros.\n            Cras mattis consectetur purus sit amet fermentum. Cras justo odio, dapibus ac facilisis in, egestas eget\n            quam. Morbi leo risus, porta ac consectetur ac, vestibulum at eros. Cras mattis consectetur purus sit amet\n            fermentum. Cras justo odio, dapibus ac facilisis in, egestas eget quam. Morbi leo risus, porta ac\n            consectetur ac, vestibulum at eros. Cras mattis consectetur purus sit amet fermentum. Cras justo odio,\n            dapibus ac facilisis in, egestas eget quam. Morbi leo risus, porta ac consectetur ac, vestibulum at eros.\n            Cras mattis consectetur purus sit amet fermentum. Cras justo odio, dapibus ac facilisis in, egestas eget\n            quam. Morbi leo risus, porta ac consectetur ac, vestibulum at eros. Cras mattis consectetur purus sit amet\n            fermentum. Cras justo odio, dapibus ac facilisis in, egestas eget quam. Morbi leo risus, porta ac\n            consectetur ac, vestibulum at eros. Cras mattis consectetur purus sit amet fermentum. Cras justo odio,\n            dapibus ac facilisis in, egestas eget quam. Morbi leo risus, porta ac consectetur ac, vestibulum at eros.\n            Cras mattis consectetur purus sit amet fermentum. Cras justo odio, dapibus ac facilisis in, egestas eget\n            quam.\n          </div>\n        </DialogContent>\n        <DialogActions sticky>\n          <Button color=\"mono-a\" size=\"500\" variant=\"outlined\" onClick={onClose}>\n            {getCancelButtonText(context)}\n          </Button>\n          <Button color=\"primary\" size=\"500\" variant=\"contained\">\n            {getCreateButtonText(context)}\n          </Button>\n        </DialogActions>\n      </BottomSheet>\n    </>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

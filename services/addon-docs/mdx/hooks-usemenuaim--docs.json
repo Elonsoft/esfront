@@ -1,0 +1,18 @@
+{
+  "components": {
+    "hooks-usemenuaim--docs": {
+      "id": "hooks-usemenuaim--docs",
+      "name": "hooks-usemenuaim--docs",
+      "docs": {
+        "hooks-usemenuaim--docs": {
+          "id": "hooks-usemenuaim--docs",
+          "name": "Docs",
+          "path": "./src/hooks/useMenuAim/useMenuAim.mdx",
+          "title": "Hooks/useMenuAim",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport { DocsTabs } from '~storybook/components/DocsTabs';\n\n<Meta title=\"Hooks/useMenuAim\" />\n\n# useMenuAim\n\n<DocsTabs references={['useMenuAim']} />\n",
+          "summary": "# useMenuAim"
+        }
+      }
+    }
+  }
+}

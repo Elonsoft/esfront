@@ -1,0 +1,14 @@
+{
+  "components": {
+    "hooks-usecookie": {
+      "id": "hooks-usecookie",
+      "path": "./src/hooks/useCookie/useCookie.stories.tsx",
+      "name": "useCookie",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nsrc/hooks/useCookie/useCookie.stories.tsx: (8:0)\n> 8 | const meta: Meta = {\n    | ^\n\n./src/hooks/useCookie/useCookie.stories.tsx:\nimport { Meta, StoryObj } from '@storybook/react-vite';\n\nimport { useCookie } from './useCookie';\n\nimport { Button } from '../../components/Button';\nimport { TextField } from '../../components/TextField';\n\nconst meta: Meta = {\n  tags: ['autodocs'],\n  title: 'Hooks/useCookie',\n  parameters: {\n    references: ['useCookie'],\n  },\n};\n\nexport default meta;\n\ntype Story = StoryObj;\n\nexport const Demo: Story = {\n  render: function Render() {\n    const [cookie, updateCookie, removeCookie] = useCookie('useCookie', '');\n\n    return (\n      <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', maxWidth: '360px' }}>\n        <TextField\n          fullWidth\n          aria-label=\"Cookie\"\n          helperText=\"This input's value is saved inside the 'useCookie' cookie.\"\n          size=\"500\"\n          value={cookie}\n          variant=\"outlined\"\n          onChange={(event) => updateCookie(event.target.value)}\n        />\n        <Button color=\"primary\" size=\"400\" variant=\"contained\" onClick={removeCookie}>\n          Remove cookie\n        </Button>\n      </div>\n    );\n  },\n};\n"
+      }
+    }
+  }
+}

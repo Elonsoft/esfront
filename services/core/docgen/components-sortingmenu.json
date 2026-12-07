@@ -1,0 +1,647 @@
+{
+  "components": {
+    "components-sortingmenu": {
+      "id": "components-sortingmenu",
+      "path": "./src/components/SortingMenu/SortingMenu.stories.tsx",
+      "name": "SortingMenu",
+      "description": "The SortingMenu allow users to sort list of items by one or multiple properties.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "SortingMenu",
+        "exportName": "SortingMenu",
+        "filePath": "src/components/SortingMenu/index.ts",
+        "props": {
+          "options": {
+            "name": "options",
+            "required": false,
+            "type": {
+              "name": "SortingMenuOption[]",
+              "element": {
+                "name": "SortingMenuOption"
+              }
+            },
+            "description": "The sorting options.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SortingMenuProps",
+              "fileName": "src/components/SortingMenu/SortingMenu.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/SortingMenu/SortingMenu.types.ts"
+              }
+            ]
+          },
+          "PopoverProps": {
+            "name": "PopoverProps",
+            "required": true,
+            "type": {
+              "name": "PopoverProps"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SortingMenuProps",
+              "fileName": "src/components/SortingMenu/SortingMenu.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/SortingMenu/SortingMenu.types.ts"
+              }
+            ]
+          },
+          "labelAsc": {
+            "name": "labelAsc",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Text for the ascending label.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SortingMenuProps",
+              "fileName": "src/components/SortingMenu/SortingMenu.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/SortingMenu/SortingMenu.types.ts"
+              }
+            ]
+          },
+          "labelDesc": {
+            "name": "labelDesc",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Text for the descending label.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SortingMenuProps",
+              "fileName": "src/components/SortingMenu/SortingMenu.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/SortingMenu/SortingMenu.types.ts"
+              }
+            ]
+          },
+          "labelResetButton": {
+            "name": "labelResetButton",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Text for the reset button.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SortingMenuProps",
+              "fileName": "src/components/SortingMenu/SortingMenu.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/SortingMenu/SortingMenu.types.ts"
+              }
+            ]
+          },
+          "labelSortOrder": {
+            "name": "labelSortOrder",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Text for the sorting menu button label when multisort is enabled.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SortingMenuProps",
+              "fileName": "src/components/SortingMenu/SortingMenu.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/SortingMenu/SortingMenu.types.ts"
+              }
+            ]
+          },
+          "labelSortTooltip": {
+            "name": "labelSortTooltip",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Text for the menu title.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SortingMenuProps",
+              "fileName": "src/components/SortingMenu/SortingMenu.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/SortingMenu/SortingMenu.types.ts"
+              }
+            ]
+          },
+          "labelMultisortTitle": {
+            "name": "labelMultisortTitle",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Text for the switch label.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SortingMenuProps",
+              "fileName": "src/components/SortingMenu/SortingMenu.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/SortingMenu/SortingMenu.types.ts"
+              }
+            ]
+          },
+          "labelMultisortTooltip": {
+            "name": "labelMultisortTooltip",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Text for the multisort tooltip.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SortingMenuProps",
+              "fileName": "src/components/SortingMenu/SortingMenu.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/SortingMenu/SortingMenu.types.ts"
+              }
+            ]
+          },
+          "labelMultisortTooltipMacintosh": {
+            "name": "labelMultisortTooltipMacintosh",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Text for the multisort tooltip on macintosh.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SortingMenuProps",
+              "fileName": "src/components/SortingMenu/SortingMenu.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/SortingMenu/SortingMenu.types.ts"
+              }
+            ]
+          },
+          "labelMultisortLMB": {
+            "name": "labelMultisortLMB",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Text for the left mouse button.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SortingMenuProps",
+              "fileName": "src/components/SortingMenu/SortingMenu.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/SortingMenu/SortingMenu.types.ts"
+              }
+            ]
+          },
+          "labelMultisortMobileOn": {
+            "name": "labelMultisortMobileOn",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Text for the switch label.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SortingMenuProps",
+              "fileName": "src/components/SortingMenu/SortingMenu.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/SortingMenu/SortingMenu.types.ts"
+              }
+            ]
+          },
+          "labelMultisortMobileOff": {
+            "name": "labelMultisortMobileOff",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Text for the switch label.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SortingMenuProps",
+              "fileName": "src/components/SortingMenu/SortingMenu.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/SortingMenu/SortingMenu.types.ts"
+              }
+            ]
+          },
+          "iconItemAsc": {
+            "name": "iconItemAsc",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Icon for the ascending item direction.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SortingMenuProps",
+              "fileName": "src/components/SortingMenu/SortingMenu.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/SortingMenu/SortingMenu.types.ts"
+              }
+            ]
+          },
+          "iconItemDesc": {
+            "name": "iconItemDesc",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Icon for the descending item direction.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SortingMenuProps",
+              "fileName": "src/components/SortingMenu/SortingMenu.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/SortingMenu/SortingMenu.types.ts"
+              }
+            ]
+          },
+          "multiple": {
+            "name": "multiple",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, multiple options can be selected.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SortingMenuProps",
+              "fileName": "src/components/SortingMenu/SortingMenu.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/SortingMenu/SortingMenu.types.ts"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": true,
+            "type": {
+              "name": "SortingMenuValue | SortingMenuValue[] | null"
+            },
+            "description": "The selected options with directions.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SortingMenuProps",
+              "fileName": "src/components/SortingMenu/SortingMenu.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/SortingMenu/SortingMenu.types.ts"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": true,
+            "type": {
+              "name": "((value: SortingMenuValue[]) => void) | ((value: SortingMenuValue | null) => void)"
+            },
+            "description": "Callback fired when user changes sorting.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SortingMenuProps",
+              "fileName": "src/components/SortingMenu/SortingMenu.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/SortingMenu/SortingMenu.types.ts"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLDivElement> | undefined"
+            },
+            "description": "Allows getting a ref to the component instance.\nOnce the component unmounts, React will set `ref.current` to `null`\n(or call the ref with `null` if you passed a callback ref).",
+            "defaultValue": null,
+            "parent": {
+              "name": "RefAttributes",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "RefAttributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "options": {
+          "name": "options",
+          "description": "The sorting options.",
+          "type": {
+            "required": false,
+            "raw": "SortingMenuOption[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "SortingMenuOption"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "SortingMenuOption[]"
+            }
+          }
+        },
+        "PopoverProps": {
+          "name": "PopoverProps",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "PopoverProps"
+          },
+          "table": {
+            "type": {
+              "summary": "PopoverProps"
+            }
+          }
+        },
+        "labelAsc": {
+          "name": "labelAsc",
+          "description": "Text for the ascending label.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "labelDesc": {
+          "name": "labelDesc",
+          "description": "Text for the descending label.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "labelResetButton": {
+          "name": "labelResetButton",
+          "description": "Text for the reset button.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "labelSortOrder": {
+          "name": "labelSortOrder",
+          "description": "Text for the sorting menu button label when multisort is enabled.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "labelSortTooltip": {
+          "name": "labelSortTooltip",
+          "description": "Text for the menu title.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "labelMultisortTitle": {
+          "name": "labelMultisortTitle",
+          "description": "Text for the switch label.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "labelMultisortTooltip": {
+          "name": "labelMultisortTooltip",
+          "description": "Text for the multisort tooltip.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "labelMultisortTooltipMacintosh": {
+          "name": "labelMultisortTooltipMacintosh",
+          "description": "Text for the multisort tooltip on macintosh.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "labelMultisortLMB": {
+          "name": "labelMultisortLMB",
+          "description": "Text for the left mouse button.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "labelMultisortMobileOn": {
+          "name": "labelMultisortMobileOn",
+          "description": "Text for the switch label.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "labelMultisortMobileOff": {
+          "name": "labelMultisortMobileOff",
+          "description": "Text for the switch label.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "iconItemAsc": {
+          "name": "iconItemAsc",
+          "description": "Icon for the ascending item direction.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "iconItemDesc": {
+          "name": "iconItemDesc",
+          "description": "Icon for the descending item direction.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "multiple": {
+          "name": "multiple",
+          "description": "If `true`, multiple options can be selected.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "The selected options with directions.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "SortingMenuValue | SortingMenuValue[] | null"
+          },
+          "table": {
+            "type": {
+              "summary": "SortingMenuValue | SortingMenuValue[] | null"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "Callback fired when user changes sorting.",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "((value: SortingMenuValue[]) => void) | ((value: SortingMenuValue | null) => void)"
+          },
+          "table": {
+            "type": {
+              "summary": "((value: SortingMenuValue[]) => void) | ((value: SortingMenuValue | null) => void)"
+            }
+          }
+        }
+      }
+    }
+  }
+}

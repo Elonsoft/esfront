@@ -1,0 +1,30 @@
+{
+  "components": {
+    "components-switch": {
+      "id": "components-switch",
+      "name": "Switch",
+      "path": "./src/components/Switch/Switch.stories.tsx",
+      "import": "import { Switch } from '@esfront/react';",
+      "stories": {
+        "components-switch--demo": {
+          "id": "components-switch--demo",
+          "name": "Demo",
+          "snippet": "const Demo = () => {\n  return <Switch />;\n};",
+          "template": [
+            "const Demo = () => {\n  return <Switch",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

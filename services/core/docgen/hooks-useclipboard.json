@@ -1,0 +1,14 @@
+{
+  "components": {
+    "hooks-useclipboard": {
+      "id": "hooks-useclipboard",
+      "path": "./src/hooks/useClipboard/useClipboard.stories.tsx",
+      "name": "useClipboard",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nsrc/hooks/useClipboard/useClipboard.stories.tsx: (10:0)\n> 10 | const meta: Meta = {\n     | ^\n\n./src/hooks/useClipboard/useClipboard.stories.tsx:\nimport { useState } from 'react';\n\nimport { Meta, StoryObj } from '@storybook/react-vite';\n\nimport { useClipboard } from './useClipboard';\n\nimport { Button } from '../../components/Button';\nimport { TextField } from '../../components/TextField';\n\nconst meta: Meta = {\n  tags: ['autodocs'],\n  title: 'Hooks/useClipboard',\n  parameters: {\n    references: ['useClipboard'],\n  },\n};\n\nexport default meta;\n\ntype Story = StoryObj;\n\nexport const Demo: Story = {\n  render: function Render() {\n    const { writeText, readText, isReadSupported } = useClipboard();\n\n    const [value, setValue] = useState('');\n\n    const onCopy = () => {\n      writeText(value);\n    };\n\n    const onPaste = () => {\n      readText().then((data) => {\n        setValue(data);\n      });\n    };\n\n    return (\n      <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', maxWidth: '320px' }}>\n        <TextField\n          fullWidth\n          label=\"Value\"\n          size=\"500\"\n          value={value}\n          onChange={(event) => setValue(event.target.value)}\n        />\n        <Button color=\"primary\" size=\"400\" variant=\"contained\" onClick={onCopy}>\n          Copy\n        </Button>\n        {isReadSupported && (\n          <Button color=\"primary\" size=\"400\" variant=\"contained\" onClick={onPaste}>\n            Paste\n          </Button>\n        )}\n      </div>\n    );\n  },\n};\n"
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "components": {
+    "hooks-useid--docs": {
+      "id": "hooks-useid--docs",
+      "name": "hooks-useid--docs",
+      "docs": {
+        "hooks-useid--docs": {
+          "id": "hooks-useid--docs",
+          "name": "Docs",
+          "path": "./src/hooks/useId/useId.mdx",
+          "title": "Hooks/useId",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport { DocsTabs } from '~storybook/components/DocsTabs';\n\n<Meta title=\"Hooks/useId\" />\n\n# useId\n\n<DocsTabs references={['useId']} />\n",
+          "summary": "# useId"
+        }
+      }
+    }
+  }
+}

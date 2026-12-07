@@ -1,0 +1,324 @@
+{
+  "components": {
+    "components-formcontrollabel": {
+      "id": "components-formcontrollabel",
+      "path": "./src/components/FormControlLabel/FormControlLabel.stories.tsx",
+      "name": "FormControlLabel",
+      "description": "Use this component if you want to display an extra label for the Checkbox or Radio.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "FormControlLabel",
+        "exportName": "FormControlLabel",
+        "filePath": "src/components/FormControlLabel/index.ts",
+        "props": {
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Class applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "FormControlLabelProps",
+              "fileName": "src/components/FormControlLabel/FormControlLabel.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "FormControlLabelProps",
+                "fileName": "src/components/FormControlLabel/FormControlLabel.types.ts"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Style applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "FormControlLabelProps",
+              "fileName": "src/components/FormControlLabel/FormControlLabel.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "FormControlLabelProps",
+                "fileName": "src/components/FormControlLabel/FormControlLabel.types.ts"
+              }
+            ]
+          },
+          "control": {
+            "name": "control",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "A control element. For instance, it can be a Radio or a Checkbox.",
+            "defaultValue": null,
+            "parent": {
+              "name": "FormControlLabelProps",
+              "fileName": "src/components/FormControlLabel/FormControlLabel.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "FormControlLabelProps",
+                "fileName": "src/components/FormControlLabel/FormControlLabel.types.ts"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "A text or an element to be used in an enclosing label element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "FormControlLabelProps",
+              "fileName": "src/components/FormControlLabel/FormControlLabel.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "FormControlLabelProps",
+                "fileName": "src/components/FormControlLabel/FormControlLabel.types.ts"
+              }
+            ]
+          },
+          "labelPlacement": {
+            "name": "labelPlacement",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"bottom\" | \"end\" | \"start\" | \"top\"",
+              "value": [
+                {
+                  "value": "\"bottom\""
+                },
+                {
+                  "value": "\"end\""
+                },
+                {
+                  "value": "\"start\""
+                },
+                {
+                  "value": "\"top\""
+                }
+              ]
+            },
+            "description": "The position of the label.",
+            "defaultValue": {
+              "value": "'end'"
+            },
+            "parent": {
+              "name": "FormControlLabelProps",
+              "fileName": "src/components/FormControlLabel/FormControlLabel.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "FormControlLabelProps",
+                "fileName": "src/components/FormControlLabel/FormControlLabel.types.ts"
+              }
+            ]
+          },
+          "slotProps": {
+            "name": "slotProps",
+            "required": false,
+            "type": {
+              "name": "{ typography?: Partial<HTMLAttributes<HTMLSpanElement>> | undefined; }"
+            },
+            "description": "The extra props for the slot components.\nYou can override the existing props or add new ones.",
+            "defaultValue": {
+              "value": "{}"
+            },
+            "parent": {
+              "name": "FormControlLabelProps",
+              "fileName": "src/components/FormControlLabel/FormControlLabel.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "FormControlLabelProps",
+                "fileName": "src/components/FormControlLabel/FormControlLabel.types.ts"
+              }
+            ]
+          },
+          "slots": {
+            "name": "slots",
+            "required": false,
+            "type": {
+              "name": "{ typography?: ElementType<any, keyof IntrinsicElements> | undefined; }"
+            },
+            "description": "The components used for each slot inside.",
+            "defaultValue": {
+              "value": "{}"
+            },
+            "parent": {
+              "name": "FormControlLabelProps",
+              "fileName": "src/components/FormControlLabel/FormControlLabel.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "FormControlLabelProps",
+                "fileName": "src/components/FormControlLabel/FormControlLabel.types.ts"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLLabelElement> | undefined"
+            },
+            "description": "Allows getting a ref to the component instance.\nOnce the component unmounts, React will set `ref.current` to `null`\n(or call the ref with `null` if you passed a callback ref).",
+            "defaultValue": null,
+            "parent": {
+              "name": "RefAttributes",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "RefAttributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "className": {
+          "name": "className",
+          "description": "Class applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Style applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "control": {
+          "name": "control",
+          "description": "A control element. For instance, it can be a Radio or a Checkbox.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "A text or an element to be used in an enclosing label element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "labelPlacement": {
+          "name": "labelPlacement",
+          "description": "The position of the label.",
+          "type": {
+            "required": false,
+            "raw": "\"bottom\" | \"end\" | \"start\" | \"top\"",
+            "name": "enum",
+            "value": [
+              "bottom",
+              "end",
+              "start",
+              "top"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"bottom\" | \"end\" | \"start\" | \"top\""
+            },
+            "defaultValue": {
+              "summary": "'end'"
+            }
+          }
+        },
+        "slotProps": {
+          "name": "slotProps",
+          "description": "The extra props for the slot components.\nYou can override the existing props or add new ones.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "{ typography?: Partial<HTMLAttributes<HTMLSpanElement>> | undefined; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ typography?: Partial<HTMLAttributes<HTMLSpanElement>> | undefined; }"
+            },
+            "defaultValue": {
+              "summary": "{  }"
+            }
+          }
+        },
+        "slots": {
+          "name": "slots",
+          "description": "The components used for each slot inside.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "{ typography?: ElementType<any, keyof IntrinsicElements> | undefined; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ typography?: ElementType<any, keyof IntrinsicElements> | undefined; }"
+            },
+            "defaultValue": {
+              "summary": "{  }"
+            }
+          }
+        }
+      }
+    }
+  }
+}

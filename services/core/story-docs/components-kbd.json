@@ -1,0 +1,38 @@
+{
+  "components": {
+    "components-kbd": {
+      "id": "components-kbd",
+      "name": "Kbd",
+      "path": "./src/components/Kbd/Kbd.stories.tsx",
+      "import": "import { Kbd } from '@esfront/react';",
+      "stories": {
+        "components-kbd--demo": {
+          "id": "components-kbd--demo",
+          "name": "Demo",
+          "snippet": "const Demo = () => {\n  return (\n    <div className=\"body100\">\n      Lorem ipsum dolor sit amet <Kbd>Ctrl</Kbd> consectetur adipiscing elit.\n    </div>\n  );\n};",
+          "template": [
+            "const Demo = () => {\n  return (\n    <div className=\"body100\">\n      Lorem ipsum dolor sit amet <Kbd",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Ctrl"
+            },
+            "</Kbd> consectetur adipiscing elit.\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,38 @@
+{
+  "components": {
+    "components-crossline": {
+      "id": "components-crossline",
+      "name": "CrossLine",
+      "path": "./src/components/CrossLine/CrossLine.stories.tsx",
+      "import": "import { CrossLine } from '@esfront/react';",
+      "stories": {
+        "components-crossline--demo": {
+          "id": "components-crossline--demo",
+          "name": "Demo",
+          "snippet": "const Demo = () => <CrossLine>\n  <span className=\"body100\">9 000 ₽</span>\n</CrossLine>;",
+          "template": [
+            "const Demo = () => <CrossLine",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n  <span className=\"body100\">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "9 000 ₽"
+            },
+            "</span>\n</CrossLine>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

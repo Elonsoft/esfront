@@ -1,0 +1,156 @@
+{
+  "components": {
+    "components-menu": {
+      "id": "components-menu",
+      "name": "Menu",
+      "path": "./src/components/Menu/Menu.stories.tsx",
+      "import": "import {\n  Button,\n  Divider,\n  IconUploadFillW500,\n  ListItem,\n  ListItemIcon,\n  ListItemText,\n  Menu,\n  MenuItem,\n} from '@esfront/react';",
+      "stories": {
+        "components-menu--demo": {
+          "id": "components-menu--demo",
+          "name": "Demo",
+          "snippet": "const Demo = () => {\n  const [anchorEl, setAnchorEl] = useState<HTMLButtonElement | null>(null);\n\n  const onClick = (event: React.MouseEvent<HTMLButtonElement>) => {\n    setAnchorEl(event.currentTarget);\n  };\n\n  const onClose = () => {\n    setAnchorEl(null);\n  };\n\n  return (\n    <div>\n      <Button variant=\"contained\" onClick={onClick}>\n        {getButtonText(context)}\n      </Button>\n      <Menu\n        anchorEl={anchorEl}\n        open={!!anchorEl}\n        slotProps={{\n          paper: {\n            style: {\n              margin: '4px 0',\n              minWidth: 192,\n            },\n          },\n        }}\n        onClose={onClose}\n      >\n        <MenuItem selected size=\"200\">\n          <ListItemIcon>\n            <IconUploadFillW500 />\n          </ListItemIcon>\n          <ListItemText>{getCutText(context)}</ListItemText>\n        </MenuItem>\n        <MenuItem disabled size=\"200\">\n          <ListItemIcon>\n            <IconUploadFillW500 />\n          </ListItemIcon>\n          <ListItemText>{getCopyText(context)}</ListItemText>\n        </MenuItem>\n        <MenuItem size=\"200\">\n          <ListItemIcon>\n            <IconUploadFillW500 />\n          </ListItemIcon>\n          <ListItemText>{getPasteText(context)}</ListItemText>\n        </MenuItem>\n        <Divider className=\"my-8\" />\n        <MenuItem size=\"200\">\n          <ListItemText>{getActionText(context)}</ListItemText>\n        </MenuItem>\n        <MenuItem size=\"200\">\n          <ListItemText inset>{getActionText(context)}</ListItemText>\n        </MenuItem>\n        <MenuItem error size=\"200\">\n          <ListItemText>{getErrorActionText(context)}</ListItemText>\n        </MenuItem>\n        <MenuItem error size=\"200\">\n          <ListItemIcon>\n            <IconUploadFillW500 />\n          </ListItemIcon>\n          <ListItemText>{getErrorActionText(context)}</ListItemText>\n        </MenuItem>\n      </Menu>\n    </div>\n  );\n};",
+          "template": [
+            "const Demo = () => {\n  const [anchorEl, setAnchorEl] = useState<HTMLButtonElement | null>(null);\n\n  const onClick = (event: React.MouseEvent<HTMLButtonElement>) => {\n    setAnchorEl(event.currentTarget);\n  };\n\n  const onClose = () => {\n    setAnchorEl(null);\n  };\n\n  return (\n    <div>\n      <Button variant=\"contained\" onClick={onClick}>\n        {getButtonText(context)}\n      </Button>\n      <Menu\n        anchorEl={anchorEl}\n        open={!!anchorEl}\n        slotProps={{\n          paper: {\n            style: {\n              margin: '4px 0',\n              minWidth: 192,\n            },\n          },\n        }}\n        onClose={onClose}\n      >\n        <MenuItem selected",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"200\"",
+              "space": " "
+            },
+            ">\n          <ListItemIcon>\n            <IconUploadFillW500 />\n          </ListItemIcon>\n          <ListItemText>{getCutText(context)}</ListItemText>\n        </MenuItem>\n        <MenuItem disabled",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"200\"",
+              "space": " "
+            },
+            ">\n          <ListItemIcon>\n            <IconUploadFillW500 />\n          </ListItemIcon>\n          <ListItemText>{getCopyText(context)}</ListItemText>\n        </MenuItem>\n        <MenuItem",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"200\"",
+              "space": " "
+            },
+            ">\n          <ListItemIcon>\n            <IconUploadFillW500 />\n          </ListItemIcon>\n          <ListItemText>{getPasteText(context)}</ListItemText>\n        </MenuItem>\n        <Divider className=\"my-8\" />\n        <MenuItem",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"200\"",
+              "space": " "
+            },
+            ">\n          <ListItemText>{getActionText(context)}</ListItemText>\n        </MenuItem>\n        <MenuItem",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"200\"",
+              "space": " "
+            },
+            ">\n          <ListItemText inset>{getActionText(context)}</ListItemText>\n        </MenuItem>\n        <MenuItem error",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"200\"",
+              "space": " "
+            },
+            ">\n          <ListItemText>{getErrorActionText(context)}</ListItemText>\n        </MenuItem>\n        <MenuItem error",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"200\"",
+              "space": " "
+            },
+            ">\n          <ListItemIcon>\n            <IconUploadFillW500 />\n          </ListItemIcon>\n          <ListItemText>{getErrorActionText(context)}</ListItemText>\n        </MenuItem>\n      </Menu>\n    </div>\n  );\n};"
+          ]
+        },
+        "components-menu--demo-list": {
+          "id": "components-menu--demo-list",
+          "name": "Demo List",
+          "snippet": "const DemoList = () => {\n  return (\n    <div\n      style={{\n        maxWidth: '360px',\n        boxShadow: 'var(--es-shadow-down-500)',\n        backgroundColor: 'var(--es-shadow-surface-400)',\n        borderRadius: '4px',\n      }}\n    >\n      <ul style={{ listStyle: 'none', margin: 0, padding: '8px 0' }}>\n        <ListItem size=\"200\">\n          <ListItemIcon>\n            <IconUploadFillW500 />\n          </ListItemIcon>\n          <ListItemText>{getCutText(context)}</ListItemText>\n        </ListItem>\n        <ListItem size=\"200\">\n          <ListItemIcon>\n            <IconUploadFillW500 />\n          </ListItemIcon>\n          <ListItemText>{getCopyText(context)}</ListItemText>\n        </ListItem>\n        <ListItem size=\"200\">\n          <ListItemIcon>\n            <IconUploadFillW500 />\n          </ListItemIcon>\n          <ListItemText>{getPasteText(context)}</ListItemText>\n        </ListItem>\n        <Divider className=\"my-8\" />\n        <ListItem size=\"200\">\n          <ListItemText>{getActionText(context)}</ListItemText>\n        </ListItem>\n        <ListItem size=\"200\">\n          <ListItemText inset>{getActionText(context)}</ListItemText>\n        </ListItem>\n      </ul>\n    </div>\n  );\n};",
+          "template": [
+            "const DemoList = () => {\n  return (\n    <div\n      style={{\n        maxWidth: '360px',\n        boxShadow: 'var(--es-shadow-down-500)',\n        backgroundColor: 'var(--es-shadow-surface-400)',\n        borderRadius: '4px',\n      }}\n    >\n      <ul style={{ listStyle: 'none', margin: 0, padding: '8px 0' }}>\n        <ListItem",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"200\"",
+              "space": " "
+            },
+            ">\n          <ListItemIcon>\n            <IconUploadFillW500 />\n          </ListItemIcon>\n          <ListItemText>{getCutText(context)}</ListItemText>\n        </ListItem>\n        <ListItem",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"200\"",
+              "space": " "
+            },
+            ">\n          <ListItemIcon>\n            <IconUploadFillW500 />\n          </ListItemIcon>\n          <ListItemText>{getCopyText(context)}</ListItemText>\n        </ListItem>\n        <ListItem",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"200\"",
+              "space": " "
+            },
+            ">\n          <ListItemIcon>\n            <IconUploadFillW500 />\n          </ListItemIcon>\n          <ListItemText>{getPasteText(context)}</ListItemText>\n        </ListItem>\n        <Divider className=\"my-8\" />\n        <ListItem",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"200\"",
+              "space": " "
+            },
+            ">\n          <ListItemText>{getActionText(context)}</ListItemText>\n        </ListItem>\n        <ListItem",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"200\"",
+              "space": " "
+            },
+            ">\n          <ListItemText inset>{getActionText(context)}</ListItemText>\n        </ListItem>\n      </ul>\n    </div>\n  );\n};"
+          ]
+        },
+        "components-menu--demo-list-button": {
+          "id": "components-menu--demo-list-button",
+          "name": "Demo List Button",
+          "snippet": "const DemoListButton = () => {\n  return (\n    <div\n      style={{\n        maxWidth: '360px',\n        boxShadow: 'var(--es-shadow-down-500)',\n        backgroundColor: 'var(--es-shadow-surface-400)',\n        borderRadius: '4px',\n      }}\n    >\n      <ul style={{ listStyle: 'none', margin: 0, padding: '8px 0' }}>\n        <ListItem button selected size=\"200\">\n          <ListItemIcon>\n            <IconUploadFillW500 />\n          </ListItemIcon>\n          <ListItemText>{getCutText(context)}</ListItemText>\n        </ListItem>\n        <ListItem button disabled size=\"200\">\n          <ListItemIcon>\n            <IconUploadFillW500 />\n          </ListItemIcon>\n          <ListItemText>{getCopyText(context)}</ListItemText>\n        </ListItem>\n        <ListItem button size=\"200\">\n          <ListItemIcon>\n            <IconUploadFillW500 />\n          </ListItemIcon>\n          <ListItemText>{getPasteText(context)}</ListItemText>\n        </ListItem>\n        <Divider className=\"my-8\" />\n        <ListItem button size=\"200\">\n          <ListItemText>{getActionText(context)}</ListItemText>\n        </ListItem>\n        <ListItem button size=\"200\">\n          <ListItemText inset>{getActionText(context)}</ListItemText>\n        </ListItem>\n      </ul>\n    </div>\n  );\n};",
+          "template": [
+            "const DemoListButton = () => {\n  return (\n    <div\n      style={{\n        maxWidth: '360px',\n        boxShadow: 'var(--es-shadow-down-500)',\n        backgroundColor: 'var(--es-shadow-surface-400)',\n        borderRadius: '4px',\n      }}\n    >\n      <ul style={{ listStyle: 'none', margin: 0, padding: '8px 0' }}>\n        <ListItem button selected",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"200\"",
+              "space": " "
+            },
+            ">\n          <ListItemIcon>\n            <IconUploadFillW500 />\n          </ListItemIcon>\n          <ListItemText>{getCutText(context)}</ListItemText>\n        </ListItem>\n        <ListItem button disabled",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"200\"",
+              "space": " "
+            },
+            ">\n          <ListItemIcon>\n            <IconUploadFillW500 />\n          </ListItemIcon>\n          <ListItemText>{getCopyText(context)}</ListItemText>\n        </ListItem>\n        <ListItem button",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"200\"",
+              "space": " "
+            },
+            ">\n          <ListItemIcon>\n            <IconUploadFillW500 />\n          </ListItemIcon>\n          <ListItemText>{getPasteText(context)}</ListItemText>\n        </ListItem>\n        <Divider className=\"my-8\" />\n        <ListItem button",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"200\"",
+              "space": " "
+            },
+            ">\n          <ListItemText>{getActionText(context)}</ListItemText>\n        </ListItem>\n        <ListItem button",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"200\"",
+              "space": " "
+            },
+            ">\n          <ListItemText inset>{getActionText(context)}</ListItemText>\n        </ListItem>\n      </ul>\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

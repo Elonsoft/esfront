@@ -1,0 +1,1045 @@
+{
+  "components": {
+    "components-confirmationdialog": {
+      "id": "components-confirmationdialog",
+      "path": "./src/components/ConfirmationDialog/ConfirmationDialog.stories.tsx",
+      "name": "ConfirmationDialog",
+      "description": "ConfirmationDialog asks the user to approve an operation before it is performed.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ConfirmationDialog",
+        "exportName": "ConfirmationDialog",
+        "filePath": "src/components/ConfirmationDialog/ConfirmationDialog.tsx",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ConfirmationDialogProps",
+              "fileName": "src/components/ConfirmationDialog/ConfirmationDialog.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ConfirmationDialogProps",
+                "fileName": "src/components/ConfirmationDialog/ConfirmationDialog.types.ts"
+              }
+            ]
+          },
+          "severity": {
+            "name": "severity",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"error\" | \"primary\" | \"warning\"",
+              "value": [
+                {
+                  "value": "\"error\""
+                },
+                {
+                  "value": "\"primary\""
+                },
+                {
+                  "value": "\"warning\""
+                }
+              ]
+            },
+            "description": "The severity of the operation. It defines the color of the icon and of the confirm button.",
+            "defaultValue": {
+              "value": "'error'"
+            },
+            "parent": {
+              "name": "ConfirmationDialogProps",
+              "fileName": "src/components/ConfirmationDialog/ConfirmationDialog.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ConfirmationDialogProps",
+                "fileName": "src/components/ConfirmationDialog/ConfirmationDialog.types.ts"
+              }
+            ]
+          },
+          "action": {
+            "name": "action",
+            "required": true,
+            "type": {
+              "name": "() => Promise<unknown>"
+            },
+            "description": "The operation to perform when the user confirms. The dialog shows a loading state until the returned promise\nsettles, then closes with its value. A rejection keeps the dialog open and is rethrown.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ConfirmationDialogProps",
+              "fileName": "src/components/ConfirmationDialog/ConfirmationDialog.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ConfirmationDialogProps",
+                "fileName": "src/components/ConfirmationDialog/ConfirmationDialog.types.ts"
+              }
+            ]
+          },
+          "close": {
+            "name": "close",
+            "required": true,
+            "type": {
+              "name": "(data?: unknown) => void"
+            },
+            "description": "Callback fired when the dialog requests to be closed, either with the value of `action` or without a value.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ConfirmationDialogProps",
+              "fileName": "src/components/ConfirmationDialog/ConfirmationDialog.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ConfirmationDialogProps",
+                "fileName": "src/components/ConfirmationDialog/ConfirmationDialog.types.ts"
+              }
+            ]
+          },
+          "title": {
+            "name": "title",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The title text.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ConfirmationDialogProps",
+              "fileName": "src/components/ConfirmationDialog/ConfirmationDialog.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ConfirmationDialogProps",
+                "fileName": "src/components/ConfirmationDialog/ConfirmationDialog.types.ts"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the confirm button is disabled.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "ConfirmationDialogProps",
+              "fileName": "src/components/ConfirmationDialog/ConfirmationDialog.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ConfirmationDialogProps",
+                "fileName": "src/components/ConfirmationDialog/ConfirmationDialog.types.ts"
+              }
+            ]
+          },
+          "icon": {
+            "name": "icon",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The icon displayed next to the title. Pass `false` to render the title without an icon.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ConfirmationDialogProps",
+              "fileName": "src/components/ConfirmationDialog/ConfirmationDialog.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ConfirmationDialogProps",
+                "fileName": "src/components/ConfirmationDialog/ConfirmationDialog.types.ts"
+              }
+            ]
+          },
+          "iconMapping": {
+            "name": "iconMapping",
+            "required": false,
+            "type": {
+              "name": "Partial<Record<ConfirmationDialogSeverity, ReactNode>>"
+            },
+            "description": "The component maps the `severity` prop to an icon. Provide your own mapping to change it.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ConfirmationDialogProps",
+              "fileName": "src/components/ConfirmationDialog/ConfirmationDialog.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ConfirmationDialogProps",
+                "fileName": "src/components/ConfirmationDialog/ConfirmationDialog.types.ts"
+              }
+            ]
+          },
+          "iconClose": {
+            "name": "iconClose",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The icon of the close button rendered inside the dialog on narrow screens.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ConfirmationDialogProps",
+              "fileName": "src/components/ConfirmationDialog/ConfirmationDialog.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ConfirmationDialogProps",
+                "fileName": "src/components/ConfirmationDialog/ConfirmationDialog.types.ts"
+              }
+            ]
+          },
+          "labelConfirm": {
+            "name": "labelConfirm",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Text for the confirm button. The button is not rendered without it.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ConfirmationDialogProps",
+              "fileName": "src/components/ConfirmationDialog/ConfirmationDialog.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ConfirmationDialogProps",
+                "fileName": "src/components/ConfirmationDialog/ConfirmationDialog.types.ts"
+              }
+            ]
+          },
+          "labelCancel": {
+            "name": "labelCancel",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Text for the cancel button.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ConfirmationDialogProps",
+              "fileName": "src/components/ConfirmationDialog/ConfirmationDialog.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ConfirmationDialogProps",
+                "fileName": "src/components/ConfirmationDialog/ConfirmationDialog.types.ts"
+              }
+            ]
+          },
+          "labelClose": {
+            "name": "labelClose",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Text for the close button aria-label.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ConfirmationDialogProps",
+              "fileName": "src/components/ConfirmationDialog/ConfirmationDialog.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ConfirmationDialogProps",
+                "fileName": "src/components/ConfirmationDialog/ConfirmationDialog.types.ts"
+              }
+            ]
+          },
+          "labelEscapeKey": {
+            "name": "labelEscapeKey",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Text for the escape key hint next to the close button.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ConfirmationDialogProps",
+              "fileName": "src/components/ConfirmationDialog/ConfirmationDialog.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ConfirmationDialogProps",
+                "fileName": "src/components/ConfirmationDialog/ConfirmationDialog.types.ts"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Class applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DialogProps",
+              "fileName": "src/components/Dialog/Dialog.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DialogProps",
+                "fileName": "src/components/Dialog/Dialog.types.ts"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Style applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DialogProps",
+              "fileName": "src/components/Dialog/Dialog.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DialogProps",
+                "fileName": "src/components/Dialog/Dialog.types.ts"
+              }
+            ]
+          },
+          "aria-describedby": {
+            "name": "aria-describedby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The id(s) of the element(s) that describe the dialog.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DialogProps",
+              "fileName": "src/components/Dialog/Dialog.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DialogProps",
+                "fileName": "src/components/Dialog/Dialog.types.ts"
+              }
+            ]
+          },
+          "aria-labelledby": {
+            "name": "aria-labelledby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The id(s) of the element(s) that label the dialog.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DialogProps",
+              "fileName": "src/components/Dialog/Dialog.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DialogProps",
+                "fileName": "src/components/Dialog/Dialog.types.ts"
+              }
+            ]
+          },
+          "disableEscapeKeyDown": {
+            "name": "disableEscapeKeyDown",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, hitting escape will not fire the `onClose` callback.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "DialogProps",
+              "fileName": "src/components/Dialog/Dialog.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DialogProps",
+                "fileName": "src/components/Dialog/Dialog.types.ts"
+              }
+            ]
+          },
+          "fullScreen": {
+            "name": "fullScreen",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the dialog is full-screen.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "DialogProps",
+              "fileName": "src/components/Dialog/Dialog.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DialogProps",
+                "fileName": "src/components/Dialog/Dialog.types.ts"
+              }
+            ]
+          },
+          "fullWidth": {
+            "name": "fullWidth",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the dialog stretches to `maxWidth`.\n\nNotice that the dialog width grow is limited by the default margin.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "DialogProps",
+              "fileName": "src/components/Dialog/Dialog.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DialogProps",
+                "fileName": "src/components/Dialog/Dialog.types.ts"
+              }
+            ]
+          },
+          "maxWidth": {
+            "name": "maxWidth",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Determine the max-width of the dialog.\nThe dialog width grows with the size of the screen.",
+            "defaultValue": {
+              "value": "'100%'"
+            },
+            "parent": {
+              "name": "DialogProps",
+              "fileName": "src/components/Dialog/Dialog.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DialogProps",
+                "fileName": "src/components/Dialog/Dialog.types.ts"
+              }
+            ]
+          },
+          "align": {
+            "name": "align",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"center\" | \"flex-start\" | \"flex-end\"",
+              "value": [
+                {
+                  "value": "\"center\""
+                },
+                {
+                  "value": "\"flex-start\""
+                },
+                {
+                  "value": "\"flex-end\""
+                }
+              ]
+            },
+            "description": "Dialog vertical alignment.",
+            "defaultValue": {
+              "value": "'center'"
+            },
+            "parent": {
+              "name": "DialogProps",
+              "fileName": "src/components/Dialog/Dialog.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DialogProps",
+                "fileName": "src/components/Dialog/Dialog.types.ts"
+              }
+            ]
+          },
+          "hideBackdrop": {
+            "name": "hideBackdrop",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If true, the backdrop is not rendered.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DialogProps",
+              "fileName": "src/components/Dialog/Dialog.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DialogProps",
+                "fileName": "src/components/Dialog/Dialog.types.ts"
+              }
+            ]
+          },
+          "open": {
+            "name": "open",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the component is shown.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DialogProps",
+              "fileName": "src/components/Dialog/Dialog.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DialogProps",
+                "fileName": "src/components/Dialog/Dialog.types.ts"
+              }
+            ]
+          },
+          "BackdropProps": {
+            "name": "BackdropProps",
+            "required": false,
+            "type": {
+              "name": "Partial<BackdropProps>"
+            },
+            "description": "Props applied to the backdrop element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DialogProps",
+              "fileName": "src/components/Dialog/Dialog.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DialogProps",
+                "fileName": "src/components/Dialog/Dialog.types.ts"
+              }
+            ]
+          },
+          "TransitionComponent": {
+            "name": "TransitionComponent",
+            "required": false,
+            "type": {
+              "name": "JSXElementConstructor<TransitionProps & { children: ReactElement<any, any>; }> | undefined"
+            },
+            "description": "The component used for the transition.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DialogProps",
+              "fileName": "src/components/Dialog/Dialog.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DialogProps",
+                "fileName": "src/components/Dialog/Dialog.types.ts"
+              }
+            ]
+          },
+          "TransitionProps": {
+            "name": "TransitionProps",
+            "required": false,
+            "type": {
+              "name": "TransitionProps"
+            },
+            "description": "Props applied to the transition element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DialogProps",
+              "fileName": "src/components/Dialog/Dialog.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DialogProps",
+                "fileName": "src/components/Dialog/Dialog.types.ts"
+              }
+            ]
+          },
+          "transitionDuration": {
+            "name": "transitionDuration",
+            "required": false,
+            "type": {
+              "name": "number | { appear?: number | undefined; enter?: number | undefined; exit?: number | undefined; } | { appear?: number | undefined; enter?: number | undefined; exit?: number | undefined; } | undefined"
+            },
+            "description": "The duration for the transition, in milliseconds.\nYou may specify a single timeout for all transitions, or individually with an object.",
+            "defaultValue": {
+              "value": "{ enter: duration.enteringScreen, exit: duration.leavingScreen }"
+            },
+            "parent": {
+              "name": "DialogProps",
+              "fileName": "src/components/Dialog/Dialog.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DialogProps",
+                "fileName": "src/components/Dialog/Dialog.types.ts"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLDivElement> | undefined"
+            },
+            "description": "Allows getting a ref to the component instance.\nOnce the component unmounts, React will set `ref.current` to `null`\n(or call the ref with `null` if you passed a callback ref).",
+            "defaultValue": null,
+            "parent": {
+              "name": "RefAttributes",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "RefAttributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "severity": {
+          "name": "severity",
+          "description": "The severity of the operation. It defines the color of the icon and of the confirm button.",
+          "type": {
+            "required": false,
+            "raw": "\"error\" | \"primary\" | \"warning\"",
+            "name": "enum",
+            "value": [
+              "error",
+              "primary",
+              "warning"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"error\" | \"primary\" | \"warning\""
+            },
+            "defaultValue": {
+              "summary": "'error'"
+            }
+          }
+        },
+        "action": {
+          "name": "action",
+          "description": "The operation to perform when the user confirms. The dialog shows a loading state until the returned promise\nsettles, then closes with its value. A rejection keeps the dialog open and is rethrown.",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "() => Promise<unknown>"
+          },
+          "table": {
+            "type": {
+              "summary": "() => Promise<unknown>"
+            }
+          }
+        },
+        "close": {
+          "name": "close",
+          "description": "Callback fired when the dialog requests to be closed, either with the value of `action` or without a value.",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(data?: unknown) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(data?: unknown) => void"
+            }
+          }
+        },
+        "title": {
+          "name": "title",
+          "description": "The title text.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "If `true`, the confirm button is disabled.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "icon": {
+          "name": "icon",
+          "description": "The icon displayed next to the title. Pass `false` to render the title without an icon.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "iconMapping": {
+          "name": "iconMapping",
+          "description": "The component maps the `severity` prop to an icon. Provide your own mapping to change it.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Partial<Record<ConfirmationDialogSeverity, ReactNode>>"
+          },
+          "table": {
+            "type": {
+              "summary": "Partial<Record<ConfirmationDialogSeverity, ReactNode>>"
+            }
+          }
+        },
+        "iconClose": {
+          "name": "iconClose",
+          "description": "The icon of the close button rendered inside the dialog on narrow screens.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "labelConfirm": {
+          "name": "labelConfirm",
+          "description": "Text for the confirm button. The button is not rendered without it.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "labelCancel": {
+          "name": "labelCancel",
+          "description": "Text for the cancel button.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "labelClose": {
+          "name": "labelClose",
+          "description": "Text for the close button aria-label.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "labelEscapeKey": {
+          "name": "labelEscapeKey",
+          "description": "Text for the escape key hint next to the close button.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "Class applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Style applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "aria-describedby": {
+          "name": "aria-describedby",
+          "description": "The id(s) of the element(s) that describe the dialog.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-labelledby": {
+          "name": "aria-labelledby",
+          "description": "The id(s) of the element(s) that label the dialog.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "disableEscapeKeyDown": {
+          "name": "disableEscapeKeyDown",
+          "description": "If `true`, hitting escape will not fire the `onClose` callback.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "fullScreen": {
+          "name": "fullScreen",
+          "description": "If `true`, the dialog is full-screen.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "fullWidth": {
+          "name": "fullWidth",
+          "description": "If `true`, the dialog stretches to `maxWidth`.\n\nNotice that the dialog width grow is limited by the default margin.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "maxWidth": {
+          "name": "maxWidth",
+          "description": "Determine the max-width of the dialog.\nThe dialog width grows with the size of the screen.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'100%'"
+            }
+          }
+        },
+        "align": {
+          "name": "align",
+          "description": "Dialog vertical alignment.",
+          "type": {
+            "required": false,
+            "raw": "\"center\" | \"flex-start\" | \"flex-end\"",
+            "name": "enum",
+            "value": [
+              "center",
+              "flex-start",
+              "flex-end"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"center\" | \"flex-start\" | \"flex-end\""
+            },
+            "defaultValue": {
+              "summary": "'center'"
+            }
+          }
+        },
+        "hideBackdrop": {
+          "name": "hideBackdrop",
+          "description": "If true, the backdrop is not rendered.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "open": {
+          "name": "open",
+          "description": "If `true`, the component is shown.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "BackdropProps": {
+          "name": "BackdropProps",
+          "description": "Props applied to the backdrop element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Partial<BackdropProps>"
+          },
+          "table": {
+            "type": {
+              "summary": "Partial<BackdropProps>"
+            }
+          }
+        },
+        "TransitionComponent": {
+          "name": "TransitionComponent",
+          "description": "The component used for the transition.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "JSXElementConstructor<TransitionProps & { children: ReactElement<any, any>; }> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "JSXElementConstructor<TransitionProps & { children: ReactElement<any, any>; }> | undefined"
+            }
+          }
+        },
+        "TransitionProps": {
+          "name": "TransitionProps",
+          "description": "Props applied to the transition element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "TransitionProps"
+          },
+          "table": {
+            "type": {
+              "summary": "TransitionProps"
+            }
+          }
+        },
+        "transitionDuration": {
+          "name": "transitionDuration",
+          "description": "The duration for the transition, in milliseconds.\nYou may specify a single timeout for all transitions, or individually with an object.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "number | { appear?: number | undefined; enter?: number | undefined; exit?: number | undefined; } | { appear?: number | undefined; enter?: number | undefined; exit?: number | undefined; } | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "number | { appear?: number | undefined; enter?: number | undefined; exit?: number | undefined; } | { appear?: number | undefined; enter?: number | undefined; exit?: number | undefined; } | undefined"
+            },
+            "defaultValue": {
+              "summary": "object",
+              "detail": "{\n  enter: duration.enteringScreen,\n  exit: duration.leavingScreen\n}"
+            }
+          }
+        }
+      }
+    }
+  }
+}

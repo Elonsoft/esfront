@@ -1,0 +1,5 @@
+import{j as s}from"./iframe-BXfFBSsg.js";import{c as b}from"./clsx.m-CH7BE6MN.js";import{u as f}from"./useDefaultProps-BU5bs4XQ.js";import{I as y}from"./IconElonsoft-BdHPYDqc.js";import"./preload-helper-Dp1pzeXC.js";import"./SvgIcon-C5ShdeSA.js";const m=({ref:r,...p})=>{const{className:i,clickable:t,onClick:a,text:l,icon:d=s.jsx(y,{height:"19",width:"96px"}),...u}=f({props:p,name:"ESMadeBy"}),x=t!==!1&&a?!0:t;return s.jsxs("div",{ref:r,className:b(i,"es-made-by","caption",x&&"es-made-by--clickable"),onClick:a,...u,children:[l,d]})},M={tags:["autodocs"],component:m,parameters:{references:["MadeBy"]},argTypes:{component:{table:{disable:!0}},icon:{table:{disable:!0}},text:{control:{type:"text"}}}},e={render:r=>s.jsx(m,{...r})},D=["Demo"];var o,c,n;e.parameters={...e.parameters,docs:{...(o=e.parameters)==null?void 0:o.docs,source:{originalSource:`{
+  render: (args) => {
+    return <MadeBy {...args} />;
+  },
+}`,...(n=(c=e.parameters)==null?void 0:c.docs)==null?void 0:n.source}}};export{e as Demo,D as __namedExportsOrder,M as default};

@@ -1,0 +1,1 @@
+const n=(t,e)=>t.charAt(0)==="."&&e.toLowerCase().endsWith(t),c=(t,e)=>t.endsWith("/*")&&e.startsWith(t.replace(/\/.*$/,"")),o=(t,e)=>t.some(s=>s===e.type||c(s,e.type)||n(s,e.name)),r=(t,e)=>{const s=e.split(",").map(a=>a.trim());return s.includes("*")||o(s,t)};export{r as v};

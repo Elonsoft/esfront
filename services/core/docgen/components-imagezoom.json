@@ -1,0 +1,448 @@
+{
+  "components": {
+    "components-imagezoom": {
+      "id": "components-imagezoom",
+      "path": "./src/components/ImageZoom/ImageZoom.stories.tsx",
+      "name": "ImageZoom",
+      "description": "Component for zooming, panning and pinching of images.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ImageZoom",
+        "exportName": "ImageZoom",
+        "filePath": "src/components/ImageZoom/index.ts",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ImageZoomProps",
+              "fileName": "src/components/ImageZoom/ImageZoom.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ImageZoomProps",
+                "fileName": "src/components/ImageZoom/ImageZoom.types.ts"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Class applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ImageZoomProps",
+              "fileName": "src/components/ImageZoom/ImageZoom.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ImageZoomProps",
+                "fileName": "src/components/ImageZoom/ImageZoom.types.ts"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Style applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ImageZoomProps",
+              "fileName": "src/components/ImageZoom/ImageZoom.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ImageZoomProps",
+                "fileName": "src/components/ImageZoom/ImageZoom.types.ts"
+              }
+            ]
+          },
+          "maxScale": {
+            "name": "maxScale",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Limit the scale to the given value.",
+            "defaultValue": {
+              "value": "5"
+            },
+            "parent": {
+              "name": "ImageZoomProps",
+              "fileName": "src/components/ImageZoom/ImageZoom.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ImageZoomProps",
+                "fileName": "src/components/ImageZoom/ImageZoom.types.ts"
+              }
+            ]
+          },
+          "magnify": {
+            "name": "magnify",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Enable image magnify on mouse hover.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "ImageZoomProps",
+              "fileName": "src/components/ImageZoom/ImageZoom.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ImageZoomProps",
+                "fileName": "src/components/ImageZoom/ImageZoom.types.ts"
+              }
+            ]
+          },
+          "magnifyScale": {
+            "name": "magnifyScale",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "The scale on mouse hover.",
+            "defaultValue": {
+              "value": "2"
+            },
+            "parent": {
+              "name": "ImageZoomProps",
+              "fileName": "src/components/ImageZoom/ImageZoom.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ImageZoomProps",
+                "fileName": "src/components/ImageZoom/ImageZoom.types.ts"
+              }
+            ]
+          },
+          "doubleTapScale": {
+            "name": "doubleTapScale",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "The scale on double tap.",
+            "defaultValue": {
+              "value": "3"
+            },
+            "parent": {
+              "name": "ImageZoomProps",
+              "fileName": "src/components/ImageZoom/ImageZoom.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ImageZoomProps",
+                "fileName": "src/components/ImageZoom/ImageZoom.types.ts"
+              }
+            ]
+          },
+          "disableWheel": {
+            "name": "disableWheel",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Do not scale image with wheel events.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "ImageZoomProps",
+              "fileName": "src/components/ImageZoom/ImageZoom.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ImageZoomProps",
+                "fileName": "src/components/ImageZoom/ImageZoom.types.ts"
+              }
+            ]
+          },
+          "disablePinch": {
+            "name": "disablePinch",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Do not scale image with touch events.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "ImageZoomProps",
+              "fileName": "src/components/ImageZoom/ImageZoom.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ImageZoomProps",
+                "fileName": "src/components/ImageZoom/ImageZoom.types.ts"
+              }
+            ]
+          },
+          "disableDoubleTap": {
+            "name": "disableDoubleTap",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Do not scale image with double tap events.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "ImageZoomProps",
+              "fileName": "src/components/ImageZoom/ImageZoom.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ImageZoomProps",
+                "fileName": "src/components/ImageZoom/ImageZoom.types.ts"
+              }
+            ]
+          },
+          "actions": {
+            "name": "actions",
+            "required": false,
+            "type": {
+              "name": "Ref<ImageZoomImperativeActions> | undefined"
+            },
+            "description": "A ref for imperative actions.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ImageZoomProps",
+              "fileName": "src/components/ImageZoom/ImageZoom.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ImageZoomProps",
+                "fileName": "src/components/ImageZoom/ImageZoom.types.ts"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLDivElement> | undefined"
+            },
+            "description": "Allows getting a ref to the component instance.\nOnce the component unmounts, React will set `ref.current` to `null`\n(or call the ref with `null` if you passed a callback ref).",
+            "defaultValue": null,
+            "parent": {
+              "name": "RefAttributes",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "RefAttributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "Class applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Style applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "maxScale": {
+          "name": "maxScale",
+          "description": "Limit the scale to the given value.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "5"
+            }
+          }
+        },
+        "magnify": {
+          "name": "magnify",
+          "description": "Enable image magnify on mouse hover.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "magnifyScale": {
+          "name": "magnifyScale",
+          "description": "The scale on mouse hover.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "2"
+            }
+          }
+        },
+        "doubleTapScale": {
+          "name": "doubleTapScale",
+          "description": "The scale on double tap.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "3"
+            }
+          }
+        },
+        "disableWheel": {
+          "name": "disableWheel",
+          "description": "Do not scale image with wheel events.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "disablePinch": {
+          "name": "disablePinch",
+          "description": "Do not scale image with touch events.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "disableDoubleTap": {
+          "name": "disableDoubleTap",
+          "description": "Do not scale image with double tap events.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "actions": {
+          "name": "actions",
+          "description": "A ref for imperative actions.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<ImageZoomImperativeActions> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<ImageZoomImperativeActions> | undefined"
+            }
+          }
+        }
+      }
+    }
+  }
+}

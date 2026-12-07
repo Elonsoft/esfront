@@ -1,0 +1,433 @@
+{
+  "components": {
+    "components-divider": {
+      "id": "components-divider",
+      "path": "./src/components/Divider/Divider.stories.tsx",
+      "name": "Divider",
+      "description": "The Divider is a thin line that groups content in lists and layouts.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Divider",
+        "exportName": "Divider",
+        "filePath": "src/components/Divider/index.ts",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DividerProps",
+              "fileName": "src/components/Divider/Divider.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DividerProps",
+                "fileName": "src/components/Divider/Divider.types.ts"
+              }
+            ]
+          },
+          "component": {
+            "name": "component",
+            "required": false,
+            "type": {
+              "name": "ElementType | undefined"
+            },
+            "description": "The component used for the root node.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DividerProps",
+              "fileName": "src/components/Divider/Divider.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DividerProps",
+                "fileName": "src/components/Divider/Divider.types.ts"
+              }
+            ]
+          },
+          "role": {
+            "name": "role",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The aria role of the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DividerProps",
+              "fileName": "src/components/Divider/Divider.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DividerProps",
+                "fileName": "src/components/Divider/Divider.types.ts"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Class applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DividerProps",
+              "fileName": "src/components/Divider/Divider.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DividerProps",
+                "fileName": "src/components/Divider/Divider.types.ts"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Style applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DividerProps",
+              "fileName": "src/components/Divider/Divider.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DividerProps",
+                "fileName": "src/components/Divider/Divider.types.ts"
+              }
+            ]
+          },
+          "color": {
+            "name": "color",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The color of the divider.",
+            "defaultValue": {
+              "value": "'var(--es-mono-a-a100)'"
+            },
+            "parent": {
+              "name": "DividerProps",
+              "fileName": "src/components/Divider/Divider.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DividerProps",
+                "fileName": "src/components/Divider/Divider.types.ts"
+              }
+            ]
+          },
+          "width": {
+            "name": "width",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "The width of the divider line.",
+            "defaultValue": {
+              "value": "1"
+            },
+            "parent": {
+              "name": "DividerProps",
+              "fileName": "src/components/Divider/Divider.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DividerProps",
+                "fileName": "src/components/Divider/Divider.types.ts"
+              }
+            ]
+          },
+          "orientation": {
+            "name": "orientation",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"horizontal\" | \"vertical\"",
+              "value": [
+                {
+                  "value": "\"horizontal\""
+                },
+                {
+                  "value": "\"vertical\""
+                }
+              ]
+            },
+            "description": "The component orientation.",
+            "defaultValue": {
+              "value": "'horizontal'"
+            },
+            "parent": {
+              "name": "DividerProps",
+              "fileName": "src/components/Divider/Divider.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DividerProps",
+                "fileName": "src/components/Divider/Divider.types.ts"
+              }
+            ]
+          },
+          "textAlign": {
+            "name": "textAlign",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"center\" | \"start\" | \"end\"",
+              "value": [
+                {
+                  "value": "\"center\""
+                },
+                {
+                  "value": "\"start\""
+                },
+                {
+                  "value": "\"end\""
+                }
+              ]
+            },
+            "description": "The text alignment.",
+            "defaultValue": {
+              "value": "'center'"
+            },
+            "parent": {
+              "name": "DividerProps",
+              "fileName": "src/components/Divider/Divider.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DividerProps",
+                "fileName": "src/components/Divider/Divider.types.ts"
+              }
+            ]
+          },
+          "flexItem": {
+            "name": "flexItem",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, a vertical divider will have the correct height when used in flex container.\n(By default, a vertical divider will have a calculated height of `0px` if it is the child of a flex container.)",
+            "defaultValue": null,
+            "parent": {
+              "name": "DividerProps",
+              "fileName": "src/components/Divider/Divider.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DividerProps",
+                "fileName": "src/components/Divider/Divider.types.ts"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLElement> | undefined"
+            },
+            "description": "Allows getting a ref to the component instance.\nOnce the component unmounts, React will set `ref.current` to `null`\n(or call the ref with `null` if you passed a callback ref).",
+            "defaultValue": null,
+            "parent": {
+              "name": "RefAttributes",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "RefAttributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "component": {
+          "name": "component",
+          "description": "The component used for the root node.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ElementType | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "ElementType | undefined"
+            }
+          }
+        },
+        "role": {
+          "name": "role",
+          "description": "The aria role of the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "Class applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Style applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "color": {
+          "name": "color",
+          "description": "The color of the divider.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'var(--es-mono-a-a100)'"
+            }
+          }
+        },
+        "width": {
+          "name": "width",
+          "description": "The width of the divider line.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "1"
+            }
+          }
+        },
+        "orientation": {
+          "name": "orientation",
+          "description": "The component orientation.",
+          "type": {
+            "required": false,
+            "raw": "\"horizontal\" | \"vertical\"",
+            "name": "enum",
+            "value": [
+              "horizontal",
+              "vertical"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"horizontal\" | \"vertical\""
+            },
+            "defaultValue": {
+              "summary": "'horizontal'"
+            }
+          }
+        },
+        "textAlign": {
+          "name": "textAlign",
+          "description": "The text alignment.",
+          "type": {
+            "required": false,
+            "raw": "\"center\" | \"start\" | \"end\"",
+            "name": "enum",
+            "value": [
+              "center",
+              "start",
+              "end"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"center\" | \"start\" | \"end\""
+            },
+            "defaultValue": {
+              "summary": "'center'"
+            }
+          }
+        },
+        "flexItem": {
+          "name": "flexItem",
+          "description": "If `true`, a vertical divider will have the correct height when used in flex container.\n(By default, a vertical divider will have a calculated height of `0px` if it is the child of a flex container.)",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

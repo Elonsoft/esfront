@@ -1,0 +1,1 @@
+import{r as e,j as o}from"./iframe-BXfFBSsg.js";import{u}from"./useIntersectionObserver-CLZptQFt.js";const l=()=>{const[s,n]=e.useState(!1),t=e.useRef(null);return u(t,r=>{n(r[0].intersectionRatio<1)},{threshold:[0]}),{stuck:s,sentinel:o.jsx("div",{ref:t,"data-test":"stuckSentinel"})}};export{l as u};

@@ -1,0 +1,18 @@
+{
+  "components": {
+    "getting-started-theming--docs": {
+      "id": "getting-started-theming--docs",
+      "name": "getting-started-theming--docs",
+      "docs": {
+        "getting-started-theming--docs": {
+          "id": "getting-started-theming--docs",
+          "name": "Docs",
+          "path": "./src/documentation/theming.mdx",
+          "title": "Getting Started/Theming",
+          "content": "import { Meta, Story, Canvas, Controls } from '@storybook/addon-docs/blocks';\n\n<Meta\n  title=\"Getting Started/Theming\"\n  parameters={{\n    viewMode: 'docs',\n  }}\n/>\n\n# Theming\n\nPlease refer to customization guide for\n[@esfront/theme](https://github.com/Elonsoft/esfront/tree/master/packages/theme#customization).\n",
+          "summary": "# Theming Please refer to customization guide for [@esfront/theme](https://github.com/Elon..."
+        }
+      }
+    }
+  }
+}

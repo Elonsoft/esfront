@@ -1,0 +1,628 @@
+{
+  "components": {
+    "components-popper": {
+      "id": "components-popper",
+      "path": "./src/components/Popper/Popper.stories.tsx",
+      "name": "Popper",
+      "description": "The Popper positions a floating element next to an anchor. It is a lower-level construct — prefer the Tooltip or the\nAutocompleteMenu when building an overlay.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Popper",
+        "exportName": "Popper",
+        "filePath": "src/components/Popper/Popper.tsx",
+        "props": {
+          "anchorEl": {
+            "name": "anchorEl",
+            "required": false,
+            "type": {
+              "name": "PopperAnchorEl | undefined"
+            },
+            "description": "An element, a [virtual element](https://floating-ui.com/docs/virtual-elements), or a function returning either.\nUsed to position the popper.",
+            "defaultValue": null,
+            "parent": {
+              "name": "PopperProps",
+              "fileName": "src/components/Popper/Popper.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "PopperProps",
+                "fileName": "src/components/Popper/Popper.types.ts"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode | ((props: PopperChildrenProps) => ReactNode)"
+            },
+            "description": "The content of the popper, or a function receiving the resolved placement and middleware data.",
+            "defaultValue": null,
+            "parent": {
+              "name": "PopperProps",
+              "fileName": "src/components/Popper/Popper.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "PopperProps",
+                "fileName": "src/components/Popper/Popper.types.ts"
+              }
+            ]
+          },
+          "container": {
+            "name": "container",
+            "required": false,
+            "type": {
+              "name": "Element | (() => Element | null) | null | undefined"
+            },
+            "description": "An element or a function that returns one. The `container` will have the portal children appended to it.\nDefaults to the body of the document owning `anchorEl`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "PopperProps",
+              "fileName": "src/components/Popper/Popper.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "PopperProps",
+                "fileName": "src/components/Popper/Popper.types.ts"
+              }
+            ]
+          },
+          "disableAutoUpdate": {
+            "name": "disableAutoUpdate",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the position is not recomputed on scroll, resize or layout shifts.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "PopperProps",
+              "fileName": "src/components/Popper/Popper.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "PopperProps",
+                "fileName": "src/components/Popper/Popper.types.ts"
+              }
+            ]
+          },
+          "disablePortal": {
+            "name": "disablePortal",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "The `children` will be under the DOM hierarchy of the parent component.\n\nNote that the overflow boundary used by `flip` and `shift` is always the clipping ancestors of the popper itself,\nso with `disablePortal` the popper is kept inside its own scroll container rather than the anchor's. Pass\n`altBoundary: true` to the relevant middleware if you need the anchor's boundary instead.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "PopperProps",
+              "fileName": "src/components/Popper/Popper.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "PopperProps",
+                "fileName": "src/components/Popper/Popper.types.ts"
+              }
+            ]
+          },
+          "keepMounted": {
+            "name": "keepMounted",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Always keep the children in the DOM.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "PopperProps",
+              "fileName": "src/components/Popper/Popper.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "PopperProps",
+                "fileName": "src/components/Popper/Popper.types.ts"
+              }
+            ]
+          },
+          "middleware": {
+            "name": "middleware",
+            "required": false,
+            "type": {
+              "name": "(false | { name: string; options?: any; fn: (state: { placement: Placement; strategy: Strategy; x: number; y: number; initialPlacement: Placement; middlewareData: MiddlewareData; rects: ElementRects; platform: { ...; } & Platform; elements: Elements; }) => Promisable<...>; } | null | undefined)[]",
+              "element": {
+                "name": "false | { name: string; options?: any; fn: (state: { placement: Placement; strategy: Strategy; x: number; y: number; initialPlacement: Placement; middlewareData: MiddlewareData; rects: ElementRects; platform: { ...; } & Platform; elements: Elements; }) => Promisable<...>; } | null | undefined"
+              }
+            },
+            "description": "The [middleware](https://floating-ui.com/docs/middleware) used to position the popper. Passing this replaces the\ndefaults instead of merging with them.\n\nThe root element carries `data-es-reference-hidden` while the anchor is hidden by its clipping container, but only\nif the array includes floating-ui's `hide()` — the default below does not.",
+            "defaultValue": {
+              "value": "[flip(), shift({ limiter: limitShift() })]"
+            },
+            "parent": {
+              "name": "PopperProps",
+              "fileName": "src/components/Popper/Popper.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "PopperProps",
+                "fileName": "src/components/Popper/Popper.types.ts"
+              }
+            ]
+          },
+          "open": {
+            "name": "open",
+            "required": true,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the component is shown.",
+            "defaultValue": null,
+            "parent": {
+              "name": "PopperProps",
+              "fileName": "src/components/Popper/Popper.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "PopperProps",
+                "fileName": "src/components/Popper/Popper.types.ts"
+              }
+            ]
+          },
+          "placement": {
+            "name": "placement",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"bottom\" | \"bottom-end\" | \"bottom-start\" | \"left\" | \"left-end\" | \"left-start\" | \"right\" | \"right-end\" | \"right-start\" | \"top\" | \"top-end\" | \"top-start\"",
+              "value": [
+                {
+                  "value": "\"bottom\""
+                },
+                {
+                  "value": "\"bottom-end\""
+                },
+                {
+                  "value": "\"bottom-start\""
+                },
+                {
+                  "value": "\"left\""
+                },
+                {
+                  "value": "\"left-end\""
+                },
+                {
+                  "value": "\"left-start\""
+                },
+                {
+                  "value": "\"right\""
+                },
+                {
+                  "value": "\"right-end\""
+                },
+                {
+                  "value": "\"right-start\""
+                },
+                {
+                  "value": "\"top\""
+                },
+                {
+                  "value": "\"top-end\""
+                },
+                {
+                  "value": "\"top-start\""
+                }
+              ]
+            },
+            "description": "The placement of the popper relative to the anchor.\n\nThe placement actually in effect after the middleware ran is exposed on the root element as `data-es-placement`.",
+            "defaultValue": {
+              "value": "'bottom'"
+            },
+            "parent": {
+              "name": "PopperProps",
+              "fileName": "src/components/Popper/Popper.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "PopperProps",
+                "fileName": "src/components/Popper/Popper.types.ts"
+              }
+            ]
+          },
+          "popperRef": {
+            "name": "popperRef",
+            "required": false,
+            "type": {
+              "name": "Ref<PopperActions> | undefined"
+            },
+            "description": "A ref giving imperative access to the popper.",
+            "defaultValue": null,
+            "parent": {
+              "name": "PopperProps",
+              "fileName": "src/components/Popper/Popper.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "PopperProps",
+                "fileName": "src/components/Popper/Popper.types.ts"
+              }
+            ]
+          },
+          "strategy": {
+            "name": "strategy",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"absolute\" | \"fixed\"",
+              "value": [
+                {
+                  "value": "\"absolute\""
+                },
+                {
+                  "value": "\"fixed\""
+                }
+              ]
+            },
+            "description": "The CSS position strategy.",
+            "defaultValue": {
+              "value": "'absolute'"
+            },
+            "parent": {
+              "name": "PopperProps",
+              "fileName": "src/components/Popper/Popper.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "PopperProps",
+                "fileName": "src/components/Popper/Popper.types.ts"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "The inline styles of the root element.\n\nThey are merged over the styles computed by floating-ui, so setting `position`, `top`, `left` or `transform` here\nbreaks the positioning.",
+            "defaultValue": null,
+            "parent": {
+              "name": "PopperProps",
+              "fileName": "src/components/Popper/Popper.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "PopperProps",
+                "fileName": "src/components/Popper/Popper.types.ts"
+              }
+            ]
+          },
+          "transition": {
+            "name": "transition",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Help supporting a react-transition-group/Transition component.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "PopperProps",
+              "fileName": "src/components/Popper/Popper.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "PopperProps",
+                "fileName": "src/components/Popper/Popper.types.ts"
+              }
+            ]
+          },
+          "slots": {
+            "name": "slots",
+            "required": false,
+            "type": {
+              "name": "{ root?: ElementType | undefined; }"
+            },
+            "description": "The components used for each slot inside.",
+            "defaultValue": {
+              "value": "{}"
+            },
+            "parent": {
+              "name": "PopperProps",
+              "fileName": "src/components/Popper/Popper.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "PopperProps",
+                "fileName": "src/components/Popper/Popper.types.ts"
+              }
+            ]
+          },
+          "slotProps": {
+            "name": "slotProps",
+            "required": false,
+            "type": {
+              "name": "{ root?: HTMLAttributes<HTMLDivElement> | undefined; }"
+            },
+            "description": "The extra props for the slot components. You can override the existing props or add new ones.\n\n`slotProps.root.style` is merged over the styles computed by floating-ui, so setting `position`, `top`, `left` or\n`transform` there breaks the positioning.",
+            "defaultValue": {
+              "value": "{}"
+            },
+            "parent": {
+              "name": "PopperProps",
+              "fileName": "src/components/Popper/Popper.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "PopperProps",
+                "fileName": "src/components/Popper/Popper.types.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "anchorEl": {
+          "name": "anchorEl",
+          "description": "An element, a [virtual element](https://floating-ui.com/docs/virtual-elements), or a function returning either.\nUsed to position the popper.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "PopperAnchorEl | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "PopperAnchorEl | undefined"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "The content of the popper, or a function receiving the resolved placement and middleware data.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode | ((props: PopperChildrenProps) => ReactNode)"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode | ((props: PopperChildrenProps) => ReactNode)"
+            }
+          }
+        },
+        "container": {
+          "name": "container",
+          "description": "An element or a function that returns one. The `container` will have the portal children appended to it.\nDefaults to the body of the document owning `anchorEl`.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Element | (() => Element | null) | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Element | (() => Element | null) | null | undefined"
+            }
+          }
+        },
+        "disableAutoUpdate": {
+          "name": "disableAutoUpdate",
+          "description": "If `true`, the position is not recomputed on scroll, resize or layout shifts.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "disablePortal": {
+          "name": "disablePortal",
+          "description": "The `children` will be under the DOM hierarchy of the parent component.\n\nNote that the overflow boundary used by `flip` and `shift` is always the clipping ancestors of the popper itself,\nso with `disablePortal` the popper is kept inside its own scroll container rather than the anchor's. Pass\n`altBoundary: true` to the relevant middleware if you need the anchor's boundary instead.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "keepMounted": {
+          "name": "keepMounted",
+          "description": "Always keep the children in the DOM.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "middleware": {
+          "name": "middleware",
+          "description": "The [middleware](https://floating-ui.com/docs/middleware) used to position the popper. Passing this replaces the\ndefaults instead of merging with them.\n\nThe root element carries `data-es-reference-hidden` while the anchor is hidden by its clipping container, but only\nif the array includes floating-ui's `hide()` — the default below does not.",
+          "type": {
+            "required": false,
+            "raw": "(false | { name: string; options?: any; fn: (state: { placement: Placement; strategy: Strategy; x: number; y: number; initialPlacement: Placement; middlewareData: MiddlewareData; rects: ElementRects; platform: { ...; } & Platform; elements: Elements; }) => Promisable<...>; } | null | undefined)[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "false | { name: string; options?: any; fn: (state: { placement: Placement; strategy: Strategy; x: number; y: number; initialPlacement: Placement; middlewareData: MiddlewareData; rects: ElementRects; platform: { ...; } & Platform; elements: Elements; }) => Promisable<...>; } | null | undefined"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "(false | { name: string; options?: any; fn: (state: { placement: Placement; strategy: Strategy; x: number; y: number; initialPlacement: Placement; middlewareData: MiddlewareData; rects: ElementRects; platform: { ...; } & Platform; elements: Elements; }) => Promisable<...>; } | null | undefined)[]"
+            },
+            "defaultValue": {
+              "summary": "[flip(), shift({ limiter: limitShift() })]"
+            }
+          }
+        },
+        "open": {
+          "name": "open",
+          "description": "If `true`, the component is shown.",
+          "type": {
+            "required": true,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "placement": {
+          "name": "placement",
+          "description": "The placement of the popper relative to the anchor.\n\nThe placement actually in effect after the middleware ran is exposed on the root element as `data-es-placement`.",
+          "type": {
+            "required": false,
+            "raw": "\"bottom\" | \"bottom-end\" | \"bottom-start\" | \"left\" | \"left-end\" | \"left-start\" | \"right\" | \"right-end\" | \"right-start\" | \"top\" | \"top-end\" | \"top-start\"",
+            "name": "enum",
+            "value": [
+              "bottom",
+              "bottom-end",
+              "bottom-start",
+              "left",
+              "left-end",
+              "left-start",
+              "right",
+              "right-end",
+              "right-start",
+              "top",
+              "top-end",
+              "top-start"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"bottom\" | \"bottom-end\" | \"bottom-start\" | \"left\" | \"left-end\" | \"left-start\" | \"right\" | \"right-end\" | \"right-start\" | \"top\" | \"top-end\" | \"top-start\""
+            },
+            "defaultValue": {
+              "summary": "'bottom'"
+            }
+          }
+        },
+        "popperRef": {
+          "name": "popperRef",
+          "description": "A ref giving imperative access to the popper.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<PopperActions> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<PopperActions> | undefined"
+            }
+          }
+        },
+        "strategy": {
+          "name": "strategy",
+          "description": "The CSS position strategy.",
+          "type": {
+            "required": false,
+            "raw": "\"absolute\" | \"fixed\"",
+            "name": "enum",
+            "value": [
+              "absolute",
+              "fixed"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"absolute\" | \"fixed\""
+            },
+            "defaultValue": {
+              "summary": "'absolute'"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "The inline styles of the root element.\n\nThey are merged over the styles computed by floating-ui, so setting `position`, `top`, `left` or `transform` here\nbreaks the positioning.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "transition": {
+          "name": "transition",
+          "description": "Help supporting a react-transition-group/Transition component.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "slots": {
+          "name": "slots",
+          "description": "The components used for each slot inside.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "{ root?: ElementType | undefined; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ root?: ElementType | undefined; }"
+            },
+            "defaultValue": {
+              "summary": "{  }"
+            }
+          }
+        },
+        "slotProps": {
+          "name": "slotProps",
+          "description": "The extra props for the slot components. You can override the existing props or add new ones.\n\n`slotProps.root.style` is merged over the styles computed by floating-ui, so setting `position`, `top`, `left` or\n`transform` there breaks the positioning.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "{ root?: HTMLAttributes<HTMLDivElement> | undefined; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ root?: HTMLAttributes<HTMLDivElement> | undefined; }"
+            },
+            "defaultValue": {
+              "summary": "{  }"
+            }
+          }
+        }
+      }
+    }
+  }
+}

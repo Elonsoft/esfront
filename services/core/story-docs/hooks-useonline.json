@@ -1,0 +1,20 @@
+{
+  "components": {
+    "hooks-useonline": {
+      "id": "hooks-useonline",
+      "name": "useOnLine",
+      "path": "./src/hooks/useOnLine/useOnLine.stories.tsx",
+      "stories": {
+        "hooks-useonline--demo": {
+          "id": "hooks-useonline--demo",
+          "name": "Demo",
+          "snippet": "const Demo = function Render() {\n  const isOnLine = useOnLine();\n\n  return (\n    <div className=\"body100\">\n      Network status is <b>{isOnLine ? 'ONLINE' : 'OFFLINE'}</b>.\n    </div>\n  );\n};",
+          "template": [
+            "const Demo = function Render() {\n  const isOnLine = useOnLine();\n\n  return (\n    <div className=\"body100\">\n      Network status is <b>{isOnLine ? 'ONLINE' : 'OFFLINE'}</b>.\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

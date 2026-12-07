@@ -1,0 +1,21 @@
+{
+  "components": {
+    "hooks-useboolean": {
+      "id": "hooks-useboolean",
+      "name": "useBoolean",
+      "path": "./src/hooks/useBoolean/useBoolean.stories.tsx",
+      "import": "import { Button } from '@esfront/react';",
+      "stories": {
+        "hooks-useboolean--demo": {
+          "id": "hooks-useboolean--demo",
+          "name": "Demo",
+          "snippet": "const Demo = function Render() {\n  const [on, toggle] = useBoolean(true);\n  return (\n    <div style={{ display: 'flex', gap: '16px', alignItems: 'center' }}>\n      <div>{on ? 'ON' : 'OFF'}</div>\n      <Button color=\"primary\" variant=\"contained\" onClick={toggle}>\n        Toggle\n      </Button>\n      <Button color=\"primary\" variant=\"contained\" onClick={() => toggle(true)}>\n        set ON\n      </Button>\n      <Button color=\"primary\" variant=\"contained\" onClick={() => toggle(false)}>\n        set OFF\n      </Button>\n    </div>\n  );\n};",
+          "template": [
+            "const Demo = function Render() {\n  const [on, toggle] = useBoolean(true);\n  return (\n    <div style={{ display: 'flex', gap: '16px', alignItems: 'center' }}>\n      <div>{on ? 'ON' : 'OFF'}</div>\n      <Button color=\"primary\" variant=\"contained\" onClick={toggle}>\n        Toggle\n      </Button>\n      <Button color=\"primary\" variant=\"contained\" onClick={() => toggle(true)}>\n        set ON\n      </Button>\n      <Button color=\"primary\" variant=\"contained\" onClick={() => toggle(false)}>\n        set OFF\n      </Button>\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

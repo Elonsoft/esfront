@@ -1,0 +1,28 @@
+{
+  "components": {
+    "components-pagehgroup": {
+      "id": "components-pagehgroup",
+      "name": "PageHGroup",
+      "path": "./src/components/PageHGroup/PageHGroup.stories.tsx",
+      "import": "import {\n  Button,\n  IconDotsHorizontalLineW500,\n  IconInformation2FillW400,\n  IconPlusLineW400,\n  PageHGroup,\n  PageHGroupActions,\n  PageHGroupBreadcrumbs,\n  PageHGroupHeading,\n  PageHGroupMain,\n  PageHGroupStatus,\n} from '@esfront/react';",
+      "stories": {
+        "components-pagehgroup--demo": {
+          "id": "components-pagehgroup--demo",
+          "name": "Demo",
+          "snippet": "const Demo = (args, context) => {\n  const locale = (context.globals.locale || 'en') as 'en' | 'ru';\n\n  return (\n    <PageHGroup>\n      <PageHGroupBreadcrumbs>{BreadcrumbsDemo.render?.({}, context)}</PageHGroupBreadcrumbs>\n      <PageHGroupMain>\n        <PageHGroupHeading\n          endAdornment={<IconInformation2FillW400 style={{ color: 'var(--es-mono-a-a400)' }} />}\n          maxLines={args.maxLines}\n        >\n          {args.children || (locale === 'en' ? 'Schedule' : 'Расписание')}\n        </PageHGroupHeading>\n        <PageHGroupActions>\n          <Button color=\"primary\" startIcon={<IconPlusLineW400 />} variant=\"contained\">\n            {locale === 'en' ? 'Create' : 'Создать'}\n          </Button>\n          <Button color=\"tertiary\" variant=\"outlined\">\n            <IconDotsHorizontalLineW500 />\n          </Button>\n        </PageHGroupActions>\n      </PageHGroupMain>\n      <PageHGroupStatus>{locale === 'en' ? 'Link access enabled' : 'Доступ по ссылке включен'}</PageHGroupStatus>\n    </PageHGroup>\n  );\n};",
+          "template": [
+            "const Demo = (args, context) => {\n  const locale = (context.globals.locale || 'en') as 'en' | 'ru';\n\n  return (\n    <PageHGroup>\n      <PageHGroupBreadcrumbs>{BreadcrumbsDemo.render?.({}, context)}</PageHGroupBreadcrumbs>\n      <PageHGroupMain>\n        <PageHGroupHeading\n          endAdornment={<IconInformation2FillW400 style={{ color: 'var(--es-mono-a-a400)' }} />}",
+            {
+              "kind": "attr",
+              "arg": "maxLines",
+              "text": "\n          maxLines={args.maxLines}",
+              "space": "\n          "
+            },
+            "\n        >\n          {args.children || (locale === 'en' ? 'Schedule' : 'Расписание')}\n        </PageHGroupHeading>\n        <PageHGroupActions>\n          <Button color=\"primary\" startIcon={<IconPlusLineW400 />} variant=\"contained\">\n            {locale === 'en' ? 'Create' : 'Создать'}\n          </Button>\n          <Button color=\"tertiary\" variant=\"outlined\">\n            <IconDotsHorizontalLineW500 />\n          </Button>\n        </PageHGroupActions>\n      </PageHGroupMain>\n      <PageHGroupStatus>{locale === 'en' ? 'Link access enabled' : 'Доступ по ссылке включен'}</PageHGroupStatus>\n    </PageHGroup>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

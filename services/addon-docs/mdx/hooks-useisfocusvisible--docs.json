@@ -1,0 +1,18 @@
+{
+  "components": {
+    "hooks-useisfocusvisible--docs": {
+      "id": "hooks-useisfocusvisible--docs",
+      "name": "hooks-useisfocusvisible--docs",
+      "docs": {
+        "hooks-useisfocusvisible--docs": {
+          "id": "hooks-useisfocusvisible--docs",
+          "name": "Docs",
+          "path": "./src/hooks/useIsFocusVisible/useIsFocusVisible.mdx",
+          "title": "Hooks/useIsFocusVisible",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport { DocsTabs } from '~storybook/components/DocsTabs';\n\n<Meta title=\"Hooks/useIsFocusVisible\" />\n\n# useIsFocusVisible\n\n<DocsTabs references={['useIsFocusVisible']} />\n",
+          "summary": "# useIsFocusVisible"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "components": {
+    "hooks-usecookie": {
+      "id": "hooks-usecookie",
+      "name": "useCookie",
+      "path": "./src/hooks/useCookie/useCookie.stories.tsx",
+      "import": "import { Button, TextField } from '@esfront/react';",
+      "stories": {
+        "hooks-usecookie--demo": {
+          "id": "hooks-usecookie--demo",
+          "name": "Demo",
+          "snippet": "const Demo = function Render() {\n  const [cookie, updateCookie, removeCookie] = useCookie('useCookie', '');\n\n  return (\n    <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', maxWidth: '360px' }}>\n      <TextField\n        fullWidth\n        aria-label=\"Cookie\"\n        helperText=\"This input's value is saved inside the 'useCookie' cookie.\"\n        size=\"500\"\n        value={cookie}\n        variant=\"outlined\"\n        onChange={(event) => updateCookie(event.target.value)}\n      />\n      <Button color=\"primary\" size=\"400\" variant=\"contained\" onClick={removeCookie}>\n        Remove cookie\n      </Button>\n    </div>\n  );\n};",
+          "template": [
+            "const Demo = function Render() {\n  const [cookie, updateCookie, removeCookie] = useCookie('useCookie', '');\n\n  return (\n    <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', maxWidth: '360px' }}>\n      <TextField\n        fullWidth\n        aria-label=\"Cookie\"\n        helperText=\"This input's value is saved inside the 'useCookie' cookie.\"\n        size=\"500\"\n        value={cookie}\n        variant=\"outlined\"\n        onChange={(event) => updateCookie(event.target.value)}\n      />\n      <Button color=\"primary\" size=\"400\" variant=\"contained\" onClick={removeCookie}>\n        Remove cookie\n      </Button>\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

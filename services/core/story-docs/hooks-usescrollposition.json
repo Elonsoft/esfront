@@ -1,0 +1,21 @@
+{
+  "components": {
+    "hooks-usescrollposition": {
+      "id": "hooks-usescrollposition",
+      "name": "useScrollPosition",
+      "path": "./src/hooks/useScrollPosition/useScrollPosition.stories.tsx",
+      "import": "import { Button } from '@esfront/react';",
+      "stories": {
+        "hooks-usescrollposition--demo": {
+          "id": "hooks-usescrollposition--demo",
+          "name": "Demo",
+          "snippet": "const Demo = function Render(args) {\n  const ref = useRef<HTMLDivElement | null>(null);\n  const [rows, setRows] = useState(8);\n\n  const { isScrollableX, isScrollableY, isAtLeft, isAtRight, isAtTop, isAtBottom } = useScrollPosition(ref, {\n    threshold: args.threshold,\n  });\n\n  return (\n    <div className=\"flex flex-col gap-16\" style={{ maxWidth: '400px' }}>\n      <div style={{ position: 'relative' }}>\n        <div\n          ref={ref}\n          style={{\n            height: '200px',\n            overflow: 'auto',\n            border: '1px solid var(--es-mono-a-a150)',\n            borderRadius: '4px',\n          }}\n        >\n          {Array.from({ length: rows }, (_, index) => (\n            <div key={index} className=\"body100\" style={{ padding: '8px 16px', whiteSpace: 'nowrap' }}>\n              Row {index + 1} — scroll both axes to see the flags change\n            </div>\n          ))}\n        </div>\n        <div style={getShadow('bottom', isScrollableY && !isAtTop)} />\n        <div style={getShadow('top', isScrollableY && !isAtBottom)} />\n        <div style={getShadow('right', isScrollableX && !isAtLeft)} />\n        <div style={getShadow('left', isScrollableX && !isAtRight)} />\n      </div>\n      <div className=\"body100\">\n        <div>isScrollableX: {isScrollableX.toString()}</div>\n        <div>isScrollableY: {isScrollableY.toString()}</div>\n        <div>isAtLeft: {isAtLeft.toString()}</div>\n        <div>isAtRight: {isAtRight.toString()}</div>\n        <div>isAtTop: {isAtTop.toString()}</div>\n        <div>isAtBottom: {isAtBottom.toString()}</div>\n      </div>\n      <div className=\"flex gap-8\">\n        <Button onClick={() => setRows((value) => value + 4)}>Add rows</Button>\n        <Button variant=\"outlined\" onClick={() => setRows(1)}>\n          Reset rows\n        </Button>\n      </div>\n    </div>\n  );\n};",
+          "template": [
+            "const Demo = function Render(args) {\n  const ref = useRef<HTMLDivElement | null>(null);\n  const [rows, setRows] = useState(8);\n\n  const { isScrollableX, isScrollableY, isAtLeft, isAtRight, isAtTop, isAtBottom } = useScrollPosition(ref, {\n    threshold: args.threshold,\n  });\n\n  return (\n    <div className=\"flex flex-col gap-16\" style={{ maxWidth: '400px' }}>\n      <div style={{ position: 'relative' }}>\n        <div\n          ref={ref}\n          style={{\n            height: '200px',\n            overflow: 'auto',\n            border: '1px solid var(--es-mono-a-a150)',\n            borderRadius: '4px',\n          }}\n        >\n          {Array.from({ length: rows }, (_, index) => (\n            <div key={index} className=\"body100\" style={{ padding: '8px 16px', whiteSpace: 'nowrap' }}>\n              Row {index + 1} — scroll both axes to see the flags change\n            </div>\n          ))}\n        </div>\n        <div style={getShadow('bottom', isScrollableY && !isAtTop)} />\n        <div style={getShadow('top', isScrollableY && !isAtBottom)} />\n        <div style={getShadow('right', isScrollableX && !isAtLeft)} />\n        <div style={getShadow('left', isScrollableX && !isAtRight)} />\n      </div>\n      <div className=\"body100\">\n        <div>isScrollableX: {isScrollableX.toString()}</div>\n        <div>isScrollableY: {isScrollableY.toString()}</div>\n        <div>isAtLeft: {isAtLeft.toString()}</div>\n        <div>isAtRight: {isAtRight.toString()}</div>\n        <div>isAtTop: {isAtTop.toString()}</div>\n        <div>isAtBottom: {isAtBottom.toString()}</div>\n      </div>\n      <div className=\"flex gap-8\">\n        <Button onClick={() => setRows((value) => value + 4)}>Add rows</Button>\n        <Button variant=\"outlined\" onClick={() => setRows(1)}>\n          Reset rows\n        </Button>\n      </div>\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

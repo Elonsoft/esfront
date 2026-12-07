@@ -1,0 +1,20 @@
+{
+  "components": {
+    "hooks-usescrolldirection": {
+      "id": "hooks-usescrolldirection",
+      "name": "useScrollDirection",
+      "path": "./src/hooks/useScrollDirection/useScrollDirection.stories.tsx",
+      "stories": {
+        "hooks-usescrolldirection--demo": {
+          "id": "hooks-usescrolldirection--demo",
+          "name": "Demo",
+          "snippet": "const Demo = function Render(args) {\n  const scrollDirection = useScrollDirection({ throttleTimeout: args.throttleTimeout });\n\n  return (\n    <>\n      <div className=\"overline\" style={{ position: 'fixed' }}>\n        {scrollDirection ? scrollDirection : `the page hasn't been scrolled`}\n      </div>\n      <div style={{ height: '150vh' }} />\n    </>\n  );\n};",
+          "template": [
+            "const Demo = function Render(args) {\n  const scrollDirection = useScrollDirection({ throttleTimeout: args.throttleTimeout });\n\n  return (\n    <>\n      <div className=\"overline\" style={{ position: 'fixed' }}>\n        {scrollDirection ? scrollDirection : `the page hasn't been scrolled`}\n      </div>\n      <div style={{ height: '150vh' }} />\n    </>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

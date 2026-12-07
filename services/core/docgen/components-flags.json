@@ -1,0 +1,14 @@
+{
+  "components": {
+    "components-flags": {
+      "id": "components-flags",
+      "path": "./src/components/Flags/Flags.stories.tsx",
+      "name": "Flags",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nsrc/components/Flags/Flags.stories.tsx: (5:0)\n> 5 | const meta: Meta = {\n    | ^\n\n./src/components/Flags/Flags.stories.tsx:\nimport { Meta, StoryObj } from '@storybook/react-vite';\n\nimport * as Flags from './icons';\n\nconst meta: Meta = {\n  tags: ['autodocs'],\n  title: 'Flags',\n  parameters: {\n    references: ['Flags'],\n  },\n};\n\nexport default meta;\n\ntype Story = StoryObj;\n\nexport const Demo: Story = {\n  render: () => {\n    return (\n      <div style={{ display: 'flex', flexWrap: 'wrap', gap: '16px' }}>\n        {Object.keys(Flags).map((flag) => {\n          const Component = Flags[flag as keyof typeof Flags];\n          return <Component key={flag} title={flag.replace('Flag', '')} />;\n        })}\n      </div>\n    );\n  },\n};\n"
+      }
+    }
+  }
+}

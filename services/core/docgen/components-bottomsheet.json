@@ -1,0 +1,587 @@
+{
+  "components": {
+    "components-bottomsheet": {
+      "id": "components-bottomsheet",
+      "path": "./src/components/BottomSheet/BottomSheet.stories.tsx",
+      "name": "BottomSheet",
+      "description": "Bottom sheets are surfaces containing supplementary content that are anchored to the bottom of the screen.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "BottomSheet",
+        "exportName": "BottomSheet",
+        "filePath": "src/components/BottomSheet/BottomSheet.tsx",
+        "props": {
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Class applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BottomSheetProps",
+              "fileName": "src/components/BottomSheet/BottomSheet.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BottomSheetProps",
+                "fileName": "src/components/BottomSheet/BottomSheet.types.ts"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Style applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BottomSheetProps",
+              "fileName": "src/components/BottomSheet/BottomSheet.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BottomSheetProps",
+                "fileName": "src/components/BottomSheet/BottomSheet.types.ts"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Bottom sheet children, usually the included sub-components.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BottomSheetProps",
+              "fileName": "src/components/BottomSheet/BottomSheet.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BottomSheetProps",
+                "fileName": "src/components/BottomSheet/BottomSheet.types.ts"
+              }
+            ]
+          },
+          "aria-describedby": {
+            "name": "aria-describedby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The id(s) of the element(s) that describe the dialog.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BottomSheetProps",
+              "fileName": "src/components/BottomSheet/BottomSheet.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BottomSheetProps",
+                "fileName": "src/components/BottomSheet/BottomSheet.types.ts"
+              }
+            ]
+          },
+          "aria-labelledby": {
+            "name": "aria-labelledby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The id(s) of the element(s) that label the dialog.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BottomSheetProps",
+              "fileName": "src/components/BottomSheet/BottomSheet.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BottomSheetProps",
+                "fileName": "src/components/BottomSheet/BottomSheet.types.ts"
+              }
+            ]
+          },
+          "disableEscapeKeyDown": {
+            "name": "disableEscapeKeyDown",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, hitting escape will not fire the `onClose` callback.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "BottomSheetProps",
+              "fileName": "src/components/BottomSheet/BottomSheet.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BottomSheetProps",
+                "fileName": "src/components/BottomSheet/BottomSheet.types.ts"
+              }
+            ]
+          },
+          "maxWidth": {
+            "name": "maxWidth",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Determine the max-width of the dialog.\nThe dialog width grows with the size of the screen.",
+            "defaultValue": {
+              "value": "'100%'"
+            },
+            "parent": {
+              "name": "BottomSheetProps",
+              "fileName": "src/components/BottomSheet/BottomSheet.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BottomSheetProps",
+                "fileName": "src/components/BottomSheet/BottomSheet.types.ts"
+              }
+            ]
+          },
+          "align": {
+            "name": "align",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"flex-end\" | \"stretch\"",
+              "value": [
+                {
+                  "value": "\"flex-end\""
+                },
+                {
+                  "value": "\"stretch\""
+                }
+              ]
+            },
+            "description": "Dialog vertical alignment.",
+            "defaultValue": {
+              "value": "'flex-end'"
+            },
+            "parent": {
+              "name": "BottomSheetProps",
+              "fileName": "src/components/BottomSheet/BottomSheet.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BottomSheetProps",
+                "fileName": "src/components/BottomSheet/BottomSheet.types.ts"
+              }
+            ]
+          },
+          "hideBackdrop": {
+            "name": "hideBackdrop",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If true, the backdrop is not rendered.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BottomSheetProps",
+              "fileName": "src/components/BottomSheet/BottomSheet.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BottomSheetProps",
+                "fileName": "src/components/BottomSheet/BottomSheet.types.ts"
+              }
+            ]
+          },
+          "onClose": {
+            "name": "onClose",
+            "required": false,
+            "type": {
+              "name": "(event: object, reason: \"backdropClick\" | \"escapeKeyDown\") => void"
+            },
+            "description": "Callback fired when the component requests to be closed.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BottomSheetProps",
+              "fileName": "src/components/BottomSheet/BottomSheet.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BottomSheetProps",
+                "fileName": "src/components/BottomSheet/BottomSheet.types.ts"
+              }
+            ]
+          },
+          "open": {
+            "name": "open",
+            "required": true,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the component is shown.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BottomSheetProps",
+              "fileName": "src/components/BottomSheet/BottomSheet.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BottomSheetProps",
+                "fileName": "src/components/BottomSheet/BottomSheet.types.ts"
+              }
+            ]
+          },
+          "TransitionComponent": {
+            "name": "TransitionComponent",
+            "required": false,
+            "type": {
+              "name": "JSXElementConstructor<TransitionProps & { children: ReactElement<any, any>; }> | undefined"
+            },
+            "description": "The component used for the transition.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BottomSheetProps",
+              "fileName": "src/components/BottomSheet/BottomSheet.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BottomSheetProps",
+                "fileName": "src/components/BottomSheet/BottomSheet.types.ts"
+              }
+            ]
+          },
+          "TransitionProps": {
+            "name": "TransitionProps",
+            "required": false,
+            "type": {
+              "name": "TransitionProps"
+            },
+            "description": "Props applied to the transition element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BottomSheetProps",
+              "fileName": "src/components/BottomSheet/BottomSheet.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BottomSheetProps",
+                "fileName": "src/components/BottomSheet/BottomSheet.types.ts"
+              }
+            ]
+          },
+          "transitionDuration": {
+            "name": "transitionDuration",
+            "required": false,
+            "type": {
+              "name": "number | { appear?: number | undefined; enter?: number | undefined; exit?: number | undefined; } | { appear?: number | undefined; enter?: number | undefined; exit?: number | undefined; } | undefined"
+            },
+            "description": "The duration for the transition, in milliseconds.\nYou may specify a single timeout for all transitions, or individually with an object.",
+            "defaultValue": {
+              "value": "{ enter: duration.enteringScreen, exit: duration.leavingScreen }"
+            },
+            "parent": {
+              "name": "BottomSheetProps",
+              "fileName": "src/components/BottomSheet/BottomSheet.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BottomSheetProps",
+                "fileName": "src/components/BottomSheet/BottomSheet.types.ts"
+              }
+            ]
+          },
+          "snapPoints": {
+            "name": "snapPoints",
+            "required": false,
+            "type": {
+              "name": "{ point: string; dragThresholds: { up: string; down: string; }; activeWhen?: { screen?: { maxHeight?: number | undefined; minHeight?: number | undefined; maxWidth?: number | undefined; minWidth?: number | undefined; } | undefined; paperOverflow?: boolean | undefined; fn?: (() => boolean) | undefined; } | undefined; ...",
+              "element": {
+                "name": "{ point: string; dragThresholds: { up: string; down: string; }; activeWhen?: { screen?: { maxHeight?: number | undefined; minHeight?: number | undefined; maxWidth?: number | undefined; minWidth?: number | undefined; } | undefined; paperOverflow?: boolean | undefined; fn?: (() => boolean) | undefined; } | undefined; }"
+              }
+            },
+            "description": "The points of the sheet to snap to. Points should be sorted from bottom to top.\n\n`point` The height of the sheet.\n`dragThresholds` Amount of pixels sheet has to move in order to expand or collapse / close.\n`activeWhen` Points are filtered according to the specified rules.\n`activeWhen.screen` The point is active when screen size matches given restraints.\n`activeWhen.paperOverflow` The point is active when paper element scroll height is higher than screen.\n`activeWhen.fn` The point is active when function returns a truthy value.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BottomSheetProps",
+              "fileName": "src/components/BottomSheet/BottomSheet.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BottomSheetProps",
+                "fileName": "src/components/BottomSheet/BottomSheet.types.ts"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLDivElement | null> | undefined"
+            },
+            "description": "Allows getting a ref to the component instance.\nOnce the component unmounts, React will set `ref.current` to `null`\n(or call the ref with `null` if you passed a callback ref).",
+            "defaultValue": null,
+            "parent": {
+              "name": "RefAttributes",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "RefAttributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "className": {
+          "name": "className",
+          "description": "Class applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Style applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "Bottom sheet children, usually the included sub-components.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "aria-describedby": {
+          "name": "aria-describedby",
+          "description": "The id(s) of the element(s) that describe the dialog.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-labelledby": {
+          "name": "aria-labelledby",
+          "description": "The id(s) of the element(s) that label the dialog.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "disableEscapeKeyDown": {
+          "name": "disableEscapeKeyDown",
+          "description": "If `true`, hitting escape will not fire the `onClose` callback.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "maxWidth": {
+          "name": "maxWidth",
+          "description": "Determine the max-width of the dialog.\nThe dialog width grows with the size of the screen.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'100%'"
+            }
+          }
+        },
+        "align": {
+          "name": "align",
+          "description": "Dialog vertical alignment.",
+          "type": {
+            "required": false,
+            "raw": "\"flex-end\" | \"stretch\"",
+            "name": "enum",
+            "value": [
+              "flex-end",
+              "stretch"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"flex-end\" | \"stretch\""
+            },
+            "defaultValue": {
+              "summary": "'flex-end'"
+            }
+          }
+        },
+        "hideBackdrop": {
+          "name": "hideBackdrop",
+          "description": "If true, the backdrop is not rendered.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "onClose": {
+          "name": "onClose",
+          "description": "Callback fired when the component requests to be closed.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(event: object, reason: \"backdropClick\" | \"escapeKeyDown\") => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: object, reason: \"backdropClick\" | \"escapeKeyDown\") => void"
+            }
+          }
+        },
+        "open": {
+          "name": "open",
+          "description": "If `true`, the component is shown.",
+          "type": {
+            "required": true,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "TransitionComponent": {
+          "name": "TransitionComponent",
+          "description": "The component used for the transition.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "JSXElementConstructor<TransitionProps & { children: ReactElement<any, any>; }> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "JSXElementConstructor<TransitionProps & { children: ReactElement<any, any>; }> | undefined"
+            }
+          }
+        },
+        "TransitionProps": {
+          "name": "TransitionProps",
+          "description": "Props applied to the transition element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "TransitionProps"
+          },
+          "table": {
+            "type": {
+              "summary": "TransitionProps"
+            }
+          }
+        },
+        "transitionDuration": {
+          "name": "transitionDuration",
+          "description": "The duration for the transition, in milliseconds.\nYou may specify a single timeout for all transitions, or individually with an object.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "number | { appear?: number | undefined; enter?: number | undefined; exit?: number | undefined; } | { appear?: number | undefined; enter?: number | undefined; exit?: number | undefined; } | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "number | { appear?: number | undefined; enter?: number | undefined; exit?: number | undefined; } | { appear?: number | undefined; enter?: number | undefined; exit?: number | undefined; } | undefined"
+            },
+            "defaultValue": {
+              "summary": "object",
+              "detail": "{\n  enter: duration.enteringScreen,\n  exit: duration.leavingScreen\n}"
+            }
+          }
+        },
+        "snapPoints": {
+          "name": "snapPoints",
+          "description": "The points of the sheet to snap to. Points should be sorted from bottom to top.\n\n`point` The height of the sheet.\n`dragThresholds` Amount of pixels sheet has to move in order to expand or collapse / close.\n`activeWhen` Points are filtered according to the specified rules.\n`activeWhen.screen` The point is active when screen size matches given restraints.\n`activeWhen.paperOverflow` The point is active when paper element scroll height is higher than screen.\n`activeWhen.fn` The point is active when function returns a truthy value.",
+          "type": {
+            "required": false,
+            "raw": "{ point: string; dragThresholds: { up: string; down: string; }; activeWhen?: { screen?: { maxHeight?: number | undefined; minHeight?: number | undefined; maxWidth?: number | undefined; minWidth?: number | undefined; } | undefined; paperOverflow?: boolean | undefined; fn?: (() => boolean) | undefined; } | undefined; ...",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "{ point: string; dragThresholds: { up: string; down: string; }; activeWhen?: { screen?: { maxHeight?: number | undefined; minHeight?: number | undefined; maxWidth?: number | undefined; minWidth?: number | undefined; } | undefined; paperOverflow?: boolean | undefined; fn?: (() => boolean) | undefined; } | undefined; }"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "{ point: string; dragThresholds: { up: string; down: string; }; activeWhen?: { screen?: { maxHeight?: number | undefined; minHeight?: number | undefined; maxWidth?: number | undefined; minWidth?: number | undefined; } | undefined; paperOverflow?: boolean | undefined; fn?: (() => boolean) | undefined; } | undefined; ..."
+            }
+          }
+        }
+      }
+    }
+  }
+}

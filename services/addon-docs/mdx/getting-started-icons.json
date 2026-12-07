@@ -1,0 +1,18 @@
+{
+  "components": {
+    "getting-started-icons": {
+      "id": "getting-started-icons",
+      "name": "getting-started-icons",
+      "docs": {
+        "getting-started-icons--docs": {
+          "id": "getting-started-icons--docs",
+          "name": "Docs",
+          "path": "./src/documentation/icons.mdx",
+          "title": "Getting Started/Icons",
+          "content": "import { Meta, Story, Canvas, Controls } from '@storybook/addon-docs/blocks';\nimport * as IconsStories from './icons.stories';\n\nimport { IconsDemo } from './components/IconsDemo';\n\n<Meta of={IconsStories} />\n\n# Icons\n\nOur library exports all icons used by its components as long as some of the most used icons.\n\n<Story of={IconsStories.Icons} />\n",
+          "summary": "# Icons Our library exports all icons used by its components as long as some of the most u..."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "components": {
+    "components-madeby": {
+      "id": "components-madeby",
+      "name": "MadeBy",
+      "path": "./src/components/MadeBy/MadeBy.stories.tsx",
+      "import": "import { MadeBy } from '@esfront/react';",
+      "stories": {
+        "components-madeby--demo": {
+          "id": "components-madeby--demo",
+          "name": "Demo",
+          "snippet": "const Demo = () => {\n  return <MadeBy />;\n};",
+          "template": [
+            "const Demo = () => {\n  return <MadeBy",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

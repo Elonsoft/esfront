@@ -1,0 +1,524 @@
+{
+  "components": {
+    "components-button": {
+      "id": "components-button",
+      "path": "./src/components/Button/Button.stories.tsx",
+      "name": "Button",
+      "description": "The Button allows users to take actions, and make choices, with a single tap.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Button",
+        "exportName": "Button",
+        "filePath": "src/components/Button/index.ts",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ButtonOwnProps",
+              "fileName": "src/components/Button/Button.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ButtonOwnProps",
+                "fileName": "src/components/Button/Button.types.ts"
+              }
+            ]
+          },
+          "color": {
+            "name": "color",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"black\" | \"error\" | \"info\" | \"mono-a\" | \"mono-b\" | \"primary\" | \"secondary\" | \"success\" | \"tertiary\" | \"warning\" | \"white\"",
+              "value": [
+                {
+                  "value": "\"black\""
+                },
+                {
+                  "value": "\"error\""
+                },
+                {
+                  "value": "\"info\""
+                },
+                {
+                  "value": "\"mono-a\""
+                },
+                {
+                  "value": "\"mono-b\""
+                },
+                {
+                  "value": "\"primary\""
+                },
+                {
+                  "value": "\"secondary\""
+                },
+                {
+                  "value": "\"success\""
+                },
+                {
+                  "value": "\"tertiary\""
+                },
+                {
+                  "value": "\"warning\""
+                },
+                {
+                  "value": "\"white\""
+                }
+              ]
+            },
+            "description": "The color of the component.",
+            "defaultValue": {
+              "value": "'primary'"
+            },
+            "parent": {
+              "name": "ButtonOwnProps",
+              "fileName": "src/components/Button/Button.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ButtonOwnProps",
+                "fileName": "src/components/Button/Button.types.ts"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the component is disabled.\nIf true, the component is disabled.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "ButtonOwnProps",
+              "fileName": "src/components/Button/Button.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ButtonOwnProps",
+                "fileName": "src/components/Button/Button.types.ts"
+              },
+              {
+                "name": "ButtonBaseOwnProps",
+                "fileName": "src/components/ButtonBase/ButtonBase.types.ts"
+              }
+            ]
+          },
+          "endIcon": {
+            "name": "endIcon",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Element placed after the children.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ButtonOwnProps",
+              "fileName": "src/components/Button/Button.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ButtonOwnProps",
+                "fileName": "src/components/Button/Button.types.ts"
+              }
+            ]
+          },
+          "fullWidth": {
+            "name": "fullWidth",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the button will take up the full width of its container.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "ButtonOwnProps",
+              "fileName": "src/components/Button/Button.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ButtonOwnProps",
+                "fileName": "src/components/Button/Button.types.ts"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"100\" | \"1000\" | \"200\" | \"300\" | \"400\" | \"500\" | \"600\" | \"700\" | \"800\" | \"900\"",
+              "value": [
+                {
+                  "value": "\"100\""
+                },
+                {
+                  "value": "\"1000\""
+                },
+                {
+                  "value": "\"200\""
+                },
+                {
+                  "value": "\"300\""
+                },
+                {
+                  "value": "\"400\""
+                },
+                {
+                  "value": "\"500\""
+                },
+                {
+                  "value": "\"600\""
+                },
+                {
+                  "value": "\"700\""
+                },
+                {
+                  "value": "\"800\""
+                },
+                {
+                  "value": "\"900\""
+                }
+              ]
+            },
+            "description": "The size of the component.\n`small` is equivalent to the dense button styling.",
+            "defaultValue": {
+              "value": "'500'"
+            },
+            "parent": {
+              "name": "ButtonOwnProps",
+              "fileName": "src/components/Button/Button.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ButtonOwnProps",
+                "fileName": "src/components/Button/Button.types.ts"
+              }
+            ]
+          },
+          "startIcon": {
+            "name": "startIcon",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Element placed before the children.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ButtonOwnProps",
+              "fileName": "src/components/Button/Button.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ButtonOwnProps",
+                "fileName": "src/components/Button/Button.types.ts"
+              }
+            ]
+          },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"contained\" | \"outlined\" | \"text\"",
+              "value": [
+                {
+                  "value": "\"contained\""
+                },
+                {
+                  "value": "\"outlined\""
+                },
+                {
+                  "value": "\"text\""
+                }
+              ]
+            },
+            "description": "The variant to use.",
+            "defaultValue": {
+              "value": "'text'"
+            },
+            "parent": {
+              "name": "ButtonOwnProps",
+              "fileName": "src/components/Button/Button.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ButtonOwnProps",
+                "fileName": "src/components/Button/Button.types.ts"
+              }
+            ]
+          },
+          "rounded": {
+            "name": "rounded",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the component is rounded.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "ButtonOwnProps",
+              "fileName": "src/components/Button/Button.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ButtonOwnProps",
+                "fileName": "src/components/Button/Button.types.ts"
+              }
+            ]
+          },
+          "disableTouchRipple": {
+            "name": "disableTouchRipple",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If true, the touch ripple effect is disabled.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ButtonBaseOwnProps",
+              "fileName": "src/components/ButtonBase/ButtonBase.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ButtonBaseOwnProps",
+                "fileName": "src/components/ButtonBase/ButtonBase.types.ts"
+              }
+            ]
+          },
+          "TouchRippleProps": {
+            "name": "TouchRippleProps",
+            "required": false,
+            "type": {
+              "name": "Partial<Pick<TouchRippleParams, \"center\" | \"pressGrowDuration\" | \"minimumPressDuration\">>"
+            },
+            "description": "Props applied to the touch ripple component.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ButtonBaseOwnProps",
+              "fileName": "src/components/ButtonBase/ButtonBase.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ButtonBaseOwnProps",
+                "fileName": "src/components/ButtonBase/ButtonBase.types.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "color": {
+          "name": "color",
+          "description": "The color of the component.",
+          "type": {
+            "required": false,
+            "raw": "\"black\" | \"error\" | \"info\" | \"mono-a\" | \"mono-b\" | \"primary\" | \"secondary\" | \"success\" | \"tertiary\" | \"warning\" | \"white\"",
+            "name": "enum",
+            "value": [
+              "black",
+              "error",
+              "info",
+              "mono-a",
+              "mono-b",
+              "primary",
+              "secondary",
+              "success",
+              "tertiary",
+              "warning",
+              "white"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"black\" | \"error\" | \"info\" | \"mono-a\" | \"mono-b\" | \"primary\" | \"secondary\" | \"success\" | \"tertiary\" | \"warning\" | \"white\""
+            },
+            "defaultValue": {
+              "summary": "'primary'"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "If `true`, the component is disabled.\nIf true, the component is disabled.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "endIcon": {
+          "name": "endIcon",
+          "description": "Element placed after the children.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "fullWidth": {
+          "name": "fullWidth",
+          "description": "If `true`, the button will take up the full width of its container.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "The size of the component.\n`small` is equivalent to the dense button styling.",
+          "type": {
+            "required": false,
+            "raw": "\"100\" | \"1000\" | \"200\" | \"300\" | \"400\" | \"500\" | \"600\" | \"700\" | \"800\" | \"900\"",
+            "name": "enum",
+            "value": [
+              "100",
+              "1000",
+              "200",
+              "300",
+              "400",
+              "500",
+              "600",
+              "700",
+              "800",
+              "900"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"100\" | \"1000\" | \"200\" | \"300\" | \"400\" | \"500\" | \"600\" | \"700\" | \"800\" | \"900\""
+            },
+            "defaultValue": {
+              "summary": "'500'"
+            }
+          }
+        },
+        "startIcon": {
+          "name": "startIcon",
+          "description": "Element placed before the children.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "The variant to use.",
+          "type": {
+            "required": false,
+            "raw": "\"contained\" | \"outlined\" | \"text\"",
+            "name": "enum",
+            "value": [
+              "contained",
+              "outlined",
+              "text"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"contained\" | \"outlined\" | \"text\""
+            },
+            "defaultValue": {
+              "summary": "'text'"
+            }
+          }
+        },
+        "rounded": {
+          "name": "rounded",
+          "description": "If `true`, the component is rounded.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "disableTouchRipple": {
+          "name": "disableTouchRipple",
+          "description": "If true, the touch ripple effect is disabled.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "TouchRippleProps": {
+          "name": "TouchRippleProps",
+          "description": "Props applied to the touch ripple component.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Partial<Pick<TouchRippleParams, \"center\" | \"pressGrowDuration\" | \"minimumPressDuration\">>"
+          },
+          "table": {
+            "type": {
+              "summary": "Partial<Pick<TouchRippleParams, \"center\" | \"pressGrowDuration\" | \"minimumPressDuration\">>"
+            }
+          }
+        }
+      }
+    }
+  }
+}

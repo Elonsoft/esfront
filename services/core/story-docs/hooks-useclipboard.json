@@ -1,0 +1,21 @@
+{
+  "components": {
+    "hooks-useclipboard": {
+      "id": "hooks-useclipboard",
+      "name": "useClipboard",
+      "path": "./src/hooks/useClipboard/useClipboard.stories.tsx",
+      "import": "import { Button, TextField } from '@esfront/react';",
+      "stories": {
+        "hooks-useclipboard--demo": {
+          "id": "hooks-useclipboard--demo",
+          "name": "Demo",
+          "snippet": "const Demo = function Render() {\n  const { writeText, readText, isReadSupported } = useClipboard();\n\n  const [value, setValue] = useState('');\n\n  const onCopy = () => {\n    writeText(value);\n  };\n\n  const onPaste = () => {\n    readText().then((data) => {\n      setValue(data);\n    });\n  };\n\n  return (\n    <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', maxWidth: '320px' }}>\n      <TextField\n        fullWidth\n        label=\"Value\"\n        size=\"500\"\n        value={value}\n        onChange={(event) => setValue(event.target.value)}\n      />\n      <Button color=\"primary\" size=\"400\" variant=\"contained\" onClick={onCopy}>\n        Copy\n      </Button>\n      {isReadSupported && (\n        <Button color=\"primary\" size=\"400\" variant=\"contained\" onClick={onPaste}>\n          Paste\n        </Button>\n      )}\n    </div>\n  );\n};",
+          "template": [
+            "const Demo = function Render() {\n  const { writeText, readText, isReadSupported } = useClipboard();\n\n  const [value, setValue] = useState('');\n\n  const onCopy = () => {\n    writeText(value);\n  };\n\n  const onPaste = () => {\n    readText().then((data) => {\n      setValue(data);\n    });\n  };\n\n  return (\n    <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', maxWidth: '320px' }}>\n      <TextField\n        fullWidth\n        label=\"Value\"\n        size=\"500\"\n        value={value}\n        onChange={(event) => setValue(event.target.value)}\n      />\n      <Button color=\"primary\" size=\"400\" variant=\"contained\" onClick={onCopy}>\n        Copy\n      </Button>\n      {isReadSupported && (\n        <Button color=\"primary\" size=\"400\" variant=\"contained\" onClick={onPaste}>\n          Paste\n        </Button>\n      )}\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

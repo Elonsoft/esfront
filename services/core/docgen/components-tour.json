@@ -1,0 +1,622 @@
+{
+  "components": {
+    "components-tour": {
+      "id": "components-tour",
+      "path": "./src/components/Tour/Tour.stories.tsx",
+      "name": "Tour",
+      "description": "The Tour walks the user through the interface, highlighting one element at a time and showing a card next to it.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Tour",
+        "exportName": "Tour",
+        "filePath": "src/components/Tour/Tour.tsx",
+        "props": {
+          "steps": {
+            "name": "steps",
+            "required": true,
+            "type": {
+              "name": "TourStep[]",
+              "element": {
+                "name": "TourStep"
+              }
+            },
+            "description": "The steps of the tour.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TourProps",
+              "fileName": "src/components/Tour/Tour.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TourProps",
+                "fileName": "src/components/Tour/Tour.types.ts"
+              }
+            ]
+          },
+          "open": {
+            "name": "open",
+            "required": true,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the tour is shown.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TourProps",
+              "fileName": "src/components/Tour/Tour.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TourProps",
+                "fileName": "src/components/Tour/Tour.types.ts"
+              }
+            ]
+          },
+          "step": {
+            "name": "step",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "The index of the active step.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TourProps",
+              "fileName": "src/components/Tour/Tour.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TourProps",
+                "fileName": "src/components/Tour/Tour.types.ts"
+              }
+            ]
+          },
+          "defaultStep": {
+            "name": "defaultStep",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "The index of the step the tour starts on when it is not controlled.",
+            "defaultValue": {
+              "value": "0"
+            },
+            "parent": {
+              "name": "TourProps",
+              "fileName": "src/components/Tour/Tour.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TourProps",
+                "fileName": "src/components/Tour/Tour.types.ts"
+              }
+            ]
+          },
+          "onStepChange": {
+            "name": "onStepChange",
+            "required": false,
+            "type": {
+              "name": "(step: number, context: { direction: TourDirection; }) => void"
+            },
+            "description": "Callback fired when the tour requests another step.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TourProps",
+              "fileName": "src/components/Tour/Tour.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TourProps",
+                "fileName": "src/components/Tour/Tour.types.ts"
+              }
+            ]
+          },
+          "onClose": {
+            "name": "onClose",
+            "required": false,
+            "type": {
+              "name": "(reason: TourCloseReason) => void"
+            },
+            "description": "Callback fired when the tour requests to be closed. The `reason` parameter can be used to control the response.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TourProps",
+              "fileName": "src/components/Tour/Tour.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TourProps",
+                "fileName": "src/components/Tour/Tour.types.ts"
+              }
+            ]
+          },
+          "timeout": {
+            "name": "timeout",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "The default number of milliseconds to wait for a step selector to match. Steps may override it.",
+            "defaultValue": {
+              "value": "5000"
+            },
+            "parent": {
+              "name": "TourProps",
+              "fileName": "src/components/Tour/Tour.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TourProps",
+                "fileName": "src/components/Tour/Tour.types.ts"
+              }
+            ]
+          },
+          "padding": {
+            "name": "padding",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The default space between the highlighted element and the cutout, as a CSS length. Steps may override it. It is\nan upper bound: on each edge it shrinks to what is free.\n\nWhen omitted the value of the `--es-tour-padding` custom property is used.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TourProps",
+              "fileName": "src/components/Tour/Tour.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TourProps",
+                "fileName": "src/components/Tour/Tour.types.ts"
+              }
+            ]
+          },
+          "radius": {
+            "name": "radius",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The default corner radius of the cutout, as a CSS length. Steps may override it.\n\nWhen omitted the value of the `--es-tour-radius` custom property is used.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TourProps",
+              "fileName": "src/components/Tour/Tour.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TourProps",
+                "fileName": "src/components/Tour/Tour.types.ts"
+              }
+            ]
+          },
+          "container": {
+            "name": "container",
+            "required": false,
+            "type": {
+              "name": "Element | (() => Element | null) | null | undefined"
+            },
+            "description": "An element or a function that returns one. The `container` will have the portal children appended to it.\nDefaults to the body of the top-level document object.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TourProps",
+              "fileName": "src/components/Tour/Tour.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TourProps",
+                "fileName": "src/components/Tour/Tour.types.ts"
+              }
+            ]
+          },
+          "disablePortal": {
+            "name": "disablePortal",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "The tour will be under the DOM hierarchy of the parent component.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "TourProps",
+              "fileName": "src/components/Tour/Tour.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TourProps",
+                "fileName": "src/components/Tour/Tour.types.ts"
+              }
+            ]
+          },
+          "disableEscapeKeyDown": {
+            "name": "disableEscapeKeyDown",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, hitting escape will not fire the `onClose` callback.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "TourProps",
+              "fileName": "src/components/Tour/Tour.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TourProps",
+                "fileName": "src/components/Tour/Tour.types.ts"
+              }
+            ]
+          },
+          "disableInteraction": {
+            "name": "disableInteraction",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the highlighted element cannot be interacted with either. By default only the rest of the page is\nblocked, so the user can act on the element the step is about.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "TourProps",
+              "fileName": "src/components/Tour/Tour.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TourProps",
+                "fileName": "src/components/Tour/Tour.types.ts"
+              }
+            ]
+          },
+          "disableOcclusionTracking": {
+            "name": "disableOcclusionTracking",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the cutout always covers the whole bounding box of the highlighted element. By default the tour\nmeasures the part of it that is actually on screen, so a sticky header or a scroll container overlapping the\nelement is not highlighted along with it.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "TourProps",
+              "fileName": "src/components/Tour/Tour.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TourProps",
+                "fileName": "src/components/Tour/Tour.types.ts"
+              }
+            ]
+          },
+          "disableScrollIntoView": {
+            "name": "disableScrollIntoView",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the highlighted element is not scrolled into view when its step becomes active.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "TourProps",
+              "fileName": "src/components/Tour/Tour.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TourProps",
+                "fileName": "src/components/Tour/Tour.types.ts"
+              }
+            ]
+          },
+          "slots": {
+            "name": "slots",
+            "required": false,
+            "type": {
+              "name": "{ root?: ElementType | undefined; card?: ElementType | undefined; }"
+            },
+            "description": "The components used for each slot inside.",
+            "defaultValue": {
+              "value": "{}"
+            },
+            "parent": {
+              "name": "TourProps",
+              "fileName": "src/components/Tour/Tour.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TourProps",
+                "fileName": "src/components/Tour/Tour.types.ts"
+              }
+            ]
+          },
+          "slotProps": {
+            "name": "slotProps",
+            "required": false,
+            "type": {
+              "name": "{ root?: HTMLAttributes<HTMLDivElement> | undefined; popper?: Partial<PopperProps> | undefined; card?: HTMLAttributes<HTMLDivElement> | undefined; }"
+            },
+            "description": "The extra props for the slot components. You can override the existing props or add new ones.",
+            "defaultValue": {
+              "value": "{}"
+            },
+            "parent": {
+              "name": "TourProps",
+              "fileName": "src/components/Tour/Tour.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TourProps",
+                "fileName": "src/components/Tour/Tour.types.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "steps": {
+          "name": "steps",
+          "description": "The steps of the tour.",
+          "type": {
+            "required": true,
+            "raw": "TourStep[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "TourStep"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "TourStep[]"
+            }
+          }
+        },
+        "open": {
+          "name": "open",
+          "description": "If `true`, the tour is shown.",
+          "type": {
+            "required": true,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "step": {
+          "name": "step",
+          "description": "The index of the active step.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "defaultStep": {
+          "name": "defaultStep",
+          "description": "The index of the step the tour starts on when it is not controlled.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "0"
+            }
+          }
+        },
+        "onStepChange": {
+          "name": "onStepChange",
+          "description": "Callback fired when the tour requests another step.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(step: number, context: { direction: TourDirection; }) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(step: number, context: { direction: TourDirection; }) => void"
+            }
+          }
+        },
+        "onClose": {
+          "name": "onClose",
+          "description": "Callback fired when the tour requests to be closed. The `reason` parameter can be used to control the response.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(reason: TourCloseReason) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(reason: TourCloseReason) => void"
+            }
+          }
+        },
+        "timeout": {
+          "name": "timeout",
+          "description": "The default number of milliseconds to wait for a step selector to match. Steps may override it.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "5000"
+            }
+          }
+        },
+        "padding": {
+          "name": "padding",
+          "description": "The default space between the highlighted element and the cutout, as a CSS length. Steps may override it. It is\nan upper bound: on each edge it shrinks to what is free.\n\nWhen omitted the value of the `--es-tour-padding` custom property is used.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "radius": {
+          "name": "radius",
+          "description": "The default corner radius of the cutout, as a CSS length. Steps may override it.\n\nWhen omitted the value of the `--es-tour-radius` custom property is used.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "container": {
+          "name": "container",
+          "description": "An element or a function that returns one. The `container` will have the portal children appended to it.\nDefaults to the body of the top-level document object.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Element | (() => Element | null) | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Element | (() => Element | null) | null | undefined"
+            }
+          }
+        },
+        "disablePortal": {
+          "name": "disablePortal",
+          "description": "The tour will be under the DOM hierarchy of the parent component.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "disableEscapeKeyDown": {
+          "name": "disableEscapeKeyDown",
+          "description": "If `true`, hitting escape will not fire the `onClose` callback.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "disableInteraction": {
+          "name": "disableInteraction",
+          "description": "If `true`, the highlighted element cannot be interacted with either. By default only the rest of the page is\nblocked, so the user can act on the element the step is about.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "disableOcclusionTracking": {
+          "name": "disableOcclusionTracking",
+          "description": "If `true`, the cutout always covers the whole bounding box of the highlighted element. By default the tour\nmeasures the part of it that is actually on screen, so a sticky header or a scroll container overlapping the\nelement is not highlighted along with it.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "disableScrollIntoView": {
+          "name": "disableScrollIntoView",
+          "description": "If `true`, the highlighted element is not scrolled into view when its step becomes active.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "slots": {
+          "name": "slots",
+          "description": "The components used for each slot inside.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "{ root?: ElementType | undefined; card?: ElementType | undefined; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ root?: ElementType | undefined; card?: ElementType | undefined; }"
+            },
+            "defaultValue": {
+              "summary": "{  }"
+            }
+          }
+        },
+        "slotProps": {
+          "name": "slotProps",
+          "description": "The extra props for the slot components. You can override the existing props or add new ones.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "{ root?: HTMLAttributes<HTMLDivElement> | undefined; popper?: Partial<PopperProps> | undefined; card?: HTMLAttributes<HTMLDivElement> | undefined; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ root?: HTMLAttributes<HTMLDivElement> | undefined; popper?: Partial<PopperProps> | undefined; card?: HTMLAttributes<HTMLDivElement> | undefined; }"
+            },
+            "defaultValue": {
+              "summary": "{  }"
+            }
+          }
+        }
+      }
+    }
+  }
+}

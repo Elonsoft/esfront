@@ -1,0 +1,42 @@
+{
+  "components": {
+    "components-slide": {
+      "id": "components-slide",
+      "name": "Slide",
+      "path": "./src/components/Slide/Slide.stories.tsx",
+      "import": "import { Button, Slide } from '@esfront/react';",
+      "stories": {
+        "components-slide--demo": {
+          "id": "components-slide--demo",
+          "name": "Demo",
+          "snippet": "const Demo = () => {\n  const [isVisible, setVisible] = useState(true);\n  const [container, setContainer] = useState<HTMLDivElement | null>(null);\n\n  const onToggle = () => {\n    setVisible((value) => !value);\n  };\n\n  return (\n    <div style={{ alignItems: 'flex-start', display: 'flex', flexDirection: 'column', gap: '16px' }}>\n      <Button color=\"primary\" variant=\"contained\" onClick={onToggle}>\n        {getToggleButtonText(context)}\n      </Button>\n      <div\n        ref={setContainer}\n        style={{ border: '1px solid var(--es-mono-a-a100)', height: '160px', overflow: 'hidden', width: '240px' }}\n      >\n        <Slide direction=\"up\" container={container} in={isVisible}>\n          <div style={{ backgroundColor: 'var(--es-primary-500)', height: '100%', width: '100%' }} />\n        </Slide>\n      </div>\n    </div>\n  );\n};",
+          "template": [
+            "const Demo = () => {\n  const [isVisible, setVisible] = useState(true);\n  const [container, setContainer] = useState<HTMLDivElement | null>(null);\n\n  const onToggle = () => {\n    setVisible((value) => !value);\n  };\n\n  return (\n    <div style={{ alignItems: 'flex-start', display: 'flex', flexDirection: 'column', gap: '16px' }}>\n      <Button color=\"primary\" variant=\"contained\" onClick={onToggle}>\n        {getToggleButtonText(context)}\n      </Button>\n      <div\n        ref={setContainer}\n        style={{ border: '1px solid var(--es-mono-a-a100)', height: '160px', overflow: 'hidden', width: '240px' }}\n      >\n        <Slide",
+            {
+              "kind": "attr",
+              "arg": "direction",
+              "text": " direction=\"up\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "container",
+                "in",
+                "direction",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " container={container} in={isVisible}>\n          <div style={{ backgroundColor: 'var(--es-primary-500)', height: '100%', width: '100%' }} />\n        </Slide>\n      </div>\n    </div>\n  );\n};"
+          ],
+          "description": "The child slides in from the edge of the `container`. Without a container it slides in from the edge of the screen."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

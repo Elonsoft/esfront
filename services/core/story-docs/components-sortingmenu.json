@@ -1,0 +1,28 @@
+{
+  "components": {
+    "components-sortingmenu": {
+      "id": "components-sortingmenu",
+      "name": "SortingMenu",
+      "path": "./src/components/SortingMenu/SortingMenu.stories.tsx",
+      "import": "import { Button, SortingMenu } from '@esfront/react';",
+      "stories": {
+        "components-sortingmenu--demo": {
+          "id": "components-sortingmenu--demo",
+          "name": "Demo",
+          "snippet": "const Demo = () => {\n  return <DemoWrapper locale={locale} multiple={false} />;\n};",
+          "template": [
+            "const Demo = () => {\n  return <DemoWrapper locale={locale}",
+            {
+              "kind": "attr",
+              "arg": "multiple",
+              "text": " multiple={false}",
+              "space": " "
+            },
+            " />;\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,1017 @@
+{
+  "components": {
+    "components-tabs": {
+      "id": "components-tabs",
+      "path": "./src/components/Tabs/Tabs.stories.tsx",
+      "name": "Tabs",
+      "description": "Tabs organize content across different screens and views, and let the user navigate between them.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Tabs",
+        "exportName": "Tabs",
+        "filePath": "src/components/Tabs/index.ts",
+        "props": {
+          "action": {
+            "name": "action",
+            "required": false,
+            "type": {
+              "name": "RefObject<{ updateIndicator: () => void; updateScrollButtons: () => void; }>"
+            },
+            "description": "Callback fired when the component mounts.\nThis is useful when you want to trigger an action programmatically.\nIt supports two actions: `updateIndicator()` and `updateScrollButtons()`",
+            "defaultValue": null,
+            "parent": {
+              "name": "TabsProps",
+              "fileName": "src/components/Tabs/Tabs.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TabsProps",
+                "fileName": "src/components/Tabs/Tabs.types.ts"
+              }
+            ]
+          },
+          "allowScrollButtonsMobile": {
+            "name": "allowScrollButtonsMobile",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the scroll buttons aren't forced hidden on mobile.\nBy default the scroll buttons are hidden on mobile and takes precedence over `scrollButtons`.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "TabsProps",
+              "fileName": "src/components/Tabs/Tabs.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TabsProps",
+                "fileName": "src/components/Tabs/Tabs.types.ts"
+              }
+            ]
+          },
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The label for the Tabs as a string.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TabsProps",
+              "fileName": "src/components/Tabs/Tabs.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TabsProps",
+                "fileName": "src/components/Tabs/Tabs.types.ts"
+              }
+            ]
+          },
+          "aria-labelledby": {
+            "name": "aria-labelledby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "An id or list of ids separated by a space that label the Tabs.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TabsProps",
+              "fileName": "src/components/Tabs/Tabs.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TabsProps",
+                "fileName": "src/components/Tabs/Tabs.types.ts"
+              }
+            ]
+          },
+          "centered": {
+            "name": "centered",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the tabs are centered.\nThis prop is intended for large views.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "TabsProps",
+              "fileName": "src/components/Tabs/Tabs.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TabsProps",
+                "fileName": "src/components/Tabs/Tabs.types.ts"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The content of the component.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TabsProps",
+              "fileName": "src/components/Tabs/Tabs.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TabsProps",
+                "fileName": "src/components/Tabs/Tabs.types.ts"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Class applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TabsProps",
+              "fileName": "src/components/Tabs/Tabs.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TabsProps",
+                "fileName": "src/components/Tabs/Tabs.types.ts"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Style applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TabsProps",
+              "fileName": "src/components/Tabs/Tabs.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TabsProps",
+                "fileName": "src/components/Tabs/Tabs.types.ts"
+              }
+            ]
+          },
+          "component": {
+            "name": "component",
+            "required": false,
+            "type": {
+              "name": "ElementType | undefined"
+            },
+            "description": "The component used for the root node.\nEither a string to use a HTML element or a component.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TabsProps",
+              "fileName": "src/components/Tabs/Tabs.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TabsProps",
+                "fileName": "src/components/Tabs/Tabs.types.ts"
+              }
+            ]
+          },
+          "indicatorColor": {
+            "name": "indicatorColor",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"primary\" | \"secondary\"",
+              "value": [
+                {
+                  "value": "\"primary\""
+                },
+                {
+                  "value": "\"secondary\""
+                }
+              ]
+            },
+            "description": "Determines the color of the indicator.",
+            "defaultValue": {
+              "value": "'primary'"
+            },
+            "parent": {
+              "name": "TabsProps",
+              "fileName": "src/components/Tabs/Tabs.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TabsProps",
+                "fileName": "src/components/Tabs/Tabs.types.ts"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": false,
+            "type": {
+              "name": "(event: SyntheticEvent<Element, Event>, value: any) => void"
+            },
+            "description": "Callback fired when the value changes.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TabsProps",
+              "fileName": "src/components/Tabs/Tabs.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TabsProps",
+                "fileName": "src/components/Tabs/Tabs.types.ts"
+              }
+            ]
+          },
+          "ScrollButtonComponent": {
+            "name": "ScrollButtonComponent",
+            "required": false,
+            "type": {
+              "name": "ElementType | undefined"
+            },
+            "description": "The component used to render the scroll buttons.",
+            "defaultValue": {
+              "value": "TabScrollButton"
+            },
+            "parent": {
+              "name": "TabsProps",
+              "fileName": "src/components/Tabs/Tabs.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TabsProps",
+                "fileName": "src/components/Tabs/Tabs.types.ts"
+              }
+            ]
+          },
+          "scrollButtons": {
+            "name": "scrollButtons",
+            "required": false,
+            "type": {
+              "name": "boolean | \"auto\" | undefined"
+            },
+            "description": "Determine behavior of scroll buttons when tabs are set to scroll:\n\n- `auto` will only present them when not all the items are visible.\n- `true` will always present them.\n- `false` will never present them.\n\nBy default the scroll buttons are hidden on mobile.\nThis behavior can be disabled with `allowScrollButtonsMobile`.",
+            "defaultValue": {
+              "value": "'auto'"
+            },
+            "parent": {
+              "name": "TabsProps",
+              "fileName": "src/components/Tabs/Tabs.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TabsProps",
+                "fileName": "src/components/Tabs/Tabs.types.ts"
+              }
+            ]
+          },
+          "selectionFollowsFocus": {
+            "name": "selectionFollowsFocus",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true` the selected tab changes on focus. Otherwise it only\nchanges on activation.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TabsProps",
+              "fileName": "src/components/Tabs/Tabs.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TabsProps",
+                "fileName": "src/components/Tabs/Tabs.types.ts"
+              }
+            ]
+          },
+          "slots": {
+            "name": "slots",
+            "required": false,
+            "type": {
+              "name": "{ StartScrollButtonIcon?: ElementType | undefined; EndScrollButtonIcon?: ElementType | undefined; }"
+            },
+            "description": "The components used for each slot inside.",
+            "defaultValue": {
+              "value": "{}"
+            },
+            "parent": {
+              "name": "TabsProps",
+              "fileName": "src/components/Tabs/Tabs.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TabsProps",
+                "fileName": "src/components/Tabs/Tabs.types.ts"
+              }
+            ]
+          },
+          "rounded": {
+            "name": "rounded",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If 'true' each nested Tab component will be smaller and have rounded corners.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TabsProps",
+              "fileName": "src/components/Tabs/Tabs.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TabsProps",
+                "fileName": "src/components/Tabs/Tabs.types.ts"
+              }
+            ]
+          },
+          "TabIndicatorSlidingAnimation": {
+            "name": "TabIndicatorSlidingAnimation",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"expand\" | \"slide\"",
+              "value": [
+                {
+                  "value": "\"expand\""
+                },
+                {
+                  "value": "\"slide\""
+                }
+              ]
+            },
+            "description": "The transition used for TabIndicator sliding between Tabs.",
+            "defaultValue": {
+              "value": "'slide'"
+            },
+            "parent": {
+              "name": "TabsProps",
+              "fileName": "src/components/Tabs/Tabs.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TabsProps",
+                "fileName": "src/components/Tabs/Tabs.types.ts"
+              }
+            ]
+          },
+          "TabIndicatorAlignment": {
+            "name": "TabIndicatorAlignment",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"left\" | \"center\" | \"right\"",
+              "value": [
+                {
+                  "value": "\"left\""
+                },
+                {
+                  "value": "\"center\""
+                },
+                {
+                  "value": "\"right\""
+                }
+              ]
+            },
+            "description": "Determines horizontal alignment of TabIndicator component:\n\n - `left` TabIndicator will be at the left side of Tab.\n - `center` TabIndicator will be at the center of the Tab.\n - `right` TabIndicator will be at the right side of the Tab.",
+            "defaultValue": {
+              "value": "'left'"
+            },
+            "parent": {
+              "name": "TabsProps",
+              "fileName": "src/components/Tabs/Tabs.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TabsProps",
+                "fileName": "src/components/Tabs/Tabs.types.ts"
+              }
+            ]
+          },
+          "TabIndicatorPosition": {
+            "name": "TabIndicatorPosition",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"top\" | \"bottom\"",
+              "value": [
+                {
+                  "value": "\"top\""
+                },
+                {
+                  "value": "\"bottom\""
+                }
+              ]
+            },
+            "description": "Determines position of TabIndicator component:\n\n - `top` TabIndicator will be at the top of the Tab.\n - `bottom` TabIndicator will be at the bottom of the Tab.",
+            "defaultValue": {
+              "value": "'bottom'"
+            },
+            "parent": {
+              "name": "TabsProps",
+              "fileName": "src/components/Tabs/Tabs.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TabsProps",
+                "fileName": "src/components/Tabs/Tabs.types.ts"
+              }
+            ]
+          },
+          "TabIndicatorProps": {
+            "name": "TabIndicatorProps",
+            "required": false,
+            "type": {
+              "name": "HTMLAttributes<HTMLDivElement>"
+            },
+            "description": "/**\n  Props applied to the tab indicator element.",
+            "defaultValue": {
+              "value": "{}"
+            },
+            "parent": {
+              "name": "TabsProps",
+              "fileName": "src/components/Tabs/Tabs.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TabsProps",
+                "fileName": "src/components/Tabs/Tabs.types.ts"
+              }
+            ]
+          },
+          "TabIndicatorWidth": {
+            "name": "TabIndicatorWidth",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Determines width of TabIndicator relative to the current Tab. Cannot exceed Tab width.\nValue should be a string containing width either in pixels or in percentage.",
+            "defaultValue": {
+              "value": "'100%'"
+            },
+            "parent": {
+              "name": "TabsProps",
+              "fileName": "src/components/Tabs/Tabs.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TabsProps",
+                "fileName": "src/components/Tabs/Tabs.types.ts"
+              }
+            ]
+          },
+          "TabScrollButtonProps": {
+            "name": "TabScrollButtonProps",
+            "required": false,
+            "type": {
+              "name": "Partial<TabScrollButtonProps>"
+            },
+            "description": "Props applied to the [`TabScrollButton`](/api/tab-scroll-button/) element.",
+            "defaultValue": {
+              "value": "{}"
+            },
+            "parent": {
+              "name": "TabsProps",
+              "fileName": "src/components/Tabs/Tabs.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TabsProps",
+                "fileName": "src/components/Tabs/Tabs.types.ts"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "any"
+            },
+            "description": "The value of the currently selected `Tab`.\nIf you don't want any selected `Tab`, you can set this prop to `false`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TabsProps",
+              "fileName": "src/components/Tabs/Tabs.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TabsProps",
+                "fileName": "src/components/Tabs/Tabs.types.ts"
+              }
+            ]
+          },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"full-width\" | \"scrollable\" | \"standard\"",
+              "value": [
+                {
+                  "value": "\"full-width\""
+                },
+                {
+                  "value": "\"scrollable\""
+                },
+                {
+                  "value": "\"standard\""
+                }
+              ]
+            },
+            "description": "Determines additional display behavior of the tabs:\n\n- `scrollable` will invoke scrolling properties and allow for horizontally\nscrolling (or swiping) of the tab bar.\n- `fullWidth` will make the tabs grow to use all the available space,\nwhich should be used for small views, like on mobile.\n- `standard` will render the default state.",
+            "defaultValue": {
+              "value": "'standard'"
+            },
+            "parent": {
+              "name": "TabsProps",
+              "fileName": "src/components/Tabs/Tabs.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TabsProps",
+                "fileName": "src/components/Tabs/Tabs.types.ts"
+              }
+            ]
+          },
+          "visibleScrollbar": {
+            "name": "visibleScrollbar",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the scrollbar is visible. It can be useful when displaying\na long vertical list of tabs.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "TabsProps",
+              "fileName": "src/components/Tabs/Tabs.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TabsProps",
+                "fileName": "src/components/Tabs/Tabs.types.ts"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLDivElement> | undefined"
+            },
+            "description": "Allows getting a ref to the component instance.\nOnce the component unmounts, React will set `ref.current` to `null`\n(or call the ref with `null` if you passed a callback ref).",
+            "defaultValue": null,
+            "parent": {
+              "name": "RefAttributes",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "RefAttributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "action": {
+          "name": "action",
+          "description": "Callback fired when the component mounts.\nThis is useful when you want to trigger an action programmatically.\nIt supports two actions: `updateIndicator()` and `updateScrollButtons()`",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "RefObject<{ updateIndicator: () => void; updateScrollButtons: () => void; }>"
+          },
+          "table": {
+            "type": {
+              "summary": "RefObject<{ updateIndicator: () => void; updateScrollButtons: () => void; }>"
+            }
+          }
+        },
+        "allowScrollButtonsMobile": {
+          "name": "allowScrollButtonsMobile",
+          "description": "If `true`, the scroll buttons aren't forced hidden on mobile.\nBy default the scroll buttons are hidden on mobile and takes precedence over `scrollButtons`.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "description": "The label for the Tabs as a string.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-labelledby": {
+          "name": "aria-labelledby",
+          "description": "An id or list of ids separated by a space that label the Tabs.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "centered": {
+          "name": "centered",
+          "description": "If `true`, the tabs are centered.\nThis prop is intended for large views.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "The content of the component.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "Class applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Style applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "component": {
+          "name": "component",
+          "description": "The component used for the root node.\nEither a string to use a HTML element or a component.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ElementType | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "ElementType | undefined"
+            }
+          }
+        },
+        "indicatorColor": {
+          "name": "indicatorColor",
+          "description": "Determines the color of the indicator.",
+          "type": {
+            "required": false,
+            "raw": "\"primary\" | \"secondary\"",
+            "name": "enum",
+            "value": [
+              "primary",
+              "secondary"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"primary\" | \"secondary\""
+            },
+            "defaultValue": {
+              "summary": "'primary'"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "Callback fired when the value changes.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(event: SyntheticEvent<Element, Event>, value: any) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: SyntheticEvent<Element, Event>, value: any) => void"
+            }
+          }
+        },
+        "ScrollButtonComponent": {
+          "name": "ScrollButtonComponent",
+          "description": "The component used to render the scroll buttons.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ElementType | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "ElementType | undefined"
+            },
+            "defaultValue": {
+              "summary": "TabScrollButton"
+            }
+          }
+        },
+        "scrollButtons": {
+          "name": "scrollButtons",
+          "description": "Determine behavior of scroll buttons when tabs are set to scroll:\n\n- `auto` will only present them when not all the items are visible.\n- `true` will always present them.\n- `false` will never present them.\n\nBy default the scroll buttons are hidden on mobile.\nThis behavior can be disabled with `allowScrollButtonsMobile`.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "boolean | \"auto\" | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean | \"auto\" | undefined"
+            },
+            "defaultValue": {
+              "summary": "'auto'"
+            }
+          }
+        },
+        "selectionFollowsFocus": {
+          "name": "selectionFollowsFocus",
+          "description": "If `true` the selected tab changes on focus. Otherwise it only\nchanges on activation.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "slots": {
+          "name": "slots",
+          "description": "The components used for each slot inside.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "{ StartScrollButtonIcon?: ElementType | undefined; EndScrollButtonIcon?: ElementType | undefined; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ StartScrollButtonIcon?: ElementType | undefined; EndScrollButtonIcon?: ElementType | undefined; }"
+            },
+            "defaultValue": {
+              "summary": "{  }"
+            }
+          }
+        },
+        "rounded": {
+          "name": "rounded",
+          "description": "If 'true' each nested Tab component will be smaller and have rounded corners.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "TabIndicatorSlidingAnimation": {
+          "name": "TabIndicatorSlidingAnimation",
+          "description": "The transition used for TabIndicator sliding between Tabs.",
+          "type": {
+            "required": false,
+            "raw": "\"expand\" | \"slide\"",
+            "name": "enum",
+            "value": [
+              "expand",
+              "slide"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"expand\" | \"slide\""
+            },
+            "defaultValue": {
+              "summary": "'slide'"
+            }
+          }
+        },
+        "TabIndicatorAlignment": {
+          "name": "TabIndicatorAlignment",
+          "description": "Determines horizontal alignment of TabIndicator component:\n\n - `left` TabIndicator will be at the left side of Tab.\n - `center` TabIndicator will be at the center of the Tab.\n - `right` TabIndicator will be at the right side of the Tab.",
+          "type": {
+            "required": false,
+            "raw": "\"left\" | \"center\" | \"right\"",
+            "name": "enum",
+            "value": [
+              "left",
+              "center",
+              "right"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"left\" | \"center\" | \"right\""
+            },
+            "defaultValue": {
+              "summary": "'left'"
+            }
+          }
+        },
+        "TabIndicatorPosition": {
+          "name": "TabIndicatorPosition",
+          "description": "Determines position of TabIndicator component:\n\n - `top` TabIndicator will be at the top of the Tab.\n - `bottom` TabIndicator will be at the bottom of the Tab.",
+          "type": {
+            "required": false,
+            "raw": "\"top\" | \"bottom\"",
+            "name": "enum",
+            "value": [
+              "top",
+              "bottom"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"top\" | \"bottom\""
+            },
+            "defaultValue": {
+              "summary": "'bottom'"
+            }
+          }
+        },
+        "TabIndicatorProps": {
+          "name": "TabIndicatorProps",
+          "description": "/**\n  Props applied to the tab indicator element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "HTMLAttributes<HTMLDivElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "HTMLAttributes<HTMLDivElement>"
+            },
+            "defaultValue": {
+              "summary": "{  }"
+            }
+          }
+        },
+        "TabIndicatorWidth": {
+          "name": "TabIndicatorWidth",
+          "description": "Determines width of TabIndicator relative to the current Tab. Cannot exceed Tab width.\nValue should be a string containing width either in pixels or in percentage.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'100%'"
+            }
+          }
+        },
+        "TabScrollButtonProps": {
+          "name": "TabScrollButtonProps",
+          "description": "Props applied to the [`TabScrollButton`](/api/tab-scroll-button/) element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Partial<TabScrollButtonProps>"
+          },
+          "table": {
+            "type": {
+              "summary": "Partial<TabScrollButtonProps>"
+            },
+            "defaultValue": {
+              "summary": "{  }"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "The value of the currently selected `Tab`.\nIf you don't want any selected `Tab`, you can set this prop to `false`.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "any"
+          },
+          "table": {
+            "type": {
+              "summary": "any"
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "Determines additional display behavior of the tabs:\n\n- `scrollable` will invoke scrolling properties and allow for horizontally\nscrolling (or swiping) of the tab bar.\n- `fullWidth` will make the tabs grow to use all the available space,\nwhich should be used for small views, like on mobile.\n- `standard` will render the default state.",
+          "type": {
+            "required": false,
+            "raw": "\"full-width\" | \"scrollable\" | \"standard\"",
+            "name": "enum",
+            "value": [
+              "full-width",
+              "scrollable",
+              "standard"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"full-width\" | \"scrollable\" | \"standard\""
+            },
+            "defaultValue": {
+              "summary": "'standard'"
+            }
+          }
+        },
+        "visibleScrollbar": {
+          "name": "visibleScrollbar",
+          "description": "If `true`, the scrollbar is visible. It can be useful when displaying\na long vertical list of tabs.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        }
+      }
+    }
+  }
+}

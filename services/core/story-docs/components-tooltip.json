@@ -1,0 +1,33 @@
+{
+  "components": {
+    "components-tooltip": {
+      "id": "components-tooltip",
+      "name": "Tooltip",
+      "path": "./src/components/Tooltip/Tooltip.stories.tsx",
+      "import": "import { Button, Tooltip } from '@esfront/react';",
+      "stories": {
+        "components-tooltip--demo": {
+          "id": "components-tooltip--demo",
+          "name": "Demo",
+          "snippet": "const Demo = (args, context) => {\n  const isLightColor = args.color === 'mono-b' || args.color === 'mono-b-a600' || args.color === 'white-a600';\n  const backgroundColor = isLightColor ? 'var(--es-mono-a-a400)' : undefined;\n\n  return (\n    <div\n      style={{\n        width: '100%',\n        padding: '120px 40px',\n        display: 'flex',\n        justifyContent: 'center',\n        backgroundColor,\n      }}\n    >\n      <Tooltip title={args.title || getTooltipText(context)}>\n        <Button color=\"primary\" variant=\"contained\">\n          {getButtonText(context)}\n        </Button>\n      </Tooltip>\n    </div>\n  );\n};",
+          "template": [
+            "const Demo = (args, context) => {\n  const isLightColor = args.color === 'mono-b' || args.color === 'mono-b-a600' || args.color === 'white-a600';\n  const backgroundColor = isLightColor ? 'var(--es-mono-a-a400)' : undefined;\n\n  return (\n    <div\n      style={{\n        width: '100%',\n        padding: '120px 40px',\n        display: 'flex',\n        justifyContent: 'center',\n        backgroundColor,\n      }}\n    >\n      <Tooltip",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "title",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " title={args.title || getTooltipText(context)}>\n        <Button color=\"primary\" variant=\"contained\">\n          {getButtonText(context)}\n        </Button>\n      </Tooltip>\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

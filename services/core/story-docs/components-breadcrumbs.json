@@ -1,0 +1,29 @@
+{
+  "components": {
+    "components-breadcrumbs": {
+      "id": "components-breadcrumbs",
+      "name": "Breadcrumbs",
+      "path": "./src/components/Breadcrumbs/Breadcrumbs.stories.tsx",
+      "import": "import { Breadcrumb, Breadcrumbs } from '@esfront/react';",
+      "stories": {
+        "components-breadcrumbs--demo-base": {
+          "id": "components-breadcrumbs--demo-base",
+          "name": "Demo Base",
+          "snippet": "const DemoBase = (_args, context) => {\n  const locale = (context.globals.locale || 'en') as 'en' | 'ru';\n\n  return (\n    <Breadcrumbs>\n      {BREADCRUMBS[locale].map((item, index) => (\n        <Breadcrumb\n          key={item.name}\n          component=\"button\"\n          itemContent={index === 0 ? '🏁' : undefined}\n          onClick={() => console.info(item.name)}\n        >\n          {item.name}\n        </Breadcrumb>\n      ))}\n\n      <Breadcrumb disabled>iPad Pro</Breadcrumb>\n    </Breadcrumbs>\n  );\n};",
+          "template": [
+            "const DemoBase = (_args, context) => {\n  const locale = (context.globals.locale || 'en') as 'en' | 'ru';\n\n  return (\n    <Breadcrumbs>\n      {BREADCRUMBS[locale].map((item, index) => (\n        <Breadcrumb\n          key={item.name}\n          component=\"button\"\n          itemContent={index === 0 ? '🏁' : undefined}\n          onClick={() => console.info(item.name)}\n        >\n          {item.name}\n        </Breadcrumb>\n      ))}\n\n      <Breadcrumb disabled>iPad Pro</Breadcrumb>\n    </Breadcrumbs>\n  );\n};"
+          ]
+        },
+        "components-breadcrumbs--demo": {
+          "id": "components-breadcrumbs--demo",
+          "name": "Demo",
+          "snippet": "const Demo = (args, context) => {\n  return <div style={{ padding: '30px 0' }}>{DemoBase.render?.(args, context)} </div>;\n};",
+          "template": [
+            "const Demo = (args, context) => {\n  return <div style={{ padding: '30px 0' }}>{DemoBase.render?.(args, context)} </div>;\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

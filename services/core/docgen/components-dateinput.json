@@ -1,0 +1,846 @@
+{
+  "components": {
+    "components-dateinput": {
+      "id": "components-dateinput",
+      "path": "./src/components/DateInput/DateInput.stories.tsx",
+      "name": "DateInput",
+      "description": "The date input is used to type a date in, one field of it at a time.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "DateInput",
+        "exportName": "DateInput",
+        "filePath": "src/components/DateInput/index.ts",
+        "props": {
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Class applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DateInputProps",
+              "fileName": "src/components/DateInput/DateInput.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DateInputProps",
+                "fileName": "src/components/DateInput/DateInput.types.ts"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Style applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DateInputProps",
+              "fileName": "src/components/DateInput/DateInput.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DateInputProps",
+                "fileName": "src/components/DateInput/DateInput.types.ts"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Id applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DateInputProps",
+              "fileName": "src/components/DateInput/DateInput.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DateInputProps",
+                "fileName": "src/components/DateInput/DateInput.types.ts"
+              }
+            ]
+          },
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The accessible name of the field.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DateInputProps",
+              "fileName": "src/components/DateInput/DateInput.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DateInputProps",
+                "fileName": "src/components/DateInput/DateInput.types.ts"
+              }
+            ]
+          },
+          "aria-labelledby": {
+            "name": "aria-labelledby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The id of the element that names the field.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DateInputProps",
+              "fileName": "src/components/DateInput/DateInput.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DateInputProps",
+                "fileName": "src/components/DateInput/DateInput.types.ts"
+              }
+            ]
+          },
+          "aria-describedby": {
+            "name": "aria-describedby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The id of the element that describes the field.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DateInputProps",
+              "fileName": "src/components/DateInput/DateInput.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DateInputProps",
+                "fileName": "src/components/DateInput/DateInput.types.ts"
+              }
+            ]
+          },
+          "name": {
+            "name": "name",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The name of the hidden input rendered alongside the field.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DateInputProps",
+              "fileName": "src/components/DateInput/DateInput.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DateInputProps",
+                "fileName": "src/components/DateInput/DateInput.types.ts"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "Date | null | undefined"
+            },
+            "description": "The current date.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DateInputProps",
+              "fileName": "src/components/DateInput/DateInput.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DateInputProps",
+                "fileName": "src/components/DateInput/DateInput.types.ts"
+              }
+            ]
+          },
+          "format": {
+            "name": "format",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Format string using registered tokens from registry.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DateInputProps",
+              "fileName": "src/components/DateInput/DateInput.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DateInputProps",
+                "fileName": "src/components/DateInput/DateInput.types.ts"
+              }
+            ]
+          },
+          "minDate": {
+            "name": "minDate",
+            "required": false,
+            "type": {
+              "name": "Date"
+            },
+            "description": "The earliest date the field can be set to.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DateInputProps",
+              "fileName": "src/components/DateInput/DateInput.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DateInputProps",
+                "fileName": "src/components/DateInput/DateInput.types.ts"
+              }
+            ]
+          },
+          "maxDate": {
+            "name": "maxDate",
+            "required": false,
+            "type": {
+              "name": "Date"
+            },
+            "description": "The latest date the field can be set to.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DateInputProps",
+              "fileName": "src/components/DateInput/DateInput.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DateInputProps",
+                "fileName": "src/components/DateInput/DateInput.types.ts"
+              }
+            ]
+          },
+          "increment": {
+            "name": "increment",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "The step the value is changed by with the `ArrowUp`, `ArrowDown`, `+` and `-` keys.",
+            "defaultValue": {
+              "value": "1"
+            },
+            "parent": {
+              "name": "DateInputProps",
+              "fileName": "src/components/DateInput/DateInput.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DateInputProps",
+                "fileName": "src/components/DateInput/DateInput.types.ts"
+              }
+            ]
+          },
+          "incrementLeap": {
+            "name": "incrementLeap",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "The step the value is changed by with the `PageUp` and `PageDown` keys.",
+            "defaultValue": {
+              "value": "5"
+            },
+            "parent": {
+              "name": "DateInputProps",
+              "fileName": "src/components/DateInput/DateInput.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DateInputProps",
+                "fileName": "src/components/DateInput/DateInput.types.ts"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the field is disabled.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DateInputProps",
+              "fileName": "src/components/DateInput/DateInput.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DateInputProps",
+                "fileName": "src/components/DateInput/DateInput.types.ts"
+              }
+            ]
+          },
+          "readOnly": {
+            "name": "readOnly",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, prevents the user from changing the value of the field.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DateInputProps",
+              "fileName": "src/components/DateInput/DateInput.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DateInputProps",
+                "fileName": "src/components/DateInput/DateInput.types.ts"
+              }
+            ]
+          },
+          "required": {
+            "name": "required",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the field is announced as required.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DateInputProps",
+              "fileName": "src/components/DateInput/DateInput.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DateInputProps",
+                "fileName": "src/components/DateInput/DateInput.types.ts"
+              }
+            ]
+          },
+          "error": {
+            "name": "error",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the field is announced as holding an invalid value.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DateInputProps",
+              "fileName": "src/components/DateInput/DateInput.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DateInputProps",
+                "fileName": "src/components/DateInput/DateInput.types.ts"
+              }
+            ]
+          },
+          "autoFocus": {
+            "name": "autoFocus",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the field is focused on mount.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DateInputProps",
+              "fileName": "src/components/DateInput/DateInput.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DateInputProps",
+                "fileName": "src/components/DateInput/DateInput.types.ts"
+              }
+            ]
+          },
+          "getFieldLabel": {
+            "name": "getFieldLabel",
+            "required": false,
+            "type": {
+              "name": "(field: DateInputField) => string"
+            },
+            "description": "The accessible name each field of the date is announced with.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DateInputProps",
+              "fileName": "src/components/DateInput/DateInput.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DateInputProps",
+                "fileName": "src/components/DateInput/DateInput.types.ts"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": false,
+            "type": {
+              "name": "(value: Date | null) => void"
+            },
+            "description": "Callback fired when the date changes.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DateInputProps",
+              "fileName": "src/components/DateInput/DateInput.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DateInputProps",
+                "fileName": "src/components/DateInput/DateInput.types.ts"
+              }
+            ]
+          },
+          "onKeyDown": {
+            "name": "onKeyDown",
+            "required": false,
+            "type": {
+              "name": "KeyboardEventHandler<HTMLDivElement>"
+            },
+            "description": "Callback fired when a key is pressed. Calling `preventDefault` skips the built-in key handling.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DateInputProps",
+              "fileName": "src/components/DateInput/DateInput.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DateInputProps",
+                "fileName": "src/components/DateInput/DateInput.types.ts"
+              }
+            ]
+          },
+          "onPaste": {
+            "name": "onPaste",
+            "required": false,
+            "type": {
+              "name": "ClipboardEventHandler<HTMLDivElement>"
+            },
+            "description": "Callback fired when content is pasted into the field. Calling `preventDefault` skips the built-in paste handling.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DateInputProps",
+              "fileName": "src/components/DateInput/DateInput.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DateInputProps",
+                "fileName": "src/components/DateInput/DateInput.types.ts"
+              }
+            ]
+          },
+          "onBlur": {
+            "name": "onBlur",
+            "required": false,
+            "type": {
+              "name": "FocusEventHandler<HTMLDivElement>"
+            },
+            "description": "Callback fired when the field loses the focus.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DateInputProps",
+              "fileName": "src/components/DateInput/DateInput.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DateInputProps",
+                "fileName": "src/components/DateInput/DateInput.types.ts"
+              }
+            ]
+          },
+          "onFocus": {
+            "name": "onFocus",
+            "required": false,
+            "type": {
+              "name": "FocusEventHandler<HTMLDivElement>"
+            },
+            "description": "Callback fired when the field receives the focus.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DateInputProps",
+              "fileName": "src/components/DateInput/DateInput.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DateInputProps",
+                "fileName": "src/components/DateInput/DateInput.types.ts"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLDivElement> | undefined"
+            },
+            "description": "Allows getting a ref to the component instance.\nOnce the component unmounts, React will set `ref.current` to `null`\n(or call the ref with `null` if you passed a callback ref).",
+            "defaultValue": null,
+            "parent": {
+              "name": "RefAttributes",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "RefAttributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "className": {
+          "name": "className",
+          "description": "Class applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Style applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "Id applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "description": "The accessible name of the field.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-labelledby": {
+          "name": "aria-labelledby",
+          "description": "The id of the element that names the field.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-describedby": {
+          "name": "aria-describedby",
+          "description": "The id of the element that describes the field.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "name": {
+          "name": "name",
+          "description": "The name of the hidden input rendered alongside the field.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "The current date.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Date | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Date | null | undefined"
+            }
+          }
+        },
+        "format": {
+          "name": "format",
+          "description": "Format string using registered tokens from registry.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "minDate": {
+          "name": "minDate",
+          "description": "The earliest date the field can be set to.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Date"
+          },
+          "table": {
+            "type": {
+              "summary": "Date"
+            }
+          }
+        },
+        "maxDate": {
+          "name": "maxDate",
+          "description": "The latest date the field can be set to.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Date"
+          },
+          "table": {
+            "type": {
+              "summary": "Date"
+            }
+          }
+        },
+        "increment": {
+          "name": "increment",
+          "description": "The step the value is changed by with the `ArrowUp`, `ArrowDown`, `+` and `-` keys.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "1"
+            }
+          }
+        },
+        "incrementLeap": {
+          "name": "incrementLeap",
+          "description": "The step the value is changed by with the `PageUp` and `PageDown` keys.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "5"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "If `true`, the field is disabled.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "readOnly": {
+          "name": "readOnly",
+          "description": "If `true`, prevents the user from changing the value of the field.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "required": {
+          "name": "required",
+          "description": "If `true`, the field is announced as required.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "error": {
+          "name": "error",
+          "description": "If `true`, the field is announced as holding an invalid value.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "autoFocus": {
+          "name": "autoFocus",
+          "description": "If `true`, the field is focused on mount.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "getFieldLabel": {
+          "name": "getFieldLabel",
+          "description": "The accessible name each field of the date is announced with.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(field: DateInputField) => string"
+          },
+          "table": {
+            "type": {
+              "summary": "(field: DateInputField) => string"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "Callback fired when the date changes.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(value: Date | null) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: Date | null) => void"
+            }
+          }
+        },
+        "onKeyDown": {
+          "name": "onKeyDown",
+          "description": "Callback fired when a key is pressed. Calling `preventDefault` skips the built-in key handling.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "KeyboardEventHandler<HTMLDivElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "KeyboardEventHandler<HTMLDivElement>"
+            }
+          }
+        },
+        "onPaste": {
+          "name": "onPaste",
+          "description": "Callback fired when content is pasted into the field. Calling `preventDefault` skips the built-in paste handling.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ClipboardEventHandler<HTMLDivElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "ClipboardEventHandler<HTMLDivElement>"
+            }
+          }
+        },
+        "onBlur": {
+          "name": "onBlur",
+          "description": "Callback fired when the field loses the focus.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "FocusEventHandler<HTMLDivElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "FocusEventHandler<HTMLDivElement>"
+            }
+          }
+        },
+        "onFocus": {
+          "name": "onFocus",
+          "description": "Callback fired when the field receives the focus.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "FocusEventHandler<HTMLDivElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "FocusEventHandler<HTMLDivElement>"
+            }
+          }
+        }
+      }
+    }
+  }
+}

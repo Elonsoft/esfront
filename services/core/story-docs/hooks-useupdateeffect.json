@@ -1,0 +1,20 @@
+{
+  "components": {
+    "hooks-useupdateeffect": {
+      "id": "hooks-useupdateeffect",
+      "name": "useUpdateEffect",
+      "path": "./src/hooks/useUpdateEffect/useUpdateEffect.stories.tsx",
+      "stories": {
+        "hooks-useupdateeffect--demo": {
+          "id": "hooks-useupdateeffect--demo",
+          "name": "Demo",
+          "snippet": "const Demo = function Render() {\n  const [count, setCount] = useState(0);\n  const [effectCount, setEffectCount] = useState<number | null>(null);\n  const [updateEffectCount, setUpdateEffectCount] = useState<number | null>(null);\n\n  useEffect(() => {\n    setTimeout(() => {\n      setEffectCount(count);\n    }, 1000);\n  }, [count]);\n\n  useUpdateEffect(() => {\n    setTimeout(() => {\n      setUpdateEffectCount(count);\n    }, 1000);\n  }, [count]);\n\n  return (\n    <>\n      <div className=\"body100\">Count: {count}</div>\n      <button onClick={() => setCount(count + 1)}>Increment</button>\n      <br />\n      <br />\n      <div className=\"body100\">Count from effect: {effectCount}</div>\n      <div className=\"body100\">Count from update effect: {updateEffectCount}</div>\n    </>\n  );\n};",
+          "template": [
+            "const Demo = function Render() {\n  const [count, setCount] = useState(0);\n  const [effectCount, setEffectCount] = useState<number | null>(null);\n  const [updateEffectCount, setUpdateEffectCount] = useState<number | null>(null);\n\n  useEffect(() => {\n    setTimeout(() => {\n      setEffectCount(count);\n    }, 1000);\n  }, [count]);\n\n  useUpdateEffect(() => {\n    setTimeout(() => {\n      setUpdateEffectCount(count);\n    }, 1000);\n  }, [count]);\n\n  return (\n    <>\n      <div className=\"body100\">Count: {count}</div>\n      <button onClick={() => setCount(count + 1)}>Increment</button>\n      <br />\n      <br />\n      <div className=\"body100\">Count from effect: {effectCount}</div>\n      <div className=\"body100\">Count from update effect: {updateEffectCount}</div>\n    </>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

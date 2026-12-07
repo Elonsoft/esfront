@@ -1,0 +1,1323 @@
+{
+  "v": 1,
+  "components": {
+    "getting-started-icons": {
+      "id": "getting-started-icons",
+      "name": "Icons",
+      "docgen": {
+        "$ref": "../services/core/docgen/getting-started-icons.json#/components/getting-started-icons"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/getting-started-icons.json#/components/getting-started-icons"
+      },
+      "docs": {
+        "getting-started-icons--docs": {
+          "id": "getting-started-icons--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/getting-started-icons.json#/components/getting-started-icons/docs/getting-started-icons--docs"
+          },
+          "summary": "# Icons Our library exports all icons used by its components as long as some of the most u..."
+        }
+      }
+    },
+    "getting-started-scrollbars": {
+      "id": "getting-started-scrollbars",
+      "name": "Scrollbars",
+      "docgen": {
+        "$ref": "../services/core/docgen/getting-started-scrollbars.json#/components/getting-started-scrollbars"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/getting-started-scrollbars.json#/components/getting-started-scrollbars"
+      },
+      "docs": {
+        "getting-started-scrollbars--docs": {
+          "id": "getting-started-scrollbars--docs",
+          "name": "Docs",
+          "mdx": {
+            "$ref": "../services/addon-docs/mdx/getting-started-scrollbars.json#/components/getting-started-scrollbars/docs/getting-started-scrollbars--docs"
+          },
+          "summary": "# Scrollbars Our library provides custom scrollbars for a webkit based browsers."
+        }
+      }
+    },
+    "components-alert": {
+      "id": "components-alert",
+      "name": "Alert",
+      "description": "An alert displays a short, important message in a way that attracts the user's attention without interrupting the user's task.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-alert.json#/components/components-alert"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-alert.json#/components/components-alert"
+      }
+    },
+    "components-appbar": {
+      "id": "components-appbar",
+      "name": "AppBar",
+      "description": "The AppBar displays information and actions relating to the current screen.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-appbar.json#/components/components-appbar"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-appbar.json#/components/components-appbar"
+      }
+    },
+    "components-audioplayer": {
+      "id": "components-audioplayer",
+      "name": "AudioPlayer",
+      "description": "This component is used to embed sound content in documents.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-audioplayer.json#/components/components-audioplayer"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-audioplayer.json#/components/components-audioplayer"
+      }
+    },
+    "components-autocompletefield": {
+      "id": "components-autocompletefield",
+      "name": "AutocompleteField",
+      "description": "The autocomplete is used to choose an item from a collection of options.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-autocompletefield.json#/components/components-autocompletefield"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-autocompletefield.json#/components/components-autocompletefield"
+      }
+    },
+    "components-avatar": {
+      "id": "components-avatar",
+      "name": "Avatar",
+      "description": "Avatar is used to represent users or things.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-avatar.json#/components/components-avatar"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-avatar.json#/components/components-avatar"
+      }
+    },
+    "components-avatargroup": {
+      "id": "components-avatargroup",
+      "name": "AvatarGroup",
+      "description": "AvatarGroup renders its children as a stack.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-avatargroup.json#/components/components-avatargroup"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-avatargroup.json#/components/components-avatargroup"
+      }
+    },
+    "components-backdrop": {
+      "id": "components-backdrop",
+      "name": "Backdrop",
+      "description": "The Backdrop dims the content behind an overlay, signalling that the rest of the interface is not available.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-backdrop.json#/components/components-backdrop"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-backdrop.json#/components/components-backdrop"
+      }
+    },
+    "components-badge": {
+      "id": "components-badge",
+      "name": "Badge",
+      "description": "A badge is a small label that highlights the status or the category of the element it is attached to.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-badge.json#/components/components-badge"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-badge.json#/components/components-badge"
+      }
+    },
+    "components-badgeplacementcontrol": {
+      "id": "components-badgeplacementcontrol",
+      "name": "BadgePlacementControl",
+      "description": "Positions a badge over one of the corners of the element it wraps.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-badgeplacementcontrol.json#/components/components-badgeplacementcontrol"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-badgeplacementcontrol.json#/components/components-badgeplacementcontrol"
+      }
+    },
+    "components-banner": {
+      "id": "components-banner",
+      "name": "Banner",
+      "description": "An banner displays a short, important message in a way that attracts the user's attention without interrupting the user's task.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-banner.json#/components/components-banner"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-banner.json#/components/components-banner"
+      }
+    },
+    "components-bottomsheet": {
+      "id": "components-bottomsheet",
+      "name": "BottomSheet",
+      "description": "Bottom sheets are surfaces containing supplementary content that are anchored to the bottom of the screen.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-bottomsheet.json#/components/components-bottomsheet"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-bottomsheet.json#/components/components-bottomsheet"
+      }
+    },
+    "components-breadcrumbs": {
+      "id": "components-breadcrumbs",
+      "name": "Breadcrumbs",
+      "description": "Breadcrumbs consist of a list of links that help a user visualize a page's location\nwithin the hierarchical structure of a website, and allow navigation up to any of its \"ancestors\".",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-breadcrumbs.json#/components/components-breadcrumbs"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-breadcrumbs.json#/components/components-breadcrumbs"
+      }
+    },
+    "components-button": {
+      "id": "components-button",
+      "name": "Button",
+      "description": "The Button allows users to take actions, and make choices, with a single tap.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-button.json#/components/components-button"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-button.json#/components/components-button"
+      }
+    },
+    "components-calendar": {
+      "id": "components-calendar",
+      "name": "Calendar",
+      "description": "The calendar allows users to pick a date or a range of dates.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-calendar.json#/components/components-calendar"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-calendar.json#/components/components-calendar"
+      }
+    },
+    "components-checkbox": {
+      "id": "components-checkbox",
+      "name": "Checkbox",
+      "description": "Checkboxes allow the user to select one or more items from a set, or to turn an option on or off.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-checkbox.json#/components/components-checkbox"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-checkbox.json#/components/components-checkbox"
+      }
+    },
+    "components-chip": {
+      "id": "components-chip",
+      "name": "Chip",
+      "description": "Chips are compact elements that represent an input, attribute, or action.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-chip.json#/components/components-chip"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-chip.json#/components/components-chip"
+      }
+    },
+    "components-chips": {
+      "id": "components-chips",
+      "name": "Chips",
+      "description": "Lays out a collection of chips clamped to a number of lines, with a button that reveals the hidden ones.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-chips.json#/components/components-chips"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-chips.json#/components/components-chips"
+      }
+    },
+    "components-clearbutton": {
+      "id": "components-clearbutton",
+      "name": "ClearButton",
+      "description": "A button that clears the value of the field it is placed in.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-clearbutton.json#/components/components-clearbutton"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-clearbutton.json#/components/components-clearbutton"
+      }
+    },
+    "components-collapse": {
+      "id": "components-collapse",
+      "name": "Collapse",
+      "description": "The Collapse transition expands a container from a collapsed size to the size of its content.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-collapse.json#/components/components-collapse"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-collapse.json#/components/components-collapse"
+      }
+    },
+    "components-confirmationdialog": {
+      "id": "components-confirmationdialog",
+      "name": "ConfirmationDialog",
+      "description": "ConfirmationDialog asks the user to approve an operation before it is performed.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-confirmationdialog.json#/components/components-confirmationdialog"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-confirmationdialog.json#/components/components-confirmationdialog"
+      }
+    },
+    "components-crossline": {
+      "id": "components-crossline",
+      "name": "CrossLine",
+      "description": "Draws a line across its content.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-crossline.json#/components/components-crossline"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-crossline.json#/components/components-crossline"
+      }
+    },
+    "components-dateinput": {
+      "id": "components-dateinput",
+      "name": "DateInput",
+      "description": "The date input is used to type a date in, one field of it at a time.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-dateinput.json#/components/components-dateinput"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-dateinput.json#/components/components-dateinput"
+      }
+    },
+    "components-dialog": {
+      "id": "components-dialog",
+      "name": "Dialog",
+      "description": "Dialogs inform users about a task and can contain critical information, require decisions, or involve multiple tasks.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-dialog.json#/components/components-dialog"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-dialog.json#/components/components-dialog"
+      }
+    },
+    "components-divider": {
+      "id": "components-divider",
+      "name": "Divider",
+      "description": "The Divider is a thin line that groups content in lists and layouts.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-divider.json#/components/components-divider"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-divider.json#/components/components-divider"
+      }
+    },
+    "components-drawer": {
+      "id": "components-drawer",
+      "name": "Drawer",
+      "description": "The Drawer is a panel anchored to an edge of the screen. The `temporary` variant renders above the page inside a\nmodal, the `persistent` one is docked into the regular document flow.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-drawer.json#/components/components-drawer"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-drawer.json#/components/components-drawer"
+      }
+    },
+    "components-dropzone": {
+      "id": "components-dropzone",
+      "name": "Dropzone",
+      "description": "This component allows to select files on click or by drag and drop.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-dropzone.json#/components/components-dropzone"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-dropzone.json#/components/components-dropzone"
+      }
+    },
+    "components-dropzonecompact": {
+      "id": "components-dropzonecompact",
+      "name": "DropzoneCompact",
+      "description": "This component allows to create droppable area when using dnd.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-dropzonecompact.json#/components/components-dropzonecompact"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-dropzonecompact.json#/components/components-dropzonecompact"
+      }
+    },
+    "components-dropzoneoverlay": {
+      "id": "components-dropzoneoverlay",
+      "name": "DropzoneOverlay",
+      "description": "This component allows to select files by drag and drop on browser window.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-dropzoneoverlay.json#/components/components-dropzoneoverlay"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-dropzoneoverlay.json#/components/components-dropzoneoverlay"
+      }
+    },
+    "components-emptystate": {
+      "id": "components-emptystate",
+      "name": "EmptyState",
+      "description": "This component is a placeholder to use on pages without content.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-emptystate.json#/components/components-emptystate"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-emptystate.json#/components/components-emptystate"
+      }
+    },
+    "components-emptystatecompact": {
+      "id": "components-emptystatecompact",
+      "name": "EmptyStateCompact",
+      "description": "This component is a placeholder to use on pages without content.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-emptystatecompact.json#/components/components-emptystatecompact"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-emptystatecompact.json#/components/components-emptystatecompact"
+      }
+    },
+    "components-errorpage": {
+      "id": "components-errorpage",
+      "name": "ErrorPage",
+      "description": "The layout container of a full-page error screen, composed from the `ErrorPage*` parts.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-errorpage.json#/components/components-errorpage"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-errorpage.json#/components/components-errorpage"
+      }
+    },
+    "components-fade": {
+      "id": "components-fade",
+      "name": "Fade",
+      "description": "The Fade transition animates the opacity of a single child element.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-fade.json#/components/components-fade"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-fade.json#/components/components-fade"
+      }
+    },
+    "components-fileicon": {
+      "id": "components-fileicon",
+      "name": "FileIcon",
+      "description": "This component is for displaying file extensions.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-fileicon.json#/components/components-fileicon"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-fileicon.json#/components/components-fileicon"
+      }
+    },
+    "components-fileinfo": {
+      "id": "components-fileinfo",
+      "name": "FileInfo",
+      "description": "This component displays file information.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-fileinfo.json#/components/components-fileinfo"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-fileinfo.json#/components/components-fileinfo"
+      }
+    },
+    "components-filters": {
+      "id": "components-filters",
+      "name": "Filters",
+      "description": "The collection of components for building a ecommerce filters.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-filters.json#/components/components-filters"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-filters.json#/components/components-filters"
+      }
+    },
+    "components-flags": {
+      "id": "components-flags",
+      "name": "Flags",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-flags.json#/components/components-flags"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-flags.json#/components/components-flags"
+      }
+    },
+    "components-formcontrollabel": {
+      "id": "components-formcontrollabel",
+      "name": "FormControlLabel",
+      "description": "Use this component if you want to display an extra label for the Checkbox or Radio.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-formcontrollabel.json#/components/components-formcontrollabel"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-formcontrollabel.json#/components/components-formcontrollabel"
+      }
+    },
+    "components-formatdate": {
+      "id": "components-formatdate",
+      "name": "FormatDate",
+      "description": "This component formats the date with the format string.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-formatdate.json#/components/components-formatdate"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-formatdate.json#/components/components-formatdate"
+      }
+    },
+    "components-formatsize": {
+      "id": "components-formatsize",
+      "name": "FormatSize",
+      "description": "This component formats the size based on the metric or binary unit prefix.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-formatsize.json#/components/components-formatsize"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-formatsize.json#/components/components-formatsize"
+      }
+    },
+    "components-gallery": {
+      "id": "components-gallery",
+      "name": "Gallery",
+      "description": "`Gallery` is a component for displaying a fullscreen list of images or any other type of content.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-gallery.json#/components/components-gallery"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-gallery.json#/components/components-gallery"
+      }
+    },
+    "components-grow": {
+      "id": "components-grow",
+      "name": "Grow",
+      "description": "The Grow transition scales and fades a single child element in and out.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-grow.json#/components/components-grow"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-grow.json#/components/components-grow"
+      }
+    },
+    "components-imagezoom": {
+      "id": "components-imagezoom",
+      "name": "ImageZoom",
+      "description": "Component for zooming, panning and pinching of images.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-imagezoom.json#/components/components-imagezoom"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-imagezoom.json#/components/components-imagezoom"
+      }
+    },
+    "components-informationicon": {
+      "id": "components-informationicon",
+      "name": "InformationIcon",
+      "description": "This component is for displaying information icon.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-informationicon.json#/components/components-informationicon"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-informationicon.json#/components/components-informationicon"
+      }
+    },
+    "components-kbd": {
+      "id": "components-kbd",
+      "name": "Kbd",
+      "description": "Display keyboard button or keys combination.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-kbd.json#/components/components-kbd"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-kbd.json#/components/components-kbd"
+      }
+    },
+    "components-linearprogress": {
+      "id": "components-linearprogress",
+      "name": "LinearProgress",
+      "description": "Express an unspecified wait time or display the length of a process.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-linearprogress.json#/components/components-linearprogress"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-linearprogress.json#/components/components-linearprogress"
+      }
+    },
+    "components-link": {
+      "id": "components-link",
+      "name": "Link",
+      "description": "The Link component allows you to easily customize anchor elements with your theme colors and typography styles.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-link.json#/components/components-link"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-link.json#/components/components-link"
+      }
+    },
+    "components-loadingbutton": {
+      "id": "components-loadingbutton",
+      "name": "LoadingButton",
+      "description": "LoadingButton shows loading state and disables interactions.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-loadingbutton.json#/components/components-loadingbutton"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-loadingbutton.json#/components/components-loadingbutton"
+      }
+    },
+    "components-madeby": {
+      "id": "components-madeby",
+      "name": "MadeBy",
+      "description": "The MadeBy component displays name of the developer.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-madeby.json#/components/components-madeby"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-madeby.json#/components/components-madeby"
+      }
+    },
+    "components-menu": {
+      "id": "components-menu",
+      "name": "Menu",
+      "description": "The Menu displays a list of choices on a temporary surface, anchored to an element.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-menu.json#/components/components-menu"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-menu.json#/components/components-menu"
+      }
+    },
+    "components-modal": {
+      "id": "components-modal",
+      "name": "Modal",
+      "description": "The Modal is a lower-level construct that renders its children above the rest of the page, locks the focus inside of\nthem and dims the content behind. Prefer the Dialog or the BottomSheet when building a dialog.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-modal.json#/components/components-modal"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-modal.json#/components/components-modal"
+      }
+    },
+    "components-nossr": {
+      "id": "components-nossr",
+      "name": "NoSsr",
+      "description": "Removes its children from server-side rendering, so they are only rendered in the browser. Use it for the content\nthat depends on browser APIs or that would otherwise cause a hydration mismatch.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-nossr.json#/components/components-nossr"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-nossr.json#/components/components-nossr"
+      }
+    },
+    "components-pagehgroup": {
+      "id": "components-pagehgroup",
+      "name": "PageHGroup",
+      "description": "This component represents a heading and related content.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-pagehgroup.json#/components/components-pagehgroup"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-pagehgroup.json#/components/components-pagehgroup"
+      }
+    },
+    "components-pagination": {
+      "id": "components-pagination",
+      "name": "Pagination",
+      "description": "The Pagination component enables the user to select a specific page from a range of pages.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-pagination.json#/components/components-pagination"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-pagination.json#/components/components-pagination"
+      }
+    },
+    "components-passwordfield": {
+      "id": "components-passwordfield",
+      "name": "PasswordField",
+      "description": "The PasswordField allows users to input passwords with ability to toggle password visibility.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-passwordfield.json#/components/components-passwordfield"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-passwordfield.json#/components/components-passwordfield"
+      }
+    },
+    "components-phonefield": {
+      "id": "components-phonefield",
+      "name": "PhoneField",
+      "description": "A text field for entering a phone number, with a country selector and per-country formatting.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-phonefield.json#/components/components-phonefield"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-phonefield.json#/components/components-phonefield"
+      }
+    },
+    "components-popover": {
+      "id": "components-popover",
+      "name": "Popover",
+      "description": "The Popover displays content on top of the page, anchored to an element. It is a lower-level construct — prefer the\nMenu when building a list of actions.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-popover.json#/components/components-popover"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-popover.json#/components/components-popover"
+      }
+    },
+    "components-popper": {
+      "id": "components-popper",
+      "name": "Popper",
+      "description": "The Popper positions a floating element next to an anchor. It is a lower-level construct — prefer the Tooltip or the\nAutocompleteMenu when building an overlay.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-popper.json#/components/components-popper"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-popper.json#/components/components-popper"
+      }
+    },
+    "components-price": {
+      "id": "components-price",
+      "name": "Price",
+      "description": "Display price of the product.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-price.json#/components/components-price"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-price.json#/components/components-price"
+      }
+    },
+    "components-property": {
+      "id": "components-property",
+      "name": "Property",
+      "description": "Display attributes are characteristics that describe a entity.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-property.json#/components/components-property"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-property.json#/components/components-property"
+      }
+    },
+    "components-radio": {
+      "id": "components-radio",
+      "name": "Radio",
+      "description": "Radio buttons allow the user to select a single option from a set.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-radio.json#/components/components-radio"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-radio.json#/components/components-radio"
+      }
+    },
+    "components-radiogroup": {
+      "id": "components-radiogroup",
+      "name": "RadioGroup",
+      "description": "Groups radio buttons so that only one of them can be selected at a time.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-radiogroup.json#/components/components-radiogroup"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-radiogroup.json#/components/components-radiogroup"
+      }
+    },
+    "components-ribbonbadge": {
+      "id": "components-ribbonbadge",
+      "name": "RibbonBadge",
+      "description": "A badge shaped like a ribbon, anchored to the left or the right edge of its container.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-ribbonbadge.json#/components/components-ribbonbadge"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-ribbonbadge.json#/components/components-ribbonbadge"
+      }
+    },
+    "components-sfs": {
+      "id": "components-sfs",
+      "name": "SFS",
+      "description": "The set of components for searching, filtering and sorting.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-sfs.json#/components/components-sfs"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-sfs.json#/components/components-sfs"
+      }
+    },
+    "components-search": {
+      "id": "components-search",
+      "name": "Search",
+      "description": "The text field that can be used to search, find, or filter.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-search.json#/components/components-search"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-search.json#/components/components-search"
+      }
+    },
+    "components-sidebar": {
+      "id": "components-sidebar",
+      "name": "Sidebar",
+      "description": "The Sidebar component is a fixed-position toggleable slide out box.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-sidebar.json#/components/components-sidebar"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-sidebar.json#/components/components-sidebar"
+      }
+    },
+    "components-sidenav": {
+      "id": "components-sidenav",
+      "name": "Sidenav",
+      "description": "The Sidenav component is a fixed-position toggleable slide out box.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-sidenav.json#/components/components-sidenav"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-sidenav.json#/components/components-sidenav"
+      }
+    },
+    "components-slide": {
+      "id": "components-slide",
+      "name": "Slide",
+      "description": "The Slide transition moves a single child element in from the edge of the screen or of a container.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-slide.json#/components/components-slide"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-slide.json#/components/components-slide"
+      }
+    },
+    "components-slider": {
+      "id": "components-slider",
+      "name": "Slider",
+      "description": "Sliders allow the user to select a value or a range of values from a given range.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-slider.json#/components/components-slider"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-slider.json#/components/components-slider"
+      }
+    },
+    "components-snackbar": {
+      "id": "components-snackbar",
+      "name": "Snackbar",
+      "description": "Snackbar is used for brief notifications of processes that have been or will be performed.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-snackbar.json#/components/components-snackbar"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-snackbar.json#/components/components-snackbar"
+      }
+    },
+    "components-sortingmenu": {
+      "id": "components-sortingmenu",
+      "name": "SortingMenu",
+      "description": "The SortingMenu allow users to sort list of items by one or multiple properties.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-sortingmenu.json#/components/components-sortingmenu"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-sortingmenu.json#/components/components-sortingmenu"
+      }
+    },
+    "components-spinner": {
+      "id": "components-spinner",
+      "name": "SpinnerDashRing",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-spinner.json#/components/components-spinner"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-spinner.json#/components/components-spinner"
+      }
+    },
+    "components-svgicon": {
+      "id": "components-svgicon",
+      "name": "SvgIcon",
+      "description": "Wrapper component for the svg icons.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-svgicon.json#/components/components-svgicon"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-svgicon.json#/components/components-svgicon"
+      }
+    },
+    "components-swiper": {
+      "id": "components-swiper",
+      "name": "Swiper",
+      "description": "`Swiper` is a component for cycling through elements - images or slides of text - like a carousel.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-swiper.json#/components/components-swiper"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-swiper.json#/components/components-swiper"
+      }
+    },
+    "components-switch": {
+      "id": "components-switch",
+      "name": "Switch",
+      "description": "Switches toggle the state of a single setting on or off.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-switch.json#/components/components-switch"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-switch.json#/components/components-switch"
+      }
+    },
+    "components-tabbar": {
+      "id": "components-tabbar",
+      "name": "TabBar",
+      "description": "TabBar allows movement between primary destinations in an app.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-tabbar.json#/components/components-tabbar"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-tabbar.json#/components/components-tabbar"
+      }
+    },
+    "components-table": {
+      "id": "components-table",
+      "name": "Table",
+      "description": "Tables display information in a way that's easy to scan, so that users can look for patterns and insights.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-table.json#/components/components-table"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-table.json#/components/components-table"
+      }
+    },
+    "components-tabs": {
+      "id": "components-tabs",
+      "name": "Tabs",
+      "description": "Tabs organize content across different screens and views, and let the user navigate between them.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-tabs.json#/components/components-tabs"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-tabs.json#/components/components-tabs"
+      }
+    },
+    "components-tag": {
+      "id": "components-tag",
+      "name": "Tag",
+      "description": "The Tag component is used to categorize content.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-tag.json#/components/components-tag"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-tag.json#/components/components-tag"
+      }
+    },
+    "components-textfield": {
+      "id": "components-textfield",
+      "name": "TextField",
+      "description": "The text field is used to type text in, on a single line or over several of them. It assembles a `FormField` out of\na label, a control and helper text, which is what to reach for instead when a field needs a different control.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-textfield.json#/components/components-textfield"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-textfield.json#/components/components-textfield"
+      }
+    },
+    "components-textfieldgroup": {
+      "id": "components-textfieldgroup",
+      "name": "TextFieldGroup",
+      "description": "This component allows to group multiple text fields for related information.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-textfieldgroup.json#/components/components-textfieldgroup"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-textfieldgroup.json#/components/components-textfieldgroup"
+      }
+    },
+    "components-togglebuttongroup": {
+      "id": "components-togglebuttongroup",
+      "name": "ToggleButtonGroup",
+      "description": "A Toggle Button can be used to group related options.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-togglebuttongroup.json#/components/components-togglebuttongroup"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-togglebuttongroup.json#/components/components-togglebuttongroup"
+      }
+    },
+    "components-tooltip": {
+      "id": "components-tooltip",
+      "name": "Tooltip",
+      "description": "Tooltips display informative text when the user hovers over, focuses on, or taps an element.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-tooltip.json#/components/components-tooltip"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-tooltip.json#/components/components-tooltip"
+      }
+    },
+    "components-tour": {
+      "id": "components-tour",
+      "name": "Tour",
+      "description": "The Tour walks the user through the interface, highlighting one element at a time and showing a card next to it.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-tour.json#/components/components-tour"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-tour.json#/components/components-tour"
+      }
+    },
+    "components-zoom": {
+      "id": "components-zoom",
+      "name": "Zoom",
+      "description": "The Zoom transition scales a single child element in and out.",
+      "docgen": {
+        "$ref": "../services/core/docgen/components-zoom.json#/components/components-zoom"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/components-zoom.json#/components/components-zoom"
+      }
+    },
+    "hooks-useboolean": {
+      "id": "hooks-useboolean",
+      "name": "useBoolean",
+      "docgen": {
+        "$ref": "../services/core/docgen/hooks-useboolean.json#/components/hooks-useboolean"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/hooks-useboolean.json#/components/hooks-useboolean"
+      }
+    },
+    "hooks-usecallbackdebounce": {
+      "id": "hooks-usecallbackdebounce",
+      "name": "useCallbackDebounce",
+      "docgen": {
+        "$ref": "../services/core/docgen/hooks-usecallbackdebounce.json#/components/hooks-usecallbackdebounce"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/hooks-usecallbackdebounce.json#/components/hooks-usecallbackdebounce"
+      }
+    },
+    "hooks-usecallbackthrottle": {
+      "id": "hooks-usecallbackthrottle",
+      "name": "useCallbackThrottle",
+      "docgen": {
+        "$ref": "../services/core/docgen/hooks-usecallbackthrottle.json#/components/hooks-usecallbackthrottle"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/hooks-usecallbackthrottle.json#/components/hooks-usecallbackthrottle"
+      }
+    },
+    "hooks-useclipboard": {
+      "id": "hooks-useclipboard",
+      "name": "useClipboard",
+      "docgen": {
+        "$ref": "../services/core/docgen/hooks-useclipboard.json#/components/hooks-useclipboard"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/hooks-useclipboard.json#/components/hooks-useclipboard"
+      }
+    },
+    "hooks-usecookie": {
+      "id": "hooks-usecookie",
+      "name": "useCookie",
+      "docgen": {
+        "$ref": "../services/core/docgen/hooks-usecookie.json#/components/hooks-usecookie"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/hooks-usecookie.json#/components/hooks-usecookie"
+      }
+    },
+    "hooks-usedebounce": {
+      "id": "hooks-usedebounce",
+      "name": "useDebounce",
+      "docgen": {
+        "$ref": "../services/core/docgen/hooks-usedebounce.json#/components/hooks-usedebounce"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/hooks-usedebounce.json#/components/hooks-usedebounce"
+      }
+    },
+    "hooks-usedocumenteventlistener": {
+      "id": "hooks-usedocumenteventlistener",
+      "name": "useDocumentEventListener",
+      "docgen": {
+        "$ref": "../services/core/docgen/hooks-usedocumenteventlistener.json#/components/hooks-usedocumenteventlistener"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/hooks-usedocumenteventlistener.json#/components/hooks-usedocumenteventlistener"
+      }
+    },
+    "hooks-usedragover": {
+      "id": "hooks-usedragover",
+      "name": "useDragOver",
+      "docgen": {
+        "$ref": "../services/core/docgen/hooks-usedragover.json#/components/hooks-usedragover"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/hooks-usedragover.json#/components/hooks-usedragover"
+      }
+    },
+    "hooks-useelementeventlistener": {
+      "id": "hooks-useelementeventlistener",
+      "name": "useElementEventListener",
+      "docgen": {
+        "$ref": "../services/core/docgen/hooks-useelementeventlistener.json#/components/hooks-useelementeventlistener"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/hooks-useelementeventlistener.json#/components/hooks-useelementeventlistener"
+      }
+    },
+    "hooks-useevent": {
+      "id": "hooks-useevent",
+      "name": "useEvent",
+      "docgen": {
+        "$ref": "../services/core/docgen/hooks-useevent.json#/components/hooks-useevent"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/hooks-useevent.json#/components/hooks-useevent"
+      }
+    },
+    "hooks-useforceupdate": {
+      "id": "hooks-useforceupdate",
+      "name": "useForceUpdate",
+      "docgen": {
+        "$ref": "../services/core/docgen/hooks-useforceupdate.json#/components/hooks-useforceupdate"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/hooks-useforceupdate.json#/components/hooks-useforceupdate"
+      }
+    },
+    "hooks-usegeolocation": {
+      "id": "hooks-usegeolocation",
+      "name": "useGeolocation",
+      "docgen": {
+        "$ref": "../services/core/docgen/hooks-usegeolocation.json#/components/hooks-usegeolocation"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/hooks-usegeolocation.json#/components/hooks-usegeolocation"
+      }
+    },
+    "hooks-useintersectionobserver": {
+      "id": "hooks-useintersectionobserver",
+      "name": "useIntersectionObserver",
+      "docgen": {
+        "$ref": "../services/core/docgen/hooks-useintersectionobserver.json#/components/hooks-useintersectionobserver"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/hooks-useintersectionobserver.json#/components/hooks-useintersectionobserver"
+      }
+    },
+    "hooks-uselatest": {
+      "id": "hooks-uselatest",
+      "name": "useLatest",
+      "docgen": {
+        "$ref": "../services/core/docgen/hooks-uselatest.json#/components/hooks-uselatest"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/hooks-uselatest.json#/components/hooks-uselatest"
+      }
+    },
+    "hooks-uselocalstorage": {
+      "id": "hooks-uselocalstorage",
+      "name": "useLocalStorage",
+      "docgen": {
+        "$ref": "../services/core/docgen/hooks-uselocalstorage.json#/components/hooks-uselocalstorage"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/hooks-uselocalstorage.json#/components/hooks-uselocalstorage"
+      }
+    },
+    "hooks-usemediaquery": {
+      "id": "hooks-usemediaquery",
+      "name": "useMediaQuery",
+      "docgen": {
+        "$ref": "../services/core/docgen/hooks-usemediaquery.json#/components/hooks-usemediaquery"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/hooks-usemediaquery.json#/components/hooks-usemediaquery"
+      }
+    },
+    "hooks-usemenu": {
+      "id": "hooks-usemenu",
+      "name": "useMenu",
+      "description": "The Menu displays a list of choices on a temporary surface, anchored to an element.",
+      "docgen": {
+        "$ref": "../services/core/docgen/hooks-usemenu.json#/components/hooks-usemenu"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/hooks-usemenu.json#/components/hooks-usemenu"
+      }
+    },
+    "hooks-usemenuvisibility": {
+      "id": "hooks-usemenuvisibility",
+      "name": "useMenuVisibility",
+      "description": "The Menu displays a list of choices on a temporary surface, anchored to an element.",
+      "docgen": {
+        "$ref": "../services/core/docgen/hooks-usemenuvisibility.json#/components/hooks-usemenuvisibility"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/hooks-usemenuvisibility.json#/components/hooks-usemenuvisibility"
+      }
+    },
+    "hooks-usemutationobserver": {
+      "id": "hooks-usemutationobserver",
+      "name": "useMutationObserver",
+      "docgen": {
+        "$ref": "../services/core/docgen/hooks-usemutationobserver.json#/components/hooks-usemutationobserver"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/hooks-usemutationobserver.json#/components/hooks-usemutationobserver"
+      }
+    },
+    "hooks-useonline": {
+      "id": "hooks-useonline",
+      "name": "useOnLine",
+      "docgen": {
+        "$ref": "../services/core/docgen/hooks-useonline.json#/components/hooks-useonline"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/hooks-useonline.json#/components/hooks-useonline"
+      }
+    },
+    "hooks-useoverflow": {
+      "id": "hooks-useoverflow",
+      "name": "useOverflow",
+      "docgen": {
+        "$ref": "../services/core/docgen/hooks-useoverflow.json#/components/hooks-useoverflow"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/hooks-useoverflow.json#/components/hooks-useoverflow"
+      }
+    },
+    "hooks-usepermission": {
+      "id": "hooks-usepermission",
+      "name": "usePermission",
+      "docgen": {
+        "$ref": "../services/core/docgen/hooks-usepermission.json#/components/hooks-usepermission"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/hooks-usepermission.json#/components/hooks-usepermission"
+      }
+    },
+    "hooks-userefstate": {
+      "id": "hooks-userefstate",
+      "name": "useRefState",
+      "docgen": {
+        "$ref": "../services/core/docgen/hooks-userefstate.json#/components/hooks-userefstate"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/hooks-userefstate.json#/components/hooks-userefstate"
+      }
+    },
+    "hooks-useresizeobserver": {
+      "id": "hooks-useresizeobserver",
+      "name": "useResizeObserver",
+      "docgen": {
+        "$ref": "../services/core/docgen/hooks-useresizeobserver.json#/components/hooks-useresizeobserver"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/hooks-useresizeobserver.json#/components/hooks-useresizeobserver"
+      }
+    },
+    "hooks-usescrolldirection": {
+      "id": "hooks-usescrolldirection",
+      "name": "useScrollDirection",
+      "docgen": {
+        "$ref": "../services/core/docgen/hooks-usescrolldirection.json#/components/hooks-usescrolldirection"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/hooks-usescrolldirection.json#/components/hooks-usescrolldirection"
+      }
+    },
+    "hooks-usescrollposition": {
+      "id": "hooks-usescrollposition",
+      "name": "useScrollPosition",
+      "docgen": {
+        "$ref": "../services/core/docgen/hooks-usescrollposition.json#/components/hooks-usescrollposition"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/hooks-usescrollposition.json#/components/hooks-usescrollposition"
+      }
+    },
+    "hooks-usescrollspy": {
+      "id": "hooks-usescrollspy",
+      "name": "useScrollSpy",
+      "docgen": {
+        "$ref": "../services/core/docgen/hooks-usescrollspy.json#/components/hooks-usescrollspy"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/hooks-usescrollspy.json#/components/hooks-usescrollspy"
+      }
+    },
+    "hooks-usesessionstorage": {
+      "id": "hooks-usesessionstorage",
+      "name": "useSessionStorage",
+      "docgen": {
+        "$ref": "../services/core/docgen/hooks-usesessionstorage.json#/components/hooks-usesessionstorage"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/hooks-usesessionstorage.json#/components/hooks-usesessionstorage"
+      }
+    },
+    "hooks-usethrottle": {
+      "id": "hooks-usethrottle",
+      "name": "useThrottle",
+      "docgen": {
+        "$ref": "../services/core/docgen/hooks-usethrottle.json#/components/hooks-usethrottle"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/hooks-usethrottle.json#/components/hooks-usethrottle"
+      }
+    },
+    "hooks-useupdateeffect": {
+      "id": "hooks-useupdateeffect",
+      "name": "useUpdateEffect",
+      "docgen": {
+        "$ref": "../services/core/docgen/hooks-useupdateeffect.json#/components/hooks-useupdateeffect"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/hooks-useupdateeffect.json#/components/hooks-useupdateeffect"
+      }
+    },
+    "hooks-usevaluedebounce": {
+      "id": "hooks-usevaluedebounce",
+      "name": "useValueDebounce",
+      "docgen": {
+        "$ref": "../services/core/docgen/hooks-usevaluedebounce.json#/components/hooks-usevaluedebounce"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/hooks-usevaluedebounce.json#/components/hooks-usevaluedebounce"
+      }
+    },
+    "hooks-usevaluegate": {
+      "id": "hooks-usevaluegate",
+      "name": "useValueGate",
+      "docgen": {
+        "$ref": "../services/core/docgen/hooks-usevaluegate.json#/components/hooks-usevaluegate"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/hooks-usevaluegate.json#/components/hooks-usevaluegate"
+      }
+    },
+    "hooks-usevaluethrottle": {
+      "id": "hooks-usevaluethrottle",
+      "name": "useValueThrottle",
+      "docgen": {
+        "$ref": "../services/core/docgen/hooks-usevaluethrottle.json#/components/hooks-usevaluethrottle"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/hooks-usevaluethrottle.json#/components/hooks-usevaluethrottle"
+      }
+    },
+    "hooks-usevibration": {
+      "id": "hooks-usevibration",
+      "name": "useVibration",
+      "docgen": {
+        "$ref": "../services/core/docgen/hooks-usevibration.json#/components/hooks-usevibration"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/hooks-usevibration.json#/components/hooks-usevibration"
+      }
+    },
+    "hooks-usewindoweventlistener": {
+      "id": "hooks-usewindoweventlistener",
+      "name": "useWindowEventListener",
+      "docgen": {
+        "$ref": "../services/core/docgen/hooks-usewindoweventlistener.json#/components/hooks-usewindoweventlistener"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/hooks-usewindoweventlistener.json#/components/hooks-usewindoweventlistener"
+      }
+    }
+  },
+  "meta": {
+    "docgen": "react-component-meta",
+    "durationMs": 0
+  }
+}

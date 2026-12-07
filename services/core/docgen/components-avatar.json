@@ -1,0 +1,340 @@
+{
+  "components": {
+    "components-avatar": {
+      "id": "components-avatar",
+      "path": "./src/components/Avatar/Avatar.stories.tsx",
+      "name": "Avatar",
+      "description": "Avatar is used to represent users or things.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Avatar",
+        "exportName": "Avatar",
+        "filePath": "src/components/Avatar/index.ts",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Used to render icon or text elements inside the `Avatar` if `src` is not set.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AvatarProps",
+              "fileName": "src/components/Avatar/Avatar.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AvatarProps",
+                "fileName": "src/components/Avatar/Avatar.types.ts"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Class applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AvatarProps",
+              "fileName": "src/components/Avatar/Avatar.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AvatarProps",
+                "fileName": "src/components/Avatar/Avatar.types.ts"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Style applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AvatarProps",
+              "fileName": "src/components/Avatar/Avatar.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AvatarProps",
+                "fileName": "src/components/Avatar/Avatar.types.ts"
+              }
+            ]
+          },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"circle\" | \"square\"",
+              "value": [
+                {
+                  "value": "\"circle\""
+                },
+                {
+                  "value": "\"square\""
+                }
+              ]
+            },
+            "description": "Determines border variant of avatar.",
+            "defaultValue": {
+              "value": "square"
+            },
+            "parent": {
+              "name": "AvatarProps",
+              "fileName": "src/components/Avatar/Avatar.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AvatarProps",
+                "fileName": "src/components/Avatar/Avatar.types.ts"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Avatar size.",
+            "defaultValue": {
+              "value": "40"
+            },
+            "parent": {
+              "name": "AvatarProps",
+              "fileName": "src/components/Avatar/Avatar.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AvatarProps",
+                "fileName": "src/components/Avatar/Avatar.types.ts"
+              }
+            ]
+          },
+          "src": {
+            "name": "src",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The `src` attribute for the `img` element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AvatarProps",
+              "fileName": "src/components/Avatar/Avatar.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AvatarProps",
+                "fileName": "src/components/Avatar/Avatar.types.ts"
+              }
+            ]
+          },
+          "alt": {
+            "name": "alt",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The `alt` attribute for the `img` element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AvatarProps",
+              "fileName": "src/components/Avatar/Avatar.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AvatarProps",
+                "fileName": "src/components/Avatar/Avatar.types.ts"
+              }
+            ]
+          },
+          "outlined": {
+            "name": "outlined",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Determines if the avatar should be outlined.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AvatarProps",
+              "fileName": "src/components/Avatar/Avatar.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AvatarProps",
+                "fileName": "src/components/Avatar/Avatar.types.ts"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLDivElement> | undefined"
+            },
+            "description": "Allows getting a ref to the component instance.\nOnce the component unmounts, React will set `ref.current` to `null`\n(or call the ref with `null` if you passed a callback ref).",
+            "defaultValue": null,
+            "parent": {
+              "name": "RefAttributes",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "RefAttributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "Used to render icon or text elements inside the `Avatar` if `src` is not set.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "Class applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Style applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "Determines border variant of avatar.",
+          "type": {
+            "required": false,
+            "raw": "\"circle\" | \"square\"",
+            "name": "enum",
+            "value": [
+              "circle",
+              "square"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"circle\" | \"square\""
+            },
+            "defaultValue": {
+              "summary": "square"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "Avatar size.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "40"
+            }
+          }
+        },
+        "src": {
+          "name": "src",
+          "description": "The `src` attribute for the `img` element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "alt": {
+          "name": "alt",
+          "description": "The `alt` attribute for the `img` element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "outlined": {
+          "name": "outlined",
+          "description": "Determines if the avatar should be outlined.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "components": {
+    "hooks-usedebounce": {
+      "id": "hooks-usedebounce",
+      "name": "useDebounce",
+      "path": "./src/hooks/useDebounce/useDebounce.stories.tsx",
+      "import": "import { Checkbox, FormControlLabel, TextField } from '@esfront/react';",
+      "stories": {
+        "hooks-usedebounce--demo": {
+          "id": "hooks-usedebounce--demo",
+          "name": "Demo",
+          "snippet": "const Demo = function Render() {\n  const [value, setValue] = useState('');\n  const [leading, setLeading] = useState(false);\n  const [trailing, setTrailing] = useState(true);\n\n  const [debouncedValue, setDebouncedValue] = useState('');\n\n  useDebounce(\n    () => {\n      setDebouncedValue(value);\n    },\n    1000,\n    [value],\n    { leading, trailing }\n  );\n\n  return (\n    <div>\n      <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', maxWidth: '320px' }}>\n        <TextField\n          fullWidth\n          label=\"Value\"\n          size=\"500\"\n          value={value}\n          onChange={(event) => setValue(event.target.value)}\n        />\n\n        <FormControlLabel\n          control={<Checkbox checked={leading} onChange={(event) => setLeading(event.target.checked)} />}\n          label=\"Leading\"\n        />\n\n        <FormControlLabel\n          control={<Checkbox checked={trailing} onChange={(event) => setTrailing(event.target.checked)} />}\n          label=\"Trailing\"\n        />\n      </div>\n\n      <div className=\"body200 mt-8\">Debounced value: {debouncedValue}</div>\n    </div>\n  );\n};",
+          "template": [
+            "const Demo = function Render() {\n  const [value, setValue] = useState('');\n  const [leading, setLeading] = useState(false);\n  const [trailing, setTrailing] = useState(true);\n\n  const [debouncedValue, setDebouncedValue] = useState('');\n\n  useDebounce(\n    () => {\n      setDebouncedValue(value);\n    },\n    1000,\n    [value],\n    { leading, trailing }\n  );\n\n  return (\n    <div>\n      <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', maxWidth: '320px' }}>\n        <TextField\n          fullWidth\n          label=\"Value\"\n          size=\"500\"\n          value={value}\n          onChange={(event) => setValue(event.target.value)}\n        />\n\n        <FormControlLabel\n          control={<Checkbox checked={leading} onChange={(event) => setLeading(event.target.checked)} />}\n          label=\"Leading\"\n        />\n\n        <FormControlLabel\n          control={<Checkbox checked={trailing} onChange={(event) => setTrailing(event.target.checked)} />}\n          label=\"Trailing\"\n        />\n      </div>\n\n      <div className=\"body200 mt-8\">Debounced value: {debouncedValue}</div>\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

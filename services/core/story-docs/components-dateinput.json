@@ -1,0 +1,63 @@
+{
+  "components": {
+    "components-dateinput": {
+      "id": "components-dateinput",
+      "name": "DateInput",
+      "path": "./src/components/DateInput/DateInput.stories.tsx",
+      "import": "import {\n  DateInput,\n  DocsPage,\n  FormField,\n  FormFieldField,\n  FormFieldHelperText,\n  FormFieldLabel,\n} from '@esfront/react';\nimport { Markdown } from '@storybook/addon-docs/blocks';",
+      "stories": {
+        "components-dateinput--demo": {
+          "id": "components-dateinput--demo",
+          "name": "Demo",
+          "snippet": "const Demo = (args, context) => {\n  const [value, setValue] = useState<Date | null>(null);\n\n  const label = getLabelText(context);\n\n  return (\n    <div className=\"flex flex-col gap-8\">\n      <DateInput\n        aria-label={label}\n        value={value}\n        onChange={setValue}\n        maxDate={args.maxDate ? new Date(args.maxDate) : undefined}\n        minDate={args.minDate ? new Date(args.minDate) : undefined}\n      />\n      <div>{value ? value.toISOString() : 'null'}</div>\n    </div>\n  );\n};",
+          "template": [
+            "const Demo = (args, context) => {\n  const [value, setValue] = useState<Date | null>(null);\n\n  const label = getLabelText(context);\n\n  return (\n    <div className=\"flex flex-col gap-8\">\n      <DateInput",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n        aria-label={label}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n        value={value}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n        onChange={setValue}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "value",
+                "onChange",
+                "maxDate",
+                "minDate"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n        maxDate={args.maxDate ? new Date(args.maxDate) : undefined}\n        minDate={args.minDate ? new Date(args.minDate) : undefined}\n      />\n      <div>{value ? value.toISOString() : 'null'}</div>\n    </div>\n  );\n};"
+          ]
+        },
+        "components-dateinput--form-field-demo": {
+          "id": "components-dateinput--form-field-demo",
+          "name": "FormField",
+          "snippet": "const FormFieldDemo = function Render(_args, context) {\n  const [value, setValue] = useState<Date | null>(null);\n\n  return (\n    <DateField\n      required\n      helperText={getHelperText(context)}\n      label={getLabelText(context)}\n      value={value}\n      onChange={setValue}\n    />\n  );\n};",
+          "template": [
+            "const FormFieldDemo = function Render(_args, context) {\n  const [value, setValue] = useState<Date | null>(null);\n\n  return (\n    <DateField\n      required\n      helperText={getHelperText(context)}\n      label={getLabelText(context)}\n      value={value}\n      onChange={setValue}\n    />\n  );\n};"
+          ],
+          "description": "We can use `DateInput` with `FormField` components in order to build `DateField` component."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

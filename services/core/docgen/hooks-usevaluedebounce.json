@@ -1,0 +1,14 @@
+{
+  "components": {
+    "hooks-usevaluedebounce": {
+      "id": "hooks-usevaluedebounce",
+      "path": "./src/hooks/useValueDebounce/useValueDebounce.stories.tsx",
+      "name": "useValueDebounce",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nsrc/hooks/useValueDebounce/useValueDebounce.stories.tsx: (9:0)\n> 9 | const meta: Meta = {\n    | ^\n\n./src/hooks/useValueDebounce/useValueDebounce.stories.tsx:\nimport { useState } from 'react';\n\nimport { Meta, StoryObj } from '@storybook/react-vite';\n\nimport { useValueDebounce } from './useValueDebounce';\n\nimport { Checkbox, FormControlLabel, TextField } from '../../components';\n\nconst meta: Meta = {\n  tags: ['autodocs'],\n  title: 'Hooks/useValueDebounce',\n  parameters: {\n    references: ['useValueDebounce'],\n  },\n};\n\nexport default meta;\n\ntype Story = StoryObj;\n\nexport const Demo: Story = {\n  render: function Render() {\n    const [value, setValue] = useState('');\n    const [leading, setLeading] = useState(false);\n    const [trailing, setTrailing] = useState(true);\n\n    const debouncedValue = useValueDebounce(value, 1000, { leading, trailing });\n\n    return (\n      <div>\n        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', maxWidth: '320px' }}>\n          <TextField\n            fullWidth\n            label=\"Value\"\n            size=\"500\"\n            value={value}\n            onChange={(event) => setValue(event.target.value)}\n          />\n\n          <FormControlLabel\n            control={<Checkbox checked={leading} onChange={(event) => setLeading(event.target.checked)} />}\n            label=\"Leading\"\n          />\n\n          <FormControlLabel\n            control={<Checkbox checked={trailing} onChange={(event) => setTrailing(event.target.checked)} />}\n            label=\"Trailing\"\n          />\n        </div>\n\n        <div className=\"body200 mt-8\">Debounced value: {debouncedValue}</div>\n      </div>\n    );\n  },\n};\n"
+      }
+    }
+  }
+}

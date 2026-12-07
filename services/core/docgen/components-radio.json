@@ -1,0 +1,979 @@
+{
+  "components": {
+    "components-radio": {
+      "id": "components-radio",
+      "path": "./src/components/Radio/Radio.stories.tsx",
+      "name": "Radio",
+      "description": "Radio buttons allow the user to select a single option from a set.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Radio",
+        "exportName": "Radio",
+        "filePath": "src/components/Radio/Radio.tsx",
+        "props": {
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Class applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "RadioProps",
+              "fileName": "src/components/Radio/Radio.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "RadioProps",
+                "fileName": "src/components/Radio/Radio.types.ts"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Style applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "RadioProps",
+              "fileName": "src/components/Radio/Radio.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "RadioProps",
+                "fileName": "src/components/Radio/Radio.types.ts"
+              }
+            ]
+          },
+          "checked": {
+            "name": "checked",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the component is checked.",
+            "defaultValue": null,
+            "parent": {
+              "name": "RadioProps",
+              "fileName": "src/components/Radio/Radio.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "RadioProps",
+                "fileName": "src/components/Radio/Radio.types.ts"
+              }
+            ]
+          },
+          "error": {
+            "name": "error",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the component is error.",
+            "defaultValue": null,
+            "parent": {
+              "name": "RadioProps",
+              "fileName": "src/components/Radio/Radio.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "RadioProps",
+                "fileName": "src/components/Radio/Radio.types.ts"
+              }
+            ]
+          },
+          "checkedIcon": {
+            "name": "checkedIcon",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The icon to display when the component is checked.",
+            "defaultValue": null,
+            "parent": {
+              "name": "RadioProps",
+              "fileName": "src/components/Radio/Radio.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "RadioProps",
+                "fileName": "src/components/Radio/Radio.types.ts"
+              }
+            ]
+          },
+          "color": {
+            "name": "color",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"primary\" | \"secondary\" | \"success\" | \"warning\" | \"error\" | \"info\" | \"mono-a\" | \"mono-b\" | \"black\" | \"white\"",
+              "value": [
+                {
+                  "value": "\"primary\""
+                },
+                {
+                  "value": "\"secondary\""
+                },
+                {
+                  "value": "\"success\""
+                },
+                {
+                  "value": "\"warning\""
+                },
+                {
+                  "value": "\"error\""
+                },
+                {
+                  "value": "\"info\""
+                },
+                {
+                  "value": "\"mono-a\""
+                },
+                {
+                  "value": "\"mono-b\""
+                },
+                {
+                  "value": "\"black\""
+                },
+                {
+                  "value": "\"white\""
+                }
+              ]
+            },
+            "description": "The color of the component.",
+            "defaultValue": {
+              "value": "'primary'"
+            },
+            "parent": {
+              "name": "RadioProps",
+              "fileName": "src/components/Radio/Radio.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "RadioProps",
+                "fileName": "src/components/Radio/Radio.types.ts"
+              }
+            ]
+          },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"contained\" | \"outlined\" | \"hybrid\"",
+              "value": [
+                {
+                  "value": "\"contained\""
+                },
+                {
+                  "value": "\"outlined\""
+                },
+                {
+                  "value": "\"hybrid\""
+                }
+              ]
+            },
+            "description": "The variant of the component.",
+            "defaultValue": {
+              "value": "'contained'"
+            },
+            "parent": {
+              "name": "RadioProps",
+              "fileName": "src/components/Radio/Radio.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "RadioProps",
+                "fileName": "src/components/Radio/Radio.types.ts"
+              }
+            ]
+          },
+          "defaultChecked": {
+            "name": "defaultChecked",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "The default checked state. Use when the component is not controlled.",
+            "defaultValue": null,
+            "parent": {
+              "name": "RadioProps",
+              "fileName": "src/components/Radio/Radio.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "RadioProps",
+                "fileName": "src/components/Radio/Radio.types.ts"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the component is disabled.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "RadioProps",
+              "fileName": "src/components/Radio/Radio.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "RadioProps",
+                "fileName": "src/components/Radio/Radio.types.ts"
+              }
+            ]
+          },
+          "disableRipple": {
+            "name": "disableRipple",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the ripple effect is disabled.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "RadioProps",
+              "fileName": "src/components/Radio/Radio.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "RadioProps",
+                "fileName": "src/components/Radio/Radio.types.ts"
+              }
+            ]
+          },
+          "icon": {
+            "name": "icon",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The icon to display when the component is unchecked.",
+            "defaultValue": null,
+            "parent": {
+              "name": "RadioProps",
+              "fileName": "src/components/Radio/Radio.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "RadioProps",
+                "fileName": "src/components/Radio/Radio.types.ts"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The id of the `input` element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "RadioProps",
+              "fileName": "src/components/Radio/Radio.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "RadioProps",
+                "fileName": "src/components/Radio/Radio.types.ts"
+              }
+            ]
+          },
+          "name": {
+            "name": "name",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The name used to reference the value of the control.\nIf you don't provide this prop, it falls back to a randomly generated name.",
+            "defaultValue": null,
+            "parent": {
+              "name": "RadioProps",
+              "fileName": "src/components/Radio/Radio.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "RadioProps",
+                "fileName": "src/components/Radio/Radio.types.ts"
+              }
+            ]
+          },
+          "inputProps": {
+            "name": "inputProps",
+            "required": false,
+            "type": {
+              "name": "InputHTMLAttributes<HTMLInputElement>"
+            },
+            "description": "[Attributes] applied to the `input` element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "RadioProps",
+              "fileName": "src/components/Radio/Radio.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "RadioProps",
+                "fileName": "src/components/Radio/Radio.types.ts"
+              }
+            ]
+          },
+          "inputRef": {
+            "name": "inputRef",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLInputElement> | undefined"
+            },
+            "description": "Pass a ref to the `input` element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "RadioProps",
+              "fileName": "src/components/Radio/Radio.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "RadioProps",
+                "fileName": "src/components/Radio/Radio.types.ts"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": false,
+            "type": {
+              "name": "(event: ChangeEvent<HTMLInputElement, Element>) => void"
+            },
+            "description": "Callback fired when the state is changed.",
+            "defaultValue": null,
+            "parent": {
+              "name": "RadioProps",
+              "fileName": "src/components/Radio/Radio.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "RadioProps",
+                "fileName": "src/components/Radio/Radio.types.ts"
+              }
+            ]
+          },
+          "required": {
+            "name": "required",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the `input` element is required.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "RadioProps",
+              "fileName": "src/components/Radio/Radio.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "RadioProps",
+                "fileName": "src/components/Radio/Radio.types.ts"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"large\" | \"medium\" | \"small\"",
+              "value": [
+                {
+                  "value": "\"large\""
+                },
+                {
+                  "value": "\"medium\""
+                },
+                {
+                  "value": "\"small\""
+                }
+              ]
+            },
+            "description": "The size of the component.",
+            "defaultValue": {
+              "value": "'medium'"
+            },
+            "parent": {
+              "name": "RadioProps",
+              "fileName": "src/components/Radio/Radio.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "RadioProps",
+                "fileName": "src/components/Radio/Radio.types.ts"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "string | number | readonly string[] | undefined"
+            },
+            "description": "The value of the component. The DOM API casts this to a string.\nThe browser uses \"on\" as the default value.",
+            "defaultValue": null,
+            "parent": {
+              "name": "RadioProps",
+              "fileName": "src/components/Radio/Radio.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "RadioProps",
+                "fileName": "src/components/Radio/Radio.types.ts"
+              }
+            ]
+          },
+          "component": {
+            "name": "component",
+            "required": false,
+            "type": {
+              "name": "ElementType<any, keyof IntrinsicElements> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ButtonBaseProps",
+              "fileName": "src/components/ButtonBase/ButtonBase.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/ButtonBase/ButtonBase.types.ts"
+              }
+            ]
+          },
+          "autoFocus": {
+            "name": "autoFocus",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SwitchBaseProps",
+              "fileName": "src/components/SwitchBase/SwitchBase.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SwitchBaseProps",
+                "fileName": "src/components/SwitchBase/SwitchBase.types.ts"
+              }
+            ]
+          },
+          "edge": {
+            "name": "edge",
+            "required": false,
+            "type": {
+              "name": "false | \"start\" | \"end\" | undefined"
+            },
+            "description": "If given, uses a negative margin to counteract the padding on one\nside (this is often helpful for aligning the left or right\nside of the icon with content above or below, without ruining the border\nsize and shape).",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "SwitchBaseProps",
+              "fileName": "src/components/SwitchBase/SwitchBase.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SwitchBaseProps",
+                "fileName": "src/components/SwitchBase/SwitchBase.types.ts"
+              }
+            ]
+          },
+          "readOnly": {
+            "name": "readOnly",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SwitchBaseProps",
+              "fileName": "src/components/SwitchBase/SwitchBase.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SwitchBaseProps",
+                "fileName": "src/components/SwitchBase/SwitchBase.types.ts"
+              }
+            ]
+          },
+          "tabIndex": {
+            "name": "tabIndex",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SwitchBaseProps",
+              "fileName": "src/components/SwitchBase/SwitchBase.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SwitchBaseProps",
+                "fileName": "src/components/SwitchBase/SwitchBase.types.ts"
+              }
+            ]
+          },
+          "disableTouchRipple": {
+            "name": "disableTouchRipple",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If true, the touch ripple effect is disabled.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ButtonBaseOwnProps",
+              "fileName": "src/components/ButtonBase/ButtonBase.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ButtonBaseOwnProps",
+                "fileName": "src/components/ButtonBase/ButtonBase.types.ts"
+              }
+            ]
+          },
+          "TouchRippleProps": {
+            "name": "TouchRippleProps",
+            "required": false,
+            "type": {
+              "name": "Partial<Pick<TouchRippleParams, \"center\" | \"pressGrowDuration\" | \"minimumPressDuration\">>"
+            },
+            "description": "Props applied to the touch ripple component.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ButtonBaseOwnProps",
+              "fileName": "src/components/ButtonBase/ButtonBase.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ButtonBaseOwnProps",
+                "fileName": "src/components/ButtonBase/ButtonBase.types.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "className": {
+          "name": "className",
+          "description": "Class applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Style applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "checked": {
+          "name": "checked",
+          "description": "If `true`, the component is checked.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "error": {
+          "name": "error",
+          "description": "If `true`, the component is error.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "checkedIcon": {
+          "name": "checkedIcon",
+          "description": "The icon to display when the component is checked.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "color": {
+          "name": "color",
+          "description": "The color of the component.",
+          "type": {
+            "required": false,
+            "raw": "\"primary\" | \"secondary\" | \"success\" | \"warning\" | \"error\" | \"info\" | \"mono-a\" | \"mono-b\" | \"black\" | \"white\"",
+            "name": "enum",
+            "value": [
+              "primary",
+              "secondary",
+              "success",
+              "warning",
+              "error",
+              "info",
+              "mono-a",
+              "mono-b",
+              "black",
+              "white"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"primary\" | \"secondary\" | \"success\" | \"warning\" | \"error\" | \"info\" | \"mono-a\" | \"mono-b\" | \"black\" | \"white\""
+            },
+            "defaultValue": {
+              "summary": "'primary'"
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "The variant of the component.",
+          "type": {
+            "required": false,
+            "raw": "\"contained\" | \"outlined\" | \"hybrid\"",
+            "name": "enum",
+            "value": [
+              "contained",
+              "outlined",
+              "hybrid"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"contained\" | \"outlined\" | \"hybrid\""
+            },
+            "defaultValue": {
+              "summary": "'contained'"
+            }
+          }
+        },
+        "defaultChecked": {
+          "name": "defaultChecked",
+          "description": "The default checked state. Use when the component is not controlled.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "If `true`, the component is disabled.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "disableRipple": {
+          "name": "disableRipple",
+          "description": "If `true`, the ripple effect is disabled.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "icon": {
+          "name": "icon",
+          "description": "The icon to display when the component is unchecked.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "The id of the `input` element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "name": {
+          "name": "name",
+          "description": "The name used to reference the value of the control.\nIf you don't provide this prop, it falls back to a randomly generated name.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "inputProps": {
+          "name": "inputProps",
+          "description": "[Attributes] applied to the `input` element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "InputHTMLAttributes<HTMLInputElement>"
+          },
+          "table": {
+            "type": {
+              "summary": "InputHTMLAttributes<HTMLInputElement>"
+            }
+          }
+        },
+        "inputRef": {
+          "name": "inputRef",
+          "description": "Pass a ref to the `input` element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLInputElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLInputElement> | undefined"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "Callback fired when the state is changed.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(event: ChangeEvent<HTMLInputElement, Element>) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: ChangeEvent<HTMLInputElement, Element>) => void"
+            }
+          }
+        },
+        "required": {
+          "name": "required",
+          "description": "If `true`, the `input` element is required.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "The size of the component.",
+          "type": {
+            "required": false,
+            "raw": "\"large\" | \"medium\" | \"small\"",
+            "name": "enum",
+            "value": [
+              "large",
+              "medium",
+              "small"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"large\" | \"medium\" | \"small\""
+            },
+            "defaultValue": {
+              "summary": "'medium'"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "The value of the component. The DOM API casts this to a string.\nThe browser uses \"on\" as the default value.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | number | readonly string[] | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | number | readonly string[] | undefined"
+            }
+          }
+        },
+        "component": {
+          "name": "component",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ElementType<any, keyof IntrinsicElements> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "ElementType<any, keyof IntrinsicElements> | undefined"
+            }
+          }
+        },
+        "autoFocus": {
+          "name": "autoFocus",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "edge": {
+          "name": "edge",
+          "description": "If given, uses a negative margin to counteract the padding on one\nside (this is often helpful for aligning the left or right\nside of the icon with content above or below, without ruining the border\nsize and shape).",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "false | \"start\" | \"end\" | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "false | \"start\" | \"end\" | undefined"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "readOnly": {
+          "name": "readOnly",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "tabIndex": {
+          "name": "tabIndex",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "disableTouchRipple": {
+          "name": "disableTouchRipple",
+          "description": "If true, the touch ripple effect is disabled.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "TouchRippleProps": {
+          "name": "TouchRippleProps",
+          "description": "Props applied to the touch ripple component.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Partial<Pick<TouchRippleParams, \"center\" | \"pressGrowDuration\" | \"minimumPressDuration\">>"
+          },
+          "table": {
+            "type": {
+              "summary": "Partial<Pick<TouchRippleParams, \"center\" | \"pressGrowDuration\" | \"minimumPressDuration\">>"
+            }
+          }
+        }
+      }
+    }
+  }
+}

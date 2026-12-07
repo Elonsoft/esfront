@@ -1,0 +1,14 @@
+{
+  "components": {
+    "hooks-useonline": {
+      "id": "hooks-useonline",
+      "path": "./src/hooks/useOnLine/useOnLine.stories.tsx",
+      "name": "useOnLine",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nsrc/hooks/useOnLine/useOnLine.stories.tsx: (5:0)\n> 5 | const meta: Meta = {\n    | ^\n\n./src/hooks/useOnLine/useOnLine.stories.tsx:\nimport { Meta, StoryObj } from '@storybook/react-vite';\n\nimport { useOnLine } from './useOnLine';\n\nconst meta: Meta = {\n  tags: ['autodocs'],\n  title: 'Hooks/useOnLine',\n  parameters: {\n    references: ['useOnLine'],\n  },\n};\n\nexport default meta;\n\ntype Story = StoryObj;\n\nexport const Demo: Story = {\n  render: function Render() {\n    const isOnLine = useOnLine();\n\n    return (\n      <div className=\"body100\">\n        Network status is <b>{isOnLine ? 'ONLINE' : 'OFFLINE'}</b>.\n      </div>\n    );\n  },\n};\n"
+      }
+    }
+  }
+}

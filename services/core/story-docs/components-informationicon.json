@@ -1,0 +1,35 @@
+{
+  "components": {
+    "components-informationicon": {
+      "id": "components-informationicon",
+      "name": "InformationIcon",
+      "path": "./src/components/InformationIcon/InformationIcon.stories.tsx",
+      "import": "import { ClickAwayListener, InformationIcon, Tooltip } from '@esfront/react';",
+      "stories": {
+        "components-informationicon--demo": {
+          "id": "components-informationicon--demo",
+          "name": "Demo",
+          "snippet": "const Demo = (args, context) => {\n  const [open, toggleOpen] = useBoolean(false);\n\n  return (\n    <div\n      style={{\n        paddingTop: '40px',\n        display: 'flex',\n        alignItems: 'center',\n        gap: '16px',\n      }}\n    >\n      <Tooltip disableInteractive enterTouchDelay={0} placement=\"top-start\" title={getTooltipText(context)}>\n        <InformationIcon variant={args.variant} />\n      </Tooltip>\n\n      <ClickAwayListener onClickAway={() => toggleOpen(false)}>\n        <Tooltip\n          describeChild\n          disableFocusListener\n          disableHoverListener\n          disableInteractive\n          disableTouchListener\n          open={open}\n          placement=\"top\"\n          title={getTooltipText(context)}\n          onClose={() => toggleOpen(false)}\n        >\n          <InformationIcon component=\"button\" variant={args.variant} onClick={() => toggleOpen(true)} />\n        </Tooltip>\n      </ClickAwayListener>\n    </div>\n  );\n};",
+          "template": [
+            "const Demo = (args, context) => {\n  const [open, toggleOpen] = useBoolean(false);\n\n  return (\n    <div\n      style={{\n        paddingTop: '40px',\n        display: 'flex',\n        alignItems: 'center',\n        gap: '16px',\n      }}\n    >\n      <Tooltip disableInteractive enterTouchDelay={0} placement=\"top-start\" title={getTooltipText(context)}>\n        <InformationIcon",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant={args.variant}",
+              "space": " "
+            },
+            " />\n      </Tooltip>\n\n      <ClickAwayListener onClickAway={() => toggleOpen(false)}>\n        <Tooltip\n          describeChild\n          disableFocusListener\n          disableHoverListener\n          disableInteractive\n          disableTouchListener\n          open={open}\n          placement=\"top\"\n          title={getTooltipText(context)}\n          onClose={() => toggleOpen(false)}\n        >\n          <InformationIcon component=\"button\"",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant={args.variant}",
+              "space": " "
+            },
+            " onClick={() => toggleOpen(true)} />\n        </Tooltip>\n      </ClickAwayListener>\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

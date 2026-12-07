@@ -1,0 +1,14 @@
+{
+  "components": {
+    "hooks-usevibration": {
+      "id": "hooks-usevibration",
+      "path": "./src/hooks/useVibration/useVibration.stories.tsx",
+      "name": "useVibration",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nsrc/hooks/useVibration/useVibration.stories.tsx: (7:0)\n> 7 | const meta: Meta = {\n    | ^\n\n./src/hooks/useVibration/useVibration.stories.tsx:\nimport { Meta, StoryObj } from '@storybook/react-vite';\n\nimport { useVibration } from './useVibration';\n\nimport { Button } from '../../components/Button';\n\nconst meta: Meta = {\n  tags: ['autodocs'],\n  title: 'Hooks/useVibration',\n  parameters: {\n    references: ['useVibration'],\n  },\n};\n\nexport default meta;\n\ntype Story = StoryObj;\n\nexport const Demo: Story = {\n  render: function Render() {\n    const vibrate = useVibration();\n\n    const onVibrate = () => {\n      vibrate(200);\n    };\n\n    return (\n      <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', maxWidth: '320px' }}>\n        <Button color=\"primary\" size=\"400\" variant=\"contained\" onClick={onVibrate}>\n          Vibrate\n        </Button>\n      </div>\n    );\n  },\n};\n"
+      }
+    }
+  }
+}

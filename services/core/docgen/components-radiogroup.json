@@ -1,0 +1,188 @@
+{
+  "components": {
+    "components-radiogroup": {
+      "id": "components-radiogroup",
+      "path": "./src/components/RadioGroup/RadioGroup.stories.tsx",
+      "name": "RadioGroup",
+      "description": "Groups radio buttons so that only one of them can be selected at a time.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "RadioGroup",
+        "exportName": "RadioGroup",
+        "filePath": "src/components/RadioGroup/RadioGroup.tsx",
+        "props": {
+          "defaultValue": {
+            "name": "defaultValue",
+            "required": false,
+            "type": {
+              "name": "any"
+            },
+            "description": "The default value. Use when the component is not controlled.",
+            "defaultValue": null,
+            "parent": {
+              "name": "RadioGroupProps",
+              "fileName": "src/components/RadioGroup/RadioGroup.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "RadioGroupProps",
+                "fileName": "src/components/RadioGroup/RadioGroup.types.ts"
+              }
+            ]
+          },
+          "name": {
+            "name": "name",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The name used to reference the value of the control.\nIf you don't provide this prop, it falls back to a randomly generated name.",
+            "defaultValue": null,
+            "parent": {
+              "name": "RadioGroupProps",
+              "fileName": "src/components/RadioGroup/RadioGroup.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "RadioGroupProps",
+                "fileName": "src/components/RadioGroup/RadioGroup.types.ts"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": false,
+            "type": {
+              "name": "(event: ChangeEvent<HTMLInputElement, Element>, value: string) => void"
+            },
+            "description": "Callback fired when a radio button is selected.",
+            "defaultValue": null,
+            "parent": {
+              "name": "RadioGroupProps",
+              "fileName": "src/components/RadioGroup/RadioGroup.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "RadioGroupProps",
+                "fileName": "src/components/RadioGroup/RadioGroup.types.ts"
+              }
+            ]
+          },
+          "row": {
+            "name": "row",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Display the radio buttons in a row.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "RadioGroupProps",
+              "fileName": "src/components/RadioGroup/RadioGroup.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "RadioGroupProps",
+                "fileName": "src/components/RadioGroup/RadioGroup.types.ts"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "any"
+            },
+            "description": "Value of the selected radio button. The DOM API casts this to a string.",
+            "defaultValue": null,
+            "parent": {
+              "name": "RadioGroupProps",
+              "fileName": "src/components/RadioGroup/RadioGroup.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "RadioGroupProps",
+                "fileName": "src/components/RadioGroup/RadioGroup.types.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "defaultValue": {
+          "name": "defaultValue",
+          "description": "The default value. Use when the component is not controlled.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "any"
+          },
+          "table": {
+            "type": {
+              "summary": "any"
+            }
+          }
+        },
+        "name": {
+          "name": "name",
+          "description": "The name used to reference the value of the control.\nIf you don't provide this prop, it falls back to a randomly generated name.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "Callback fired when a radio button is selected.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(event: ChangeEvent<HTMLInputElement, Element>, value: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: ChangeEvent<HTMLInputElement, Element>, value: string) => void"
+            }
+          }
+        },
+        "row": {
+          "name": "row",
+          "description": "Display the radio buttons in a row.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "Value of the selected radio button. The DOM API casts this to a string.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "any"
+          },
+          "table": {
+            "type": {
+              "summary": "any"
+            }
+          }
+        }
+      }
+    }
+  }
+}

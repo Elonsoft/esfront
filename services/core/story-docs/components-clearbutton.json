@@ -1,0 +1,21 @@
+{
+  "components": {
+    "components-clearbutton": {
+      "id": "components-clearbutton",
+      "name": "ClearButton",
+      "path": "./src/components/ClearButton/ClearButton.stories.tsx",
+      "import": "import { ClearButton, FormFieldAdornment, TextField } from '@esfront/react';",
+      "stories": {
+        "components-clearbutton--demo": {
+          "id": "components-clearbutton--demo",
+          "name": "Demo",
+          "snippet": "const Demo = (args, context) => {\n  const locale = (context.globals.locale || 'en') as 'en' | 'ru';\n  return <DemoWrapper locale={locale} />;\n};",
+          "template": [
+            "const Demo = (args, context) => {\n  const locale = (context.globals.locale || 'en') as 'en' | 'ru';\n  return <DemoWrapper locale={locale} />;\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

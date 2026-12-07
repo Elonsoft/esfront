@@ -1,0 +1,20 @@
+{
+  "components": {
+    "hooks-usedragover": {
+      "id": "hooks-usedragover",
+      "name": "useDragOver",
+      "path": "./src/hooks/useDragOver/useDragOver.stories.tsx",
+      "stories": {
+        "hooks-usedragover--demo": {
+          "id": "hooks-usedragover--demo",
+          "name": "Demo",
+          "snippet": "const Demo = function Render() {\n  const { isDragOver, ...props } = useDragOver();\n\n  return (\n    <div\n      className=\"body100\"\n      style={{\n        padding: '16px',\n        border: '1px dashed var(--es-mono-a-a500)',\n        borderRadius: '2px',\n        backgroundColor: isDragOver ? 'var(--es-mono-a-a50)' : 'transparent',\n      }}\n      {...props}\n    >\n      Drag&apos;n&apos;Drop\n    </div>\n  );\n};",
+          "template": [
+            "const Demo = function Render() {\n  const { isDragOver, ...props } = useDragOver();\n\n  return (\n    <div\n      className=\"body100\"\n      style={{\n        padding: '16px',\n        border: '1px dashed var(--es-mono-a-a500)',\n        borderRadius: '2px',\n        backgroundColor: isDragOver ? 'var(--es-mono-a-a50)' : 'transparent',\n      }}\n      {...props}\n    >\n      Drag&apos;n&apos;Drop\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

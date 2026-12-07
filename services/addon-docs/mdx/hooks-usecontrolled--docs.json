@@ -1,0 +1,18 @@
+{
+  "components": {
+    "hooks-usecontrolled--docs": {
+      "id": "hooks-usecontrolled--docs",
+      "name": "hooks-usecontrolled--docs",
+      "docs": {
+        "hooks-usecontrolled--docs": {
+          "id": "hooks-usecontrolled--docs",
+          "name": "Docs",
+          "path": "./src/hooks/useControlled/useControlled.mdx",
+          "title": "Hooks/useControlled",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport { DocsTabs } from '~storybook/components/DocsTabs';\n\n<Meta title=\"Hooks/useControlled\" />\n\n# useControlled\n\n<DocsTabs references={['useControlled']} />\n",
+          "summary": "# useControlled"
+        }
+      }
+    }
+  }
+}

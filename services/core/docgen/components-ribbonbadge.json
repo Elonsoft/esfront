@@ -1,0 +1,206 @@
+{
+  "components": {
+    "components-ribbonbadge": {
+      "id": "components-ribbonbadge",
+      "path": "./src/components/RibbonBadge/RibbonBadge.stories.tsx",
+      "name": "RibbonBadge",
+      "description": "A badge shaped like a ribbon, anchored to the left or the right edge of its container.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "RibbonBadge",
+        "exportName": "RibbonBadge",
+        "filePath": "src/components/RibbonBadge/RibbonBadge.tsx",
+        "props": {
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Class applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "RibbonBadgeTypeMap",
+              "fileName": "src/components/RibbonBadge/RibbonBadge.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/RibbonBadge/RibbonBadge.types.ts"
+              }
+            ]
+          },
+          "orientation": {
+            "name": "orientation",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"left\" | \"right\"",
+              "value": [
+                {
+                  "value": "\"left\""
+                },
+                {
+                  "value": "\"right\""
+                }
+              ]
+            },
+            "description": "Badge orientation.",
+            "defaultValue": {
+              "value": "left"
+            },
+            "parent": {
+              "name": "RibbonBadgeTypeMap",
+              "fileName": "src/components/RibbonBadge/RibbonBadge.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/RibbonBadge/RibbonBadge.types.ts"
+              }
+            ]
+          },
+          "color": {
+            "name": "color",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"error\" | \"info\" | \"mono-b-500\" | \"primary\" | \"secondary\" | \"success\" | \"warning\"",
+              "value": [
+                {
+                  "value": "\"error\""
+                },
+                {
+                  "value": "\"info\""
+                },
+                {
+                  "value": "\"mono-b-500\""
+                },
+                {
+                  "value": "\"primary\""
+                },
+                {
+                  "value": "\"secondary\""
+                },
+                {
+                  "value": "\"success\""
+                },
+                {
+                  "value": "\"warning\""
+                }
+              ]
+            },
+            "description": "Badge variant.",
+            "defaultValue": {
+              "value": "success"
+            },
+            "parent": {
+              "name": "RibbonBadgeTypeMap",
+              "fileName": "src/components/RibbonBadge/RibbonBadge.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/RibbonBadge/RibbonBadge.types.ts"
+              }
+            ]
+          },
+          "clickable": {
+            "name": "clickable",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the badge will appear clickable, even if the onClick prop is not defined.\nIf `false`, the badge will not appear clickable, even if onClick prop is defined.",
+            "defaultValue": null,
+            "parent": {
+              "name": "RibbonBadgeTypeMap",
+              "fileName": "src/components/RibbonBadge/RibbonBadge.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/RibbonBadge/RibbonBadge.types.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "className": {
+          "name": "className",
+          "description": "Class applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "orientation": {
+          "name": "orientation",
+          "description": "Badge orientation.",
+          "type": {
+            "required": false,
+            "raw": "\"left\" | \"right\"",
+            "name": "enum",
+            "value": [
+              "left",
+              "right"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"left\" | \"right\""
+            },
+            "defaultValue": {
+              "summary": "left"
+            }
+          }
+        },
+        "color": {
+          "name": "color",
+          "description": "Badge variant.",
+          "type": {
+            "required": false,
+            "raw": "\"error\" | \"info\" | \"mono-b-500\" | \"primary\" | \"secondary\" | \"success\" | \"warning\"",
+            "name": "enum",
+            "value": [
+              "error",
+              "info",
+              "mono-b-500",
+              "primary",
+              "secondary",
+              "success",
+              "warning"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"error\" | \"info\" | \"mono-b-500\" | \"primary\" | \"secondary\" | \"success\" | \"warning\""
+            },
+            "defaultValue": {
+              "summary": "success"
+            }
+          }
+        },
+        "clickable": {
+          "name": "clickable",
+          "description": "If `true`, the badge will appear clickable, even if the onClick prop is not defined.\nIf `false`, the badge will not appear clickable, even if onClick prop is defined.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

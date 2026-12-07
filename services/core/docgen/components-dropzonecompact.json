@@ -1,0 +1,288 @@
+{
+  "components": {
+    "components-dropzonecompact": {
+      "id": "components-dropzonecompact",
+      "path": "./src/components/DropzoneCompact/DropzoneCompact.stories.tsx",
+      "name": "DropzoneCompact",
+      "description": "This component allows to create droppable area when using dnd.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "DropzoneCompact",
+        "exportName": "DropzoneCompact",
+        "filePath": "src/components/DropzoneCompact/index.ts",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DropzoneCompactProps",
+              "fileName": "src/components/DropzoneCompact/DropzoneCompact.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DropzoneCompactProps",
+                "fileName": "src/components/DropzoneCompact/DropzoneCompact.types.ts"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Class applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DropzoneCompactProps",
+              "fileName": "src/components/DropzoneCompact/DropzoneCompact.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DropzoneCompactProps",
+                "fileName": "src/components/DropzoneCompact/DropzoneCompact.types.ts"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Style applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DropzoneCompactProps",
+              "fileName": "src/components/DropzoneCompact/DropzoneCompact.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DropzoneCompactProps",
+                "fileName": "src/components/DropzoneCompact/DropzoneCompact.types.ts"
+              }
+            ]
+          },
+          "onDragEnter": {
+            "name": "onDragEnter",
+            "required": false,
+            "type": {
+              "name": "(event: DragEvent<HTMLDivElement>) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DropzoneCompactProps",
+              "fileName": "src/components/DropzoneCompact/DropzoneCompact.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DropzoneCompactProps",
+                "fileName": "src/components/DropzoneCompact/DropzoneCompact.types.ts"
+              }
+            ]
+          },
+          "onDragLeave": {
+            "name": "onDragLeave",
+            "required": false,
+            "type": {
+              "name": "(event: DragEvent<HTMLDivElement>) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DropzoneCompactProps",
+              "fileName": "src/components/DropzoneCompact/DropzoneCompact.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DropzoneCompactProps",
+                "fileName": "src/components/DropzoneCompact/DropzoneCompact.types.ts"
+              }
+            ]
+          },
+          "onDragOver": {
+            "name": "onDragOver",
+            "required": false,
+            "type": {
+              "name": "(event: DragEvent<HTMLDivElement>) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DropzoneCompactProps",
+              "fileName": "src/components/DropzoneCompact/DropzoneCompact.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DropzoneCompactProps",
+                "fileName": "src/components/DropzoneCompact/DropzoneCompact.types.ts"
+              }
+            ]
+          },
+          "onDrop": {
+            "name": "onDrop",
+            "required": false,
+            "type": {
+              "name": "(event: DragEvent<HTMLDivElement>) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DropzoneCompactProps",
+              "fileName": "src/components/DropzoneCompact/DropzoneCompact.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DropzoneCompactProps",
+                "fileName": "src/components/DropzoneCompact/DropzoneCompact.types.ts"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLDivElement> | undefined"
+            },
+            "description": "Allows getting a ref to the component instance.\nOnce the component unmounts, React will set `ref.current` to `null`\n(or call the ref with `null` if you passed a callback ref).",
+            "defaultValue": null,
+            "parent": {
+              "name": "RefAttributes",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "RefAttributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "Class applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Style applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "onDragEnter": {
+          "name": "onDragEnter",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(event: DragEvent<HTMLDivElement>) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: DragEvent<HTMLDivElement>) => void"
+            }
+          }
+        },
+        "onDragLeave": {
+          "name": "onDragLeave",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(event: DragEvent<HTMLDivElement>) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: DragEvent<HTMLDivElement>) => void"
+            }
+          }
+        },
+        "onDragOver": {
+          "name": "onDragOver",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(event: DragEvent<HTMLDivElement>) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: DragEvent<HTMLDivElement>) => void"
+            }
+          }
+        },
+        "onDrop": {
+          "name": "onDrop",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(event: DragEvent<HTMLDivElement>) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: DragEvent<HTMLDivElement>) => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

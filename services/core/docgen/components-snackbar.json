@@ -1,0 +1,630 @@
+{
+  "components": {
+    "components-snackbar": {
+      "id": "components-snackbar",
+      "path": "./src/components/Snackbar/Snackbar.stories.tsx",
+      "name": "Snackbar",
+      "description": "Snackbar is used for brief notifications of processes that have been or will be performed.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Snackbar",
+        "exportName": "Snackbar",
+        "filePath": "src/components/Snackbar/index.ts",
+        "props": {
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Class applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SnackbarProps",
+              "fileName": "src/components/Snackbar/Snackbar.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SnackbarProps",
+                "fileName": "src/components/Snackbar/Snackbar.types.ts"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Style applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SnackbarProps",
+              "fileName": "src/components/Snackbar/Snackbar.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SnackbarProps",
+                "fileName": "src/components/Snackbar/Snackbar.types.ts"
+              }
+            ]
+          },
+          "heading": {
+            "name": "heading",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SnackbarProps",
+              "fileName": "src/components/Snackbar/Snackbar.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SnackbarProps",
+                "fileName": "src/components/Snackbar/Snackbar.types.ts"
+              }
+            ]
+          },
+          "message": {
+            "name": "message",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SnackbarProps",
+              "fileName": "src/components/Snackbar/Snackbar.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SnackbarProps",
+                "fileName": "src/components/Snackbar/Snackbar.types.ts"
+              }
+            ]
+          },
+          "icon": {
+            "name": "icon",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The icon to display.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SnackbarProps",
+              "fileName": "src/components/Snackbar/Snackbar.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SnackbarProps",
+                "fileName": "src/components/Snackbar/Snackbar.types.ts"
+              }
+            ]
+          },
+          "action": {
+            "name": "action",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The action to display. It renders after the message, at the end of the snackbar.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SnackbarProps",
+              "fileName": "src/components/Snackbar/Snackbar.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SnackbarProps",
+                "fileName": "src/components/Snackbar/Snackbar.types.ts"
+              }
+            ]
+          },
+          "autoHideDuration": {
+            "name": "autoHideDuration",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SnackbarProps",
+              "fileName": "src/components/Snackbar/Snackbar.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SnackbarProps",
+                "fileName": "src/components/Snackbar/Snackbar.types.ts"
+              }
+            ]
+          },
+          "persist": {
+            "name": "persist",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Snackbar stays on the screen, unless it is dismissed.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SnackbarProps",
+              "fileName": "src/components/Snackbar/Snackbar.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SnackbarProps",
+                "fileName": "src/components/Snackbar/Snackbar.types.ts"
+              }
+            ]
+          },
+          "progress": {
+            "name": "progress",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If true, the hide progress is shown.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SnackbarProps",
+              "fileName": "src/components/Snackbar/Snackbar.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SnackbarProps",
+                "fileName": "src/components/Snackbar/Snackbar.types.ts"
+              }
+            ]
+          },
+          "severity": {
+            "name": "severity",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"default\" | \"error\" | \"info\" | \"success\" | \"warning\"",
+              "value": [
+                {
+                  "value": "\"default\""
+                },
+                {
+                  "value": "\"error\""
+                },
+                {
+                  "value": "\"info\""
+                },
+                {
+                  "value": "\"success\""
+                },
+                {
+                  "value": "\"warning\""
+                }
+              ]
+            },
+            "description": "The severity of the snackbar. This defines the color and icon used.",
+            "defaultValue": {
+              "value": "'default'"
+            },
+            "parent": {
+              "name": "SnackbarProps",
+              "fileName": "src/components/Snackbar/Snackbar.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SnackbarProps",
+                "fileName": "src/components/Snackbar/Snackbar.types.ts"
+              }
+            ]
+          },
+          "color": {
+            "name": "color",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"error\" | \"info\" | \"mono-a\" | \"success\" | \"warning\"",
+              "value": [
+                {
+                  "value": "\"error\""
+                },
+                {
+                  "value": "\"info\""
+                },
+                {
+                  "value": "\"mono-a\""
+                },
+                {
+                  "value": "\"success\""
+                },
+                {
+                  "value": "\"warning\""
+                }
+              ]
+            },
+            "description": "The color of the component. Unless provided, the value is taken from the `severity` prop.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SnackbarProps",
+              "fileName": "src/components/Snackbar/Snackbar.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SnackbarProps",
+                "fileName": "src/components/Snackbar/Snackbar.types.ts"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"l\" | \"m\" | \"s\" | \"xl\"",
+              "value": [
+                {
+                  "value": "\"l\""
+                },
+                {
+                  "value": "\"m\""
+                },
+                {
+                  "value": "\"s\""
+                },
+                {
+                  "value": "\"xl\""
+                }
+              ]
+            },
+            "description": "The size of the component.",
+            "defaultValue": {
+              "value": "'40'"
+            },
+            "parent": {
+              "name": "SnackbarProps",
+              "fileName": "src/components/Snackbar/Snackbar.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SnackbarProps",
+                "fileName": "src/components/Snackbar/Snackbar.types.ts"
+              }
+            ]
+          },
+          "colorMapping": {
+            "name": "colorMapping",
+            "required": false,
+            "type": {
+              "name": "Record<SnackbarPropsSeverity, SnackbarPropsColor>"
+            },
+            "description": "The component maps the severity prop to a range of different icons.\nIf you wish to change this mapping, you can provide your own.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SnackbarProps",
+              "fileName": "src/components/Snackbar/Snackbar.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SnackbarProps",
+                "fileName": "src/components/Snackbar/Snackbar.types.ts"
+              }
+            ]
+          },
+          "iconMapping": {
+            "name": "iconMapping",
+            "required": false,
+            "type": {
+              "name": "Record<SnackbarPropsSeverity, ReactNode>"
+            },
+            "description": "The component maps the severity prop to a range of different icons.\nIf you wish to change this mapping, you can provide your own.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SnackbarProps",
+              "fileName": "src/components/Snackbar/Snackbar.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SnackbarProps",
+                "fileName": "src/components/Snackbar/Snackbar.types.ts"
+              }
+            ]
+          },
+          "onClose": {
+            "name": "onClose",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SnackbarProps",
+              "fileName": "src/components/Snackbar/Snackbar.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SnackbarProps",
+                "fileName": "src/components/Snackbar/Snackbar.types.ts"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLDivElement> | undefined"
+            },
+            "description": "Allows getting a ref to the component instance.\nOnce the component unmounts, React will set `ref.current` to `null`\n(or call the ref with `null` if you passed a callback ref).",
+            "defaultValue": null,
+            "parent": {
+              "name": "RefAttributes",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "RefAttributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "className": {
+          "name": "className",
+          "description": "Class applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Style applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "heading": {
+          "name": "heading",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "message": {
+          "name": "message",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "icon": {
+          "name": "icon",
+          "description": "The icon to display.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "action": {
+          "name": "action",
+          "description": "The action to display. It renders after the message, at the end of the snackbar.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "autoHideDuration": {
+          "name": "autoHideDuration",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "persist": {
+          "name": "persist",
+          "description": "Snackbar stays on the screen, unless it is dismissed.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "progress": {
+          "name": "progress",
+          "description": "If true, the hide progress is shown.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "severity": {
+          "name": "severity",
+          "description": "The severity of the snackbar. This defines the color and icon used.",
+          "type": {
+            "required": false,
+            "raw": "\"default\" | \"error\" | \"info\" | \"success\" | \"warning\"",
+            "name": "enum",
+            "value": [
+              "default",
+              "error",
+              "info",
+              "success",
+              "warning"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"default\" | \"error\" | \"info\" | \"success\" | \"warning\""
+            },
+            "defaultValue": {
+              "summary": "'default'"
+            }
+          }
+        },
+        "color": {
+          "name": "color",
+          "description": "The color of the component. Unless provided, the value is taken from the `severity` prop.",
+          "type": {
+            "required": false,
+            "raw": "\"error\" | \"info\" | \"mono-a\" | \"success\" | \"warning\"",
+            "name": "enum",
+            "value": [
+              "error",
+              "info",
+              "mono-a",
+              "success",
+              "warning"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"error\" | \"info\" | \"mono-a\" | \"success\" | \"warning\""
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "The size of the component.",
+          "type": {
+            "required": false,
+            "raw": "\"l\" | \"m\" | \"s\" | \"xl\"",
+            "name": "enum",
+            "value": [
+              "l",
+              "m",
+              "s",
+              "xl"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"l\" | \"m\" | \"s\" | \"xl\""
+            },
+            "defaultValue": {
+              "summary": "'40'"
+            }
+          }
+        },
+        "colorMapping": {
+          "name": "colorMapping",
+          "description": "The component maps the severity prop to a range of different icons.\nIf you wish to change this mapping, you can provide your own.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Record<SnackbarPropsSeverity, SnackbarPropsColor>"
+          },
+          "table": {
+            "type": {
+              "summary": "Record<SnackbarPropsSeverity, SnackbarPropsColor>"
+            }
+          }
+        },
+        "iconMapping": {
+          "name": "iconMapping",
+          "description": "The component maps the severity prop to a range of different icons.\nIf you wish to change this mapping, you can provide your own.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Record<SnackbarPropsSeverity, ReactNode>"
+          },
+          "table": {
+            "type": {
+              "summary": "Record<SnackbarPropsSeverity, ReactNode>"
+            }
+          }
+        },
+        "onClose": {
+          "name": "onClose",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

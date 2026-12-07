@@ -1,0 +1,52 @@
+{
+  "components": {
+    "components-ribbonbadge": {
+      "id": "components-ribbonbadge",
+      "name": "RibbonBadge",
+      "path": "./src/components/RibbonBadge/RibbonBadge.stories.tsx",
+      "import": "import { RibbonBadge } from '@esfront/react';",
+      "stories": {
+        "components-ribbonbadge--demo": {
+          "id": "components-ribbonbadge--demo",
+          "name": "Demo",
+          "snippet": "const Demo = () => {\n  return <RibbonBadge orientation=\"left\" color=\"success\">text</RibbonBadge>;\n};",
+          "template": [
+            "const Demo = () => {\n  return <RibbonBadge",
+            {
+              "kind": "attr",
+              "arg": "orientation",
+              "text": " orientation=\"left\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "color",
+              "text": " color=\"success\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "orientation",
+                "color",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "text"
+            },
+            "</RibbonBadge>;\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

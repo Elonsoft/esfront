@@ -1,0 +1,325 @@
+{
+  "components": {
+    "components-tag": {
+      "id": "components-tag",
+      "path": "./src/components/Tag/Tag.stories.tsx",
+      "name": "Tag",
+      "description": "The Tag component is used to categorize content.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Tag",
+        "exportName": "Tag",
+        "filePath": "src/components/Tag/Tag.tsx",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The content of the component.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TagTypeMap",
+              "fileName": "src/components/Tag/Tag.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/Tag/Tag.types.ts"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Class applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TagTypeMap",
+              "fileName": "src/components/Tag/Tag.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/Tag/Tag.types.ts"
+              }
+            ]
+          },
+          "color": {
+            "name": "color",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"black\" | \"error\" | \"info\" | \"mono-a\" | \"mono-b\" | \"primary\" | \"secondary\" | \"success\" | \"tertiary\" | \"warning\" | \"white\"",
+              "value": [
+                {
+                  "value": "\"black\""
+                },
+                {
+                  "value": "\"error\""
+                },
+                {
+                  "value": "\"info\""
+                },
+                {
+                  "value": "\"mono-a\""
+                },
+                {
+                  "value": "\"mono-b\""
+                },
+                {
+                  "value": "\"primary\""
+                },
+                {
+                  "value": "\"secondary\""
+                },
+                {
+                  "value": "\"success\""
+                },
+                {
+                  "value": "\"tertiary\""
+                },
+                {
+                  "value": "\"warning\""
+                },
+                {
+                  "value": "\"white\""
+                }
+              ]
+            },
+            "description": "The color of the component.",
+            "defaultValue": {
+              "value": "'primary'"
+            },
+            "parent": {
+              "name": "TagTypeMap",
+              "fileName": "src/components/Tag/Tag.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/Tag/Tag.types.ts"
+              }
+            ]
+          },
+          "startIcon": {
+            "name": "startIcon",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Element placed before the children.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TagTypeMap",
+              "fileName": "src/components/Tag/Tag.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/Tag/Tag.types.ts"
+              }
+            ]
+          },
+          "endIcon": {
+            "name": "endIcon",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Element placed after the children.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TagTypeMap",
+              "fileName": "src/components/Tag/Tag.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/Tag/Tag.types.ts"
+              }
+            ]
+          },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"overline\" | \"caption\"",
+              "value": [
+                {
+                  "value": "\"overline\""
+                },
+                {
+                  "value": "\"caption\""
+                }
+              ]
+            },
+            "description": "Applies the theme typography styles.",
+            "defaultValue": {
+              "value": "'overline'"
+            },
+            "parent": {
+              "name": "TagTypeMap",
+              "fileName": "src/components/Tag/Tag.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/Tag/Tag.types.ts"
+              }
+            ]
+          },
+          "clickable": {
+            "name": "clickable",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the tag will appear clickable, even if the onClick prop is not defined. If `false`, the tag will not appear clickable, even if onClick prop is defined.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "TagTypeMap",
+              "fileName": "src/components/Tag/Tag.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/Tag/Tag.types.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "The content of the component.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "Class applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "color": {
+          "name": "color",
+          "description": "The color of the component.",
+          "type": {
+            "required": false,
+            "raw": "\"black\" | \"error\" | \"info\" | \"mono-a\" | \"mono-b\" | \"primary\" | \"secondary\" | \"success\" | \"tertiary\" | \"warning\" | \"white\"",
+            "name": "enum",
+            "value": [
+              "black",
+              "error",
+              "info",
+              "mono-a",
+              "mono-b",
+              "primary",
+              "secondary",
+              "success",
+              "tertiary",
+              "warning",
+              "white"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"black\" | \"error\" | \"info\" | \"mono-a\" | \"mono-b\" | \"primary\" | \"secondary\" | \"success\" | \"tertiary\" | \"warning\" | \"white\""
+            },
+            "defaultValue": {
+              "summary": "'primary'"
+            }
+          }
+        },
+        "startIcon": {
+          "name": "startIcon",
+          "description": "Element placed before the children.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "endIcon": {
+          "name": "endIcon",
+          "description": "Element placed after the children.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "Applies the theme typography styles.",
+          "type": {
+            "required": false,
+            "raw": "\"overline\" | \"caption\"",
+            "name": "enum",
+            "value": [
+              "overline",
+              "caption"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"overline\" | \"caption\""
+            },
+            "defaultValue": {
+              "summary": "'overline'"
+            }
+          }
+        },
+        "clickable": {
+          "name": "clickable",
+          "description": "If `true`, the tag will appear clickable, even if the onClick prop is not defined. If `false`, the tag will not appear clickable, even if onClick prop is defined.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "components": {
+    "components-emptystatecompact": {
+      "id": "components-emptystatecompact",
+      "name": "EmptyStateCompact",
+      "path": "./src/components/EmptyStateCompact/EmptyStateCompact.stories.tsx",
+      "import": "import { EmptyStateCompact } from '@esfront/react';",
+      "stories": {
+        "components-emptystatecompact--demo": {
+          "id": "components-emptystatecompact--demo",
+          "name": "Demo",
+          "snippet": "const Demo = (args, context) => {\n  return <EmptyStateCompact> {getChildren(args, context)}</EmptyStateCompact>;\n};",
+          "template": [
+            "const Demo = (args, context) => {\n  return <EmptyStateCompact> {getChildren(args, context)}</EmptyStateCompact>;\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

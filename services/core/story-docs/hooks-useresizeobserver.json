@@ -1,0 +1,20 @@
+{
+  "components": {
+    "hooks-useresizeobserver": {
+      "id": "hooks-useresizeobserver",
+      "name": "useResizeObserver",
+      "path": "./src/hooks/useResizeObserver/useResizeObserver.stories.tsx",
+      "stories": {
+        "hooks-useresizeobserver--demo": {
+          "id": "hooks-useresizeobserver--demo",
+          "name": "Demo",
+          "snippet": "const Demo = function Render() {\n  const [height, setHeight] = useState(0);\n  const ref = useRef<HTMLDetailsElement | null>(null);\n\n  useResizeObserver(ref, () => {\n    if (ref.current) {\n      setHeight(ref.current.clientHeight);\n    }\n  });\n\n  return (\n    <div className=\"body100\">\n      <div className=\"mb-8\">Height of the element is {height} PX.</div>\n      <details ref={ref}>\n        <summary>Click here in order to change element&apos;s height.</summary>\n        <div>\n          <code>ResizeObserver</code> is triggered upon this text&apos;s visibility change.\n        </div>\n      </details>\n    </div>\n  );\n};",
+          "template": [
+            "const Demo = function Render() {\n  const [height, setHeight] = useState(0);\n  const ref = useRef<HTMLDetailsElement | null>(null);\n\n  useResizeObserver(ref, () => {\n    if (ref.current) {\n      setHeight(ref.current.clientHeight);\n    }\n  });\n\n  return (\n    <div className=\"body100\">\n      <div className=\"mb-8\">Height of the element is {height} PX.</div>\n      <details ref={ref}>\n        <summary>Click here in order to change element&apos;s height.</summary>\n        <div>\n          <code>ResizeObserver</code> is triggered upon this text&apos;s visibility change.\n        </div>\n      </details>\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,38 @@
+{
+  "components": {
+    "components-checkbox": {
+      "id": "components-checkbox",
+      "name": "Checkbox",
+      "path": "./src/components/Checkbox/Checkbox.stories.tsx",
+      "import": "import { Checkbox } from '@esfront/react';",
+      "stories": {
+        "components-checkbox--demo": {
+          "id": "components-checkbox--demo",
+          "name": "Demo",
+          "snippet": "const Demo = () => {\n  return <Checkbox color=\"primary\" />;\n};",
+          "template": [
+            "const Demo = () => {\n  return <Checkbox",
+            {
+              "kind": "attr",
+              "arg": "color",
+              "text": " color=\"primary\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "color"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

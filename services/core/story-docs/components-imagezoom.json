@@ -1,0 +1,54 @@
+{
+  "components": {
+    "components-imagezoom": {
+      "id": "components-imagezoom",
+      "name": "ImageZoom",
+      "path": "./src/components/ImageZoom/ImageZoom.stories.tsx",
+      "import": "import { Button, IconMinusLineW400, IconPlusLineW400, ImageZoom } from '@esfront/react';",
+      "stories": {
+        "components-imagezoom--demo": {
+          "id": "components-imagezoom--demo",
+          "name": "Demo",
+          "snippet": "const Demo = () => {\n  return (\n    <ImageZoom\n      style={{\n        boxShadow: '0 0 0 1px var(--es-mono-a-500)',\n        maxWidth: '400px',\n        width: '100%',\n      }}\n    >\n      <img alt=\"\" src=\"./image-zoom/1.jpg\" />\n    </ImageZoom>\n  );\n};",
+          "template": [
+            "const Demo = () => {\n  return (\n    <ImageZoom",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "style",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n      style={{\n        boxShadow: '0 0 0 1px var(--es-mono-a-500)',\n        maxWidth: '400px',\n        width: '100%',\n      }}\n    >\n      <img alt=\"\" src=\"./image-zoom/1.jpg\" />\n    </ImageZoom>\n  );\n};"
+          ]
+        },
+        "components-imagezoom--imperative-actions": {
+          "id": "components-imagezoom--imperative-actions",
+          "name": "Imperative Actions",
+          "snippet": "const ImperativeActions = () => {\n  const actions = useRef<ImageZoomImperativeActions | null>(null);\n\n  return (\n    <div>\n      <div style={{ display: 'flex', gap: '8px', marginBottom: '8px' }}>\n        <Button\n          aria-label={context.globals.locale === 'ru' ? 'Приблизить' : 'Zoom In'}\n          variant=\"outlined\"\n          onClick={() => actions.current?.setScale(actions.current?.getScale() + 1, true)}\n        >\n          <IconPlusLineW400 />\n        </Button>\n        <Button\n          aria-label={context.globals.locale === 'ru' ? 'Отдалить' : 'Zoom Out'}\n          variant=\"outlined\"\n          onClick={() => actions.current?.setScale(actions.current?.getScale() - 1, true)}\n        >\n          <IconMinusLineW400 />\n        </Button>\n      </div>\n      <ImageZoom\n        actions={actions}\n        style={{\n          boxShadow: '0 0 0 1px var(--es-mono-a-500)',\n          maxWidth: '400px',\n          width: '100%',\n        }}\n      >\n        <img alt=\"\" src=\"./image-zoom/1.jpg\" />\n      </ImageZoom>\n    </div>\n  );\n};",
+          "template": [
+            "const ImperativeActions = () => {\n  const actions = useRef<ImageZoomImperativeActions | null>(null);\n\n  return (\n    <div>\n      <div style={{ display: 'flex', gap: '8px', marginBottom: '8px' }}>\n        <Button\n          aria-label={context.globals.locale === 'ru' ? 'Приблизить' : 'Zoom In'}\n          variant=\"outlined\"\n          onClick={() => actions.current?.setScale(actions.current?.getScale() + 1, true)}\n        >\n          <IconPlusLineW400 />\n        </Button>\n        <Button\n          aria-label={context.globals.locale === 'ru' ? 'Отдалить' : 'Zoom Out'}\n          variant=\"outlined\"\n          onClick={() => actions.current?.setScale(actions.current?.getScale() - 1, true)}\n        >\n          <IconMinusLineW400 />\n        </Button>\n      </div>\n      <ImageZoom",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "actions",
+                "style",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n        actions={actions}\n        style={{\n          boxShadow: '0 0 0 1px var(--es-mono-a-500)',\n          maxWidth: '400px',\n          width: '100%',\n        }}\n      >\n        <img alt=\"\" src=\"./image-zoom/1.jpg\" />\n      </ImageZoom>\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

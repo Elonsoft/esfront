@@ -1,0 +1,618 @@
+{
+  "components": {
+    "components-switch": {
+      "id": "components-switch",
+      "path": "./src/components/Switch/Switch.stories.tsx",
+      "name": "Switch",
+      "description": "Switches toggle the state of a single setting on or off.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Switch",
+        "exportName": "Switch",
+        "filePath": "src/components/Switch/index.ts",
+        "props": {
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Class applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SwitchProps",
+              "fileName": "src/components/Switch/Switch.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SwitchProps",
+                "fileName": "src/components/Switch/Switch.types.ts"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Style applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SwitchProps",
+              "fileName": "src/components/Switch/Switch.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SwitchProps",
+                "fileName": "src/components/Switch/Switch.types.ts"
+              }
+            ]
+          },
+          "checked": {
+            "name": "checked",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the component is checked.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SwitchProps",
+              "fileName": "src/components/Switch/Switch.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SwitchProps",
+                "fileName": "src/components/Switch/Switch.types.ts"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": false,
+            "type": {
+              "name": "(e: ChangeEvent<HTMLInputElement, Element>) => void"
+            },
+            "description": "Callback fired when the state is changed.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SwitchProps",
+              "fileName": "src/components/Switch/Switch.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SwitchProps",
+                "fileName": "src/components/Switch/Switch.types.ts"
+              }
+            ]
+          },
+          "indeterminate": {
+            "name": "indeterminate",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the component appears indeterminate.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SwitchProps",
+              "fileName": "src/components/Switch/Switch.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SwitchProps",
+                "fileName": "src/components/Switch/Switch.types.ts"
+              }
+            ]
+          },
+          "color": {
+            "name": "color",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"primary\" | \"secondary\" | \"error\" | \"info\" | \"success\" | \"warning\"",
+              "value": [
+                {
+                  "value": "\"primary\""
+                },
+                {
+                  "value": "\"secondary\""
+                },
+                {
+                  "value": "\"error\""
+                },
+                {
+                  "value": "\"info\""
+                },
+                {
+                  "value": "\"success\""
+                },
+                {
+                  "value": "\"warning\""
+                }
+              ]
+            },
+            "description": "The color of the component.",
+            "defaultValue": {
+              "value": "'secondary'"
+            },
+            "parent": {
+              "name": "SwitchProps",
+              "fileName": "src/components/Switch/Switch.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SwitchProps",
+                "fileName": "src/components/Switch/Switch.types.ts"
+              }
+            ]
+          },
+          "type": {
+            "name": "type",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"checkbox\" | \"button\"",
+              "value": [
+                {
+                  "value": "\"checkbox\""
+                },
+                {
+                  "value": "\"button\""
+                }
+              ]
+            },
+            "description": "If 'button', hitting enter will toggle the switch.",
+            "defaultValue": {
+              "value": "'checkbox'"
+            },
+            "parent": {
+              "name": "SwitchProps",
+              "fileName": "src/components/Switch/Switch.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SwitchProps",
+                "fileName": "src/components/Switch/Switch.types.ts"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"large\" | \"medium\" | \"small\"",
+              "value": [
+                {
+                  "value": "\"large\""
+                },
+                {
+                  "value": "\"medium\""
+                },
+                {
+                  "value": "\"small\""
+                }
+              ]
+            },
+            "description": "The size of the component.",
+            "defaultValue": {
+              "value": "'medium'"
+            },
+            "parent": {
+              "name": "SwitchProps",
+              "fileName": "src/components/Switch/Switch.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SwitchProps",
+                "fileName": "src/components/Switch/Switch.types.ts"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the component is disabled.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SwitchProps",
+              "fileName": "src/components/Switch/Switch.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SwitchProps",
+                "fileName": "src/components/Switch/Switch.types.ts"
+              }
+            ]
+          },
+          "defaultChecked": {
+            "name": "defaultChecked",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "The default checked state. Use when the component is not controlled.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SwitchProps",
+              "fileName": "src/components/Switch/Switch.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SwitchProps",
+                "fileName": "src/components/Switch/Switch.types.ts"
+              }
+            ]
+          },
+          "autoFocus": {
+            "name": "autoFocus",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the `input` element is focused during the first mount.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SwitchProps",
+              "fileName": "src/components/Switch/Switch.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SwitchProps",
+                "fileName": "src/components/Switch/Switch.types.ts"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The id of the `input` element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SwitchProps",
+              "fileName": "src/components/Switch/Switch.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SwitchProps",
+                "fileName": "src/components/Switch/Switch.types.ts"
+              }
+            ]
+          },
+          "name": {
+            "name": "name",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The name of the `input` element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SwitchProps",
+              "fileName": "src/components/Switch/Switch.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SwitchProps",
+                "fileName": "src/components/Switch/Switch.types.ts"
+              }
+            ]
+          },
+          "readOnly": {
+            "name": "readOnly",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "It prevents the user from changing the value of the field",
+            "defaultValue": null,
+            "parent": {
+              "name": "SwitchProps",
+              "fileName": "src/components/Switch/Switch.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SwitchProps",
+                "fileName": "src/components/Switch/Switch.types.ts"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "any"
+            },
+            "description": "The value of the component. The DOM API casts this to a string.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SwitchProps",
+              "fileName": "src/components/Switch/Switch.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SwitchProps",
+                "fileName": "src/components/Switch/Switch.types.ts"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLDivElement> | undefined"
+            },
+            "description": "Allows getting a ref to the component instance.\nOnce the component unmounts, React will set `ref.current` to `null`\n(or call the ref with `null` if you passed a callback ref).",
+            "defaultValue": null,
+            "parent": {
+              "name": "RefAttributes",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "RefAttributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "className": {
+          "name": "className",
+          "description": "Class applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Style applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "checked": {
+          "name": "checked",
+          "description": "If `true`, the component is checked.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "Callback fired when the state is changed.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(e: ChangeEvent<HTMLInputElement, Element>) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(e: ChangeEvent<HTMLInputElement, Element>) => void"
+            }
+          }
+        },
+        "indeterminate": {
+          "name": "indeterminate",
+          "description": "If `true`, the component appears indeterminate.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "color": {
+          "name": "color",
+          "description": "The color of the component.",
+          "type": {
+            "required": false,
+            "raw": "\"primary\" | \"secondary\" | \"error\" | \"info\" | \"success\" | \"warning\"",
+            "name": "enum",
+            "value": [
+              "primary",
+              "secondary",
+              "error",
+              "info",
+              "success",
+              "warning"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"primary\" | \"secondary\" | \"error\" | \"info\" | \"success\" | \"warning\""
+            },
+            "defaultValue": {
+              "summary": "'secondary'"
+            }
+          }
+        },
+        "type": {
+          "name": "type",
+          "description": "If 'button', hitting enter will toggle the switch.",
+          "type": {
+            "required": false,
+            "raw": "\"checkbox\" | \"button\"",
+            "name": "enum",
+            "value": [
+              "checkbox",
+              "button"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"checkbox\" | \"button\""
+            },
+            "defaultValue": {
+              "summary": "'checkbox'"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "The size of the component.",
+          "type": {
+            "required": false,
+            "raw": "\"large\" | \"medium\" | \"small\"",
+            "name": "enum",
+            "value": [
+              "large",
+              "medium",
+              "small"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"large\" | \"medium\" | \"small\""
+            },
+            "defaultValue": {
+              "summary": "'medium'"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "If `true`, the component is disabled.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "defaultChecked": {
+          "name": "defaultChecked",
+          "description": "The default checked state. Use when the component is not controlled.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "autoFocus": {
+          "name": "autoFocus",
+          "description": "If `true`, the `input` element is focused during the first mount.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "The id of the `input` element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "name": {
+          "name": "name",
+          "description": "The name of the `input` element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "readOnly": {
+          "name": "readOnly",
+          "description": "It prevents the user from changing the value of the field",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "The value of the component. The DOM API casts this to a string.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "any"
+          },
+          "table": {
+            "type": {
+              "summary": "any"
+            }
+          }
+        }
+      }
+    }
+  }
+}

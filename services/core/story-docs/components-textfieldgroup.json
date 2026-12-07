@@ -1,0 +1,21 @@
+{
+  "components": {
+    "components-textfieldgroup": {
+      "id": "components-textfieldgroup",
+      "name": "TextFieldGroup",
+      "path": "./src/components/TextFieldGroup/TextFieldGroup.stories.tsx",
+      "import": "import { TextField, TextFieldGroup } from '@esfront/react';",
+      "stories": {
+        "components-textfieldgroup--demo": {
+          "id": "components-textfieldgroup--demo",
+          "name": "Demo",
+          "snippet": "const Demo = ({ breakpoint }, context) => {\n  const locale = (context.globals.locale || 'en') as 'en' | 'ru';\n\n  return (\n    <TextFieldGroup breakpoint={breakpoint}>\n      <TextField required label={locale === 'en' ? 'First name' : 'Имя'} />\n      <TextField required label={locale === 'en' ? 'Second name' : 'Фамилия'} />\n      <TextField error required label={locale === 'en' ? 'Patronymic' : 'Отчество'} />\n    </TextFieldGroup>\n  );\n};",
+          "template": [
+            "const Demo = ({ breakpoint }, context) => {\n  const locale = (context.globals.locale || 'en') as 'en' | 'ru';\n\n  return (\n    <TextFieldGroup breakpoint={breakpoint}>\n      <TextField required label={locale === 'en' ? 'First name' : 'Имя'} />\n      <TextField required label={locale === 'en' ? 'Second name' : 'Фамилия'} />\n      <TextField error required label={locale === 'en' ? 'Patronymic' : 'Отчество'} />\n    </TextFieldGroup>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

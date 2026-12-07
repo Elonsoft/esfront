@@ -1,0 +1,620 @@
+{
+  "components": {
+    "components-calendar": {
+      "id": "components-calendar",
+      "path": "./src/components/Calendar/Calendar.stories.tsx",
+      "name": "Calendar",
+      "description": "The calendar allows users to pick a date or a range of dates.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Calendar",
+        "exportName": "Calendar",
+        "filePath": "src/components/Calendar/index.ts",
+        "props": {
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Class applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CalendarProps",
+              "fileName": "src/components/Calendar/Calendar.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "CalendarProps",
+                "fileName": "src/components/Calendar/Calendar.types.ts"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Style applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CalendarProps",
+              "fileName": "src/components/Calendar/Calendar.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "CalendarProps",
+                "fileName": "src/components/Calendar/Calendar.types.ts"
+              }
+            ]
+          },
+          "year": {
+            "name": "year",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "The year to display.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CalendarProps",
+              "fileName": "src/components/Calendar/Calendar.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "CalendarProps",
+                "fileName": "src/components/Calendar/Calendar.types.ts"
+              }
+            ]
+          },
+          "month": {
+            "name": "month",
+            "required": true,
+            "type": {
+              "name": "enum",
+              "raw": "0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11",
+              "value": [
+                {
+                  "value": "0"
+                },
+                {
+                  "value": "1"
+                },
+                {
+                  "value": "2"
+                },
+                {
+                  "value": "3"
+                },
+                {
+                  "value": "4"
+                },
+                {
+                  "value": "5"
+                },
+                {
+                  "value": "6"
+                },
+                {
+                  "value": "7"
+                },
+                {
+                  "value": "8"
+                },
+                {
+                  "value": "9"
+                },
+                {
+                  "value": "10"
+                },
+                {
+                  "value": "11"
+                }
+              ]
+            },
+            "description": "The month to display.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CalendarProps",
+              "fileName": "src/components/Calendar/Calendar.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "CalendarProps",
+                "fileName": "src/components/Calendar/Calendar.types.ts"
+              }
+            ]
+          },
+          "weekStart": {
+            "name": "weekStart",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "0 | 1 | 2 | 3 | 4 | 5 | 6",
+              "value": [
+                {
+                  "value": "0"
+                },
+                {
+                  "value": "1"
+                },
+                {
+                  "value": "2"
+                },
+                {
+                  "value": "3"
+                },
+                {
+                  "value": "4"
+                },
+                {
+                  "value": "5"
+                },
+                {
+                  "value": "6"
+                }
+              ]
+            },
+            "description": "The day the week starts with.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CalendarProps",
+              "fileName": "src/components/Calendar/Calendar.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "CalendarProps",
+                "fileName": "src/components/Calendar/Calendar.types.ts"
+              }
+            ]
+          },
+          "rows": {
+            "name": "rows",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"auto\" | \"max\"",
+              "value": [
+                {
+                  "value": "\"auto\""
+                },
+                {
+                  "value": "\"max\""
+                }
+              ]
+            },
+            "description": "Count of calendar rows to display.",
+            "defaultValue": {
+              "value": "'max'"
+            },
+            "parent": {
+              "name": "CalendarProps",
+              "fileName": "src/components/Calendar/Calendar.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "CalendarProps",
+                "fileName": "src/components/Calendar/Calendar.types.ts"
+              }
+            ]
+          },
+          "selection": {
+            "name": "selection",
+            "required": false,
+            "type": {
+              "name": "[string | number | Date, string | number | Date | null] | null | undefined"
+            },
+            "description": "The current selected date range.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CalendarProps",
+              "fileName": "src/components/Calendar/Calendar.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "CalendarProps",
+                "fileName": "src/components/Calendar/Calendar.types.ts"
+              }
+            ]
+          },
+          "onSelectionChange": {
+            "name": "onSelectionChange",
+            "required": false,
+            "type": {
+              "name": "(value: Date) => void"
+            },
+            "description": "Callback fired when the date is selected.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CalendarProps",
+              "fileName": "src/components/Calendar/Calendar.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "CalendarProps",
+                "fileName": "src/components/Calendar/Calendar.types.ts"
+              }
+            ]
+          },
+          "hover": {
+            "name": "hover",
+            "required": false,
+            "type": {
+              "name": "Date | null | undefined"
+            },
+            "description": "The current hovered date.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CalendarProps",
+              "fileName": "src/components/Calendar/Calendar.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "CalendarProps",
+                "fileName": "src/components/Calendar/Calendar.types.ts"
+              }
+            ]
+          },
+          "onHover": {
+            "name": "onHover",
+            "required": false,
+            "type": {
+              "name": "(date: Date | null) => void"
+            },
+            "description": "Callback fired when the date button is hovered or focused.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CalendarProps",
+              "fileName": "src/components/Calendar/Calendar.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "CalendarProps",
+                "fileName": "src/components/Calendar/Calendar.types.ts"
+              }
+            ]
+          },
+          "showPrevMonth": {
+            "name": "showPrevMonth",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Whether to display dates of the previous month at the start the current month.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CalendarProps",
+              "fileName": "src/components/Calendar/Calendar.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "CalendarProps",
+                "fileName": "src/components/Calendar/Calendar.types.ts"
+              }
+            ]
+          },
+          "showNextMonth": {
+            "name": "showNextMonth",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Whether to display dates of the next month at the end of the current month.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CalendarProps",
+              "fileName": "src/components/Calendar/Calendar.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "CalendarProps",
+                "fileName": "src/components/Calendar/Calendar.types.ts"
+              }
+            ]
+          },
+          "getButtonDisabled": {
+            "name": "getButtonDisabled",
+            "required": false,
+            "type": {
+              "name": "(date: Date) => boolean"
+            },
+            "description": "Used to determine the disabled state for a given date.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CalendarProps",
+              "fileName": "src/components/Calendar/Calendar.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "CalendarProps",
+                "fileName": "src/components/Calendar/Calendar.types.ts"
+              }
+            ]
+          },
+          "getButtonTooltipProps": {
+            "name": "getButtonTooltipProps",
+            "required": false,
+            "type": {
+              "name": "(date: Date) => Partial<TooltipProps>"
+            },
+            "description": "Used to determine the props applied to the tooltip element of a given date .",
+            "defaultValue": null,
+            "parent": {
+              "name": "CalendarProps",
+              "fileName": "src/components/Calendar/Calendar.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "CalendarProps",
+                "fileName": "src/components/Calendar/Calendar.types.ts"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLDivElement> | undefined"
+            },
+            "description": "Allows getting a ref to the component instance.\nOnce the component unmounts, React will set `ref.current` to `null`\n(or call the ref with `null` if you passed a callback ref).",
+            "defaultValue": null,
+            "parent": {
+              "name": "RefAttributes",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "RefAttributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "className": {
+          "name": "className",
+          "description": "Class applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Style applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "year": {
+          "name": "year",
+          "description": "The year to display.",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "month": {
+          "name": "month",
+          "description": "The month to display.",
+          "type": {
+            "required": true,
+            "raw": "0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11",
+            "name": "enum",
+            "value": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11"
+            }
+          }
+        },
+        "weekStart": {
+          "name": "weekStart",
+          "description": "The day the week starts with.",
+          "type": {
+            "required": false,
+            "raw": "0 | 1 | 2 | 3 | 4 | 5 | 6",
+            "name": "enum",
+            "value": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "0 | 1 | 2 | 3 | 4 | 5 | 6"
+            }
+          }
+        },
+        "rows": {
+          "name": "rows",
+          "description": "Count of calendar rows to display.",
+          "type": {
+            "required": false,
+            "raw": "\"auto\" | \"max\"",
+            "name": "enum",
+            "value": [
+              "auto",
+              "max"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"auto\" | \"max\""
+            },
+            "defaultValue": {
+              "summary": "'max'"
+            }
+          }
+        },
+        "selection": {
+          "name": "selection",
+          "description": "The current selected date range.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "[string | number | Date, string | number | Date | null] | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "[string | number | Date, string | number | Date | null] | null | undefined"
+            }
+          }
+        },
+        "onSelectionChange": {
+          "name": "onSelectionChange",
+          "description": "Callback fired when the date is selected.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(value: Date) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: Date) => void"
+            }
+          }
+        },
+        "hover": {
+          "name": "hover",
+          "description": "The current hovered date.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Date | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Date | null | undefined"
+            }
+          }
+        },
+        "onHover": {
+          "name": "onHover",
+          "description": "Callback fired when the date button is hovered or focused.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(date: Date | null) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(date: Date | null) => void"
+            }
+          }
+        },
+        "showPrevMonth": {
+          "name": "showPrevMonth",
+          "description": "Whether to display dates of the previous month at the start the current month.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "showNextMonth": {
+          "name": "showNextMonth",
+          "description": "Whether to display dates of the next month at the end of the current month.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "getButtonDisabled": {
+          "name": "getButtonDisabled",
+          "description": "Used to determine the disabled state for a given date.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(date: Date) => boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "(date: Date) => boolean"
+            }
+          }
+        },
+        "getButtonTooltipProps": {
+          "name": "getButtonTooltipProps",
+          "description": "Used to determine the props applied to the tooltip element of a given date .",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(date: Date) => Partial<TooltipProps>"
+          },
+          "table": {
+            "type": {
+              "summary": "(date: Date) => Partial<TooltipProps>"
+            }
+          }
+        }
+      }
+    }
+  }
+}

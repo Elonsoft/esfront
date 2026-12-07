@@ -1,0 +1,42 @@
+{
+  "components": {
+    "components-popover": {
+      "id": "components-popover",
+      "name": "Popover",
+      "path": "./src/components/Popover/Popover.stories.tsx",
+      "import": "import { Button, Popover } from '@esfront/react';",
+      "stories": {
+        "components-popover--demo": {
+          "id": "components-popover--demo",
+          "name": "Demo",
+          "snippet": "const Demo = () => {\n  const [anchorEl, setAnchorEl] = useState<HTMLButtonElement | null>(null);\n\n  const onClick = (event: React.MouseEvent<HTMLButtonElement>) => {\n    setAnchorEl(event.currentTarget);\n  };\n\n  const onClose = () => {\n    setAnchorEl(null);\n  };\n\n  return (\n    <div>\n      <Button color=\"primary\" variant=\"contained\" onClick={onClick}>\n        {getText(context, 'Open', 'Открыть')}\n      </Button>\n      <Popover\n        anchorOrigin={{ vertical: 'bottom', horizontal: 'left' }}\n        anchorEl={anchorEl}\n        open={!!anchorEl}\n        onClose={onClose}\n      >\n        <div style={{ color: 'var(--es-mono-a-a900)', maxWidth: '240px', padding: '16px' }}>\n          {getText(context, 'The content of the popover.', 'Содержимое всплывающего окна.')}\n        </div>\n      </Popover>\n    </div>\n  );\n};",
+          "template": [
+            "const Demo = () => {\n  const [anchorEl, setAnchorEl] = useState<HTMLButtonElement | null>(null);\n\n  const onClick = (event: React.MouseEvent<HTMLButtonElement>) => {\n    setAnchorEl(event.currentTarget);\n  };\n\n  const onClose = () => {\n    setAnchorEl(null);\n  };\n\n  return (\n    <div>\n      <Button color=\"primary\" variant=\"contained\" onClick={onClick}>\n        {getText(context, 'Open', 'Открыть')}\n      </Button>\n      <Popover",
+            {
+              "kind": "attr",
+              "arg": "anchorOrigin",
+              "text": "\n        anchorOrigin={{ vertical: 'bottom', horizontal: 'left' }}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "anchorOrigin",
+                "anchorEl",
+                "open",
+                "onClose",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n        anchorEl={anchorEl}\n        open={!!anchorEl}\n        onClose={onClose}\n      >\n        <div style={{ color: 'var(--es-mono-a-a900)', maxWidth: '240px', padding: '16px' }}>\n          {getText(context, 'The content of the popover.', 'Содержимое всплывающего окна.')}\n        </div>\n      </Popover>\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

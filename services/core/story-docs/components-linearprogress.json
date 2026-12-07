@@ -1,0 +1,59 @@
+{
+  "components": {
+    "components-linearprogress": {
+      "id": "components-linearprogress",
+      "name": "LinearProgress",
+      "path": "./src/components/LinearProgress/LinearProgress.stories.tsx",
+      "import": "import { LinearProgress } from '@esfront/react';",
+      "stories": {
+        "components-linearprogress--demo": {
+          "id": "components-linearprogress--demo",
+          "name": "Demo",
+          "snippet": "const Demo = () => {\n  return <LinearProgress\n    variant=\"indeterminate\"\n    color=\"primary\"\n    valueBuffer={50}\n    value={20}\n  />;\n};",
+          "template": [
+            "const Demo = () => {\n  return <LinearProgress",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"indeterminate\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "color",
+              "text": "\n    color=\"primary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "valueBuffer",
+              "text": "\n    valueBuffer={50}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value={20}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "color",
+                "valueBuffer",
+                "value"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />;\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

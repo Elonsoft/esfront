@@ -1,0 +1,14 @@
+{
+  "components": {
+    "hooks-usescrollspy": {
+      "id": "hooks-usescrollspy",
+      "path": "./src/hooks/useScrollSpy/useScrollSpy.stories.tsx",
+      "name": "useScrollSpy",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nsrc/hooks/useScrollSpy/useScrollSpy.stories.tsx: (11:0)\n> 11 | const meta: Meta = {\n     | ^\n\n./src/hooks/useScrollSpy/useScrollSpy.stories.tsx:\nimport { useRef } from 'react';\n\nimport { Meta, StoryObj } from '@storybook/react-vite';\n\nimport { useScrollSpy } from './useScrollSpy';\n\nimport { Button } from '../../components';\n\nconst sections = ['1', '2', '3', '4', '5'];\n\nconst meta: Meta = {\n  tags: ['autodocs'],\n  title: 'Hooks/useScrollSpy',\n  parameters: {\n    references: ['useScrollSpy'],\n  },\n};\n\nexport default meta;\n\ntype Story = StoryObj;\n\nexport const Demo: Story = {\n  render: function Render() {\n    const containerRef = useRef<HTMLDivElement | null>(null);\n\n    const isDocsPage = window.location.href.includes('docs');\n\n    const activeId = useScrollSpy(sections, {\n      ...(containerRef.current ? { root: containerRef.current } : {}),\n    });\n\n    return (\n      <div\n        className=\"flex flex-col\"\n        style={{\n          maxHeight: isDocsPage ? '40dvh' : undefined,\n          margin: '-1rem',\n        }}\n      >\n        <div\n          className=\"flex flex-row\"\n          style={{ position: 'sticky', top: 0, backgroundColor: 'var(--es-surface-50)', zIndex: 2 }}\n        >\n          {sections.map((section) => (\n            <Button\n              key={section}\n              color={activeId === section ? 'primary' : 'tertiary'}\n              style={{ borderRadius: 0 }}\n              variant=\"contained\"\n            >\n              {section}\n            </Button>\n          ))}\n        </div>\n        <div ref={containerRef}>\n          {sections.map((section, index) => (\n            <section\n              key={section}\n              className=\"px-16 py-16\"\n              id={section}\n              style={{\n                height: '101vh',\n                backgroundColor: index % 2 === 0 ? 'var(--es-mono-a-a100)' : 'var(--es-mono-a-a50)',\n              }}\n            >\n              {section}\n            </section>\n          ))}\n        </div>\n      </div>\n    );\n  },\n};\n"
+      }
+    }
+  }
+}

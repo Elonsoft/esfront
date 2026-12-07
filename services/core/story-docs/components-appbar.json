@@ -1,0 +1,34 @@
+{
+  "components": {
+    "components-appbar": {
+      "id": "components-appbar",
+      "name": "AppBar",
+      "path": "./src/components/AppBar/AppBar.stories.tsx",
+      "import": "import { AppBar, Button, IconArrowLeftLineW500, IconCheckLineW500 } from '@esfront/react';",
+      "stories": {
+        "components-appbar--demo": {
+          "id": "components-appbar--demo",
+          "name": "Demo",
+          "snippet": "const Demo = () => {\n  const locale = (context.globals.locale || 'en') as 'en' | 'ru';\n\n  return (\n    <div style={{ margin: '-1rem' }}>\n      <AppBar\n        endAdornment={\n          endAdornment ? (\n            <Button color=\"tertiary\" size=\"500\">\n              <IconCheckLineW500 />\n            </Button>\n          ) : null\n        }\n        startAdornment={\n          startAdornment ? (\n            <Button color=\"tertiary\" size=\"500\">\n              <IconArrowLeftLineW500 />\n            </Button>\n          ) : null\n        }\n      >\n        {children || (locale === 'en' ? 'Schedule' : 'Расписание')}\n      </AppBar>\n      <div style={{ height: '150vh' }} />\n    </div>\n  );\n};",
+          "template": [
+            "const Demo = () => {\n  const locale = (context.globals.locale || 'en') as 'en' | 'ru';\n\n  return (\n    <div style={{ margin: '-1rem' }}>\n      <AppBar",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "endAdornment",
+                "startAdornment",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n        endAdornment={\n          endAdornment ? (\n            <Button color=\"tertiary\" size=\"500\">\n              <IconCheckLineW500 />\n            </Button>\n          ) : null\n        }\n        startAdornment={\n          startAdornment ? (\n            <Button color=\"tertiary\" size=\"500\">\n              <IconArrowLeftLineW500 />\n            </Button>\n          ) : null\n        }\n      >\n        {children || (locale === 'en' ? 'Schedule' : 'Расписание')}\n      </AppBar>\n      <div style={{ height: '150vh' }} />\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

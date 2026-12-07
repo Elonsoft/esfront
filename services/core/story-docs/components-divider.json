@@ -1,0 +1,50 @@
+{
+  "components": {
+    "components-divider": {
+      "id": "components-divider",
+      "name": "Divider",
+      "path": "./src/components/Divider/Divider.stories.tsx",
+      "import": "import { Divider } from '@esfront/react';",
+      "stories": {
+        "components-divider--demo": {
+          "id": "components-divider--demo",
+          "name": "Demo",
+          "snippet": "const Demo = () => {\n  return (\n    <div style={{ height: '200px', width: '200px' }}>\n      <Divider />\n    </div>\n  );\n};",
+          "template": [
+            "const Demo = () => {\n  return (\n    <div style={{ height: '200px', width: '200px' }}>\n      <Divider",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n    </div>\n  );\n};"
+          ]
+        },
+        "components-divider--with-text": {
+          "id": "components-divider--with-text",
+          "name": "With Text",
+          "snippet": "const WithText = () => {\n  return (\n    <div style={{ height: '200px', width: '200px' }}>\n      <Divider>{context.globals.locale === 'en' ? 'Text' : 'Текст'}</Divider>\n    </div>\n  );\n};",
+          "template": [
+            "const WithText = () => {\n  return (\n    <div style={{ height: '200px', width: '200px' }}>\n      <Divider",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">{context.globals.locale === 'en' ? 'Text' : 'Текст'}</Divider>\n    </div>\n  );\n};"
+          ],
+          "description": "We can pass child text inside the divider."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

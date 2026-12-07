@@ -1,0 +1,18 @@
+{
+  "components": {
+    "hooks-usestucksentinel--docs": {
+      "id": "hooks-usestucksentinel--docs",
+      "name": "hooks-usestucksentinel--docs",
+      "docs": {
+        "hooks-usestucksentinel--docs": {
+          "id": "hooks-usestucksentinel--docs",
+          "name": "Docs",
+          "path": "./src/hooks/useStuckSentinel/useStuckSentinel.mdx",
+          "title": "Hooks/useStuckSentinel",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport { DocsTabs } from '~storybook/components/DocsTabs';\n\n<Meta title=\"Hooks/useStuckSentinel\" />\n\n# useStuckSentinel\n\n<DocsTabs references={['useStuckSentinel']} />\n",
+          "summary": "# useStuckSentinel"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "v": 1,
+  "docs": {
+    "getting-started-installation--docs": {
+      "id": "getting-started-installation--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/getting-started-installation--docs.json#/components/getting-started-installation--docs/docs/getting-started-installation--docs"
+      },
+      "title": "Getting Started/Installation",
+      "summary": "# Installation ```bash npm install @esfront/react @esfront/theme sass ```"
+    },
+    "getting-started-usage--docs": {
+      "id": "getting-started-usage--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/getting-started-usage--docs.json#/components/getting-started-usage--docs/docs/getting-started-usage--docs"
+      },
+      "title": "Getting Started/Usage",
+      "summary": "# Usage You can use any of the components as demonstrated in the documentation. Please ref..."
+    },
+    "getting-started-theming--docs": {
+      "id": "getting-started-theming--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/getting-started-theming--docs.json#/components/getting-started-theming--docs/docs/getting-started-theming--docs"
+      },
+      "title": "Getting Started/Theming",
+      "summary": "# Theming Please refer to customization guide for [@esfront/theme](https://github.com/Elon..."
+    },
+    "getting-started-localization--docs": {
+      "id": "getting-started-localization--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/getting-started-localization--docs.json#/components/getting-started-localization--docs/docs/getting-started-localization--docs"
+      },
+      "title": "Getting Started/Localization",
+      "summary": "# Localization The default locale is English. If you want to use other locales, pass the l..."
+    },
+    "discover-more-changelog--docs": {
+      "id": "discover-more-changelog--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/discover-more-changelog--docs.json#/components/discover-more-changelog--docs/docs/discover-more-changelog--docs"
+      },
+      "title": "Discover More/CHANGELOG"
+    },
+    "discover-more-migration--docs": {
+      "id": "discover-more-migration--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/discover-more-migration--docs.json#/components/discover-more-migration--docs/docs/discover-more-migration--docs"
+      },
+      "title": "Discover More/MIGRATION"
+    },
+    "hooks-usecontrolled--docs": {
+      "id": "hooks-usecontrolled--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/hooks-usecontrolled--docs.json#/components/hooks-usecontrolled--docs/docs/hooks-usecontrolled--docs"
+      },
+      "title": "Hooks/useControlled",
+      "summary": "# useControlled"
+    },
+    "hooks-useenhancedeffect--docs": {
+      "id": "hooks-useenhancedeffect--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/hooks-useenhancedeffect--docs.json#/components/hooks-useenhancedeffect--docs/docs/hooks-useenhancedeffect--docs"
+      },
+      "title": "Hooks/useEnhancedEffect",
+      "summary": "# useEnhancedEffect"
+    },
+    "hooks-useforkref--docs": {
+      "id": "hooks-useforkref--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/hooks-useforkref--docs.json#/components/hooks-useforkref--docs/docs/hooks-useforkref--docs"
+      },
+      "title": "Hooks/useForkRef",
+      "summary": "# useForkRef"
+    },
+    "hooks-useid--docs": {
+      "id": "hooks-useid--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/hooks-useid--docs.json#/components/hooks-useid--docs/docs/hooks-useid--docs"
+      },
+      "title": "Hooks/useId",
+      "summary": "# useId"
+    },
+    "hooks-useisfocusvisible--docs": {
+      "id": "hooks-useisfocusvisible--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/hooks-useisfocusvisible--docs.json#/components/hooks-useisfocusvisible--docs/docs/hooks-useisfocusvisible--docs"
+      },
+      "title": "Hooks/useIsFocusVisible",
+      "summary": "# useIsFocusVisible"
+    },
+    "hooks-usemenuaim--docs": {
+      "id": "hooks-usemenuaim--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/hooks-usemenuaim--docs.json#/components/hooks-usemenuaim--docs/docs/hooks-usemenuaim--docs"
+      },
+      "title": "Hooks/useMenuAim",
+      "summary": "# useMenuAim"
+    },
+    "hooks-usepagination--docs": {
+      "id": "hooks-usepagination--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/hooks-usepagination--docs.json#/components/hooks-usepagination--docs/docs/hooks-usepagination--docs"
+      },
+      "title": "Hooks/usePagination",
+      "summary": "# usePagination"
+    },
+    "hooks-usepreviousvalue--docs": {
+      "id": "hooks-usepreviousvalue--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/hooks-usepreviousvalue--docs.json#/components/hooks-usepreviousvalue--docs/docs/hooks-usepreviousvalue--docs"
+      },
+      "title": "Hooks/usePreviousValue",
+      "summary": "# usePreviousValue"
+    },
+    "hooks-usescrolllock--docs": {
+      "id": "hooks-usescrolllock--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/hooks-usescrolllock--docs.json#/components/hooks-usescrolllock--docs/docs/hooks-usescrolllock--docs"
+      },
+      "title": "Hooks/useScrollLock",
+      "summary": "# useScrollLock"
+    },
+    "hooks-usescrollsync--docs": {
+      "id": "hooks-usescrollsync--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/hooks-usescrollsync--docs.json#/components/hooks-usescrollsync--docs/docs/hooks-usescrollsync--docs"
+      },
+      "title": "Hooks/useScrollSync",
+      "summary": "# useScrollSync"
+    },
+    "hooks-usesticky--docs": {
+      "id": "hooks-usesticky--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/hooks-usesticky--docs.json#/components/hooks-usesticky--docs/docs/hooks-usesticky--docs"
+      },
+      "title": "Hooks/useSticky",
+      "summary": "# useSticky"
+    },
+    "hooks-usestucksentinel--docs": {
+      "id": "hooks-usestucksentinel--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/hooks-usestucksentinel--docs.json#/components/hooks-usestucksentinel--docs/docs/hooks-usestucksentinel--docs"
+      },
+      "title": "Hooks/useStuckSentinel",
+      "summary": "# useStuckSentinel"
+    },
+    "hooks-usetimeout--docs": {
+      "id": "hooks-usetimeout--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/hooks-usetimeout--docs.json#/components/hooks-usetimeout--docs/docs/hooks-usetimeout--docs"
+      },
+      "title": "Hooks/useTimeout",
+      "summary": "# useTimeout"
+    }
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "components": {
+    "components-kbd": {
+      "id": "components-kbd",
+      "path": "./src/components/Kbd/Kbd.stories.tsx",
+      "name": "Kbd",
+      "description": "Display keyboard button or keys combination.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Kbd",
+        "exportName": "Kbd",
+        "filePath": "src/components/Kbd/index.ts",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "KbdProps",
+              "fileName": "src/components/Kbd/Kbd.types.tsx"
+            },
+            "declarations": [
+              {
+                "name": "KbdProps",
+                "fileName": "src/components/Kbd/Kbd.types.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Class applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "KbdProps",
+              "fileName": "src/components/Kbd/Kbd.types.tsx"
+            },
+            "declarations": [
+              {
+                "name": "KbdProps",
+                "fileName": "src/components/Kbd/Kbd.types.tsx"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Style applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "KbdProps",
+              "fileName": "src/components/Kbd/Kbd.types.tsx"
+            },
+            "declarations": [
+              {
+                "name": "KbdProps",
+                "fileName": "src/components/Kbd/Kbd.types.tsx"
+              }
+            ]
+          },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"raised\" | \"contained\" | \"outlined\" | \"mono-a\" | \"mono-b\"",
+              "value": [
+                {
+                  "value": "\"raised\""
+                },
+                {
+                  "value": "\"contained\""
+                },
+                {
+                  "value": "\"outlined\""
+                },
+                {
+                  "value": "\"mono-a\""
+                },
+                {
+                  "value": "\"mono-b\""
+                }
+              ]
+            },
+            "description": "Variant of the component.",
+            "defaultValue": {
+              "value": "'raised'"
+            },
+            "parent": {
+              "name": "KbdProps",
+              "fileName": "src/components/Kbd/Kbd.types.tsx"
+            },
+            "declarations": [
+              {
+                "name": "KbdProps",
+                "fileName": "src/components/Kbd/Kbd.types.tsx"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLElement> | undefined"
+            },
+            "description": "Allows getting a ref to the component instance.\nOnce the component unmounts, React will set `ref.current` to `null`\n(or call the ref with `null` if you passed a callback ref).",
+            "defaultValue": null,
+            "parent": {
+              "name": "RefAttributes",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "RefAttributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "Class applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Style applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "Variant of the component.",
+          "type": {
+            "required": false,
+            "raw": "\"raised\" | \"contained\" | \"outlined\" | \"mono-a\" | \"mono-b\"",
+            "name": "enum",
+            "value": [
+              "raised",
+              "contained",
+              "outlined",
+              "mono-a",
+              "mono-b"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"raised\" | \"contained\" | \"outlined\" | \"mono-a\" | \"mono-b\""
+            },
+            "defaultValue": {
+              "summary": "'raised'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

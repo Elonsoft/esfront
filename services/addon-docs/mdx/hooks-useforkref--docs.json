@@ -1,0 +1,18 @@
+{
+  "components": {
+    "hooks-useforkref--docs": {
+      "id": "hooks-useforkref--docs",
+      "name": "hooks-useforkref--docs",
+      "docs": {
+        "hooks-useforkref--docs": {
+          "id": "hooks-useforkref--docs",
+          "name": "Docs",
+          "path": "./src/hooks/useForkRef/useForkRef.mdx",
+          "title": "Hooks/useForkRef",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport { DocsTabs } from '~storybook/components/DocsTabs';\n\n<Meta title=\"Hooks/useForkRef\" />\n\n# useForkRef\n\n<DocsTabs references={['useForkRef']} />\n",
+          "summary": "# useForkRef"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "components": {
+    "hooks-usevibration": {
+      "id": "hooks-usevibration",
+      "name": "useVibration",
+      "path": "./src/hooks/useVibration/useVibration.stories.tsx",
+      "import": "import { Button } from '@esfront/react';",
+      "stories": {
+        "hooks-usevibration--demo": {
+          "id": "hooks-usevibration--demo",
+          "name": "Demo",
+          "snippet": "const Demo = function Render() {\n  const vibrate = useVibration();\n\n  const onVibrate = () => {\n    vibrate(200);\n  };\n\n  return (\n    <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', maxWidth: '320px' }}>\n      <Button color=\"primary\" size=\"400\" variant=\"contained\" onClick={onVibrate}>\n        Vibrate\n      </Button>\n    </div>\n  );\n};",
+          "template": [
+            "const Demo = function Render() {\n  const vibrate = useVibration();\n\n  const onVibrate = () => {\n    vibrate(200);\n  };\n\n  return (\n    <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', maxWidth: '320px' }}>\n      <Button color=\"primary\" size=\"400\" variant=\"contained\" onClick={onVibrate}>\n        Vibrate\n      </Button>\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

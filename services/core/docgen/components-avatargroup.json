@@ -1,0 +1,318 @@
+{
+  "components": {
+    "components-avatargroup": {
+      "id": "components-avatargroup",
+      "path": "./src/components/AvatarGroup/AvatarGroup.stories.tsx",
+      "name": "AvatarGroup",
+      "description": "AvatarGroup renders its children as a stack.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "AvatarGroup",
+        "exportName": "AvatarGroup",
+        "filePath": "src/components/AvatarGroup/index.ts",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AvatarGroupProps",
+              "fileName": "src/components/AvatarGroup/AvatarGroup.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AvatarGroupProps",
+                "fileName": "src/components/AvatarGroup/AvatarGroup.types.ts"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Class applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AvatarGroupProps",
+              "fileName": "src/components/AvatarGroup/AvatarGroup.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AvatarGroupProps",
+                "fileName": "src/components/AvatarGroup/AvatarGroup.types.ts"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Style applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AvatarGroupProps",
+              "fileName": "src/components/AvatarGroup/AvatarGroup.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AvatarGroupProps",
+                "fileName": "src/components/AvatarGroup/AvatarGroup.types.ts"
+              }
+            ]
+          },
+          "direction": {
+            "name": "direction",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"rtl\" | \"ltr\"",
+              "value": [
+                {
+                  "value": "\"rtl\""
+                },
+                {
+                  "value": "\"ltr\""
+                }
+              ]
+            },
+            "description": "Direction of the avatars stacking.",
+            "defaultValue": {
+              "value": "rtl"
+            },
+            "parent": {
+              "name": "AvatarGroupProps",
+              "fileName": "src/components/AvatarGroup/AvatarGroup.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AvatarGroupProps",
+                "fileName": "src/components/AvatarGroup/AvatarGroup.types.ts"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Avatar size.",
+            "defaultValue": {
+              "value": "32"
+            },
+            "parent": {
+              "name": "AvatarGroupProps",
+              "fileName": "src/components/AvatarGroup/AvatarGroup.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AvatarGroupProps",
+                "fileName": "src/components/AvatarGroup/AvatarGroup.types.ts"
+              }
+            ]
+          },
+          "spacing": {
+            "name": "spacing",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Spacing between avatars.",
+            "defaultValue": {
+              "value": "-6"
+            },
+            "parent": {
+              "name": "AvatarGroupProps",
+              "fileName": "src/components/AvatarGroup/AvatarGroup.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AvatarGroupProps",
+                "fileName": "src/components/AvatarGroup/AvatarGroup.types.ts"
+              }
+            ]
+          },
+          "cutoutWidth": {
+            "name": "cutoutWidth",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Cutout width between avatars.",
+            "defaultValue": {
+              "value": "2"
+            },
+            "parent": {
+              "name": "AvatarGroupProps",
+              "fileName": "src/components/AvatarGroup/AvatarGroup.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AvatarGroupProps",
+                "fileName": "src/components/AvatarGroup/AvatarGroup.types.ts"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLDivElement> | undefined"
+            },
+            "description": "Allows getting a ref to the component instance.\nOnce the component unmounts, React will set `ref.current` to `null`\n(or call the ref with `null` if you passed a callback ref).",
+            "defaultValue": null,
+            "parent": {
+              "name": "RefAttributes",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "RefAttributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "Class applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Style applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "direction": {
+          "name": "direction",
+          "description": "Direction of the avatars stacking.",
+          "type": {
+            "required": false,
+            "raw": "\"rtl\" | \"ltr\"",
+            "name": "enum",
+            "value": [
+              "rtl",
+              "ltr"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"rtl\" | \"ltr\""
+            },
+            "defaultValue": {
+              "summary": "rtl"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "Avatar size.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "32"
+            }
+          }
+        },
+        "spacing": {
+          "name": "spacing",
+          "description": "Spacing between avatars.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "-6"
+            }
+          }
+        },
+        "cutoutWidth": {
+          "name": "cutoutWidth",
+          "description": "Cutout width between avatars.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "2"
+            }
+          }
+        }
+      }
+    }
+  }
+}

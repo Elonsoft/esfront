@@ -1,0 +1,1223 @@
+{
+  "components": {
+    "components-autocompletefield": {
+      "id": "components-autocompletefield",
+      "path": "./src/components/AutocompleteField/AutocompleteField.stories.tsx",
+      "name": "AutocompleteField",
+      "description": "The autocomplete is used to choose an item from a collection of options.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "AutocompleteField",
+        "exportName": "AutocompleteField",
+        "filePath": "src/components/AutocompleteField/index.ts",
+        "props": {
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Class applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AutocompleteFieldProps",
+              "fileName": "src/components/AutocompleteField/AutocompleteField.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/AutocompleteField/AutocompleteField.types.ts"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Style applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AutocompleteFieldProps",
+              "fileName": "src/components/AutocompleteField/AutocompleteField.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/AutocompleteField/AutocompleteField.types.ts"
+              }
+            ]
+          },
+          "closeAfterSelect": {
+            "name": "closeAfterSelect",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If true, the popover will close after menu item is selected.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AutocompleteFieldProps",
+              "fileName": "src/components/AutocompleteField/AutocompleteField.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/AutocompleteField/AutocompleteField.types.ts"
+              }
+            ]
+          },
+          "helperText": {
+            "name": "helperText",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The helper text content.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AutocompleteFieldProps",
+              "fileName": "src/components/AutocompleteField/AutocompleteField.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/AutocompleteField/AutocompleteField.types.ts"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"1000\" | \"400\" | \"500\" | \"600\" | \"700\" | \"800\" | \"900\"",
+              "value": [
+                {
+                  "value": "\"1000\""
+                },
+                {
+                  "value": "\"400\""
+                },
+                {
+                  "value": "\"500\""
+                },
+                {
+                  "value": "\"600\""
+                },
+                {
+                  "value": "\"700\""
+                },
+                {
+                  "value": "\"800\""
+                },
+                {
+                  "value": "\"900\""
+                }
+              ]
+            },
+            "description": "The size of the component.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AutocompleteFieldProps",
+              "fileName": "src/components/AutocompleteField/AutocompleteField.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/AutocompleteField/AutocompleteField.types.ts"
+              }
+            ]
+          },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"filled\" | \"outlined\" | \"outlined-notched\"",
+              "value": [
+                {
+                  "value": "\"filled\""
+                },
+                {
+                  "value": "\"outlined\""
+                },
+                {
+                  "value": "\"outlined-notched\""
+                }
+              ]
+            },
+            "description": "The variant of the component.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AutocompleteFieldProps",
+              "fileName": "src/components/AutocompleteField/AutocompleteField.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/AutocompleteField/AutocompleteField.types.ts"
+              }
+            ]
+          },
+          "InputProps": {
+            "name": "InputProps",
+            "required": false,
+            "type": {
+              "name": "Partial<Omit<AutocompleteProps<User>, \"options\" | \"getOptionLabel\" | \"getOptionValue\" | \"getOptionDisabled\" | \"groupBy\" | \"value\" | \"onChange\" | \"getDisplayValue\" | \"multiple\">>"
+            },
+            "description": "Props applied to the `Autocomplete` element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AutocompleteFieldProps",
+              "fileName": "src/components/AutocompleteField/AutocompleteField.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/AutocompleteField/AutocompleteField.types.ts"
+              }
+            ]
+          },
+          "InputLabelProps": {
+            "name": "InputLabelProps",
+            "required": false,
+            "type": {
+              "name": "FormFieldLabelProps"
+            },
+            "description": "Props applied to the `FormFieldLabel` element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AutocompleteFieldProps",
+              "fileName": "src/components/AutocompleteField/AutocompleteField.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/AutocompleteField/AutocompleteField.types.ts"
+              }
+            ]
+          },
+          "FormHelperTextProps": {
+            "name": "FormHelperTextProps",
+            "required": false,
+            "type": {
+              "name": "FormFieldHelperTextProps"
+            },
+            "description": "Props applied to the `FormFieldHelperText` element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AutocompleteFieldProps",
+              "fileName": "src/components/AutocompleteField/AutocompleteField.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/AutocompleteField/AutocompleteField.types.ts"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": true,
+            "type": {
+              "name": "User | User[] | null"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AutocompleteFieldProps",
+              "fileName": "src/components/AutocompleteField/AutocompleteField.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/AutocompleteField/AutocompleteField.types.ts"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": false,
+            "type": {
+              "name": "((value: User | null) => void) | ((value: User[]) => void) | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AutocompleteFieldProps",
+              "fileName": "src/components/AutocompleteField/AutocompleteField.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/AutocompleteField/AutocompleteField.types.ts"
+              }
+            ]
+          },
+          "getDisplayValue": {
+            "name": "getDisplayValue",
+            "required": false,
+            "type": {
+              "name": "((value: User | null) => ReactNode) | ((value: User[]) => ReactNode) | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AutocompleteFieldProps",
+              "fileName": "src/components/AutocompleteField/AutocompleteField.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/AutocompleteField/AutocompleteField.types.ts"
+              }
+            ]
+          },
+          "multiple": {
+            "name": "multiple",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AutocompleteFieldProps",
+              "fileName": "src/components/AutocompleteField/AutocompleteField.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/AutocompleteField/AutocompleteField.types.ts"
+              }
+            ]
+          },
+          "required": {
+            "name": "required",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FormFieldProps",
+              "fileName": "src/components/FormField/FormField.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "FormFieldProps",
+                "fileName": "src/components/FormField/FormField.types.ts"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FormFieldProps",
+              "fileName": "src/components/FormField/FormField.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "FormFieldProps",
+                "fileName": "src/components/FormField/FormField.types.ts"
+              }
+            ]
+          },
+          "error": {
+            "name": "error",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FormFieldProps",
+              "fileName": "src/components/FormField/FormField.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "FormFieldProps",
+                "fileName": "src/components/FormField/FormField.types.ts"
+              }
+            ]
+          },
+          "fullWidth": {
+            "name": "fullWidth",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "FormFieldProps",
+              "fileName": "src/components/FormField/FormField.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "FormFieldProps",
+                "fileName": "src/components/FormField/FormField.types.ts"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Id of the control.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AutocompleteProps",
+              "fileName": "src/components/Autocomplete/Autocomplete.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/Autocomplete/Autocomplete.types.ts"
+              }
+            ]
+          },
+          "name": {
+            "name": "name",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Name of the control, reported back by `onBlur`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AutocompleteProps",
+              "fileName": "src/components/Autocomplete/Autocomplete.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/Autocomplete/Autocomplete.types.ts"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Content of the label. Only used to cut the notch in the outline.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AutocompleteProps",
+              "fileName": "src/components/Autocomplete/Autocomplete.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/Autocomplete/Autocomplete.types.ts"
+              }
+            ]
+          },
+          "placeholder": {
+            "name": "placeholder",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Text shown while nothing is selected.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AutocompleteProps",
+              "fileName": "src/components/Autocomplete/Autocomplete.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/Autocomplete/Autocomplete.types.ts"
+              }
+            ]
+          },
+          "autoFocus": {
+            "name": "autoFocus",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If true, the control is focused on mount.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AutocompleteProps",
+              "fileName": "src/components/Autocomplete/Autocomplete.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/Autocomplete/Autocomplete.types.ts"
+              }
+            ]
+          },
+          "inlineSearch": {
+            "name": "inlineSearch",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If true, it is possible to enter a search string in the input itself.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AutocompleteProps",
+              "fileName": "src/components/Autocomplete/Autocomplete.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/Autocomplete/Autocomplete.types.ts"
+              }
+            ]
+          },
+          "open": {
+            "name": "open",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If true, the popper is opened.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AutocompleteProps",
+              "fileName": "src/components/Autocomplete/Autocomplete.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/Autocomplete/Autocomplete.types.ts"
+              }
+            ]
+          },
+          "onBlur": {
+            "name": "onBlur",
+            "required": false,
+            "type": {
+              "name": "(event: { target: { name?: string | undefined; }; }) => void"
+            },
+            "description": "Callback fired when the input loses focus.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AutocompleteProps",
+              "fileName": "src/components/Autocomplete/Autocomplete.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/Autocomplete/Autocomplete.types.ts"
+              }
+            ]
+          },
+          "options": {
+            "name": "options",
+            "required": true,
+            "type": {
+              "name": "User[]",
+              "element": {
+                "name": "User"
+              }
+            },
+            "description": "Array of the options.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AutocompleteMenuProps",
+              "fileName": "src/components/AutocompleteMenu/AutocompleteMenu.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/AutocompleteMenu/AutocompleteMenu.types.ts"
+              }
+            ]
+          },
+          "getOptionValue": {
+            "name": "getOptionValue",
+            "required": true,
+            "type": {
+              "name": "(option: User) => string | number"
+            },
+            "description": "Used to determine the value for a given option. It's used for options comparison.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AutocompleteMenuProps",
+              "fileName": "src/components/AutocompleteMenu/AutocompleteMenu.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/AutocompleteMenu/AutocompleteMenu.types.ts"
+              }
+            ]
+          },
+          "getOptionLabel": {
+            "name": "getOptionLabel",
+            "required": true,
+            "type": {
+              "name": "(option: User) => ReactNode"
+            },
+            "description": "Used to determine the display value for a given option. It's used to fill the input and the list box options.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AutocompleteMenuProps",
+              "fileName": "src/components/AutocompleteMenu/AutocompleteMenu.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/AutocompleteMenu/AutocompleteMenu.types.ts"
+              }
+            ]
+          },
+          "getOptionDisabled": {
+            "name": "getOptionDisabled",
+            "required": false,
+            "type": {
+              "name": "(option: User) => boolean"
+            },
+            "description": "Used to determine the disabled state for a given option.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AutocompleteMenuProps",
+              "fileName": "src/components/AutocompleteMenu/AutocompleteMenu.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/AutocompleteMenu/AutocompleteMenu.types.ts"
+              }
+            ]
+          },
+          "groupBy": {
+            "name": "groupBy",
+            "required": false,
+            "type": {
+              "name": "(option: User) => string | number"
+            },
+            "description": "If provided, the options will be grouped under the returned value.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AutocompleteMenuProps",
+              "fileName": "src/components/AutocompleteMenu/AutocompleteMenu.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/AutocompleteMenu/AutocompleteMenu.types.ts"
+              }
+            ]
+          },
+          "loading": {
+            "name": "loading",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If true, the component is in a loading state. This shows the labelLoading in place of options (only if options are empty).",
+            "defaultValue": null,
+            "parent": {
+              "name": "AutocompleteMenuProps",
+              "fileName": "src/components/AutocompleteMenu/AutocompleteMenu.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/AutocompleteMenu/AutocompleteMenu.types.ts"
+              }
+            ]
+          },
+          "header": {
+            "name": "header",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Children content for the menu header.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AutocompleteMenuProps",
+              "fileName": "src/components/AutocompleteMenu/AutocompleteMenu.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/AutocompleteMenu/AutocompleteMenu.types.ts"
+              }
+            ]
+          },
+          "footer": {
+            "name": "footer",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Children content for the menu footer.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AutocompleteMenuProps",
+              "fileName": "src/components/AutocompleteMenu/AutocompleteMenu.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/AutocompleteMenu/AutocompleteMenu.types.ts"
+              }
+            ]
+          },
+          "MenuGroupProps": {
+            "name": "MenuGroupProps",
+            "required": false,
+            "type": {
+              "name": "Partial<MenuGroupProps>"
+            },
+            "description": "Props applied to the MenuGroup components.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AutocompleteMenuProps",
+              "fileName": "src/components/AutocompleteMenu/AutocompleteMenu.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/AutocompleteMenu/AutocompleteMenu.types.ts"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLDivElement> | undefined"
+            },
+            "description": "Allows getting a ref to the component instance.\nOnce the component unmounts, React will set `ref.current` to `null`\n(or call the ref with `null` if you passed a callback ref).",
+            "defaultValue": null,
+            "parent": {
+              "name": "RefAttributes",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "RefAttributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "className": {
+          "name": "className",
+          "description": "Class applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Style applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "closeAfterSelect": {
+          "name": "closeAfterSelect",
+          "description": "If true, the popover will close after menu item is selected.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "helperText": {
+          "name": "helperText",
+          "description": "The helper text content.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "The size of the component.",
+          "type": {
+            "required": false,
+            "raw": "\"1000\" | \"400\" | \"500\" | \"600\" | \"700\" | \"800\" | \"900\"",
+            "name": "enum",
+            "value": [
+              "1000",
+              "400",
+              "500",
+              "600",
+              "700",
+              "800",
+              "900"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"1000\" | \"400\" | \"500\" | \"600\" | \"700\" | \"800\" | \"900\""
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "The variant of the component.",
+          "type": {
+            "required": false,
+            "raw": "\"filled\" | \"outlined\" | \"outlined-notched\"",
+            "name": "enum",
+            "value": [
+              "filled",
+              "outlined",
+              "outlined-notched"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"filled\" | \"outlined\" | \"outlined-notched\""
+            }
+          }
+        },
+        "InputProps": {
+          "name": "InputProps",
+          "description": "Props applied to the `Autocomplete` element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Partial<Omit<AutocompleteProps<User>, \"options\" | \"getOptionLabel\" | \"getOptionValue\" | \"getOptionDisabled\" | \"groupBy\" | \"value\" | \"onChange\" | \"getDisplayValue\" | \"multiple\">>"
+          },
+          "table": {
+            "type": {
+              "summary": "Partial<Omit<AutocompleteProps<User>, \"options\" | \"getOptionLabel\" | \"getOptionValue\" | \"getOptionDisabled\" | \"groupBy\" | \"value\" | \"onChange\" | \"getDisplayValue\" | \"multiple\">>"
+            }
+          }
+        },
+        "InputLabelProps": {
+          "name": "InputLabelProps",
+          "description": "Props applied to the `FormFieldLabel` element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "FormFieldLabelProps"
+          },
+          "table": {
+            "type": {
+              "summary": "FormFieldLabelProps"
+            }
+          }
+        },
+        "FormHelperTextProps": {
+          "name": "FormHelperTextProps",
+          "description": "Props applied to the `FormFieldHelperText` element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "FormFieldHelperTextProps"
+          },
+          "table": {
+            "type": {
+              "summary": "FormFieldHelperTextProps"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "User | User[] | null"
+          },
+          "table": {
+            "type": {
+              "summary": "User | User[] | null"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "((value: User | null) => void) | ((value: User[]) => void) | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "((value: User | null) => void) | ((value: User[]) => void) | undefined"
+            }
+          }
+        },
+        "getDisplayValue": {
+          "name": "getDisplayValue",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "((value: User | null) => ReactNode) | ((value: User[]) => ReactNode) | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "((value: User | null) => ReactNode) | ((value: User[]) => ReactNode) | undefined"
+            }
+          }
+        },
+        "multiple": {
+          "name": "multiple",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "required": {
+          "name": "required",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "error": {
+          "name": "error",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "fullWidth": {
+          "name": "fullWidth",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "Id of the control.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "name": {
+          "name": "name",
+          "description": "Name of the control, reported back by `onBlur`.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "Content of the label. Only used to cut the notch in the outline.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "placeholder": {
+          "name": "placeholder",
+          "description": "Text shown while nothing is selected.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "autoFocus": {
+          "name": "autoFocus",
+          "description": "If true, the control is focused on mount.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "inlineSearch": {
+          "name": "inlineSearch",
+          "description": "If true, it is possible to enter a search string in the input itself.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "open": {
+          "name": "open",
+          "description": "If true, the popper is opened.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "onBlur": {
+          "name": "onBlur",
+          "description": "Callback fired when the input loses focus.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(event: { target: { name?: string | undefined; }; }) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: { target: { name?: string | undefined; }; }) => void"
+            }
+          }
+        },
+        "options": {
+          "name": "options",
+          "description": "Array of the options.",
+          "type": {
+            "required": true,
+            "raw": "User[]",
+            "name": "array",
+            "value": {
+              "name": "other",
+              "value": "User"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "User[]"
+            }
+          }
+        },
+        "getOptionValue": {
+          "name": "getOptionValue",
+          "description": "Used to determine the value for a given option. It's used for options comparison.",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(option: User) => string | number"
+          },
+          "table": {
+            "type": {
+              "summary": "(option: User) => string | number"
+            }
+          }
+        },
+        "getOptionLabel": {
+          "name": "getOptionLabel",
+          "description": "Used to determine the display value for a given option. It's used to fill the input and the list box options.",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(option: User) => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "(option: User) => ReactNode"
+            }
+          }
+        },
+        "getOptionDisabled": {
+          "name": "getOptionDisabled",
+          "description": "Used to determine the disabled state for a given option.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(option: User) => boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "(option: User) => boolean"
+            }
+          }
+        },
+        "groupBy": {
+          "name": "groupBy",
+          "description": "If provided, the options will be grouped under the returned value.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(option: User) => string | number"
+          },
+          "table": {
+            "type": {
+              "summary": "(option: User) => string | number"
+            }
+          }
+        },
+        "loading": {
+          "name": "loading",
+          "description": "If true, the component is in a loading state. This shows the labelLoading in place of options (only if options are empty).",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "header": {
+          "name": "header",
+          "description": "Children content for the menu header.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "footer": {
+          "name": "footer",
+          "description": "Children content for the menu footer.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "MenuGroupProps": {
+          "name": "MenuGroupProps",
+          "description": "Props applied to the MenuGroup components.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Partial<MenuGroupProps>"
+          },
+          "table": {
+            "type": {
+              "summary": "Partial<MenuGroupProps>"
+            }
+          }
+        }
+      }
+    }
+  }
+}

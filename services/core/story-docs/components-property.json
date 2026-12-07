@@ -1,0 +1,45 @@
+{
+  "components": {
+    "components-property": {
+      "id": "components-property",
+      "name": "Property",
+      "path": "./src/components/Property/Property.stories.tsx",
+      "import": "import { InformationIcon, Property, Tooltip } from '@esfront/react';",
+      "stories": {
+        "components-property--demo": {
+          "id": "components-property--demo",
+          "name": "Demo",
+          "snippet": "const Demo = () => {\n  const locale = context.globals.locale;\n\n  return (\n    <div style={{ display: 'flex', flexDirection: 'column', gap: '8px' }}>\n      <Property\n        name={locale === 'ru' ? 'Цвет' : 'Color'}\n        value={locale === 'ru' ? 'Черный' : 'Black'}\n      />\n      <Property\n        name={\n          <>\n            <span>{locale === 'ru' ? 'Размер' : 'Size'}</span>\n            <Tooltip title={locale === 'ru' ? 'Ширина / Высота / Длина' : 'Width / Height / Length'}>\n              <InformationIcon variant=\"question\" />\n            </Tooltip>\n          </>\n        }\n        value={locale === 'ru' ? '10см / 10см / 30см' : '10cm / 10cm / 30cm'}\n      />\n    </div>\n  );\n};",
+          "template": [
+            "const Demo = () => {\n  const locale = context.globals.locale;\n\n  return (\n    <div style={{ display: 'flex', flexDirection: 'column', gap: '8px' }}>\n      <Property",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "value"
+              ],
+              "separator": "\n        ",
+              "text": "",
+              "space": "\n        "
+            },
+            "\n        name={locale === 'ru' ? 'Цвет' : 'Color'}\n        value={locale === 'ru' ? 'Черный' : 'Black'}\n      />\n      <Property",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "name",
+                "value"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n        name={\n          <>\n            <span>{locale === 'ru' ? 'Размер' : 'Size'}</span>\n            <Tooltip title={locale === 'ru' ? 'Ширина / Высота / Длина' : 'Width / Height / Length'}>\n              <InformationIcon variant=\"question\" />\n            </Tooltip>\n          </>\n        }\n        value={locale === 'ru' ? '10см / 10см / 30см' : '10cm / 10cm / 30cm'}\n      />\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

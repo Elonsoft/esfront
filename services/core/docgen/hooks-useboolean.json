@@ -1,0 +1,14 @@
+{
+  "components": {
+    "hooks-useboolean": {
+      "id": "hooks-useboolean",
+      "path": "./src/hooks/useBoolean/useBoolean.stories.tsx",
+      "name": "useBoolean",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nsrc/hooks/useBoolean/useBoolean.stories.tsx: (7:0)\n> 7 | const meta: Meta = {\n    | ^\n\n./src/hooks/useBoolean/useBoolean.stories.tsx:\nimport { Meta, StoryObj } from '@storybook/react-vite';\n\nimport { useBoolean } from './useBoolean';\n\nimport { Button } from '../../components/Button';\n\nconst meta: Meta = {\n  tags: ['autodocs'],\n  title: 'Hooks/useBoolean',\n  parameters: {\n    references: ['useBoolean'],\n  },\n};\n\nexport default meta;\n\ntype Story = StoryObj;\n\nexport const Demo: Story = {\n  render: function Render() {\n    const [on, toggle] = useBoolean(true);\n    return (\n      <div style={{ display: 'flex', gap: '16px', alignItems: 'center' }}>\n        <div>{on ? 'ON' : 'OFF'}</div>\n        <Button color=\"primary\" variant=\"contained\" onClick={toggle}>\n          Toggle\n        </Button>\n        <Button color=\"primary\" variant=\"contained\" onClick={() => toggle(true)}>\n          set ON\n        </Button>\n        <Button color=\"primary\" variant=\"contained\" onClick={() => toggle(false)}>\n          set OFF\n        </Button>\n      </div>\n    );\n  },\n};\n"
+      }
+    }
+  }
+}

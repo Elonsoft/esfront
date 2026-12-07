@@ -1,0 +1,21 @@
+{
+  "components": {
+    "components-confirmationdialog": {
+      "id": "components-confirmationdialog",
+      "name": "ConfirmationDialog",
+      "path": "./src/components/ConfirmationDialog/ConfirmationDialog.stories.tsx",
+      "import": "import { Button, ConfirmationDialog } from '@esfront/react';",
+      "stories": {
+        "components-confirmationdialog--demo": {
+          "id": "components-confirmationdialog--demo",
+          "name": "Demo",
+          "snippet": "const Demo = function Render(args, context) {\n  const dialogStack = useDialogStackV2();\n\n  const onOpen = () => {\n    dialogStack\n      .open(({ close }) => (\n        <ConfirmationDialog\n          {...args}\n          action={() =>\n            new Promise((resolve) => {\n              setTimeout(() => resolve(true), 1000);\n            })\n          }\n          close={close}\n          labelCancel={getCancelButtonText(context)}\n          labelClose={getCloseText(context)}\n          labelConfirm={getConfirmButtonText(context)}\n          labelEscapeKey=\"Esc\"\n          title={getHeadingText(context)}\n        >\n          {getContentText(context)}\n        </ConfirmationDialog>\n      ))\n      .afterClosed.then((data) => {\n        console.info(data);\n      });\n  };\n\n  return (\n    <Button color=\"primary\" variant=\"contained\" onClick={onOpen}>\n      {getOpenButtonText(context)}\n    </Button>\n  );\n};",
+          "template": [
+            "const Demo = function Render(args, context) {\n  const dialogStack = useDialogStackV2();\n\n  const onOpen = () => {\n    dialogStack\n      .open(({ close }) => (\n        <ConfirmationDialog\n          {...args}\n          action={() =>\n            new Promise((resolve) => {\n              setTimeout(() => resolve(true), 1000);\n            })\n          }\n          close={close}\n          labelCancel={getCancelButtonText(context)}\n          labelClose={getCloseText(context)}\n          labelConfirm={getConfirmButtonText(context)}\n          labelEscapeKey=\"Esc\"\n          title={getHeadingText(context)}\n        >\n          {getContentText(context)}\n        </ConfirmationDialog>\n      ))\n      .afterClosed.then((data) => {\n        console.info(data);\n      });\n  };\n\n  return (\n    <Button color=\"primary\" variant=\"contained\" onClick={onOpen}>\n      {getOpenButtonText(context)}\n    </Button>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

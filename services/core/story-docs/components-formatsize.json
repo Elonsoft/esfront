@@ -1,0 +1,38 @@
+{
+  "components": {
+    "components-formatsize": {
+      "id": "components-formatsize",
+      "name": "FormatSize",
+      "path": "./src/components/FormatSize/FormatSize.stories.tsx",
+      "import": "import { FormatSize } from '@esfront/react';",
+      "stories": {
+        "components-formatsize--demo": {
+          "id": "components-formatsize--demo",
+          "name": "Demo",
+          "snippet": "const Demo = () => {\n  return <FormatSize>1000</FormatSize>;\n};",
+          "template": [
+            "const Demo = () => {\n  return <FormatSize",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "1000"
+            },
+            "</FormatSize>;\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

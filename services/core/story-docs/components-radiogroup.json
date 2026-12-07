@@ -1,0 +1,53 @@
+{
+  "components": {
+    "components-radiogroup": {
+      "id": "components-radiogroup",
+      "name": "RadioGroup",
+      "path": "./src/components/RadioGroup/RadioGroup.stories.tsx",
+      "import": "import { FormControlLabel, Radio, RadioGroup } from '@esfront/react';",
+      "stories": {
+        "components-radiogroup--demo": {
+          "id": "components-radiogroup--demo",
+          "name": "Demo",
+          "snippet": "const Demo = () => {\n  const locale = (context.globals.locale || 'en') as 'en' | 'ru';\n  return (\n    <RadioGroup\n      aria-labelledby=\"demo-radio-buttons-group-label\"\n      defaultValue=\"female\"\n      name=\"radio-buttons-group\"\n    >\n      {LABELS[locale].map((item) => (\n        <FormControlLabel key={item.value} control={<Radio value={item.value} />} label={item.label} />\n      ))}\n    </RadioGroup>\n  );\n};",
+          "template": [
+            "const Demo = () => {\n  const locale = (context.globals.locale || 'en') as 'en' | 'ru';\n  return (\n    <RadioGroup",
+            {
+              "kind": "attr",
+              "arg": "aria-labelledby",
+              "text": "\n      aria-labelledby=\"demo-radio-buttons-group-label\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n      defaultValue=\"female\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "name",
+              "text": "\n      name=\"radio-buttons-group\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-labelledby",
+                "defaultValue",
+                "name",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n    >\n      {LABELS[locale].map((item) => (\n        <FormControlLabel key={item.value} control={<Radio value={item.value} />} label={item.label} />\n      ))}\n    </RadioGroup>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

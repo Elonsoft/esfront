@@ -1,0 +1,18 @@
+{
+  "components": {
+    "hooks-usesticky--docs": {
+      "id": "hooks-usesticky--docs",
+      "name": "hooks-usesticky--docs",
+      "docs": {
+        "hooks-usesticky--docs": {
+          "id": "hooks-usesticky--docs",
+          "name": "Docs",
+          "path": "./src/hooks/useSticky/useSticky.mdx",
+          "title": "Hooks/useSticky",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport { DocsTabs } from '~storybook/components/DocsTabs';\n\n<Meta title=\"Hooks/useSticky\" />\n\n# useSticky\n\n<DocsTabs references={['useSticky']} />\n",
+          "summary": "# useSticky"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "components": {
+    "getting-started-scrollbars": {
+      "id": "getting-started-scrollbars",
+      "path": "./src/documentation/scrollbars.stories.tsx",
+      "name": "Scrollbars",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nsrc/documentation/scrollbars.stories.tsx: (3:0)\n> 3 | export default {\n    | ^\n\n./src/documentation/scrollbars.stories.tsx:\nimport { ScrollbarsDemo } from './components/ScrollbarsDemo';\n\nexport default {\n  title: 'Getting Started/Scrollbars',\n\n  parameters: {\n    viewMode: 'docs',\n  },\n};\n\nexport const Scrollbars = {\n  render: () => <ScrollbarsDemo />,\n};\n"
+      }
+    }
+  }
+}

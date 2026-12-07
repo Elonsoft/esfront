@@ -1,0 +1,150 @@
+{
+  "components": {
+    "components-madeby": {
+      "id": "components-madeby",
+      "path": "./src/components/MadeBy/MadeBy.stories.tsx",
+      "name": "MadeBy",
+      "description": "The MadeBy component displays name of the developer.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "MadeBy",
+        "exportName": "MadeBy",
+        "filePath": "src/components/MadeBy/MadeBy.tsx",
+        "props": {
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Class applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "MadeByTypeMap",
+              "fileName": "src/components/MadeBy/MadeBy.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/MadeBy/MadeBy.types.ts"
+              }
+            ]
+          },
+          "clickable": {
+            "name": "clickable",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, component will appear clickable, even if the onClick prop is not defined.\nIf `false`, component will not appear clickable, even if onClick prop is defined.",
+            "defaultValue": null,
+            "parent": {
+              "name": "MadeByTypeMap",
+              "fileName": "src/components/MadeBy/MadeBy.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/MadeBy/MadeBy.types.ts"
+              }
+            ]
+          },
+          "text": {
+            "name": "text",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Text to display.",
+            "defaultValue": null,
+            "parent": {
+              "name": "MadeByTypeMap",
+              "fileName": "src/components/MadeBy/MadeBy.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/MadeBy/MadeBy.types.ts"
+              }
+            ]
+          },
+          "icon": {
+            "name": "icon",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Icon to display.",
+            "defaultValue": null,
+            "parent": {
+              "name": "MadeByTypeMap",
+              "fileName": "src/components/MadeBy/MadeBy.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/MadeBy/MadeBy.types.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "className": {
+          "name": "className",
+          "description": "Class applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "clickable": {
+          "name": "clickable",
+          "description": "If `true`, component will appear clickable, even if the onClick prop is not defined.\nIf `false`, component will not appear clickable, even if onClick prop is defined.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "text": {
+          "name": "text",
+          "description": "Text to display.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "icon": {
+          "name": "icon",
+          "description": "Icon to display.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

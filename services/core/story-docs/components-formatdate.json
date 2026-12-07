@@ -1,0 +1,45 @@
+{
+  "components": {
+    "components-formatdate": {
+      "id": "components-formatdate",
+      "name": "FormatDate",
+      "path": "./src/components/FormatDate/FormatDate.stories.tsx",
+      "import": "import { DocsPage, FormatDate } from '@esfront/react';\nimport { Markdown } from '@storybook/addon-docs/blocks';",
+      "stories": {
+        "components-formatdate--demo": {
+          "id": "components-formatdate--demo",
+          "name": "Demo",
+          "snippet": "const Demo = () => {\n  return <FormatDate format=\"fullDateTime\">2021-01-30T13:00:00.000Z</FormatDate>;\n};",
+          "template": [
+            "const Demo = () => {\n  return <FormatDate",
+            {
+              "kind": "attr",
+              "arg": "format",
+              "text": " format=\"fullDateTime\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "format",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "2021-01-30T13:00:00.000Z"
+            },
+            "</FormatDate>;\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

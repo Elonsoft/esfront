@@ -1,0 +1,21 @@
+{
+  "components": {
+    "components-errorpage": {
+      "id": "components-errorpage",
+      "name": "ErrorPage",
+      "path": "./src/components/ErrorPage/ErrorPage.stories.tsx",
+      "import": "import {\n  Button,\n  ErrorPage,\n  ErrorPageActions,\n  ErrorPageDescription,\n  ErrorPageFooter,\n  ErrorPageHeading,\n  ErrorPageLogo,\n  ErrorPageStatus,\n  ErrorPageStatusIcon403,\n  IconArrowLeftLineW500,\n} from '@esfront/react';",
+      "stories": {
+        "components-errorpage--demo": {
+          "id": "components-errorpage--demo",
+          "name": "Demo",
+          "snippet": "const Demo = (_args, context) => {\n  const locale = (context.globals.locale || 'en') as 'en' | 'ru';\n\n  return (\n    <div style={{ margin: '-1rem' }}>\n      <ErrorPage style={{ backgroundImage: 'url(https://placehold.co/100x100)' }}>\n        <ErrorPageLogo>LOGO</ErrorPageLogo>\n\n        <ErrorPageStatus>\n          <ErrorPageStatusIcon403 />\n        </ErrorPageStatus>\n\n        <ErrorPageHeading>{locale === 'ru' ? 'Доступ запрещён' : 'Forbidden'}</ErrorPageHeading>\n\n        <ErrorPageDescription>\n          {locale === 'ru'\n            ? 'У вас нет разрешения на просмотр этой страницы или выполнение данной операции.'\n            : 'You do not have permission to view this page or to perform this operation.'}\n        </ErrorPageDescription>\n\n        <ErrorPageActions>\n          <Button color=\"tertiary\" size=\"600\" startIcon={<IconArrowLeftLineW500 />} variant=\"outlined\">\n            {locale === 'ru' ? 'Назад' : 'Back'}\n          </Button>\n          <Button color=\"primary\" size=\"600\" variant=\"outlined\">\n            {locale === 'ru' ? 'На главную' : 'Go to home'}\n          </Button>\n        </ErrorPageActions>\n\n        <ErrorPageFooter>{locale === 'ru' ? 'Код ошибки 403' : 'Error code 403'}</ErrorPageFooter>\n      </ErrorPage>\n    </div>\n  );\n};",
+          "template": [
+            "const Demo = (_args, context) => {\n  const locale = (context.globals.locale || 'en') as 'en' | 'ru';\n\n  return (\n    <div style={{ margin: '-1rem' }}>\n      <ErrorPage style={{ backgroundImage: 'url(https://placehold.co/100x100)' }}>\n        <ErrorPageLogo>LOGO</ErrorPageLogo>\n\n        <ErrorPageStatus>\n          <ErrorPageStatusIcon403 />\n        </ErrorPageStatus>\n\n        <ErrorPageHeading>{locale === 'ru' ? 'Доступ запрещён' : 'Forbidden'}</ErrorPageHeading>\n\n        <ErrorPageDescription>\n          {locale === 'ru'\n            ? 'У вас нет разрешения на просмотр этой страницы или выполнение данной операции.'\n            : 'You do not have permission to view this page or to perform this operation.'}\n        </ErrorPageDescription>\n\n        <ErrorPageActions>\n          <Button color=\"tertiary\" size=\"600\" startIcon={<IconArrowLeftLineW500 />} variant=\"outlined\">\n            {locale === 'ru' ? 'Назад' : 'Back'}\n          </Button>\n          <Button color=\"primary\" size=\"600\" variant=\"outlined\">\n            {locale === 'ru' ? 'На главную' : 'Go to home'}\n          </Button>\n        </ErrorPageActions>\n\n        <ErrorPageFooter>{locale === 'ru' ? 'Код ошибки 403' : 'Error code 403'}</ErrorPageFooter>\n      </ErrorPage>\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

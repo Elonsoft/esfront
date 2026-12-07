@@ -1,0 +1,55 @@
+{
+  "components": {
+    "components-dropzoneoverlay": {
+      "id": "components-dropzoneoverlay",
+      "name": "DropzoneOverlay",
+      "path": "./src/components/DropzoneOverlay/DropzoneOverlay.stories.tsx",
+      "import": "import { DropzoneOverlay, FileIcon } from '@esfront/react';\nimport { fn } from 'storybook/test';",
+      "stories": {
+        "components-dropzoneoverlay--demo": {
+          "id": "components-dropzoneoverlay--demo",
+          "name": "Demo",
+          "snippet": "const Demo = (args, context) => {\n  return (\n    <>\n      {getText(context)}\n      <DropzoneOverlay\n        accept=\"*\" onChange={fn()} onReject={fn()}\n        heading={getHeading(args, context)}\n        icon={<FileIcon height={44} width={33} />}\n        subheading={getSubheading(args, context)}\n      />\n    </>\n  );\n};",
+          "template": [
+            "const Demo = (args, context) => {\n  return (\n    <>\n      {getText(context)}\n      <DropzoneOverlay",
+            {
+              "kind": "attr",
+              "arg": "accept",
+              "text": "\n        accept=\"*\"",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": " onChange={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "onReject",
+              "text": " onReject={fn()}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "heading",
+                "icon",
+                "subheading",
+                "accept",
+                "onChange",
+                "onReject"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n        heading={getHeading(args, context)}\n        icon={<FileIcon height={44} width={33} />}\n        subheading={getSubheading(args, context)}\n      />\n    </>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

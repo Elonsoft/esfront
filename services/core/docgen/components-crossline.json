@@ -1,0 +1,151 @@
+{
+  "components": {
+    "components-crossline": {
+      "id": "components-crossline",
+      "path": "./src/components/CrossLine/CrossLine.stories.tsx",
+      "name": "CrossLine",
+      "description": "Draws a line across its content.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "CrossLine",
+        "exportName": "CrossLine",
+        "filePath": "src/components/CrossLine/index.ts",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CrossLineProps",
+              "fileName": "src/components/CrossLine/CrossLine.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "CrossLineProps",
+                "fileName": "src/components/CrossLine/CrossLine.types.ts"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLDivElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CrossLineProps",
+              "fileName": "src/components/CrossLine/CrossLine.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "CrossLineProps",
+                "fileName": "src/components/CrossLine/CrossLine.types.ts"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Class applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CrossLineProps",
+              "fileName": "src/components/CrossLine/CrossLine.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "CrossLineProps",
+                "fileName": "src/components/CrossLine/CrossLine.types.ts"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Style applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CrossLineProps",
+              "fileName": "src/components/CrossLine/CrossLine.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "CrossLineProps",
+                "fileName": "src/components/CrossLine/CrossLine.types.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLDivElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLDivElement> | undefined"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "Class applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Style applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        }
+      }
+    }
+  }
+}

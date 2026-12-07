@@ -1,0 +1,18 @@
+{
+  "components": {
+    "hooks-usescrollsync--docs": {
+      "id": "hooks-usescrollsync--docs",
+      "name": "hooks-usescrollsync--docs",
+      "docs": {
+        "hooks-usescrollsync--docs": {
+          "id": "hooks-usescrollsync--docs",
+          "name": "Docs",
+          "path": "./src/hooks/useScrollSync/useScrollSync.mdx",
+          "title": "Hooks/useScrollSync",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport { DocsTabs } from '~storybook/components/DocsTabs';\n\n<Meta title=\"Hooks/useScrollSync\" />\n\n# useScrollSync\n\n<DocsTabs references={['useScrollSync']} />\n",
+          "summary": "# useScrollSync"
+        }
+      }
+    }
+  }
+}

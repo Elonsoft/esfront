@@ -1,0 +1,78 @@
+{
+  "components": {
+    "components-swiper": {
+      "id": "components-swiper",
+      "name": "Swiper",
+      "path": "./src/components/Swiper/Swiper.stories.tsx",
+      "import": "import {\n  Button,\n  IconChevronLeftLineW400,\n  IconChevronRightLineW400,\n  Swiper,\n  SwiperPagination,\n} from '@esfront/react';",
+      "stories": {
+        "components-swiper--demo": {
+          "id": "components-swiper--demo",
+          "name": "Demo",
+          "snippet": "const Demo = () => {\n  return (\n    <Swiper\n      pagination={\n        <SwiperPagination\n          position={SwiperPaginationPosition}\n          siblingCount={SwiperPaginationSiblingCount}\n          transitionDuration={SwiperPaginationTransitionDuration}\n          variant={SwiperPaginationVariant}\n        />\n      }\n    >\n      <Image src=\"./swiper/1.png\" />\n      <Image src=\"./swiper/2.png\" width=\"320px\" />\n      <Image src=\"./swiper/3.png\" />\n      <Image src=\"./swiper/4.png\" />\n      <Image src=\"./swiper/1.png\" />\n      <Image src=\"./swiper/2.png\" width=\"320px\" />\n      <Image src=\"./swiper/3.png\" />\n      <Image src=\"./swiper/4.png\" />\n      <Image src=\"./swiper/1.png\" />\n      <Image src=\"./swiper/2.png\" />\n      <Image src=\"./swiper/3.png\" />\n      <Image src=\"./swiper/4.png\" />\n    </Swiper>\n  );\n};",
+          "template": [
+            "const Demo = () => {\n  return (\n    <Swiper",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "pagination",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n      pagination={\n        <SwiperPagination\n          position={SwiperPaginationPosition}\n          siblingCount={SwiperPaginationSiblingCount}\n          transitionDuration={SwiperPaginationTransitionDuration}\n          variant={SwiperPaginationVariant}\n        />\n      }\n    >\n      <Image src=\"./swiper/1.png\" />\n      <Image src=\"./swiper/2.png\" width=\"320px\" />\n      <Image src=\"./swiper/3.png\" />\n      <Image src=\"./swiper/4.png\" />\n      <Image src=\"./swiper/1.png\" />\n      <Image src=\"./swiper/2.png\" width=\"320px\" />\n      <Image src=\"./swiper/3.png\" />\n      <Image src=\"./swiper/4.png\" />\n      <Image src=\"./swiper/1.png\" />\n      <Image src=\"./swiper/2.png\" />\n      <Image src=\"./swiper/3.png\" />\n      <Image src=\"./swiper/4.png\" />\n    </Swiper>\n  );\n};"
+          ]
+        },
+        "components-swiper--vertical": {
+          "id": "components-swiper--vertical",
+          "name": "Vertical",
+          "snippet": "const Vertical = () => {\n  return (\n    <div style={{ height: 'min(512px, calc(100vh - 2rem))' }}>\n      <Swiper\n        direction=\"vertical\"\n        pagination={\n          <SwiperPagination\n            position={SwiperPaginationPosition}\n            siblingCount={SwiperPaginationSiblingCount}\n            transitionDuration={SwiperPaginationTransitionDuration}\n            variant={SwiperPaginationVariant}\n          />\n        }\n      >\n        <Image src=\"./swiper/1.png\" />\n        <Image src=\"./swiper/2.png\" />\n        <Image src=\"./swiper/3.png\" />\n        <Image src=\"./swiper/4.png\" />\n        <Image src=\"./swiper/1.png\" />\n        <Image src=\"./swiper/2.png\" />\n        <Image src=\"./swiper/3.png\" />\n        <Image src=\"./swiper/4.png\" />\n        <Image src=\"./swiper/1.png\" />\n        <Image src=\"./swiper/2.png\" />\n        <Image src=\"./swiper/3.png\" />\n        <Image src=\"./swiper/4.png\" />\n      </Swiper>\n    </div>\n  );\n};",
+          "template": [
+            "const Vertical = () => {\n  return (\n    <div style={{ height: 'min(512px, calc(100vh - 2rem))' }}>\n      <Swiper",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "direction",
+                "pagination",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n        direction=\"vertical\"\n        pagination={\n          <SwiperPagination\n            position={SwiperPaginationPosition}\n            siblingCount={SwiperPaginationSiblingCount}\n            transitionDuration={SwiperPaginationTransitionDuration}\n            variant={SwiperPaginationVariant}\n          />\n        }\n      >\n        <Image src=\"./swiper/1.png\" />\n        <Image src=\"./swiper/2.png\" />\n        <Image src=\"./swiper/3.png\" />\n        <Image src=\"./swiper/4.png\" />\n        <Image src=\"./swiper/1.png\" />\n        <Image src=\"./swiper/2.png\" />\n        <Image src=\"./swiper/3.png\" />\n        <Image src=\"./swiper/4.png\" />\n        <Image src=\"./swiper/1.png\" />\n        <Image src=\"./swiper/2.png\" />\n        <Image src=\"./swiper/3.png\" />\n        <Image src=\"./swiper/4.png\" />\n      </Swiper>\n    </div>\n  );\n};"
+          ],
+          "description": "We can create vertical swiper."
+        },
+        "components-swiper--customization": {
+          "id": "components-swiper--customization",
+          "name": "Customization",
+          "snippet": "const Customization = () => {\n  const Image = (props: { src: string }) => {\n    return <img alt=\"\" height=\"56px\" src={props.src} style={{ minWidth: '56px' }} width=\"56px\" />;\n  };\n\n  return (\n    <Swiper\n      buttonNext={<CustomizationButtonNext />}\n      buttonPrev={<CustomizationButtonPrev />}\n      gap={8}\n    >\n      <Image src=\"./swiper/2-1.png\" />\n      <Image src=\"./swiper/2-2.png\" />\n      <Image src=\"./swiper/2-3.png\" />\n      <Image src=\"./swiper/2-4.png\" />\n      <Image src=\"./swiper/2-5.png\" />\n      <Image src=\"./swiper/2-6.png\" />\n      <Image src=\"./swiper/2-7.png\" />\n      <Image src=\"./swiper/2-8.png\" />\n      <Image src=\"./swiper/2-9.png\" />\n      <Image src=\"./swiper/2-1.png\" />\n      <Image src=\"./swiper/2-2.png\" />\n      <Image src=\"./swiper/2-3.png\" />\n      <Image src=\"./swiper/2-4.png\" />\n      <Image src=\"./swiper/2-5.png\" />\n      <Image src=\"./swiper/2-6.png\" />\n      <Image src=\"./swiper/2-7.png\" />\n      <Image src=\"./swiper/2-8.png\" />\n      <Image src=\"./swiper/2-9.png\" />\n      <Image src=\"./swiper/2-1.png\" />\n      <Image src=\"./swiper/2-2.png\" />\n      <Image src=\"./swiper/2-3.png\" />\n      <Image src=\"./swiper/2-4.png\" />\n      <Image src=\"./swiper/2-5.png\" />\n      <Image src=\"./swiper/2-6.png\" />\n      <Image src=\"./swiper/2-7.png\" />\n      <Image src=\"./swiper/2-8.png\" />\n      <Image src=\"./swiper/2-9.png\" />\n    </Swiper>\n  );\n};",
+          "template": [
+            "const Customization = () => {\n  const Image = (props: { src: string }) => {\n    return <img alt=\"\" height=\"56px\" src={props.src} style={{ minWidth: '56px' }} width=\"56px\" />;\n  };\n\n  return (\n    <Swiper",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "buttonNext",
+                "buttonPrev",
+                "gap",
+                "children"
+              ],
+              "separator": "\n      ",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      buttonNext={<CustomizationButtonNext />}\n      buttonPrev={<CustomizationButtonPrev />}\n      gap={8}\n    >\n      <Image src=\"./swiper/2-1.png\" />\n      <Image src=\"./swiper/2-2.png\" />\n      <Image src=\"./swiper/2-3.png\" />\n      <Image src=\"./swiper/2-4.png\" />\n      <Image src=\"./swiper/2-5.png\" />\n      <Image src=\"./swiper/2-6.png\" />\n      <Image src=\"./swiper/2-7.png\" />\n      <Image src=\"./swiper/2-8.png\" />\n      <Image src=\"./swiper/2-9.png\" />\n      <Image src=\"./swiper/2-1.png\" />\n      <Image src=\"./swiper/2-2.png\" />\n      <Image src=\"./swiper/2-3.png\" />\n      <Image src=\"./swiper/2-4.png\" />\n      <Image src=\"./swiper/2-5.png\" />\n      <Image src=\"./swiper/2-6.png\" />\n      <Image src=\"./swiper/2-7.png\" />\n      <Image src=\"./swiper/2-8.png\" />\n      <Image src=\"./swiper/2-9.png\" />\n      <Image src=\"./swiper/2-1.png\" />\n      <Image src=\"./swiper/2-2.png\" />\n      <Image src=\"./swiper/2-3.png\" />\n      <Image src=\"./swiper/2-4.png\" />\n      <Image src=\"./swiper/2-5.png\" />\n      <Image src=\"./swiper/2-6.png\" />\n      <Image src=\"./swiper/2-7.png\" />\n      <Image src=\"./swiper/2-8.png\" />\n      <Image src=\"./swiper/2-9.png\" />\n    </Swiper>\n  );\n};"
+          ],
+          "description": "Swiper is highly customizable. We can adjust `gap` between slides, override styles for swiper, swiper buttons and\npagination, or provide our own components via `buttonPrev`, `buttonNext` and `pagination` props."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

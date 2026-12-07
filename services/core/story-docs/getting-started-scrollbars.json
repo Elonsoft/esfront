@@ -1,0 +1,21 @@
+{
+  "components": {
+    "getting-started-scrollbars": {
+      "id": "getting-started-scrollbars",
+      "name": "Scrollbars",
+      "path": "./src/documentation/scrollbars.stories.tsx",
+      "import": "import { ScrollbarsDemo } from '@esfront/react';",
+      "stories": {
+        "getting-started-scrollbars--scrollbars": {
+          "id": "getting-started-scrollbars--scrollbars",
+          "name": "Scrollbars",
+          "snippet": "const Scrollbars = () => <ScrollbarsDemo />;",
+          "template": [
+            "const Scrollbars = () => <ScrollbarsDemo />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

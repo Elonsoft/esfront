@@ -1,0 +1,207 @@
+{
+  "components": {
+    "components-informationicon": {
+      "id": "components-informationicon",
+      "path": "./src/components/InformationIcon/InformationIcon.stories.tsx",
+      "name": "InformationIcon",
+      "description": "This component is for displaying information icon.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "InformationIcon",
+        "exportName": "InformationIcon",
+        "filePath": "src/components/InformationIcon/InformationIcon.tsx",
+        "props": {
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Class applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "InformationIconTypeMap",
+              "fileName": "src/components/InformationIcon/InformationIcon.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/InformationIcon/InformationIcon.types.ts"
+              }
+            ]
+          },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"info\" | \"question\"",
+              "value": [
+                {
+                  "value": "\"info\""
+                },
+                {
+                  "value": "\"question\""
+                }
+              ]
+            },
+            "description": "The variant of the alert. This defines the color and icon used.",
+            "defaultValue": {
+              "value": "'info'"
+            },
+            "parent": {
+              "name": "InformationIconTypeMap",
+              "fileName": "src/components/InformationIcon/InformationIcon.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/InformationIcon/InformationIcon.types.ts"
+              }
+            ]
+          },
+          "iconMapping": {
+            "name": "iconMapping",
+            "required": false,
+            "type": {
+              "name": "Record<OverridableStringUnion<\"info\" | \"question\", InformationIconPropsVariantOverrides>, ElementType<any, keyof IntrinsicElements> | ComponentType<...>>"
+            },
+            "description": "The component maps the variant prop to a range of different icons.\nIf you wish to change this mapping, you can provide your own.",
+            "defaultValue": null,
+            "parent": {
+              "name": "InformationIconTypeMap",
+              "fileName": "src/components/InformationIcon/InformationIcon.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/InformationIcon/InformationIcon.types.ts"
+              }
+            ]
+          },
+          "activeIconMapping": {
+            "name": "activeIconMapping",
+            "required": false,
+            "type": {
+              "name": "Record<OverridableStringUnion<\"info\" | \"question\", InformationIconPropsVariantOverrides>, ElementType<any, keyof IntrinsicElements> | ComponentType<...>>"
+            },
+            "description": "The component maps the variant prop to a range of different active icons.\nIf you wish to change this mapping, you can provide your own.",
+            "defaultValue": null,
+            "parent": {
+              "name": "InformationIconTypeMap",
+              "fileName": "src/components/InformationIcon/InformationIcon.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/InformationIcon/InformationIcon.types.ts"
+              }
+            ]
+          },
+          "slotProps": {
+            "name": "slotProps",
+            "required": false,
+            "type": {
+              "name": "{ icon?: Partial<SvgIconProps> | undefined; activeIcon?: Partial<SvgIconProps> | undefined; }"
+            },
+            "description": "The extra props for the slot components.\nYou can override the existing props or add new ones.",
+            "defaultValue": {
+              "value": "{}"
+            },
+            "parent": {
+              "name": "InformationIconTypeMap",
+              "fileName": "src/components/InformationIcon/InformationIcon.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/InformationIcon/InformationIcon.types.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "className": {
+          "name": "className",
+          "description": "Class applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "The variant of the alert. This defines the color and icon used.",
+          "type": {
+            "required": false,
+            "raw": "\"info\" | \"question\"",
+            "name": "enum",
+            "value": [
+              "info",
+              "question"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"info\" | \"question\""
+            },
+            "defaultValue": {
+              "summary": "'info'"
+            }
+          }
+        },
+        "iconMapping": {
+          "name": "iconMapping",
+          "description": "The component maps the variant prop to a range of different icons.\nIf you wish to change this mapping, you can provide your own.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Record<OverridableStringUnion<\"info\" | \"question\", InformationIconPropsVariantOverrides>, ElementType<any, keyof IntrinsicElements> | ComponentType<...>>"
+          },
+          "table": {
+            "type": {
+              "summary": "Record<OverridableStringUnion<\"info\" | \"question\", InformationIconPropsVariantOverrides>, ElementType<any, keyof IntrinsicElements> | ComponentType<...>>"
+            }
+          }
+        },
+        "activeIconMapping": {
+          "name": "activeIconMapping",
+          "description": "The component maps the variant prop to a range of different active icons.\nIf you wish to change this mapping, you can provide your own.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Record<OverridableStringUnion<\"info\" | \"question\", InformationIconPropsVariantOverrides>, ElementType<any, keyof IntrinsicElements> | ComponentType<...>>"
+          },
+          "table": {
+            "type": {
+              "summary": "Record<OverridableStringUnion<\"info\" | \"question\", InformationIconPropsVariantOverrides>, ElementType<any, keyof IntrinsicElements> | ComponentType<...>>"
+            }
+          }
+        },
+        "slotProps": {
+          "name": "slotProps",
+          "description": "The extra props for the slot components.\nYou can override the existing props or add new ones.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "{ icon?: Partial<SvgIconProps> | undefined; activeIcon?: Partial<SvgIconProps> | undefined; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ icon?: Partial<SvgIconProps> | undefined; activeIcon?: Partial<SvgIconProps> | undefined; }"
+            },
+            "defaultValue": {
+              "summary": "{  }"
+            }
+          }
+        }
+      }
+    }
+  }
+}

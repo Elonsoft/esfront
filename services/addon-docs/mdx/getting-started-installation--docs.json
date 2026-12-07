@@ -1,0 +1,18 @@
+{
+  "components": {
+    "getting-started-installation--docs": {
+      "id": "getting-started-installation--docs",
+      "name": "getting-started-installation--docs",
+      "docs": {
+        "getting-started-installation--docs": {
+          "id": "getting-started-installation--docs",
+          "name": "Docs",
+          "path": "./src/documentation/installation.mdx",
+          "title": "Getting Started/Installation",
+          "content": "import { Meta, Story, Canvas, Controls } from '@storybook/addon-docs/blocks';\n\n<Meta\n  title=\"Getting Started/Installation\"\n  parameters={{\n    viewMode: 'docs',\n  }}\n/>\n\n# Installation\n\n```bash\nnpm install @esfront/react @esfront/theme sass\n```\n",
+          "summary": "# Installation ```bash npm install @esfront/react @esfront/theme sass ```"
+        }
+      }
+    }
+  }
+}

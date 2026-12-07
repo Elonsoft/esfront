@@ -1,0 +1,14 @@
+{
+  "components": {
+    "hooks-usedocumenteventlistener": {
+      "id": "hooks-usedocumenteventlistener",
+      "path": "./src/hooks/useDocumentEventListener/useDocumentEventListener.stories.tsx",
+      "name": "useDocumentEventListener",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nsrc/hooks/useDocumentEventListener/useDocumentEventListener.stories.tsx: (7:0)\n> 7 | const meta: Meta = {\n    | ^\n\n./src/hooks/useDocumentEventListener/useDocumentEventListener.stories.tsx:\nimport { useState } from 'react';\n\nimport { Meta, StoryObj } from '@storybook/react-vite';\n\nimport { useDocumentEventListener } from './useDocumentEventListener';\n\nconst meta: Meta = {\n  tags: ['autodocs'],\n  title: 'Hooks/useDocumentEventListener',\n  parameters: {\n    references: ['useDocumentEventListener'],\n  },\n};\n\nexport default meta;\n\ntype Story = StoryObj;\n\nexport const Demo: Story = {\n  render: function Render() {\n    const [count, setCount] = useState(0);\n\n    useDocumentEventListener('click', () => {\n      setCount(count + 1);\n    });\n\n    return (\n      <div className=\"body100\">\n        Count of clicks on this page: <b>{count}</b>.\n      </div>\n    );\n  },\n};\n"
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "components": {
+    "components-pagination": {
+      "id": "components-pagination",
+      "name": "Pagination",
+      "path": "./src/components/Pagination/Pagination.stories.tsx",
+      "import": "import { Pagination, PaginationPages, PaginationRange } from '@esfront/react';",
+      "stories": {
+        "components-pagination--demo": {
+          "id": "components-pagination--demo",
+          "name": "Demo",
+          "snippet": "const Demo = function Render({ count }) {\n  const [page, setPage] = useState(1);\n\n  const [itemsPerPage, setItemsPerPage] = useState(10);\n\n  const onItemsPerPageChange = (event: number) => {\n    setItemsPerPage(event);\n  };\n\n  const onPageChange = (page: number) => {\n    setPage(page);\n  };\n\n  return (\n    <Pagination\n      count={count}\n      itemsPerPage={itemsPerPage}\n      page={page}\n      onItemsPerPageChange={onItemsPerPageChange}\n      onPageChange={onPageChange}\n    >\n      <PaginationRange />\n      <PaginationPages />\n    </Pagination>\n  );\n};",
+          "template": [
+            "const Demo = function Render({ count }) {\n  const [page, setPage] = useState(1);\n\n  const [itemsPerPage, setItemsPerPage] = useState(10);\n\n  const onItemsPerPageChange = (event: number) => {\n    setItemsPerPage(event);\n  };\n\n  const onPageChange = (page: number) => {\n    setPage(page);\n  };\n\n  return (\n    <Pagination\n      count={count}\n      itemsPerPage={itemsPerPage}\n      page={page}\n      onItemsPerPageChange={onItemsPerPageChange}\n      onPageChange={onPageChange}\n    >\n      <PaginationRange />\n      <PaginationPages />\n    </Pagination>\n  );\n};"
+          ]
+        },
+        "components-pagination--links": {
+          "id": "components-pagination--links",
+          "name": "Links",
+          "snippet": "const Links = function Render({ count }) {\n  const [page, setPage] = useState(1);\n\n  const [itemsPerPage, setItemsPerPage] = useState(10);\n\n  const onItemsPerPageChange = (event: number) => {\n    setItemsPerPage(event);\n  };\n\n  const onPageChange = (page: number) => {\n    setPage(page);\n  };\n\n  const onClick = (e: React.MouseEvent) => {\n    e.preventDefault();\n  };\n\n  return (\n    <Pagination\n      count={count}\n      itemsPerPage={itemsPerPage}\n      page={page}\n      onItemsPerPageChange={onItemsPerPageChange}\n      onPageChange={onPageChange}\n    >\n      <PaginationRange />\n      <PaginationPages\n        slotProps={{\n          page: (item) => ({ href: `#page=${item.page}`, onClick }),\n          previous: (item) => ({ href: item.disabled ? undefined : `#page=${item.page}`, onClick }),\n          next: (item) => ({ href: item.disabled ? undefined : `#page=${item.page}`, onClick }),\n        }}\n        slots={{ page: 'a', previous: 'a', next: 'a' }}\n      />\n    </Pagination>\n  );\n};",
+          "template": [
+            "const Links = function Render({ count }) {\n  const [page, setPage] = useState(1);\n\n  const [itemsPerPage, setItemsPerPage] = useState(10);\n\n  const onItemsPerPageChange = (event: number) => {\n    setItemsPerPage(event);\n  };\n\n  const onPageChange = (page: number) => {\n    setPage(page);\n  };\n\n  const onClick = (e: React.MouseEvent) => {\n    e.preventDefault();\n  };\n\n  return (\n    <Pagination\n      count={count}\n      itemsPerPage={itemsPerPage}\n      page={page}\n      onItemsPerPageChange={onItemsPerPageChange}\n      onPageChange={onPageChange}\n    >\n      <PaginationRange />\n      <PaginationPages\n        slotProps={{\n          page: (item) => ({ href: `#page=${item.page}`, onClick }),\n          previous: (item) => ({ href: item.disabled ? undefined : `#page=${item.page}`, onClick }),\n          next: (item) => ({ href: item.disabled ? undefined : `#page=${item.page}`, onClick }),\n        }}\n        slots={{ page: 'a', previous: 'a', next: 'a' }}\n      />\n    </Pagination>\n  );\n};"
+          ],
+          "description": "Use `slots.page`, `slots.previous` and `slots.next` to change the component rendered for the\nnumbered page items and for the previous and next buttons, and the matching `slotProps` callbacks to\ngive them page aware props."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,623 @@
+{
+  "components": {
+    "components-textfield": {
+      "id": "components-textfield",
+      "path": "./src/components/TextField/TextField.stories.tsx",
+      "name": "TextField",
+      "description": "The text field is used to type text in, on a single line or over several of them. It assembles a `FormField` out of\na label, a control and helper text, which is what to reach for instead when a field needs a different control.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "TextField",
+        "exportName": "TextField",
+        "filePath": "src/components/TextField/TextField.tsx",
+        "props": {
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Class applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextFieldProps",
+              "fileName": "src/components/TextField/TextField.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TextFieldProps",
+                "fileName": "src/components/TextField/TextField.types.ts"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Style applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextFieldProps",
+              "fileName": "src/components/TextField/TextField.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TextFieldProps",
+                "fileName": "src/components/TextField/TextField.types.ts"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Id of the input. The label, the helper text and the input are wired together with it.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextFieldProps",
+              "fileName": "src/components/TextField/TextField.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TextFieldProps",
+                "fileName": "src/components/TextField/TextField.types.ts"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Content of the label.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextFieldProps",
+              "fileName": "src/components/TextField/TextField.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TextFieldProps",
+                "fileName": "src/components/TextField/TextField.types.ts"
+              }
+            ]
+          },
+          "helperText": {
+            "name": "helperText",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Content of the helper text rendered below the field.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextFieldProps",
+              "fileName": "src/components/TextField/TextField.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TextFieldProps",
+                "fileName": "src/components/TextField/TextField.types.ts"
+              }
+            ]
+          },
+          "startAdornment": {
+            "name": "startAdornment",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Element rendered before the input. Wrap it in a `FormFieldAdornment` with `position=\"start\"`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextFieldProps",
+              "fileName": "src/components/TextField/TextField.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TextFieldProps",
+                "fileName": "src/components/TextField/TextField.types.ts"
+              }
+            ]
+          },
+          "endAdornment": {
+            "name": "endAdornment",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Element rendered after the input. Wrap it in a `FormFieldAdornment` with `position=\"end\"`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextFieldProps",
+              "fileName": "src/components/TextField/TextField.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TextFieldProps",
+                "fileName": "src/components/TextField/TextField.types.ts"
+              }
+            ]
+          },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"filled\" | \"outlined\" | \"outlined-notched\"",
+              "value": [
+                {
+                  "value": "\"filled\""
+                },
+                {
+                  "value": "\"outlined\""
+                },
+                {
+                  "value": "\"outlined-notched\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextFieldProps",
+              "fileName": "src/components/TextField/TextField.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TextFieldProps",
+                "fileName": "src/components/TextField/TextField.types.ts"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"1000\" | \"400\" | \"500\" | \"600\" | \"700\" | \"800\" | \"900\"",
+              "value": [
+                {
+                  "value": "\"1000\""
+                },
+                {
+                  "value": "\"400\""
+                },
+                {
+                  "value": "\"500\""
+                },
+                {
+                  "value": "\"600\""
+                },
+                {
+                  "value": "\"700\""
+                },
+                {
+                  "value": "\"800\""
+                },
+                {
+                  "value": "\"900\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextFieldProps",
+              "fileName": "src/components/TextField/TextField.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TextFieldProps",
+                "fileName": "src/components/TextField/TextField.types.ts"
+              }
+            ]
+          },
+          "required": {
+            "name": "required",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextFieldProps",
+              "fileName": "src/components/TextField/TextField.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TextFieldProps",
+                "fileName": "src/components/TextField/TextField.types.ts"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextFieldProps",
+              "fileName": "src/components/TextField/TextField.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TextFieldProps",
+                "fileName": "src/components/TextField/TextField.types.ts"
+              }
+            ]
+          },
+          "error": {
+            "name": "error",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextFieldProps",
+              "fileName": "src/components/TextField/TextField.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TextFieldProps",
+                "fileName": "src/components/TextField/TextField.types.ts"
+              }
+            ]
+          },
+          "fullWidth": {
+            "name": "fullWidth",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextFieldProps",
+              "fileName": "src/components/TextField/TextField.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TextFieldProps",
+                "fileName": "src/components/TextField/TextField.types.ts"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "string | number | readonly string[] | undefined"
+            },
+            "description": "Value of the input, which turns it into a controlled component. Omit it and pass `defaultValue` instead to keep the\ninput uncontrolled.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextFieldProps",
+              "fileName": "src/components/TextField/TextField.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TextFieldProps",
+                "fileName": "src/components/TextField/TextField.types.ts"
+              }
+            ]
+          },
+          "inputRef": {
+            "name": "inputRef",
+            "required": false,
+            "type": {
+              "name": "Ref<FormFieldInputElement> | undefined"
+            },
+            "description": "Ref forwarded to the input. The ref of the component itself points at the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextFieldProps",
+              "fileName": "src/components/TextField/TextField.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TextFieldProps",
+                "fileName": "src/components/TextField/TextField.types.ts"
+              }
+            ]
+          },
+          "multiline": {
+            "name": "multiline",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, a `textarea` that grows with its content is rendered instead of an `input`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "FormFieldInputProps",
+              "fileName": "src/components/FormField/FormFieldInput/FormFieldInput.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "FormFieldInputProps",
+                "fileName": "src/components/FormField/FormFieldInput/FormFieldInput.types.ts"
+              }
+            ]
+          },
+          "rows": {
+            "name": "rows",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Number of rows the textarea is tall before it starts to grow. Only applies together with `multiline`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "FormFieldInputProps",
+              "fileName": "src/components/FormField/FormFieldInput/FormFieldInput.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "FormFieldInputProps",
+                "fileName": "src/components/FormField/FormFieldInput/FormFieldInput.types.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "className": {
+          "name": "className",
+          "description": "Class applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Style applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "Id of the input. The label, the helper text and the input are wired together with it.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "Content of the label.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "helperText": {
+          "name": "helperText",
+          "description": "Content of the helper text rendered below the field.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "startAdornment": {
+          "name": "startAdornment",
+          "description": "Element rendered before the input. Wrap it in a `FormFieldAdornment` with `position=\"start\"`.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "endAdornment": {
+          "name": "endAdornment",
+          "description": "Element rendered after the input. Wrap it in a `FormFieldAdornment` with `position=\"end\"`.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"filled\" | \"outlined\" | \"outlined-notched\"",
+            "name": "enum",
+            "value": [
+              "filled",
+              "outlined",
+              "outlined-notched"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"filled\" | \"outlined\" | \"outlined-notched\""
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"1000\" | \"400\" | \"500\" | \"600\" | \"700\" | \"800\" | \"900\"",
+            "name": "enum",
+            "value": [
+              "1000",
+              "400",
+              "500",
+              "600",
+              "700",
+              "800",
+              "900"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"1000\" | \"400\" | \"500\" | \"600\" | \"700\" | \"800\" | \"900\""
+            }
+          }
+        },
+        "required": {
+          "name": "required",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "error": {
+          "name": "error",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "fullWidth": {
+          "name": "fullWidth",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "Value of the input, which turns it into a controlled component. Omit it and pass `defaultValue` instead to keep the\ninput uncontrolled.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | number | readonly string[] | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | number | readonly string[] | undefined"
+            }
+          }
+        },
+        "inputRef": {
+          "name": "inputRef",
+          "description": "Ref forwarded to the input. The ref of the component itself points at the root element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<FormFieldInputElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<FormFieldInputElement> | undefined"
+            }
+          }
+        },
+        "multiline": {
+          "name": "multiline",
+          "description": "If `true`, a `textarea` that grows with its content is rendered instead of an `input`.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "rows": {
+          "name": "rows",
+          "description": "Number of rows the textarea is tall before it starts to grow. Only applies together with `multiline`.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        }
+      }
+    }
+  }
+}

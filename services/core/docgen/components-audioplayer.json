@@ -1,0 +1,1840 @@
+{
+  "components": {
+    "components-audioplayer": {
+      "id": "components-audioplayer",
+      "path": "./src/components/AudioPlayer/AudioPlayer.stories.tsx",
+      "name": "AudioPlayer",
+      "description": "This component is used to embed sound content in documents.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "AudioPlayer",
+        "exportName": "AudioPlayer",
+        "filePath": "src/components/AudioPlayer/AudioPlayer.tsx",
+        "props": {
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Class applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AudioPlayerProps",
+              "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AudioPlayerProps",
+                "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Style applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AudioPlayerProps",
+              "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AudioPlayerProps",
+                "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+              }
+            ]
+          },
+          "src": {
+            "name": "src",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "Audio source.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AudioPlayerProps",
+              "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AudioPlayerProps",
+                "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+              }
+            ]
+          },
+          "rates": {
+            "name": "rates",
+            "required": false,
+            "type": {
+              "name": "number[]",
+              "element": {
+                "name": "number"
+              }
+            },
+            "description": "Possible playback rates for the audio.",
+            "defaultValue": {
+              "value": "[0.25, 0.5, 0.75, 1, 1.25, 1.5, 1.75, 2]"
+            },
+            "parent": {
+              "name": "AudioPlayerProps",
+              "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AudioPlayerProps",
+                "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+              }
+            ]
+          },
+          "step": {
+            "name": "step",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "The granularity with which the current time slider can step through values when controlled via keyboard.",
+            "defaultValue": {
+              "value": "10"
+            },
+            "parent": {
+              "name": "AudioPlayerProps",
+              "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AudioPlayerProps",
+                "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+              }
+            ]
+          },
+          "loop": {
+            "name": "loop",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Whether the audio player will automatically seek back to the start upon reaching the end of the audio.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AudioPlayerProps",
+              "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AudioPlayerProps",
+                "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+              }
+            ]
+          },
+          "reverse": {
+            "name": "reverse",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Whether the current playback time should be counted backwards.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AudioPlayerProps",
+              "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AudioPlayerProps",
+                "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+              }
+            ]
+          },
+          "audioRef": {
+            "name": "audioRef",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLAudioElement> | undefined"
+            },
+            "description": "A ref for audio element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AudioPlayerProps",
+              "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AudioPlayerProps",
+                "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+              }
+            ]
+          },
+          "onDownloadClick": {
+            "name": "onDownloadClick",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "Callback fired when user clicks on download button.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AudioPlayerProps",
+              "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AudioPlayerProps",
+                "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+              }
+            ]
+          },
+          "onAbort": {
+            "name": "onAbort",
+            "required": false,
+            "type": {
+              "name": "(event: Event) => void"
+            },
+            "description": "Callback fired when the resource was not fully loaded, but not as the result of an error.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AudioPlayerProps",
+              "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AudioPlayerProps",
+                "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+              }
+            ]
+          },
+          "onCanPlay": {
+            "name": "onCanPlay",
+            "required": false,
+            "type": {
+              "name": "(event: Event) => void"
+            },
+            "description": "Callback fired when the user agent can play the media, but estimates that not enough data has been loaded to play the media up to its end without having to stop for further buffering of content.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AudioPlayerProps",
+              "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AudioPlayerProps",
+                "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+              }
+            ]
+          },
+          "onCanPlayThrough": {
+            "name": "onCanPlayThrough",
+            "required": false,
+            "type": {
+              "name": "(event: Event) => void"
+            },
+            "description": "Callback fired when the user agent can play the media, and estimates that enough data has been loaded to play the media up to its end without having to stop for further buffering of content.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AudioPlayerProps",
+              "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AudioPlayerProps",
+                "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+              }
+            ]
+          },
+          "onDurationChange": {
+            "name": "onDurationChange",
+            "required": false,
+            "type": {
+              "name": "(event: Event) => void"
+            },
+            "description": "Callback fired when the duration attribute has been updated.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AudioPlayerProps",
+              "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AudioPlayerProps",
+                "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+              }
+            ]
+          },
+          "onEmptied": {
+            "name": "onEmptied",
+            "required": false,
+            "type": {
+              "name": "(event: Event) => void"
+            },
+            "description": "Callback fired when the media has become empty; for example, when the media has already been loaded (or partially loaded), and the `load()` method is called to reload it.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AudioPlayerProps",
+              "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AudioPlayerProps",
+                "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+              }
+            ]
+          },
+          "onEnded": {
+            "name": "onEnded",
+            "required": false,
+            "type": {
+              "name": "(event: Event) => void"
+            },
+            "description": "Callback fired when playback stops when end of the media is reached or because no further data is available.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AudioPlayerProps",
+              "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AudioPlayerProps",
+                "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+              }
+            ]
+          },
+          "onError": {
+            "name": "onError",
+            "required": false,
+            "type": {
+              "name": "(event: Event) => void"
+            },
+            "description": "Callback fired when the resource could not be loaded due to an error.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AudioPlayerProps",
+              "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AudioPlayerProps",
+                "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+              }
+            ]
+          },
+          "onLoadedData": {
+            "name": "onLoadedData",
+            "required": false,
+            "type": {
+              "name": "(event: Event) => void"
+            },
+            "description": "Callback fired when the first frame of the media has finished loading.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AudioPlayerProps",
+              "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AudioPlayerProps",
+                "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+              }
+            ]
+          },
+          "onLoadedMetadata": {
+            "name": "onLoadedMetadata",
+            "required": false,
+            "type": {
+              "name": "(event: Event) => void"
+            },
+            "description": "Callback fired when the metadata has been loaded.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AudioPlayerProps",
+              "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AudioPlayerProps",
+                "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+              }
+            ]
+          },
+          "onLoadStart": {
+            "name": "onLoadStart",
+            "required": false,
+            "type": {
+              "name": "(event: Event) => void"
+            },
+            "description": "Callback fired when the browser has started to load a resource.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AudioPlayerProps",
+              "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AudioPlayerProps",
+                "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+              }
+            ]
+          },
+          "onPause": {
+            "name": "onPause",
+            "required": false,
+            "type": {
+              "name": "(event: Event) => void"
+            },
+            "description": "Callback fired when a request to pause play is handled and the activity has entered its paused state.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AudioPlayerProps",
+              "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AudioPlayerProps",
+                "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+              }
+            ]
+          },
+          "onPlay": {
+            "name": "onPlay",
+            "required": false,
+            "type": {
+              "name": "(event: Event) => void"
+            },
+            "description": "Callback fired when the paused property is changed from `true` to `false`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AudioPlayerProps",
+              "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AudioPlayerProps",
+                "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+              }
+            ]
+          },
+          "onPlaying": {
+            "name": "onPlaying",
+            "required": false,
+            "type": {
+              "name": "(event: Event) => void"
+            },
+            "description": "Callback fired when playback is ready to start after having been paused or delayed due to lack of data.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AudioPlayerProps",
+              "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AudioPlayerProps",
+                "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+              }
+            ]
+          },
+          "onProgress": {
+            "name": "onProgress",
+            "required": false,
+            "type": {
+              "name": "(event: Event) => void"
+            },
+            "description": "Callback fired periodically as the browser loads a resource.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AudioPlayerProps",
+              "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AudioPlayerProps",
+                "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+              }
+            ]
+          },
+          "onRateChange": {
+            "name": "onRateChange",
+            "required": false,
+            "type": {
+              "name": "(event: Event) => void"
+            },
+            "description": "Callback fired when the playback rate has changed.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AudioPlayerProps",
+              "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AudioPlayerProps",
+                "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+              }
+            ]
+          },
+          "onSeeked": {
+            "name": "onSeeked",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "Callback fired when a seek operation completes.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AudioPlayerProps",
+              "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AudioPlayerProps",
+                "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+              }
+            ]
+          },
+          "onSeeking": {
+            "name": "onSeeking",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "Callback fired when a seek operation begins.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AudioPlayerProps",
+              "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AudioPlayerProps",
+                "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+              }
+            ]
+          },
+          "onStalled": {
+            "name": "onStalled",
+            "required": false,
+            "type": {
+              "name": "(event: Event) => void"
+            },
+            "description": "Callback fired when the user agent is trying to fetch media data, but data is unexpectedly not forthcoming.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AudioPlayerProps",
+              "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AudioPlayerProps",
+                "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+              }
+            ]
+          },
+          "onSuspend": {
+            "name": "onSuspend",
+            "required": false,
+            "type": {
+              "name": "(event: Event) => void"
+            },
+            "description": "Callback fired when the media data loading has been suspended.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AudioPlayerProps",
+              "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AudioPlayerProps",
+                "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+              }
+            ]
+          },
+          "onTimeUpdate": {
+            "name": "onTimeUpdate",
+            "required": false,
+            "type": {
+              "name": "(event: Event) => void"
+            },
+            "description": "Callback fired when the time indicated by the `currentTime` attribute has been updated.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AudioPlayerProps",
+              "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AudioPlayerProps",
+                "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+              }
+            ]
+          },
+          "onVolumeChange": {
+            "name": "onVolumeChange",
+            "required": false,
+            "type": {
+              "name": "(event: Event) => void"
+            },
+            "description": "Callback fired when the volume has changed.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AudioPlayerProps",
+              "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AudioPlayerProps",
+                "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+              }
+            ]
+          },
+          "onWaiting": {
+            "name": "onWaiting",
+            "required": false,
+            "type": {
+              "name": "(event: Event) => void"
+            },
+            "description": "Callback fired when playback has stopped because of a temporary lack of data.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AudioPlayerProps",
+              "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AudioPlayerProps",
+                "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+              }
+            ]
+          },
+          "labelBack": {
+            "name": "labelBack",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Text for the menu back button label.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AudioPlayerProps",
+              "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AudioPlayerProps",
+                "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+              }
+            ]
+          },
+          "labelCurrent": {
+            "name": "labelCurrent",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Text for the current playback time slider label.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AudioPlayerProps",
+              "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AudioPlayerProps",
+                "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+              }
+            ]
+          },
+          "labelDownload": {
+            "name": "labelDownload",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Text for the download button label.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AudioPlayerProps",
+              "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AudioPlayerProps",
+                "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+              }
+            ]
+          },
+          "labelMute": {
+            "name": "labelMute",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Text for the mute button aria-label.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AudioPlayerProps",
+              "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AudioPlayerProps",
+                "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+              }
+            ]
+          },
+          "labelOptions": {
+            "name": "labelOptions",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Text for the options button aria-label.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AudioPlayerProps",
+              "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AudioPlayerProps",
+                "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+              }
+            ]
+          },
+          "labelPause": {
+            "name": "labelPause",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Text for the pause button aria-label.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AudioPlayerProps",
+              "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AudioPlayerProps",
+                "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+              }
+            ]
+          },
+          "labelPlay": {
+            "name": "labelPlay",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Text for the play button aria-label.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AudioPlayerProps",
+              "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AudioPlayerProps",
+                "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+              }
+            ]
+          },
+          "labelRate": {
+            "name": "labelRate",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Text for the rate button label.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AudioPlayerProps",
+              "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AudioPlayerProps",
+                "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+              }
+            ]
+          },
+          "labelRateNormal": {
+            "name": "labelRateNormal",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Text for the normal rate (1x) button label.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AudioPlayerProps",
+              "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AudioPlayerProps",
+                "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+              }
+            ]
+          },
+          "labelUnmute": {
+            "name": "labelUnmute",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Text for the unmute button aria-label.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AudioPlayerProps",
+              "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AudioPlayerProps",
+                "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+              }
+            ]
+          },
+          "labelVolume": {
+            "name": "labelVolume",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Text for the volume slider label.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AudioPlayerProps",
+              "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AudioPlayerProps",
+                "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+              }
+            ]
+          },
+          "iconBack": {
+            "name": "iconBack",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Icon for the menu back button.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AudioPlayerProps",
+              "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AudioPlayerProps",
+                "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+              }
+            ]
+          },
+          "iconDownload": {
+            "name": "iconDownload",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Icon for the download button.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AudioPlayerProps",
+              "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AudioPlayerProps",
+                "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+              }
+            ]
+          },
+          "iconVolumeHigh": {
+            "name": "iconVolumeHigh",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Icon for the high volume button.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AudioPlayerProps",
+              "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AudioPlayerProps",
+                "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+              }
+            ]
+          },
+          "iconVolumeLow": {
+            "name": "iconVolumeLow",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Icon for the low volume button.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AudioPlayerProps",
+              "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AudioPlayerProps",
+                "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+              }
+            ]
+          },
+          "iconVolumeOff": {
+            "name": "iconVolumeOff",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Icon for the off volume button.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AudioPlayerProps",
+              "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AudioPlayerProps",
+                "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+              }
+            ]
+          },
+          "iconOptions": {
+            "name": "iconOptions",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Icon for the options button.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AudioPlayerProps",
+              "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AudioPlayerProps",
+                "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+              }
+            ]
+          },
+          "iconPause": {
+            "name": "iconPause",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Icon for the pause button.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AudioPlayerProps",
+              "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AudioPlayerProps",
+                "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+              }
+            ]
+          },
+          "iconPlay": {
+            "name": "iconPlay",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Icon for the play button.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AudioPlayerProps",
+              "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AudioPlayerProps",
+                "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+              }
+            ]
+          },
+          "iconRate": {
+            "name": "iconRate",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Icon for the rate button.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AudioPlayerProps",
+              "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AudioPlayerProps",
+                "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+              }
+            ]
+          },
+          "iconRateOpen": {
+            "name": "iconRateOpen",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Icon for the arrow in rate button.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AudioPlayerProps",
+              "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AudioPlayerProps",
+                "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+              }
+            ]
+          },
+          "iconRateCheck": {
+            "name": "iconRateCheck",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Icon for the checked rate item.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AudioPlayerProps",
+              "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AudioPlayerProps",
+                "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+              }
+            ]
+          },
+          "TooltipProps": {
+            "name": "TooltipProps",
+            "required": false,
+            "type": {
+              "name": "Partial<TooltipProps>"
+            },
+            "description": "Props applied to the Tooltip components.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AudioPlayerProps",
+              "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AudioPlayerProps",
+                "fileName": "src/components/AudioPlayer/AudioPlayer.types.ts"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLDivElement> | undefined"
+            },
+            "description": "Allows getting a ref to the component instance.\nOnce the component unmounts, React will set `ref.current` to `null`\n(or call the ref with `null` if you passed a callback ref).",
+            "defaultValue": null,
+            "parent": {
+              "name": "RefAttributes",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "RefAttributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "className": {
+          "name": "className",
+          "description": "Class applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Style applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "src": {
+          "name": "src",
+          "description": "Audio source.",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "rates": {
+          "name": "rates",
+          "description": "Possible playback rates for the audio.",
+          "type": {
+            "required": false,
+            "raw": "number[]",
+            "name": "array",
+            "value": {
+              "name": "number"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "number[]"
+            },
+            "defaultValue": {
+              "summary": "[0.25, 0.5, 0.75, 1, 1.25, 1.5, 1.75, 2]"
+            }
+          }
+        },
+        "step": {
+          "name": "step",
+          "description": "The granularity with which the current time slider can step through values when controlled via keyboard.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "10"
+            }
+          }
+        },
+        "loop": {
+          "name": "loop",
+          "description": "Whether the audio player will automatically seek back to the start upon reaching the end of the audio.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "reverse": {
+          "name": "reverse",
+          "description": "Whether the current playback time should be counted backwards.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "audioRef": {
+          "name": "audioRef",
+          "description": "A ref for audio element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLAudioElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLAudioElement> | undefined"
+            }
+          }
+        },
+        "onDownloadClick": {
+          "name": "onDownloadClick",
+          "description": "Callback fired when user clicks on download button.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onAbort": {
+          "name": "onAbort",
+          "description": "Callback fired when the resource was not fully loaded, but not as the result of an error.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(event: Event) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: Event) => void"
+            }
+          }
+        },
+        "onCanPlay": {
+          "name": "onCanPlay",
+          "description": "Callback fired when the user agent can play the media, but estimates that not enough data has been loaded to play the media up to its end without having to stop for further buffering of content.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(event: Event) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: Event) => void"
+            }
+          }
+        },
+        "onCanPlayThrough": {
+          "name": "onCanPlayThrough",
+          "description": "Callback fired when the user agent can play the media, and estimates that enough data has been loaded to play the media up to its end without having to stop for further buffering of content.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(event: Event) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: Event) => void"
+            }
+          }
+        },
+        "onDurationChange": {
+          "name": "onDurationChange",
+          "description": "Callback fired when the duration attribute has been updated.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(event: Event) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: Event) => void"
+            }
+          }
+        },
+        "onEmptied": {
+          "name": "onEmptied",
+          "description": "Callback fired when the media has become empty; for example, when the media has already been loaded (or partially loaded), and the `load()` method is called to reload it.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(event: Event) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: Event) => void"
+            }
+          }
+        },
+        "onEnded": {
+          "name": "onEnded",
+          "description": "Callback fired when playback stops when end of the media is reached or because no further data is available.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(event: Event) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: Event) => void"
+            }
+          }
+        },
+        "onError": {
+          "name": "onError",
+          "description": "Callback fired when the resource could not be loaded due to an error.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(event: Event) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: Event) => void"
+            }
+          }
+        },
+        "onLoadedData": {
+          "name": "onLoadedData",
+          "description": "Callback fired when the first frame of the media has finished loading.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(event: Event) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: Event) => void"
+            }
+          }
+        },
+        "onLoadedMetadata": {
+          "name": "onLoadedMetadata",
+          "description": "Callback fired when the metadata has been loaded.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(event: Event) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: Event) => void"
+            }
+          }
+        },
+        "onLoadStart": {
+          "name": "onLoadStart",
+          "description": "Callback fired when the browser has started to load a resource.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(event: Event) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: Event) => void"
+            }
+          }
+        },
+        "onPause": {
+          "name": "onPause",
+          "description": "Callback fired when a request to pause play is handled and the activity has entered its paused state.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(event: Event) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: Event) => void"
+            }
+          }
+        },
+        "onPlay": {
+          "name": "onPlay",
+          "description": "Callback fired when the paused property is changed from `true` to `false`.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(event: Event) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: Event) => void"
+            }
+          }
+        },
+        "onPlaying": {
+          "name": "onPlaying",
+          "description": "Callback fired when playback is ready to start after having been paused or delayed due to lack of data.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(event: Event) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: Event) => void"
+            }
+          }
+        },
+        "onProgress": {
+          "name": "onProgress",
+          "description": "Callback fired periodically as the browser loads a resource.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(event: Event) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: Event) => void"
+            }
+          }
+        },
+        "onRateChange": {
+          "name": "onRateChange",
+          "description": "Callback fired when the playback rate has changed.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(event: Event) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: Event) => void"
+            }
+          }
+        },
+        "onSeeked": {
+          "name": "onSeeked",
+          "description": "Callback fired when a seek operation completes.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onSeeking": {
+          "name": "onSeeking",
+          "description": "Callback fired when a seek operation begins.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onStalled": {
+          "name": "onStalled",
+          "description": "Callback fired when the user agent is trying to fetch media data, but data is unexpectedly not forthcoming.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(event: Event) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: Event) => void"
+            }
+          }
+        },
+        "onSuspend": {
+          "name": "onSuspend",
+          "description": "Callback fired when the media data loading has been suspended.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(event: Event) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: Event) => void"
+            }
+          }
+        },
+        "onTimeUpdate": {
+          "name": "onTimeUpdate",
+          "description": "Callback fired when the time indicated by the `currentTime` attribute has been updated.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(event: Event) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: Event) => void"
+            }
+          }
+        },
+        "onVolumeChange": {
+          "name": "onVolumeChange",
+          "description": "Callback fired when the volume has changed.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(event: Event) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: Event) => void"
+            }
+          }
+        },
+        "onWaiting": {
+          "name": "onWaiting",
+          "description": "Callback fired when playback has stopped because of a temporary lack of data.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(event: Event) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: Event) => void"
+            }
+          }
+        },
+        "labelBack": {
+          "name": "labelBack",
+          "description": "Text for the menu back button label.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "labelCurrent": {
+          "name": "labelCurrent",
+          "description": "Text for the current playback time slider label.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "labelDownload": {
+          "name": "labelDownload",
+          "description": "Text for the download button label.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "labelMute": {
+          "name": "labelMute",
+          "description": "Text for the mute button aria-label.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "labelOptions": {
+          "name": "labelOptions",
+          "description": "Text for the options button aria-label.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "labelPause": {
+          "name": "labelPause",
+          "description": "Text for the pause button aria-label.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "labelPlay": {
+          "name": "labelPlay",
+          "description": "Text for the play button aria-label.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "labelRate": {
+          "name": "labelRate",
+          "description": "Text for the rate button label.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "labelRateNormal": {
+          "name": "labelRateNormal",
+          "description": "Text for the normal rate (1x) button label.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "labelUnmute": {
+          "name": "labelUnmute",
+          "description": "Text for the unmute button aria-label.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "labelVolume": {
+          "name": "labelVolume",
+          "description": "Text for the volume slider label.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "iconBack": {
+          "name": "iconBack",
+          "description": "Icon for the menu back button.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "iconDownload": {
+          "name": "iconDownload",
+          "description": "Icon for the download button.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "iconVolumeHigh": {
+          "name": "iconVolumeHigh",
+          "description": "Icon for the high volume button.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "iconVolumeLow": {
+          "name": "iconVolumeLow",
+          "description": "Icon for the low volume button.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "iconVolumeOff": {
+          "name": "iconVolumeOff",
+          "description": "Icon for the off volume button.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "iconOptions": {
+          "name": "iconOptions",
+          "description": "Icon for the options button.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "iconPause": {
+          "name": "iconPause",
+          "description": "Icon for the pause button.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "iconPlay": {
+          "name": "iconPlay",
+          "description": "Icon for the play button.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "iconRate": {
+          "name": "iconRate",
+          "description": "Icon for the rate button.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "iconRateOpen": {
+          "name": "iconRateOpen",
+          "description": "Icon for the arrow in rate button.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "iconRateCheck": {
+          "name": "iconRateCheck",
+          "description": "Icon for the checked rate item.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "TooltipProps": {
+          "name": "TooltipProps",
+          "description": "Props applied to the Tooltip components.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Partial<TooltipProps>"
+          },
+          "table": {
+            "type": {
+              "summary": "Partial<TooltipProps>"
+            }
+          }
+        }
+      }
+    }
+  }
+}

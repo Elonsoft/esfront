@@ -1,0 +1,57 @@
+{
+  "components": {
+    "components-emptystate": {
+      "id": "components-emptystate",
+      "name": "EmptyState",
+      "path": "./src/components/EmptyState/EmptyState.stories.tsx",
+      "import": "import { Button, EmptyState } from '@esfront/react';",
+      "stories": {
+        "components-emptystate--demo": {
+          "id": "components-emptystate--demo",
+          "name": "Demo",
+          "snippet": "const Demo = (args, context) => {\n  return (\n    <EmptyState\n      heading={getHeading(args, context)}\n      icon={getIcon(args)}\n      subheading={getSubheading(args, context)}\n    />\n  );\n};",
+          "template": [
+            "const Demo = (args, context) => {\n  return (\n    <EmptyState",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "heading",
+                "icon",
+                "subheading"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n      heading={getHeading(args, context)}\n      icon={getIcon(args)}\n      subheading={getSubheading(args, context)}\n    />\n  );\n};"
+          ]
+        },
+        "components-emptystate--action": {
+          "id": "components-emptystate--action",
+          "name": "Action",
+          "snippet": "const Action = (args, context) => {\n  return (\n    <EmptyState\n      heading={getHeading(args, context)}\n      icon={getIcon(args)}\n      subheading={getSubheading(args, context)}\n    >\n      <Button color=\"primary\" size={args.size === 'small' ? '400' : '500'} variant=\"outlined\">\n        {getAction(args, context)}\n      </Button>\n    </EmptyState>\n  );\n};",
+          "template": [
+            "const Action = (args, context) => {\n  return (\n    <EmptyState",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "heading",
+                "icon",
+                "subheading",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n      heading={getHeading(args, context)}\n      icon={getIcon(args)}\n      subheading={getSubheading(args, context)}\n    >\n      <Button color=\"primary\" size={args.size === 'small' ? '400' : '500'} variant=\"outlined\">\n        {getAction(args, context)}\n      </Button>\n    </EmptyState>\n  );\n};"
+          ],
+          "description": "We can use `children` prop to add action button."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

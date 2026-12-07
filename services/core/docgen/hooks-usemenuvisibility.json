@@ -1,0 +1,1133 @@
+{
+  "components": {
+    "hooks-usemenuvisibility": {
+      "id": "hooks-usemenuvisibility",
+      "path": "./src/hooks/useMenuVisibility/useMenuVisibility.stories.tsx",
+      "name": "useMenuVisibility",
+      "description": "The Menu displays a list of choices on a temporary surface, anchored to an element.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Menu",
+        "exportName": "Menu",
+        "filePath": "src/components/Menu/index.ts",
+        "props": {
+          "autoFocus": {
+            "name": "autoFocus",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the `[role=\"menu\"]` is focused when no focusable child is found. Disabled children are not focusable.\nSetting this to `false` places the focus on the parent modal container, which has severe accessibility\nimplications and should only be considered when the focus is managed otherwise.",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "MenuProps",
+              "fileName": "src/components/Menu/Menu.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "MenuProps",
+                "fileName": "src/components/Menu/Menu.types.ts"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The content of the menu, normally `MenuItem`s.",
+            "defaultValue": null,
+            "parent": {
+              "name": "MenuProps",
+              "fileName": "src/components/Menu/Menu.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "MenuProps",
+                "fileName": "src/components/Menu/Menu.types.ts"
+              }
+            ]
+          },
+          "disableAutoFocusItem": {
+            "name": "disableAutoFocusItem",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "When opening the menu the active item is not focused but the `[role=\"menu\"]` is, unless `autoFocus` is also\n`false`. Not using the default means not following the WAI-ARIA authoring practices.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "MenuProps",
+              "fileName": "src/components/Menu/Menu.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "MenuProps",
+                "fileName": "src/components/Menu/Menu.types.ts"
+              }
+            ]
+          },
+          "MenuListProps": {
+            "name": "MenuListProps",
+            "required": false,
+            "type": {
+              "name": "Partial<MenuListProps>"
+            },
+            "description": "The props of the list slot.",
+            "defaultValue": {
+              "value": "{}"
+            },
+            "parent": {
+              "name": "MenuProps",
+              "fileName": "src/components/Menu/Menu.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "MenuProps",
+                "fileName": "src/components/Menu/Menu.types.ts"
+              }
+            ]
+          },
+          "onClose": {
+            "name": "onClose",
+            "required": false,
+            "type": {
+              "name": "(event: object, reason: \"backdropClick\" | \"escapeKeyDown\" | \"tabKeyDown\") => void"
+            },
+            "description": "Callback fired when the component requests to be closed.",
+            "defaultValue": null,
+            "parent": {
+              "name": "MenuProps",
+              "fileName": "src/components/Menu/Menu.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "MenuProps",
+                "fileName": "src/components/Menu/Menu.types.ts"
+              }
+            ]
+          },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"menu\" | \"selectedMenu\"",
+              "value": [
+                {
+                  "value": "\"menu\""
+                },
+                {
+                  "value": "\"selectedMenu\""
+                }
+              ]
+            },
+            "description": "The variant to use. Use `menu` to prevent selected items from impacting the initial focus.",
+            "defaultValue": {
+              "value": "'selectedMenu'"
+            },
+            "parent": {
+              "name": "MenuProps",
+              "fileName": "src/components/Menu/Menu.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "MenuProps",
+                "fileName": "src/components/Menu/Menu.types.ts"
+              }
+            ]
+          },
+          "slots": {
+            "name": "slots",
+            "required": false,
+            "type": {
+              "name": "{ root?: ElementType | undefined; paper?: ElementType | undefined; transition?: ElementType | undefined; backdrop?: ElementType | undefined; list?: ElementType | undefined; }"
+            },
+            "description": "The components used for each slot inside.",
+            "defaultValue": {
+              "value": "{}"
+            },
+            "parent": {
+              "name": "MenuProps",
+              "fileName": "src/components/Menu/Menu.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "MenuProps",
+                "fileName": "src/components/Menu/Menu.types.ts"
+              }
+            ]
+          },
+          "slotProps": {
+            "name": "slotProps",
+            "required": false,
+            "type": {
+              "name": "{ root?: HTMLAttributes<HTMLDivElement> | undefined; paper?: (HTMLAttributes<HTMLDivElement> & { ref?: Ref<HTMLDivElement> | undefined; }) | undefined; transition?: Partial<...> | undefined; backdrop?: Partial<...> | undefined; list?: Partial<...> | undefined; }"
+            },
+            "description": "The extra props for the slot components. You can override the existing props or add new ones.",
+            "defaultValue": {
+              "value": "{}"
+            },
+            "parent": {
+              "name": "MenuProps",
+              "fileName": "src/components/Menu/Menu.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "MenuProps",
+                "fileName": "src/components/Menu/Menu.types.ts"
+              }
+            ]
+          },
+          "action": {
+            "name": "action",
+            "required": false,
+            "type": {
+              "name": "Ref<PopoverActions | null> | undefined"
+            },
+            "description": "A ref giving imperative access to the popover.",
+            "defaultValue": null,
+            "parent": {
+              "name": "PopoverProps",
+              "fileName": "src/components/Popover/Popover.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "PopoverProps",
+                "fileName": "src/components/Popover/Popover.types.ts"
+              }
+            ]
+          },
+          "anchorEl": {
+            "name": "anchorEl",
+            "required": false,
+            "type": {
+              "name": "PopoverAnchorEl | undefined"
+            },
+            "description": "An element, a virtual element, or a function returning either. Used to position the popover.",
+            "defaultValue": null,
+            "parent": {
+              "name": "PopoverProps",
+              "fileName": "src/components/Popover/Popover.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "PopoverProps",
+                "fileName": "src/components/Popover/Popover.types.ts"
+              }
+            ]
+          },
+          "anchorOrigin": {
+            "name": "anchorOrigin",
+            "required": false,
+            "type": {
+              "name": "PopoverOrigin"
+            },
+            "description": "The point on the anchor the popover attaches to. Not used when `anchorReference` is `'anchorPosition'`.",
+            "defaultValue": {
+              "value": "{ vertical: 'top', horizontal: 'left' }"
+            },
+            "parent": {
+              "name": "PopoverProps",
+              "fileName": "src/components/Popover/Popover.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "PopoverProps",
+                "fileName": "src/components/Popover/Popover.types.ts"
+              }
+            ]
+          },
+          "anchorPosition": {
+            "name": "anchorPosition",
+            "required": false,
+            "type": {
+              "name": "PopoverPosition"
+            },
+            "description": "The position the popover attaches to, relative to the client area. Used with `anchorReference=\"anchorPosition\"`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "PopoverProps",
+              "fileName": "src/components/Popover/Popover.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "PopoverProps",
+                "fileName": "src/components/Popover/Popover.types.ts"
+              }
+            ]
+          },
+          "anchorReference": {
+            "name": "anchorReference",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"anchorEl\" | \"anchorPosition\" | \"none\"",
+              "value": [
+                {
+                  "value": "\"anchorEl\""
+                },
+                {
+                  "value": "\"anchorPosition\""
+                },
+                {
+                  "value": "\"none\""
+                }
+              ]
+            },
+            "description": "Determines which anchor prop is used to position the popover.",
+            "defaultValue": {
+              "value": "'anchorEl'"
+            },
+            "parent": {
+              "name": "PopoverProps",
+              "fileName": "src/components/Popover/Popover.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "PopoverProps",
+                "fileName": "src/components/Popover/Popover.types.ts"
+              }
+            ]
+          },
+          "marginThreshold": {
+            "name": "marginThreshold",
+            "required": false,
+            "type": {
+              "name": "number | null | undefined"
+            },
+            "description": "The minimal distance, in pixels, kept between the popover and the edges of the window. Pass `null` to disable it.",
+            "defaultValue": {
+              "value": "16"
+            },
+            "parent": {
+              "name": "PopoverProps",
+              "fileName": "src/components/Popover/Popover.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "PopoverProps",
+                "fileName": "src/components/Popover/Popover.types.ts"
+              }
+            ]
+          },
+          "transformOrigin": {
+            "name": "transformOrigin",
+            "required": false,
+            "type": {
+              "name": "PopoverOrigin"
+            },
+            "description": "The point on the popover aligned with the anchor. It is also used as the transform origin of the transition.",
+            "defaultValue": {
+              "value": "{ vertical: 'top', horizontal: 'left' }"
+            },
+            "parent": {
+              "name": "PopoverProps",
+              "fileName": "src/components/Popover/Popover.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "PopoverProps",
+                "fileName": "src/components/Popover/Popover.types.ts"
+              }
+            ]
+          },
+          "transitionDuration": {
+            "name": "transitionDuration",
+            "required": false,
+            "type": {
+              "name": "number | { appear?: number | undefined; enter?: number | undefined; exit?: number | undefined; } | { appear?: number | undefined; enter?: number | undefined; exit?: number | undefined; } | \"auto\" | undefined"
+            },
+            "description": "The length of the transition, in milliseconds. Set to `'auto'` to calculate it from the height of the popover.",
+            "defaultValue": {
+              "value": "'auto'"
+            },
+            "parent": {
+              "name": "PopoverProps",
+              "fileName": "src/components/Popover/Popover.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "PopoverProps",
+                "fileName": "src/components/Popover/Popover.types.ts"
+              }
+            ]
+          },
+          "TransitionProps": {
+            "name": "TransitionProps",
+            "required": false,
+            "type": {
+              "name": "Partial<GrowProps>"
+            },
+            "description": "The props of the transition slot.",
+            "defaultValue": {
+              "value": "{}"
+            },
+            "parent": {
+              "name": "PopoverProps",
+              "fileName": "src/components/Popover/Popover.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "PopoverProps",
+                "fileName": "src/components/Popover/Popover.types.ts"
+              }
+            ]
+          },
+          "open": {
+            "name": "open",
+            "required": true,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the component is shown.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ModalProps",
+              "fileName": "src/components/Modal/Modal.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ModalProps",
+                "fileName": "src/components/Modal/Modal.types.ts"
+              }
+            ]
+          },
+          "container": {
+            "name": "container",
+            "required": false,
+            "type": {
+              "name": "Element | (() => Element | null) | null | undefined"
+            },
+            "description": "An HTML element or function that returns one. The `container` will have the portal children appended to it.\n\nYou can also provide a callback, which is called in a react layout effect. This lets you set the container from a\nref, and also makes server-side rendering possible.\n\nBy default, it uses the body of the top-level document object, so it's simply `document.body` most of the time.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ModalProps",
+              "fileName": "src/components/Modal/Modal.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ModalProps",
+                "fileName": "src/components/Modal/Modal.types.ts"
+              }
+            ]
+          },
+          "closeAfterTransition": {
+            "name": "closeAfterTransition",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "When set to `true` the Modal waits until a nested Transition is completed before closing.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "ModalProps",
+              "fileName": "src/components/Modal/Modal.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ModalProps",
+                "fileName": "src/components/Modal/Modal.types.ts"
+              }
+            ]
+          },
+          "disableAutoFocus": {
+            "name": "disableAutoFocus",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the modal will not automatically shift focus to itself when it opens, and replace it to the last\nfocused element when it closes. This also works correctly with any modal children that have the `disableAutoFocus`\nprop.\n\nGenerally this should never be set to `true` as it makes the modal less accessible to assistive technologies, like\nscreen readers.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "ModalProps",
+              "fileName": "src/components/Modal/Modal.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ModalProps",
+                "fileName": "src/components/Modal/Modal.types.ts"
+              }
+            ]
+          },
+          "disableEnforceFocus": {
+            "name": "disableEnforceFocus",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the modal will not prevent focus from leaving the modal while open.\n\nGenerally this should never be set to `true` as it makes the modal less accessible to assistive technologies, like\nscreen readers.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "ModalProps",
+              "fileName": "src/components/Modal/Modal.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ModalProps",
+                "fileName": "src/components/Modal/Modal.types.ts"
+              }
+            ]
+          },
+          "disableEscapeKeyDown": {
+            "name": "disableEscapeKeyDown",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, hitting escape will not fire the `onClose` callback.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "ModalProps",
+              "fileName": "src/components/Modal/Modal.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ModalProps",
+                "fileName": "src/components/Modal/Modal.types.ts"
+              }
+            ]
+          },
+          "disablePortal": {
+            "name": "disablePortal",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "The `children` will be under the DOM hierarchy of the parent component.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "ModalProps",
+              "fileName": "src/components/Modal/Modal.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ModalProps",
+                "fileName": "src/components/Modal/Modal.types.ts"
+              }
+            ]
+          },
+          "disableRestoreFocus": {
+            "name": "disableRestoreFocus",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the modal will not restore focus to the previously focused element once the modal is hidden or\nunmounted.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "ModalProps",
+              "fileName": "src/components/Modal/Modal.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ModalProps",
+                "fileName": "src/components/Modal/Modal.types.ts"
+              }
+            ]
+          },
+          "disableScrollLock": {
+            "name": "disableScrollLock",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Disable the scroll lock behavior.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "ModalProps",
+              "fileName": "src/components/Modal/Modal.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ModalProps",
+                "fileName": "src/components/Modal/Modal.types.ts"
+              }
+            ]
+          },
+          "hideBackdrop": {
+            "name": "hideBackdrop",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the backdrop is not rendered.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "ModalProps",
+              "fileName": "src/components/Modal/Modal.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ModalProps",
+                "fileName": "src/components/Modal/Modal.types.ts"
+              }
+            ]
+          },
+          "keepMounted": {
+            "name": "keepMounted",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Always keep the children in the DOM. This prop can be useful in SEO situations or when you want to maximize the\nresponsiveness of the Modal.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "ModalProps",
+              "fileName": "src/components/Modal/Modal.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ModalProps",
+                "fileName": "src/components/Modal/Modal.types.ts"
+              }
+            ]
+          },
+          "onTransitionEnter": {
+            "name": "onTransitionEnter",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "A function called when a transition enters.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ModalProps",
+              "fileName": "src/components/Modal/Modal.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ModalProps",
+                "fileName": "src/components/Modal/Modal.types.ts"
+              }
+            ]
+          },
+          "onTransitionExited": {
+            "name": "onTransitionExited",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "A function called when a transition has exited.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ModalProps",
+              "fileName": "src/components/Modal/Modal.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ModalProps",
+                "fileName": "src/components/Modal/Modal.types.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "autoFocus": {
+          "name": "autoFocus",
+          "description": "If `true`, the `[role=\"menu\"]` is focused when no focusable child is found. Disabled children are not focusable.\nSetting this to `false` places the focus on the parent modal container, which has severe accessibility\nimplications and should only be considered when the focus is managed otherwise.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "The content of the menu, normally `MenuItem`s.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "disableAutoFocusItem": {
+          "name": "disableAutoFocusItem",
+          "description": "When opening the menu the active item is not focused but the `[role=\"menu\"]` is, unless `autoFocus` is also\n`false`. Not using the default means not following the WAI-ARIA authoring practices.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "MenuListProps": {
+          "name": "MenuListProps",
+          "description": "The props of the list slot.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Partial<MenuListProps>"
+          },
+          "table": {
+            "type": {
+              "summary": "Partial<MenuListProps>"
+            },
+            "defaultValue": {
+              "summary": "{  }"
+            }
+          }
+        },
+        "onClose": {
+          "name": "onClose",
+          "description": "Callback fired when the component requests to be closed.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(event: object, reason: \"backdropClick\" | \"escapeKeyDown\" | \"tabKeyDown\") => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: object, reason: \"backdropClick\" | \"escapeKeyDown\" | \"tabKeyDown\") => void"
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "The variant to use. Use `menu` to prevent selected items from impacting the initial focus.",
+          "type": {
+            "required": false,
+            "raw": "\"menu\" | \"selectedMenu\"",
+            "name": "enum",
+            "value": [
+              "menu",
+              "selectedMenu"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"menu\" | \"selectedMenu\""
+            },
+            "defaultValue": {
+              "summary": "'selectedMenu'"
+            }
+          }
+        },
+        "slots": {
+          "name": "slots",
+          "description": "The components used for each slot inside.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "{ root?: ElementType | undefined; paper?: ElementType | undefined; transition?: ElementType | undefined; backdrop?: ElementType | undefined; list?: ElementType | undefined; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ root?: ElementType | undefined; paper?: ElementType | undefined; transition?: ElementType | undefined; backdrop?: ElementType | undefined; list?: ElementType | undefined; }"
+            },
+            "defaultValue": {
+              "summary": "{  }"
+            }
+          }
+        },
+        "slotProps": {
+          "name": "slotProps",
+          "description": "The extra props for the slot components. You can override the existing props or add new ones.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "{ root?: HTMLAttributes<HTMLDivElement> | undefined; paper?: (HTMLAttributes<HTMLDivElement> & { ref?: Ref<HTMLDivElement> | undefined; }) | undefined; transition?: Partial<...> | undefined; backdrop?: Partial<...> | undefined; list?: Partial<...> | undefined; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ root?: HTMLAttributes<HTMLDivElement> | undefined; paper?: (HTMLAttributes<HTMLDivElement> & { ref?: Ref<HTMLDivElement> | undefined; }) | undefined; transition?: Partial<...> | undefined; backdrop?: Partial<...> | undefined; list?: Partial<...> | undefined; }"
+            },
+            "defaultValue": {
+              "summary": "{  }"
+            }
+          }
+        },
+        "action": {
+          "name": "action",
+          "description": "A ref giving imperative access to the popover.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<PopoverActions | null> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<PopoverActions | null> | undefined"
+            }
+          }
+        },
+        "anchorEl": {
+          "name": "anchorEl",
+          "description": "An element, a virtual element, or a function returning either. Used to position the popover.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "PopoverAnchorEl | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "PopoverAnchorEl | undefined"
+            }
+          }
+        },
+        "anchorOrigin": {
+          "name": "anchorOrigin",
+          "description": "The point on the anchor the popover attaches to. Not used when `anchorReference` is `'anchorPosition'`.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "PopoverOrigin"
+          },
+          "table": {
+            "type": {
+              "summary": "PopoverOrigin"
+            },
+            "defaultValue": {
+              "summary": "{ vertical: 'top', horizontal: 'left' }"
+            }
+          }
+        },
+        "anchorPosition": {
+          "name": "anchorPosition",
+          "description": "The position the popover attaches to, relative to the client area. Used with `anchorReference=\"anchorPosition\"`.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "PopoverPosition"
+          },
+          "table": {
+            "type": {
+              "summary": "PopoverPosition"
+            }
+          }
+        },
+        "anchorReference": {
+          "name": "anchorReference",
+          "description": "Determines which anchor prop is used to position the popover.",
+          "type": {
+            "required": false,
+            "raw": "\"anchorEl\" | \"anchorPosition\" | \"none\"",
+            "name": "enum",
+            "value": [
+              "anchorEl",
+              "anchorPosition",
+              "none"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"anchorEl\" | \"anchorPosition\" | \"none\""
+            },
+            "defaultValue": {
+              "summary": "'anchorEl'"
+            }
+          }
+        },
+        "marginThreshold": {
+          "name": "marginThreshold",
+          "description": "The minimal distance, in pixels, kept between the popover and the edges of the window. Pass `null` to disable it.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "number | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "number | null | undefined"
+            },
+            "defaultValue": {
+              "summary": "16"
+            }
+          }
+        },
+        "transformOrigin": {
+          "name": "transformOrigin",
+          "description": "The point on the popover aligned with the anchor. It is also used as the transform origin of the transition.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "PopoverOrigin"
+          },
+          "table": {
+            "type": {
+              "summary": "PopoverOrigin"
+            },
+            "defaultValue": {
+              "summary": "{ vertical: 'top', horizontal: 'left' }"
+            }
+          }
+        },
+        "transitionDuration": {
+          "name": "transitionDuration",
+          "description": "The length of the transition, in milliseconds. Set to `'auto'` to calculate it from the height of the popover.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "number | { appear?: number | undefined; enter?: number | undefined; exit?: number | undefined; } | { appear?: number | undefined; enter?: number | undefined; exit?: number | undefined; } | \"auto\" | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "number | { appear?: number | undefined; enter?: number | undefined; exit?: number | undefined; } | { appear?: number | undefined; enter?: number | undefined; exit?: number | undefined; } | \"auto\" | undefined"
+            },
+            "defaultValue": {
+              "summary": "'auto'"
+            }
+          }
+        },
+        "TransitionProps": {
+          "name": "TransitionProps",
+          "description": "The props of the transition slot.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Partial<GrowProps>"
+          },
+          "table": {
+            "type": {
+              "summary": "Partial<GrowProps>"
+            },
+            "defaultValue": {
+              "summary": "{  }"
+            }
+          }
+        },
+        "open": {
+          "name": "open",
+          "description": "If `true`, the component is shown.",
+          "type": {
+            "required": true,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "container": {
+          "name": "container",
+          "description": "An HTML element or function that returns one. The `container` will have the portal children appended to it.\n\nYou can also provide a callback, which is called in a react layout effect. This lets you set the container from a\nref, and also makes server-side rendering possible.\n\nBy default, it uses the body of the top-level document object, so it's simply `document.body` most of the time.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Element | (() => Element | null) | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Element | (() => Element | null) | null | undefined"
+            }
+          }
+        },
+        "closeAfterTransition": {
+          "name": "closeAfterTransition",
+          "description": "When set to `true` the Modal waits until a nested Transition is completed before closing.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "disableAutoFocus": {
+          "name": "disableAutoFocus",
+          "description": "If `true`, the modal will not automatically shift focus to itself when it opens, and replace it to the last\nfocused element when it closes. This also works correctly with any modal children that have the `disableAutoFocus`\nprop.\n\nGenerally this should never be set to `true` as it makes the modal less accessible to assistive technologies, like\nscreen readers.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "disableEnforceFocus": {
+          "name": "disableEnforceFocus",
+          "description": "If `true`, the modal will not prevent focus from leaving the modal while open.\n\nGenerally this should never be set to `true` as it makes the modal less accessible to assistive technologies, like\nscreen readers.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "disableEscapeKeyDown": {
+          "name": "disableEscapeKeyDown",
+          "description": "If `true`, hitting escape will not fire the `onClose` callback.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "disablePortal": {
+          "name": "disablePortal",
+          "description": "The `children` will be under the DOM hierarchy of the parent component.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "disableRestoreFocus": {
+          "name": "disableRestoreFocus",
+          "description": "If `true`, the modal will not restore focus to the previously focused element once the modal is hidden or\nunmounted.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "disableScrollLock": {
+          "name": "disableScrollLock",
+          "description": "Disable the scroll lock behavior.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "hideBackdrop": {
+          "name": "hideBackdrop",
+          "description": "If `true`, the backdrop is not rendered.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "keepMounted": {
+          "name": "keepMounted",
+          "description": "Always keep the children in the DOM. This prop can be useful in SEO situations or when you want to maximize the\nresponsiveness of the Modal.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "onTransitionEnter": {
+          "name": "onTransitionEnter",
+          "description": "A function called when a transition enters.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onTransitionExited": {
+          "name": "onTransitionExited",
+          "description": "A function called when a transition has exited.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

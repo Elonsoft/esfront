@@ -1,0 +1,14 @@
+{
+  "components": {
+    "hooks-usegeolocation": {
+      "id": "hooks-usegeolocation",
+      "path": "./src/hooks/useGeolocation/useGeolocation.stories.tsx",
+      "name": "useGeolocation",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nsrc/hooks/useGeolocation/useGeolocation.stories.tsx: (5:0)\n> 5 | const meta: Meta = {\n    | ^\n\n./src/hooks/useGeolocation/useGeolocation.stories.tsx:\nimport { Meta, StoryObj } from '@storybook/react-vite';\n\nimport { useGeolocation } from './useGeolocation';\n\nconst meta: Meta = {\n  tags: ['autodocs'],\n  title: 'Hooks/useGeolocation',\n  parameters: {\n    references: ['useGeolocation'],\n  },\n};\n\nexport default meta;\n\ntype Story = StoryObj;\n\nexport const Demo: Story = {\n  render: function Render() {\n    const { position, error, loading } = useGeolocation();\n\n    return (\n      <div className=\"body100\">\n        {!!loading && <div>Loading...</div>}\n        {!!position && (\n          <>\n            <div>Latitude: {position.coords.latitude}</div>\n            <div>Longitude: {position.coords.longitude}</div>\n          </>\n        )}\n        {!!error && <div>Error: {error.message}</div>}\n      </div>\n    );\n  },\n};\n"
+      }
+    }
+  }
+}

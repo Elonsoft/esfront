@@ -1,0 +1,96 @@
+{
+  "components": {
+    "components-link": {
+      "id": "components-link",
+      "name": "Link",
+      "path": "./src/components/Link/Link.stories.tsx",
+      "import": "import { IconBookmarkLineW200, Link } from '@esfront/react';",
+      "stories": {
+        "components-link--demo": {
+          "id": "components-link--demo",
+          "name": "Demo",
+          "snippet": "const Demo = () => {\n  return (\n    <div className=\"body100 flex gap-16\" style={{ flexWrap: 'wrap' }}>\n      <Link component=\"a\" href=\"https://google.com\" target=\"_blank\">\n        {getLink(context)}\n      </Link>\n      <Link\n        color=\"currentColor\"\n        component=\"a\"\n        href=\"https://google.com\"\n        target=\"_blank\"\n      >\n        {getLinkInherit(context)}\n      </Link>\n      <Link\n        color=\"var(--es-secondary-300)\"\n        component=\"a\"\n        href=\"https://google.com\"\n        target=\"_blank\"\n      >\n        {getLinkColor(context)}\n      </Link>\n      <Link\n        component=\"a\"\n        endIcon={<IconBookmarkLineW200 container containerSize=\"20px\" />}\n        href=\"https://google.com\"\n        target=\"_blank\"\n      >\n        {getLinkIcon(context)}\n      </Link>\n    </div>\n  );\n};",
+          "template": [
+            "const Demo = () => {\n  return (\n    <div className=\"body100 flex gap-16\" style={{ flexWrap: 'wrap' }}>\n      <Link",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "component",
+                "href",
+                "target",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " component=\"a\" href=\"https://google.com\" target=\"_blank\">\n        {getLink(context)}\n      </Link>\n      <Link",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "color",
+                "component",
+                "href",
+                "target",
+                "children"
+              ],
+              "separator": "\n        ",
+              "text": "",
+              "space": "\n        "
+            },
+            "\n        color=\"currentColor\"\n        component=\"a\"\n        href=\"https://google.com\"\n        target=\"_blank\"\n      >\n        {getLinkInherit(context)}\n      </Link>\n      <Link",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "color",
+                "component",
+                "href",
+                "target",
+                "children"
+              ],
+              "separator": "\n        ",
+              "text": "",
+              "space": "\n        "
+            },
+            "\n        color=\"var(--es-secondary-300)\"\n        component=\"a\"\n        href=\"https://google.com\"\n        target=\"_blank\"\n      >\n        {getLinkColor(context)}\n      </Link>\n      <Link",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "component",
+                "endIcon",
+                "href",
+                "target",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n        component=\"a\"\n        endIcon={<IconBookmarkLineW200 container containerSize=\"20px\" />}\n        href=\"https://google.com\"\n        target=\"_blank\"\n      >\n        {getLinkIcon(context)}\n      </Link>\n    </div>\n  );\n};"
+          ]
+        },
+        "components-link--alignment": {
+          "id": "components-link--alignment",
+          "name": "Alignment",
+          "snippet": "const Alignment = () => {\n  return (\n    <div className=\"body100\">\n      Lorem ipsum dolor sit amet,{' '}\n      <Link component=\"a\" endIcon={<IconBookmarkLineW200 container containerSize=\"20px\" />} href=\"#\" target=\"_blank\">\n        consectetur\n      </Link>{' '}\n      adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,\n      quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in{' '}\n      <Link component=\"a\" href=\"#\" target=\"_blank\">\n        reprehenderit\n      </Link>{' '}\n      in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat{' '}\n      <Link\n        disabled\n        component=\"button\"\n        startIcon={<IconBookmarkLineW200 container containerSize=\"20px\" />}\n        variant=\"body100\"\n      >\n        non proident\n      </Link>\n      , sunt in culpa qui officia deserunt mollit anim id est laborum.\n    </div>\n  );\n};",
+          "template": [
+            "const Alignment = () => {\n  return (\n    <div className=\"body100\">\n      Lorem ipsum dolor sit amet,{' '}\n      <Link component=\"a\" endIcon={<IconBookmarkLineW200 container containerSize=\"20px\" />} href=\"#\" target=\"_blank\">\n        consectetur\n      </Link>{' '}\n      adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,\n      quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in{' '}\n      <Link component=\"a\" href=\"#\" target=\"_blank\">\n        reprehenderit\n      </Link>{' '}\n      in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat{' '}\n      <Link\n        disabled\n        component=\"button\"\n        startIcon={<IconBookmarkLineW200 container containerSize=\"20px\" />}\n        variant=\"body100\"\n      >\n        non proident\n      </Link>\n      , sunt in culpa qui officia deserunt mollit anim id est laborum.\n    </div>\n  );\n};"
+          ]
+        },
+        "components-link--typography": {
+          "id": "components-link--typography",
+          "name": "Typography",
+          "snippet": "const Typography = (args, context) => {\n  const text = getLink(context);\n\n  const variants = [\n    'h1',\n    'h2',\n    'h3',\n    'h4',\n    'h5',\n    'h6',\n    'subtitle1',\n    'subtitle2',\n    'body400',\n    'body300',\n    'body200',\n    'body100',\n    'mini100',\n    'mini200',\n    'micro',\n    'button',\n    'caption',\n    'overline',\n  ];\n\n  return (\n    <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', alignItems: 'baseline' }}>\n      {variants.map((variant) => (\n        <Link key={variant} component=\"a\" href=\"#\" target=\"_blank\" variant={variant} {...args}>\n          {text} {variant}\n        </Link>\n      ))}\n    </div>\n  );\n};",
+          "template": [
+            "const Typography = (args, context) => {\n  const text = getLink(context);\n\n  const variants = [\n    'h1',\n    'h2',\n    'h3',\n    'h4',\n    'h5',\n    'h6',\n    'subtitle1',\n    'subtitle2',\n    'body400',\n    'body300',\n    'body200',\n    'body100',\n    'mini100',\n    'mini200',\n    'micro',\n    'button',\n    'caption',\n    'overline',\n  ];\n\n  return (\n    <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', alignItems: 'baseline' }}>\n      {variants.map((variant) => (\n        <Link key={variant} component=\"a\" href=\"#\" target=\"_blank\" variant={variant} {...args}>\n          {text} {variant}\n        </Link>\n      ))}\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

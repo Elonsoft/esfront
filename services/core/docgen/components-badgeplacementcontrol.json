@@ -1,0 +1,337 @@
+{
+  "components": {
+    "components-badgeplacementcontrol": {
+      "id": "components-badgeplacementcontrol",
+      "path": "./src/components/BadgePlacementControl/BadgePlacementControl.stories.tsx",
+      "name": "BadgePlacementControl",
+      "description": "Positions a badge over one of the corners of the element it wraps.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "BadgePlacementControl",
+        "exportName": "BadgePlacementControl",
+        "filePath": "src/components/BadgePlacementControl/BadgePlacementControl.tsx",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The content of the component.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BadgePlacementControlProps",
+              "fileName": "src/components/BadgePlacementControl/BadgePlacementControl.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BadgePlacementControlProps",
+                "fileName": "src/components/BadgePlacementControl/BadgePlacementControl.types.ts"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Class applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BadgePlacementControlProps",
+              "fileName": "src/components/BadgePlacementControl/BadgePlacementControl.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BadgePlacementControlProps",
+                "fileName": "src/components/BadgePlacementControl/BadgePlacementControl.types.ts"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Style applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BadgePlacementControlProps",
+              "fileName": "src/components/BadgePlacementControl/BadgePlacementControl.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BadgePlacementControlProps",
+                "fileName": "src/components/BadgePlacementControl/BadgePlacementControl.types.ts"
+              }
+            ]
+          },
+          "badge": {
+            "name": "badge",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Element used as a badge.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BadgePlacementControlProps",
+              "fileName": "src/components/BadgePlacementControl/BadgePlacementControl.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BadgePlacementControlProps",
+                "fileName": "src/components/BadgePlacementControl/BadgePlacementControl.types.ts"
+              }
+            ]
+          },
+          "offset": {
+            "name": "offset",
+            "required": false,
+            "type": {
+              "name": "[number, number]"
+            },
+            "description": "Offset of the badge in pixels. First value used for the X-axis and second used for the Y-axis.",
+            "defaultValue": {
+              "value": "\"[0, 0]\""
+            },
+            "parent": {
+              "name": "BadgePlacementControlProps",
+              "fileName": "src/components/BadgePlacementControl/BadgePlacementControl.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BadgePlacementControlProps",
+                "fileName": "src/components/BadgePlacementControl/BadgePlacementControl.types.ts"
+              }
+            ]
+          },
+          "overlap": {
+            "name": "overlap",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"rectangular\" | \"circular\"",
+              "value": [
+                {
+                  "value": "\"rectangular\""
+                },
+                {
+                  "value": "\"circular\""
+                }
+              ]
+            },
+            "description": "Wrapped shape the badge should overlap.",
+            "defaultValue": {
+              "value": "'rectangular'"
+            },
+            "parent": {
+              "name": "BadgePlacementControlProps",
+              "fileName": "src/components/BadgePlacementControl/BadgePlacementControl.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BadgePlacementControlProps",
+                "fileName": "src/components/BadgePlacementControl/BadgePlacementControl.types.ts"
+              }
+            ]
+          },
+          "placement": {
+            "name": "placement",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"top-right\" | \"top-left\" | \"bottom-right\" | \"bottom-left\"",
+              "value": [
+                {
+                  "value": "\"top-right\""
+                },
+                {
+                  "value": "\"top-left\""
+                },
+                {
+                  "value": "\"bottom-right\""
+                },
+                {
+                  "value": "\"bottom-left\""
+                }
+              ]
+            },
+            "description": "Position of the badge.",
+            "defaultValue": {
+              "value": "'top-right'"
+            },
+            "parent": {
+              "name": "BadgePlacementControlProps",
+              "fileName": "src/components/BadgePlacementControl/BadgePlacementControl.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BadgePlacementControlProps",
+                "fileName": "src/components/BadgePlacementControl/BadgePlacementControl.types.ts"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLDivElement> | undefined"
+            },
+            "description": "Allows getting a ref to the component instance.\nOnce the component unmounts, React will set `ref.current` to `null`\n(or call the ref with `null` if you passed a callback ref).",
+            "defaultValue": null,
+            "parent": {
+              "name": "RefAttributes",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "RefAttributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "The content of the component.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "Class applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Style applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "badge": {
+          "name": "badge",
+          "description": "Element used as a badge.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "offset": {
+          "name": "offset",
+          "description": "Offset of the badge in pixels. First value used for the X-axis and second used for the Y-axis.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "[number, number]"
+          },
+          "table": {
+            "type": {
+              "summary": "[number, number]"
+            },
+            "defaultValue": {
+              "summary": "\"[0, 0]\""
+            }
+          }
+        },
+        "overlap": {
+          "name": "overlap",
+          "description": "Wrapped shape the badge should overlap.",
+          "type": {
+            "required": false,
+            "raw": "\"rectangular\" | \"circular\"",
+            "name": "enum",
+            "value": [
+              "rectangular",
+              "circular"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"rectangular\" | \"circular\""
+            },
+            "defaultValue": {
+              "summary": "'rectangular'"
+            }
+          }
+        },
+        "placement": {
+          "name": "placement",
+          "description": "Position of the badge.",
+          "type": {
+            "required": false,
+            "raw": "\"top-right\" | \"top-left\" | \"bottom-right\" | \"bottom-left\"",
+            "name": "enum",
+            "value": [
+              "top-right",
+              "top-left",
+              "bottom-right",
+              "bottom-left"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"top-right\" | \"top-left\" | \"bottom-right\" | \"bottom-left\""
+            },
+            "defaultValue": {
+              "summary": "'top-right'"
+            }
+          }
+        }
+      }
+    }
+  }
+}

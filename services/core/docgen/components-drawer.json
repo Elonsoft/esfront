@@ -1,0 +1,552 @@
+{
+  "components": {
+    "components-drawer": {
+      "id": "components-drawer",
+      "path": "./src/components/Drawer/Drawer.stories.tsx",
+      "name": "Drawer",
+      "description": "The Drawer is a panel anchored to an edge of the screen. The `temporary` variant renders above the page inside a\nmodal, the `persistent` one is docked into the regular document flow.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Drawer",
+        "exportName": "Drawer",
+        "filePath": "src/components/Drawer/Drawer.tsx",
+        "props": {
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Class applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DrawerProps",
+              "fileName": "src/components/Drawer/Drawer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DrawerProps",
+                "fileName": "src/components/Drawer/Drawer.types.ts"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Style applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DrawerProps",
+              "fileName": "src/components/Drawer/Drawer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DrawerProps",
+                "fileName": "src/components/Drawer/Drawer.types.ts"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The content of the component.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DrawerProps",
+              "fileName": "src/components/Drawer/Drawer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DrawerProps",
+                "fileName": "src/components/Drawer/Drawer.types.ts"
+              }
+            ]
+          },
+          "aria-describedby": {
+            "name": "aria-describedby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The id(s) of the element(s) that describe the drawer.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DrawerProps",
+              "fileName": "src/components/Drawer/Drawer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DrawerProps",
+                "fileName": "src/components/Drawer/Drawer.types.ts"
+              }
+            ]
+          },
+          "aria-labelledby": {
+            "name": "aria-labelledby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The id(s) of the element(s) that label the drawer.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DrawerProps",
+              "fileName": "src/components/Drawer/Drawer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DrawerProps",
+                "fileName": "src/components/Drawer/Drawer.types.ts"
+              }
+            ]
+          },
+          "anchor": {
+            "name": "anchor",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"left\" | \"top\" | \"right\" | \"bottom\"",
+              "value": [
+                {
+                  "value": "\"left\""
+                },
+                {
+                  "value": "\"top\""
+                },
+                {
+                  "value": "\"right\""
+                },
+                {
+                  "value": "\"bottom\""
+                }
+              ]
+            },
+            "description": "Side from which the drawer will appear.",
+            "defaultValue": {
+              "value": "'left'"
+            },
+            "parent": {
+              "name": "DrawerProps",
+              "fileName": "src/components/Drawer/Drawer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DrawerProps",
+                "fileName": "src/components/Drawer/Drawer.types.ts"
+              }
+            ]
+          },
+          "hideBackdrop": {
+            "name": "hideBackdrop",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the backdrop is not rendered. Only applies to the `temporary` variant.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "DrawerProps",
+              "fileName": "src/components/Drawer/Drawer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DrawerProps",
+                "fileName": "src/components/Drawer/Drawer.types.ts"
+              }
+            ]
+          },
+          "onClose": {
+            "name": "onClose",
+            "required": false,
+            "type": {
+              "name": "(event: object, reason: \"backdropClick\" | \"escapeKeyDown\") => void"
+            },
+            "description": "Callback fired when the component requests to be closed. Only fired by the `temporary` variant.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DrawerProps",
+              "fileName": "src/components/Drawer/Drawer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DrawerProps",
+                "fileName": "src/components/Drawer/Drawer.types.ts"
+              }
+            ]
+          },
+          "open": {
+            "name": "open",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the component is shown.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "DrawerProps",
+              "fileName": "src/components/Drawer/Drawer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DrawerProps",
+                "fileName": "src/components/Drawer/Drawer.types.ts"
+              }
+            ]
+          },
+          "transitionDuration": {
+            "name": "transitionDuration",
+            "required": false,
+            "type": {
+              "name": "number | { appear?: number | undefined; enter?: number | undefined; exit?: number | undefined; } | { appear?: number | undefined; enter?: number | undefined; exit?: number | undefined; } | undefined"
+            },
+            "description": "The duration for the transition, in milliseconds.\nYou may specify a single timeout for all transitions, or individually with an object.",
+            "defaultValue": {
+              "value": "{ enter: duration.enteringScreen, exit: duration.leavingScreen }"
+            },
+            "parent": {
+              "name": "DrawerProps",
+              "fileName": "src/components/Drawer/Drawer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DrawerProps",
+                "fileName": "src/components/Drawer/Drawer.types.ts"
+              }
+            ]
+          },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"temporary\" | \"persistent\"",
+              "value": [
+                {
+                  "value": "\"temporary\""
+                },
+                {
+                  "value": "\"persistent\""
+                }
+              ]
+            },
+            "description": "The variant to use. The `temporary` variant renders inside a modal, the `persistent` one is docked into the\nregular document flow.",
+            "defaultValue": {
+              "value": "'temporary'"
+            },
+            "parent": {
+              "name": "DrawerProps",
+              "fileName": "src/components/Drawer/Drawer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DrawerProps",
+                "fileName": "src/components/Drawer/Drawer.types.ts"
+              }
+            ]
+          },
+          "slots": {
+            "name": "slots",
+            "required": false,
+            "type": {
+              "name": "{ root?: ElementType | undefined; docked?: ElementType | undefined; paper?: ElementType | undefined; transition?: ElementType | undefined; backdrop?: ElementType | undefined; }"
+            },
+            "description": "The components used for each slot inside.",
+            "defaultValue": {
+              "value": "{}"
+            },
+            "parent": {
+              "name": "DrawerProps",
+              "fileName": "src/components/Drawer/Drawer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DrawerProps",
+                "fileName": "src/components/Drawer/Drawer.types.ts"
+              }
+            ]
+          },
+          "slotProps": {
+            "name": "slotProps",
+            "required": false,
+            "type": {
+              "name": "{ root?: Partial<ModalProps> | undefined; docked?: HTMLAttributes<HTMLDivElement> | undefined; paper?: HTMLAttributes<HTMLDivElement> | undefined; transition?: Partial<...> | undefined; backdrop?: Partial<...> | undefined; }"
+            },
+            "description": "The extra props for the slot components. You can override the existing props or add new ones.",
+            "defaultValue": {
+              "value": "{}"
+            },
+            "parent": {
+              "name": "DrawerProps",
+              "fileName": "src/components/Drawer/Drawer.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DrawerProps",
+                "fileName": "src/components/Drawer/Drawer.types.ts"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLDivElement> | undefined"
+            },
+            "description": "Allows getting a ref to the component instance.\nOnce the component unmounts, React will set `ref.current` to `null`\n(or call the ref with `null` if you passed a callback ref).",
+            "defaultValue": null,
+            "parent": {
+              "name": "RefAttributes",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "RefAttributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "className": {
+          "name": "className",
+          "description": "Class applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Style applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "The content of the component.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "aria-describedby": {
+          "name": "aria-describedby",
+          "description": "The id(s) of the element(s) that describe the drawer.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-labelledby": {
+          "name": "aria-labelledby",
+          "description": "The id(s) of the element(s) that label the drawer.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "anchor": {
+          "name": "anchor",
+          "description": "Side from which the drawer will appear.",
+          "type": {
+            "required": false,
+            "raw": "\"left\" | \"top\" | \"right\" | \"bottom\"",
+            "name": "enum",
+            "value": [
+              "left",
+              "top",
+              "right",
+              "bottom"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"left\" | \"top\" | \"right\" | \"bottom\""
+            },
+            "defaultValue": {
+              "summary": "'left'"
+            }
+          }
+        },
+        "hideBackdrop": {
+          "name": "hideBackdrop",
+          "description": "If `true`, the backdrop is not rendered. Only applies to the `temporary` variant.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "onClose": {
+          "name": "onClose",
+          "description": "Callback fired when the component requests to be closed. Only fired by the `temporary` variant.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(event: object, reason: \"backdropClick\" | \"escapeKeyDown\") => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: object, reason: \"backdropClick\" | \"escapeKeyDown\") => void"
+            }
+          }
+        },
+        "open": {
+          "name": "open",
+          "description": "If `true`, the component is shown.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "transitionDuration": {
+          "name": "transitionDuration",
+          "description": "The duration for the transition, in milliseconds.\nYou may specify a single timeout for all transitions, or individually with an object.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "number | { appear?: number | undefined; enter?: number | undefined; exit?: number | undefined; } | { appear?: number | undefined; enter?: number | undefined; exit?: number | undefined; } | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "number | { appear?: number | undefined; enter?: number | undefined; exit?: number | undefined; } | { appear?: number | undefined; enter?: number | undefined; exit?: number | undefined; } | undefined"
+            },
+            "defaultValue": {
+              "summary": "object",
+              "detail": "{\n  enter: duration.enteringScreen,\n  exit: duration.leavingScreen\n}"
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "The variant to use. The `temporary` variant renders inside a modal, the `persistent` one is docked into the\nregular document flow.",
+          "type": {
+            "required": false,
+            "raw": "\"temporary\" | \"persistent\"",
+            "name": "enum",
+            "value": [
+              "temporary",
+              "persistent"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"temporary\" | \"persistent\""
+            },
+            "defaultValue": {
+              "summary": "'temporary'"
+            }
+          }
+        },
+        "slots": {
+          "name": "slots",
+          "description": "The components used for each slot inside.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "{ root?: ElementType | undefined; docked?: ElementType | undefined; paper?: ElementType | undefined; transition?: ElementType | undefined; backdrop?: ElementType | undefined; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ root?: ElementType | undefined; docked?: ElementType | undefined; paper?: ElementType | undefined; transition?: ElementType | undefined; backdrop?: ElementType | undefined; }"
+            },
+            "defaultValue": {
+              "summary": "{  }"
+            }
+          }
+        },
+        "slotProps": {
+          "name": "slotProps",
+          "description": "The extra props for the slot components. You can override the existing props or add new ones.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "{ root?: Partial<ModalProps> | undefined; docked?: HTMLAttributes<HTMLDivElement> | undefined; paper?: HTMLAttributes<HTMLDivElement> | undefined; transition?: Partial<...> | undefined; backdrop?: Partial<...> | undefined; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ root?: Partial<ModalProps> | undefined; docked?: HTMLAttributes<HTMLDivElement> | undefined; paper?: HTMLAttributes<HTMLDivElement> | undefined; transition?: Partial<...> | undefined; backdrop?: Partial<...> | undefined; }"
+            },
+            "defaultValue": {
+              "summary": "{  }"
+            }
+          }
+        }
+      }
+    }
+  }
+}

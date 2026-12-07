@@ -1,0 +1,14 @@
+{
+  "components": {
+    "hooks-useintersectionobserver": {
+      "id": "hooks-useintersectionobserver",
+      "path": "./src/hooks/useIntersectionObserver/useIntersectionObserver.stories.tsx",
+      "name": "useIntersectionObserver",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nsrc/hooks/useIntersectionObserver/useIntersectionObserver.stories.tsx: (7:0)\n> 7 | const meta: Meta = {\n    | ^\n\n./src/hooks/useIntersectionObserver/useIntersectionObserver.stories.tsx:\nimport { useRef, useState } from 'react';\n\nimport { Meta, StoryObj } from '@storybook/react-vite';\n\nimport { useIntersectionObserver } from './useIntersectionObserver';\n\nconst meta: Meta = {\n  tags: ['autodocs'],\n  title: 'Hooks/useIntersectionObserver',\n  parameters: {\n    references: ['useIntersectionObserver'],\n  },\n};\n\nexport default meta;\n\ntype Story = StoryObj;\n\nexport const Demo: Story = {\n  render: function Render() {\n    const [isIntersecting, setIntersecting] = useState(false);\n    const ref = useRef<HTMLDivElement | null>(null);\n\n    useIntersectionObserver(ref, (entries) => {\n      setIntersecting(entries[0].isIntersecting);\n    });\n\n    return (\n      <div\n        style={{\n          height: 'min(calc(100vh - 32px), 300px)',\n          overflow: 'auto',\n          border: '1px solid black',\n          borderRadius: '4px',\n        }}\n      >\n        <div\n          className=\"body100\"\n          style={{ position: 'sticky', top: 0, backgroundColor: 'monoB.500', padding: '4px 8px' }}\n        >\n          Bottom element is intersecting: {isIntersecting.toString()}\n        </div>\n        <div style={{ height: '600px' }} />\n        <div ref={ref} style={{ height: '64px', backgroundColor: 'var(--es-primary-300)' }} />\n      </div>\n    );\n  },\n};\n"
+      }
+    }
+  }
+}

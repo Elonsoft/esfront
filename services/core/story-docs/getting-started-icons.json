@@ -1,0 +1,21 @@
+{
+  "components": {
+    "getting-started-icons": {
+      "id": "getting-started-icons",
+      "name": "Icons",
+      "path": "./src/documentation/icons.stories.tsx",
+      "import": "import { IconsDemo } from '@esfront/react';",
+      "stories": {
+        "getting-started-icons--icons": {
+          "id": "getting-started-icons--icons",
+          "name": "Icons",
+          "snippet": "const Icons = () => <IconsDemo />;",
+          "template": [
+            "const Icons = () => <IconsDemo />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

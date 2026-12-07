@@ -1,0 +1,18 @@
+{
+  "components": {
+    "hooks-usepagination--docs": {
+      "id": "hooks-usepagination--docs",
+      "name": "hooks-usepagination--docs",
+      "docs": {
+        "hooks-usepagination--docs": {
+          "id": "hooks-usepagination--docs",
+          "name": "Docs",
+          "path": "./src/hooks/usePagination/usePagination.mdx",
+          "title": "Hooks/usePagination",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport { DocsTabs } from '~storybook/components/DocsTabs';\n\n<Meta title=\"Hooks/usePagination\" />\n\n# usePagination\n\n<DocsTabs references={['usePagination']} />\n",
+          "summary": "# usePagination"
+        }
+      }
+    }
+  }
+}

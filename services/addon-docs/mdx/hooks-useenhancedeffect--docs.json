@@ -1,0 +1,18 @@
+{
+  "components": {
+    "hooks-useenhancedeffect--docs": {
+      "id": "hooks-useenhancedeffect--docs",
+      "name": "hooks-useenhancedeffect--docs",
+      "docs": {
+        "hooks-useenhancedeffect--docs": {
+          "id": "hooks-useenhancedeffect--docs",
+          "name": "Docs",
+          "path": "./src/hooks/useEnhancedEffect/useEnhancedEffect.mdx",
+          "title": "Hooks/useEnhancedEffect",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport { DocsTabs } from '~storybook/components/DocsTabs';\n\n<Meta title=\"Hooks/useEnhancedEffect\" />\n\n# useEnhancedEffect\n\n<DocsTabs references={['useEnhancedEffect']} />\n",
+          "summary": "# useEnhancedEffect"
+        }
+      }
+    }
+  }
+}

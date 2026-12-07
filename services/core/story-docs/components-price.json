@@ -1,0 +1,39 @@
+{
+  "components": {
+    "components-price": {
+      "id": "components-price",
+      "name": "Price",
+      "path": "./src/components/Price/Price.stories.tsx",
+      "import": "import { Price } from '@esfront/react';",
+      "stories": {
+        "components-price--demo": {
+          "id": "components-price--demo",
+          "name": "Demo",
+          "snippet": "const Demo = () => {\n  return <Price currency=\"RUB\">{+children || 0}</Price>;\n};",
+          "template": [
+            "const Demo = () => {\n  return <Price",
+            {
+              "kind": "attr",
+              "arg": "currency",
+              "text": " currency=\"RUB\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "currency",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">{+children || 0}</Price>;\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

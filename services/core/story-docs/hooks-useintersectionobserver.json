@@ -1,0 +1,20 @@
+{
+  "components": {
+    "hooks-useintersectionobserver": {
+      "id": "hooks-useintersectionobserver",
+      "name": "useIntersectionObserver",
+      "path": "./src/hooks/useIntersectionObserver/useIntersectionObserver.stories.tsx",
+      "stories": {
+        "hooks-useintersectionobserver--demo": {
+          "id": "hooks-useintersectionobserver--demo",
+          "name": "Demo",
+          "snippet": "const Demo = function Render() {\n  const [isIntersecting, setIntersecting] = useState(false);\n  const ref = useRef<HTMLDivElement | null>(null);\n\n  useIntersectionObserver(ref, (entries) => {\n    setIntersecting(entries[0].isIntersecting);\n  });\n\n  return (\n    <div\n      style={{\n        height: 'min(calc(100vh - 32px), 300px)',\n        overflow: 'auto',\n        border: '1px solid black',\n        borderRadius: '4px',\n      }}\n    >\n      <div\n        className=\"body100\"\n        style={{ position: 'sticky', top: 0, backgroundColor: 'monoB.500', padding: '4px 8px' }}\n      >\n        Bottom element is intersecting: {isIntersecting.toString()}\n      </div>\n      <div style={{ height: '600px' }} />\n      <div ref={ref} style={{ height: '64px', backgroundColor: 'var(--es-primary-300)' }} />\n    </div>\n  );\n};",
+          "template": [
+            "const Demo = function Render() {\n  const [isIntersecting, setIntersecting] = useState(false);\n  const ref = useRef<HTMLDivElement | null>(null);\n\n  useIntersectionObserver(ref, (entries) => {\n    setIntersecting(entries[0].isIntersecting);\n  });\n\n  return (\n    <div\n      style={{\n        height: 'min(calc(100vh - 32px), 300px)',\n        overflow: 'auto',\n        border: '1px solid black',\n        borderRadius: '4px',\n      }}\n    >\n      <div\n        className=\"body100\"\n        style={{ position: 'sticky', top: 0, backgroundColor: 'monoB.500', padding: '4px 8px' }}\n      >\n        Bottom element is intersecting: {isIntersecting.toString()}\n      </div>\n      <div style={{ height: '600px' }} />\n      <div ref={ref} style={{ height: '64px', backgroundColor: 'var(--es-primary-300)' }} />\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

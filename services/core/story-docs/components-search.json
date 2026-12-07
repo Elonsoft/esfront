@@ -1,0 +1,21 @@
+{
+  "components": {
+    "components-search": {
+      "id": "components-search",
+      "name": "Search",
+      "path": "./src/components/Search/Search.stories.tsx",
+      "import": "import { Search } from '@esfront/react';",
+      "stories": {
+        "components-search--demo": {
+          "id": "components-search--demo",
+          "name": "Demo",
+          "snippet": "const Demo = () => {\n  const [value, setValue] = useState('');\n\n  return <Search value={value} onChange={(e) => setValue(e.target.value)} onClear={() => setValue('')} />;\n};",
+          "template": [
+            "const Demo = () => {\n  const [value, setValue] = useState('');\n\n  return <Search value={value} onChange={(e) => setValue(e.target.value)} onClear={() => setValue('')} />;\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

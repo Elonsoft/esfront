@@ -1,0 +1,14 @@
+{
+  "components": {
+    "hooks-usevaluegate": {
+      "id": "hooks-usevaluegate",
+      "path": "./src/hooks/useValueGate/useValueGate.stories.tsx",
+      "name": "useValueGate",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nsrc/hooks/useValueGate/useValueGate.stories.tsx: (9:0)\n> 9 | const meta: Meta = {\n    | ^\n\n./src/hooks/useValueGate/useValueGate.stories.tsx:\nimport { useEffect, useState } from 'react';\n\nimport { Meta, StoryObj } from '@storybook/react-vite';\n\nimport { useValueGate } from './useValueGate';\n\nimport { Checkbox, FormControlLabel } from '../../components';\n\nconst meta: Meta = {\n  tags: ['autodocs'],\n  title: 'Hooks/useValueGate',\n  parameters: {\n    references: ['useValueGate'],\n  },\n};\n\nexport default meta;\n\ntype Story = StoryObj;\n\nexport const Demo: Story = {\n  render: function Render() {\n    const [value, setValue] = useState(0);\n    const [signal, setSignal] = useState(false);\n\n    const [rising, setRising] = useState(false);\n    const [falling, setFalling] = useState(false);\n\n    useEffect(() => {\n      const timer = setInterval(() => {\n        setValue(new Date().getTime());\n      }, 500);\n\n      return () => {\n        clearInterval(timer);\n      };\n    }, []);\n\n    const gatedValue = useValueGate(value, signal, { rising, falling });\n\n    return (\n      <div>\n        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', maxWidth: '320px' }}>\n          <FormControlLabel\n            control={<Checkbox checked={signal} onChange={(event) => setSignal(event.target.checked)} />}\n            label=\"Signal\"\n          />\n\n          <FormControlLabel\n            control={<Checkbox checked={rising} onChange={(event) => setRising(event.target.checked)} />}\n            label=\"Rising\"\n          />\n\n          <FormControlLabel\n            control={<Checkbox checked={falling} onChange={(event) => setFalling(event.target.checked)} />}\n            label=\"Falling\"\n          />\n        </div>\n\n        <div className=\"body200 mt-8\">Gated value: {gatedValue}</div>\n      </div>\n    );\n  },\n};\n"
+      }
+    }
+  }
+}

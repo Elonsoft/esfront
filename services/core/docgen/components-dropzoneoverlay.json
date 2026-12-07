@@ -1,0 +1,415 @@
+{
+  "components": {
+    "components-dropzoneoverlay": {
+      "id": "components-dropzoneoverlay",
+      "path": "./src/components/DropzoneOverlay/DropzoneOverlay.stories.tsx",
+      "name": "DropzoneOverlay",
+      "description": "This component allows to select files by drag and drop on browser window.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "DropzoneOverlay",
+        "exportName": "DropzoneOverlay",
+        "filePath": "src/components/DropzoneOverlay/index.ts",
+        "props": {
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLDivElement> | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "DropzoneOverlayProps",
+              "fileName": "src/components/DropzoneOverlay/DropzoneOverlay.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DropzoneOverlayProps",
+                "fileName": "src/components/DropzoneOverlay/DropzoneOverlay.types.ts"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Class applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DropzoneOverlayProps",
+              "fileName": "src/components/DropzoneOverlay/DropzoneOverlay.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DropzoneOverlayProps",
+                "fileName": "src/components/DropzoneOverlay/DropzoneOverlay.types.ts"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Style applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DropzoneOverlayProps",
+              "fileName": "src/components/DropzoneOverlay/DropzoneOverlay.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DropzoneOverlayProps",
+                "fileName": "src/components/DropzoneOverlay/DropzoneOverlay.types.ts"
+              }
+            ]
+          },
+          "heading": {
+            "name": "heading",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Heading text.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DropzoneOverlayProps",
+              "fileName": "src/components/DropzoneOverlay/DropzoneOverlay.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DropzoneOverlayProps",
+                "fileName": "src/components/DropzoneOverlay/DropzoneOverlay.types.ts"
+              }
+            ]
+          },
+          "subheading": {
+            "name": "subheading",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Subheading text.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DropzoneOverlayProps",
+              "fileName": "src/components/DropzoneOverlay/DropzoneOverlay.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DropzoneOverlayProps",
+                "fileName": "src/components/DropzoneOverlay/DropzoneOverlay.types.ts"
+              }
+            ]
+          },
+          "icon": {
+            "name": "icon",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Icon to display with heading.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DropzoneOverlayProps",
+              "fileName": "src/components/DropzoneOverlay/DropzoneOverlay.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DropzoneOverlayProps",
+                "fileName": "src/components/DropzoneOverlay/DropzoneOverlay.types.ts"
+              }
+            ]
+          },
+          "multiple": {
+            "name": "multiple",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Allow multiple files.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DropzoneOverlayProps",
+              "fileName": "src/components/DropzoneOverlay/DropzoneOverlay.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DropzoneOverlayProps",
+                "fileName": "src/components/DropzoneOverlay/DropzoneOverlay.types.ts"
+              }
+            ]
+          },
+          "accept": {
+            "name": "accept",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accepted file types.",
+            "defaultValue": {
+              "value": "'*'"
+            },
+            "parent": {
+              "name": "DropzoneOverlayProps",
+              "fileName": "src/components/DropzoneOverlay/DropzoneOverlay.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DropzoneOverlayProps",
+                "fileName": "src/components/DropzoneOverlay/DropzoneOverlay.types.ts"
+              }
+            ]
+          },
+          "maxSize": {
+            "name": "maxSize",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Maximum file size (in bytes).",
+            "defaultValue": null,
+            "parent": {
+              "name": "DropzoneOverlayProps",
+              "fileName": "src/components/DropzoneOverlay/DropzoneOverlay.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DropzoneOverlayProps",
+                "fileName": "src/components/DropzoneOverlay/DropzoneOverlay.types.ts"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": false,
+            "type": {
+              "name": "(event: ChangeEvent<unknown, Element>, files: File[]) => void"
+            },
+            "description": "Callback fired when files were accepted.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DropzoneOverlayProps",
+              "fileName": "src/components/DropzoneOverlay/DropzoneOverlay.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DropzoneOverlayProps",
+                "fileName": "src/components/DropzoneOverlay/DropzoneOverlay.types.ts"
+              }
+            ]
+          },
+          "onReject": {
+            "name": "onReject",
+            "required": false,
+            "type": {
+              "name": "(event: ChangeEvent<unknown, Element>, rejections: DropzoneOverlayFileRejection[]) => void"
+            },
+            "description": "Callback fired when files were rejected.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DropzoneOverlayProps",
+              "fileName": "src/components/DropzoneOverlay/DropzoneOverlay.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DropzoneOverlayProps",
+                "fileName": "src/components/DropzoneOverlay/DropzoneOverlay.types.ts"
+              }
+            ]
+          },
+          "TransitionProps": {
+            "name": "TransitionProps",
+            "required": false,
+            "type": {
+              "name": "TransitionProps"
+            },
+            "description": "Props applied to the transition element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DropzoneOverlayProps",
+              "fileName": "src/components/DropzoneOverlay/DropzoneOverlay.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "DropzoneOverlayProps",
+                "fileName": "src/components/DropzoneOverlay/DropzoneOverlay.types.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "ref": {
+          "name": "ref",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<HTMLDivElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<HTMLDivElement> | undefined"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "Class applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Style applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "heading": {
+          "name": "heading",
+          "description": "Heading text.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "subheading": {
+          "name": "subheading",
+          "description": "Subheading text.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "icon": {
+          "name": "icon",
+          "description": "Icon to display with heading.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "multiple": {
+          "name": "multiple",
+          "description": "Allow multiple files.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "accept": {
+          "name": "accept",
+          "description": "Accepted file types.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "'*'"
+            }
+          }
+        },
+        "maxSize": {
+          "name": "maxSize",
+          "description": "Maximum file size (in bytes).",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "Callback fired when files were accepted.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(event: ChangeEvent<unknown, Element>, files: File[]) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: ChangeEvent<unknown, Element>, files: File[]) => void"
+            }
+          }
+        },
+        "onReject": {
+          "name": "onReject",
+          "description": "Callback fired when files were rejected.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(event: ChangeEvent<unknown, Element>, rejections: DropzoneOverlayFileRejection[]) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: ChangeEvent<unknown, Element>, rejections: DropzoneOverlayFileRejection[]) => void"
+            }
+          }
+        },
+        "TransitionProps": {
+          "name": "TransitionProps",
+          "description": "Props applied to the transition element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "TransitionProps"
+          },
+          "table": {
+            "type": {
+              "summary": "TransitionProps"
+            }
+          }
+        }
+      }
+    }
+  }
+}

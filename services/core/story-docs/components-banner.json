@@ -1,0 +1,47 @@
+{
+  "components": {
+    "components-banner": {
+      "id": "components-banner",
+      "name": "Banner",
+      "path": "./src/components/Banner/Banner.stories.tsx",
+      "import": "import { Banner, BannerActions, BannerTitle, Button, IconCloseLineW600 } from '@esfront/react';",
+      "stories": {
+        "components-banner--demo": {
+          "id": "components-banner--demo",
+          "name": "Demo",
+          "snippet": "const Demo = (args, context) => {\n  return (\n    <div style={{ margin: '-1rem' }}>\n      <Banner\n        action={\n          args.action ? (\n            <Button\n              color={\n                args.variant === 'mono-b' || args.color === 'mono-a'\n                  ? 'tertiary'\n                  : args.color === 'secondary'\n                    ? 'black'\n                    : 'mono-b'\n              }\n              size=\"400\"\n            >\n              <IconCloseLineW600\n                style={{\n                  color: args.variant === 'mono-b' || args.color === 'mono-a' ? 'var(--es-mono-a-a500)' : 'inherit',\n                }}\n              />\n            </Button>\n          ) : null\n        }\n        actions={\n          args.actions ? (\n            <BannerActions>\n              <Button\n                color={\n                  args.variant === 'mono-b' || args.color === 'mono-a'\n                    ? 'tertiary'\n                    : args.color === 'secondary'\n                      ? 'black'\n                      : 'mono-b'\n                }\n                size=\"400\"\n                style={{ marginRight: '8px' }}\n                variant=\"contained\"\n              >\n                {getButtonText(context)}\n              </Button>\n              <Button\n                color={\n                  args.variant === 'mono-b' || args.color === 'mono-a'\n                    ? 'tertiary'\n                    : args.color === 'secondary'\n                      ? 'black'\n                      : 'mono-b'\n                }\n                size=\"400\"\n                variant=\"text\"\n              >\n                {getCancelButtonText(context)}\n              </Button>\n            </BannerActions>\n          ) : null\n        }\n        breakpoint={args.breakpoint}\n        color={args.color}\n        icon={args.icon ? undefined : false}\n        severity={args.severity}\n        variant={args.variant}\n      >\n        {!!args.title && <BannerTitle>{args.title}</BannerTitle>}\n        {args.text || getText(context)}\n      </Banner>\n    </div>\n  );\n};",
+          "template": [
+            "const Demo = (args, context) => {\n  return (\n    <div style={{ margin: '-1rem' }}>\n      <Banner\n        action={\n          args.action ? (\n            <Button\n              color={\n                args.variant === 'mono-b' || args.color === 'mono-a'\n                  ? 'tertiary'\n                  : args.color === 'secondary'\n                    ? 'black'\n                    : 'mono-b'\n              }\n              size=\"400\"\n            >\n              <IconCloseLineW600\n                style={{\n                  color: args.variant === 'mono-b' || args.color === 'mono-a' ? 'var(--es-mono-a-a500)' : 'inherit',\n                }}\n              />\n            </Button>\n          ) : null\n        }\n        actions={\n          args.actions ? (\n            <BannerActions>\n              <Button\n                color={\n                  args.variant === 'mono-b' || args.color === 'mono-a'\n                    ? 'tertiary'\n                    : args.color === 'secondary'\n                      ? 'black'\n                      : 'mono-b'\n                }\n                size=\"400\"\n                style={{ marginRight: '8px' }}\n                variant=\"contained\"\n              >\n                {getButtonText(context)}\n              </Button>\n              <Button\n                color={\n                  args.variant === 'mono-b' || args.color === 'mono-a'\n                    ? 'tertiary'\n                    : args.color === 'secondary'\n                      ? 'black'\n                      : 'mono-b'\n                }\n                size=\"400\"\n                variant=\"text\"\n              >\n                {getCancelButtonText(context)}\n              </Button>\n            </BannerActions>\n          ) : null\n        }",
+            {
+              "kind": "attr",
+              "arg": "breakpoint",
+              "text": "\n        breakpoint={args.breakpoint}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "color",
+              "text": "\n        color={args.color}",
+              "space": "\n        "
+            },
+            "\n        icon={args.icon ? undefined : false}",
+            {
+              "kind": "attr",
+              "arg": "severity",
+              "text": "\n        severity={args.severity}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n        variant={args.variant}",
+              "space": "\n        "
+            },
+            "\n      >\n        {!!args.title && <BannerTitle>{args.title}</BannerTitle>}\n        {args.text || getText(context)}\n      </Banner>\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,44 @@
+{
+  "components": {
+    "components-dropzone": {
+      "id": "components-dropzone",
+      "name": "Dropzone",
+      "path": "./src/components/Dropzone/Dropzone.stories.tsx",
+      "import": "import { Dropzone, IconUploadFillW500 } from '@esfront/react';",
+      "stories": {
+        "components-dropzone--demo": {
+          "id": "components-dropzone--demo",
+          "name": "Demo",
+          "snippet": "const Demo = (args, context) => {\n  return (\n    <Dropzone\n      accept=\"*\"\n      dragHeading={getDragHeading(args, context)}\n      dragSubheading={getDragSubheading(args, context)}\n      heading={getHeading(args, context)}\n      helperText={getHelperText(args, context)}\n      icon={<IconUploadFillW500 />}\n      subheading={getSubheading(args, context)}\n    />\n  );\n};",
+          "template": [
+            "const Demo = (args, context) => {\n  return (\n    <Dropzone",
+            {
+              "kind": "attr",
+              "arg": "accept",
+              "text": "\n      accept=\"*\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "dragHeading",
+                "dragSubheading",
+                "heading",
+                "helperText",
+                "icon",
+                "subheading",
+                "accept"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n      dragHeading={getDragHeading(args, context)}\n      dragSubheading={getDragSubheading(args, context)}\n      heading={getHeading(args, context)}\n      helperText={getHelperText(args, context)}\n      icon={<IconUploadFillW500 />}\n      subheading={getSubheading(args, context)}\n    />\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

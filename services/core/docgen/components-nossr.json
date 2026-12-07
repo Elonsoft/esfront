@@ -1,0 +1,125 @@
+{
+  "components": {
+    "components-nossr": {
+      "id": "components-nossr",
+      "path": "./src/components/NoSsr/NoSsr.stories.tsx",
+      "name": "NoSsr",
+      "description": "Removes its children from server-side rendering, so they are only rendered in the browser. Use it for the content\nthat depends on browser APIs or that would otherwise cause a hydration mismatch.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "NoSsr",
+        "exportName": "NoSsr",
+        "filePath": "src/components/NoSsr/NoSsr.tsx",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "NoSsrProps",
+              "fileName": "src/components/NoSsr/NoSsr.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "NoSsrProps",
+                "fileName": "src/components/NoSsr/NoSsr.types.ts"
+              }
+            ]
+          },
+          "defer": {
+            "name": "defer",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the children are additionally deferred to a different screen frame. Use it to unblock the initial paint\nwhen the children are expensive to render.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "NoSsrProps",
+              "fileName": "src/components/NoSsr/NoSsr.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "NoSsrProps",
+                "fileName": "src/components/NoSsr/NoSsr.types.ts"
+              }
+            ]
+          },
+          "fallback": {
+            "name": "fallback",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The content rendered on the server and until the children are mounted on the client.",
+            "defaultValue": {
+              "value": "null"
+            },
+            "parent": {
+              "name": "NoSsrProps",
+              "fileName": "src/components/NoSsr/NoSsr.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "NoSsrProps",
+                "fileName": "src/components/NoSsr/NoSsr.types.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "defer": {
+          "name": "defer",
+          "description": "If `true`, the children are additionally deferred to a different screen frame. Use it to unblock the initial paint\nwhen the children are expensive to render.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "fallback": {
+          "name": "fallback",
+          "description": "The content rendered on the server and until the children are mounted on the client.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

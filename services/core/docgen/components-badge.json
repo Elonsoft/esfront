@@ -1,0 +1,239 @@
+{
+  "components": {
+    "components-badge": {
+      "id": "components-badge",
+      "path": "./src/components/Badge/Badge.stories.tsx",
+      "name": "Badge",
+      "description": "A badge is a small label that highlights the status or the category of the element it is attached to.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Badge",
+        "exportName": "Badge",
+        "filePath": "src/components/Badge/Badge.tsx",
+        "props": {
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Class applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BadgeTypeMap",
+              "fileName": "src/components/Badge/Badge.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/Badge/Badge.types.ts"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"100\" | \"200\" | \"300\" | \"400\" | \"500\" | \"600\" | \"700\"",
+              "value": [
+                {
+                  "value": "\"100\""
+                },
+                {
+                  "value": "\"200\""
+                },
+                {
+                  "value": "\"300\""
+                },
+                {
+                  "value": "\"400\""
+                },
+                {
+                  "value": "\"500\""
+                },
+                {
+                  "value": "\"600\""
+                },
+                {
+                  "value": "\"700\""
+                }
+              ]
+            },
+            "description": "Badge size.",
+            "defaultValue": {
+              "value": "700"
+            },
+            "parent": {
+              "name": "BadgeTypeMap",
+              "fileName": "src/components/Badge/Badge.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/Badge/Badge.types.ts"
+              }
+            ]
+          },
+          "color": {
+            "name": "color",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"error\" | \"info\" | \"mono-a\" | \"mono-b\" | \"mono-b-500\" | \"primary\" | \"secondary\" | \"success\" | \"warning\"",
+              "value": [
+                {
+                  "value": "\"error\""
+                },
+                {
+                  "value": "\"info\""
+                },
+                {
+                  "value": "\"mono-a\""
+                },
+                {
+                  "value": "\"mono-b\""
+                },
+                {
+                  "value": "\"mono-b-500\""
+                },
+                {
+                  "value": "\"primary\""
+                },
+                {
+                  "value": "\"secondary\""
+                },
+                {
+                  "value": "\"success\""
+                },
+                {
+                  "value": "\"warning\""
+                }
+              ]
+            },
+            "description": "Badge variant.",
+            "defaultValue": {
+              "value": "monoA"
+            },
+            "parent": {
+              "name": "BadgeTypeMap",
+              "fileName": "src/components/Badge/Badge.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/Badge/Badge.types.ts"
+              }
+            ]
+          },
+          "clickable": {
+            "name": "clickable",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the badge will appear clickable, even if the onClick prop is not defined. If `false`, the badge will not appear clickable, even if onClick prop is defined.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "BadgeTypeMap",
+              "fileName": "src/components/Badge/Badge.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/Badge/Badge.types.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "className": {
+          "name": "className",
+          "description": "Class applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "Badge size.",
+          "type": {
+            "required": false,
+            "raw": "\"100\" | \"200\" | \"300\" | \"400\" | \"500\" | \"600\" | \"700\"",
+            "name": "enum",
+            "value": [
+              "100",
+              "200",
+              "300",
+              "400",
+              "500",
+              "600",
+              "700"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"100\" | \"200\" | \"300\" | \"400\" | \"500\" | \"600\" | \"700\""
+            },
+            "defaultValue": {
+              "summary": "700"
+            }
+          }
+        },
+        "color": {
+          "name": "color",
+          "description": "Badge variant.",
+          "type": {
+            "required": false,
+            "raw": "\"error\" | \"info\" | \"mono-a\" | \"mono-b\" | \"mono-b-500\" | \"primary\" | \"secondary\" | \"success\" | \"warning\"",
+            "name": "enum",
+            "value": [
+              "error",
+              "info",
+              "mono-a",
+              "mono-b",
+              "mono-b-500",
+              "primary",
+              "secondary",
+              "success",
+              "warning"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"error\" | \"info\" | \"mono-a\" | \"mono-b\" | \"mono-b-500\" | \"primary\" | \"secondary\" | \"success\" | \"warning\""
+            },
+            "defaultValue": {
+              "summary": "monoA"
+            }
+          }
+        },
+        "clickable": {
+          "name": "clickable",
+          "description": "If `true`, the badge will appear clickable, even if the onClick prop is not defined. If `false`, the badge will not appear clickable, even if onClick prop is defined.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        }
+      }
+    }
+  }
+}

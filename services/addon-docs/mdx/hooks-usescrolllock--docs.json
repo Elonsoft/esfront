@@ -1,0 +1,18 @@
+{
+  "components": {
+    "hooks-usescrolllock--docs": {
+      "id": "hooks-usescrolllock--docs",
+      "name": "hooks-usescrolllock--docs",
+      "docs": {
+        "hooks-usescrolllock--docs": {
+          "id": "hooks-usescrolllock--docs",
+          "name": "Docs",
+          "path": "./src/hooks/useScrollLock/useScrollLock.mdx",
+          "title": "Hooks/useScrollLock",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport { DocsTabs } from '~storybook/components/DocsTabs';\n\n<Meta title=\"Hooks/useScrollLock\" />\n\n# useScrollLock\n\n<DocsTabs references={['useScrollLock']} />\n",
+          "summary": "# useScrollLock"
+        }
+      }
+    }
+  }
+}

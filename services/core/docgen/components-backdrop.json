@@ -1,0 +1,198 @@
+{
+  "components": {
+    "components-backdrop": {
+      "id": "components-backdrop",
+      "path": "./src/components/Backdrop/Backdrop.stories.tsx",
+      "name": "Backdrop",
+      "description": "The Backdrop dims the content behind an overlay, signalling that the rest of the interface is not available.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Backdrop",
+        "exportName": "Backdrop",
+        "filePath": "src/components/Backdrop/Backdrop.tsx",
+        "props": {
+          "invisible": {
+            "name": "invisible",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the backdrop is invisible. It can be used when rendering a popover or a custom select component.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "BackdropProps",
+              "fileName": "src/components/Backdrop/Backdrop.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BackdropProps",
+                "fileName": "src/components/Backdrop/Backdrop.types.ts"
+              }
+            ]
+          },
+          "open": {
+            "name": "open",
+            "required": true,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the component is shown.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BackdropProps",
+              "fileName": "src/components/Backdrop/Backdrop.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BackdropProps",
+                "fileName": "src/components/Backdrop/Backdrop.types.ts"
+              }
+            ]
+          },
+          "transitionDuration": {
+            "name": "transitionDuration",
+            "required": false,
+            "type": {
+              "name": "number | { appear?: number | undefined; enter?: number | undefined; exit?: number | undefined; } | { appear?: number | undefined; enter?: number | undefined; exit?: number | undefined; } | undefined"
+            },
+            "description": "The duration for the transition, in milliseconds. You may specify a single timeout for all transitions, or\nindividually with an object.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BackdropProps",
+              "fileName": "src/components/Backdrop/Backdrop.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BackdropProps",
+                "fileName": "src/components/Backdrop/Backdrop.types.ts"
+              }
+            ]
+          },
+          "slots": {
+            "name": "slots",
+            "required": false,
+            "type": {
+              "name": "{ root?: ElementType | undefined; transition?: ElementType | undefined; }"
+            },
+            "description": "The components used for each slot inside.",
+            "defaultValue": {
+              "value": "{}"
+            },
+            "parent": {
+              "name": "BackdropProps",
+              "fileName": "src/components/Backdrop/Backdrop.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BackdropProps",
+                "fileName": "src/components/Backdrop/Backdrop.types.ts"
+              }
+            ]
+          },
+          "slotProps": {
+            "name": "slotProps",
+            "required": false,
+            "type": {
+              "name": "{ root?: HTMLAttributes<HTMLDivElement> | undefined; transition?: TransitionProps | undefined; }"
+            },
+            "description": "The extra props for the slot components. You can override the existing props or add new ones.",
+            "defaultValue": {
+              "value": "{}"
+            },
+            "parent": {
+              "name": "BackdropProps",
+              "fileName": "src/components/Backdrop/Backdrop.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BackdropProps",
+                "fileName": "src/components/Backdrop/Backdrop.types.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "invisible": {
+          "name": "invisible",
+          "description": "If `true`, the backdrop is invisible. It can be used when rendering a popover or a custom select component.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "open": {
+          "name": "open",
+          "description": "If `true`, the component is shown.",
+          "type": {
+            "required": true,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "transitionDuration": {
+          "name": "transitionDuration",
+          "description": "The duration for the transition, in milliseconds. You may specify a single timeout for all transitions, or\nindividually with an object.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "number | { appear?: number | undefined; enter?: number | undefined; exit?: number | undefined; } | { appear?: number | undefined; enter?: number | undefined; exit?: number | undefined; } | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "number | { appear?: number | undefined; enter?: number | undefined; exit?: number | undefined; } | { appear?: number | undefined; enter?: number | undefined; exit?: number | undefined; } | undefined"
+            }
+          }
+        },
+        "slots": {
+          "name": "slots",
+          "description": "The components used for each slot inside.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "{ root?: ElementType | undefined; transition?: ElementType | undefined; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ root?: ElementType | undefined; transition?: ElementType | undefined; }"
+            },
+            "defaultValue": {
+              "summary": "{  }"
+            }
+          }
+        },
+        "slotProps": {
+          "name": "slotProps",
+          "description": "The extra props for the slot components. You can override the existing props or add new ones.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "{ root?: HTMLAttributes<HTMLDivElement> | undefined; transition?: TransitionProps | undefined; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ root?: HTMLAttributes<HTMLDivElement> | undefined; transition?: TransitionProps | undefined; }"
+            },
+            "defaultValue": {
+              "summary": "{  }"
+            }
+          }
+        }
+      }
+    }
+  }
+}

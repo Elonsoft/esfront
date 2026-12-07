@@ -1,0 +1,1102 @@
+{
+  "components": {
+    "components-slider": {
+      "id": "components-slider",
+      "path": "./src/components/Slider/Slider.stories.tsx",
+      "name": "Slider",
+      "description": "Sliders allow the user to select a value or a range of values from a given range.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Slider",
+        "exportName": "Slider",
+        "filePath": "src/components/Slider/index.ts",
+        "props": {
+          "aria-label": {
+            "name": "aria-label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The label of the slider. Use `getAriaLabel` for a range slider.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "src/components/Slider/Slider.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SliderProps",
+                "fileName": "src/components/Slider/Slider.types.ts"
+              }
+            ]
+          },
+          "aria-labelledby": {
+            "name": "aria-labelledby",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "The id of the element containing a label for the slider.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "src/components/Slider/Slider.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SliderProps",
+                "fileName": "src/components/Slider/Slider.types.ts"
+              }
+            ]
+          },
+          "aria-valuetext": {
+            "name": "aria-valuetext",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "A string value that provides a user-friendly name for the current value of the slider. Use `getAriaValueText` for a range slider.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "src/components/Slider/Slider.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SliderProps",
+                "fileName": "src/components/Slider/Slider.types.ts"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Class applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "src/components/Slider/Slider.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SliderProps",
+                "fileName": "src/components/Slider/Slider.types.ts"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Style applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "src/components/Slider/Slider.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SliderProps",
+                "fileName": "src/components/Slider/Slider.types.ts"
+              }
+            ]
+          },
+          "color": {
+            "name": "color",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"primary\" | \"secondary\"",
+              "value": [
+                {
+                  "value": "\"primary\""
+                },
+                {
+                  "value": "\"secondary\""
+                }
+              ]
+            },
+            "description": "The color of the component.",
+            "defaultValue": {
+              "value": "'secondary'"
+            },
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "src/components/Slider/Slider.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SliderProps",
+                "fileName": "src/components/Slider/Slider.types.ts"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"small\" | \"medium\"",
+              "value": [
+                {
+                  "value": "\"small\""
+                },
+                {
+                  "value": "\"medium\""
+                }
+              ]
+            },
+            "description": "The size of the component.",
+            "defaultValue": {
+              "value": "'medium'"
+            },
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "src/components/Slider/Slider.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SliderProps",
+                "fileName": "src/components/Slider/Slider.types.ts"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "number | readonly number[] | undefined"
+            },
+            "description": "The value of the slider. For ranged sliders, provide an array with two values.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "src/components/Slider/Slider.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SliderProps",
+                "fileName": "src/components/Slider/Slider.types.ts"
+              }
+            ]
+          },
+          "defaultValue": {
+            "name": "defaultValue",
+            "required": false,
+            "type": {
+              "name": "number | readonly number[] | undefined"
+            },
+            "description": "The default value. Use when the component is not controlled.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "src/components/Slider/Slider.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SliderProps",
+                "fileName": "src/components/Slider/Slider.types.ts"
+              }
+            ]
+          },
+          "min": {
+            "name": "min",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "The minimum allowed value of the slider. Should not be equal to max.",
+            "defaultValue": {
+              "value": "0"
+            },
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "src/components/Slider/Slider.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SliderProps",
+                "fileName": "src/components/Slider/Slider.types.ts"
+              }
+            ]
+          },
+          "max": {
+            "name": "max",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "The maximum allowed value of the slider. Should not be equal to min.",
+            "defaultValue": {
+              "value": "100"
+            },
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "src/components/Slider/Slider.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SliderProps",
+                "fileName": "src/components/Slider/Slider.types.ts"
+              }
+            ]
+          },
+          "step": {
+            "name": "step",
+            "required": false,
+            "type": {
+              "name": "number | null | undefined"
+            },
+            "description": "The granularity with which the slider can step through values. (A \"discrete\" slider.)\nThe `min` prop serves as the origin for the valid values.\nWe recommend (max - min) to be evenly divisible by the step.\n\nWhen step is `null`, the thumb can only be slid onto marks provided with the `marks` prop.",
+            "defaultValue": {
+              "value": "1"
+            },
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "src/components/Slider/Slider.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SliderProps",
+                "fileName": "src/components/Slider/Slider.types.ts"
+              }
+            ]
+          },
+          "shiftStep": {
+            "name": "shiftStep",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "The granularity with which the slider can step through values when using Page Up/Page Down or Shift + Arrow Up/Arrow Down.",
+            "defaultValue": {
+              "value": "10"
+            },
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "src/components/Slider/Slider.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SliderProps",
+                "fileName": "src/components/Slider/Slider.types.ts"
+              }
+            ]
+          },
+          "marks": {
+            "name": "marks",
+            "required": false,
+            "type": {
+              "name": "boolean | readonly SliderMark[] | undefined"
+            },
+            "description": "Marks indicate predetermined values to which the user can move the slider.\nIf `true` the marks are spaced according the value of the `step` prop.\nIf an array, it should contain objects with `value` and an optional `label` keys.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "src/components/Slider/Slider.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SliderProps",
+                "fileName": "src/components/Slider/Slider.types.ts"
+              }
+            ]
+          },
+          "track": {
+            "name": "track",
+            "required": false,
+            "type": {
+              "name": "false | \"normal\" | \"inverted\" | undefined"
+            },
+            "description": "The track presentation:\n\n- `normal` the track renders a bar representing the slider value.\n- `inverted` the track renders a bar representing the remaining slider value.\n- `false` the track renders without a bar.",
+            "defaultValue": {
+              "value": "'normal'"
+            },
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "src/components/Slider/Slider.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SliderProps",
+                "fileName": "src/components/Slider/Slider.types.ts"
+              }
+            ]
+          },
+          "orientation": {
+            "name": "orientation",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"horizontal\" | \"vertical\"",
+              "value": [
+                {
+                  "value": "\"horizontal\""
+                },
+                {
+                  "value": "\"vertical\""
+                }
+              ]
+            },
+            "description": "The component orientation.",
+            "defaultValue": {
+              "value": "'horizontal'"
+            },
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "src/components/Slider/Slider.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SliderProps",
+                "fileName": "src/components/Slider/Slider.types.ts"
+              }
+            ]
+          },
+          "scale": {
+            "name": "scale",
+            "required": false,
+            "type": {
+              "name": "(value: number) => number"
+            },
+            "description": "A transformation function, to change the scale of the slider.",
+            "defaultValue": {
+              "value": "(x) => x"
+            },
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "src/components/Slider/Slider.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SliderProps",
+                "fileName": "src/components/Slider/Slider.types.ts"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the component is disabled.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "src/components/Slider/Slider.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SliderProps",
+                "fileName": "src/components/Slider/Slider.types.ts"
+              }
+            ]
+          },
+          "disableSwap": {
+            "name": "disableSwap",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the active thumb doesn't swap when moving pointer over a thumb while dragging another thumb.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "src/components/Slider/Slider.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SliderProps",
+                "fileName": "src/components/Slider/Slider.types.ts"
+              }
+            ]
+          },
+          "valueLabelDisplay": {
+            "name": "valueLabelDisplay",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"auto\" | \"off\" | \"on\"",
+              "value": [
+                {
+                  "value": "\"auto\""
+                },
+                {
+                  "value": "\"off\""
+                },
+                {
+                  "value": "\"on\""
+                }
+              ]
+            },
+            "description": "Controls when the value label is displayed:\n\n- `auto` the value label is displayed when the thumb is hovered or focused.\n- `on` the value label is displayed persistently.\n- `off` the value label is never displayed.",
+            "defaultValue": {
+              "value": "'off'"
+            },
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "src/components/Slider/Slider.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SliderProps",
+                "fileName": "src/components/Slider/Slider.types.ts"
+              }
+            ]
+          },
+          "valueLabelFormat": {
+            "name": "valueLabelFormat",
+            "required": false,
+            "type": {
+              "name": "string | ((value: number, index: number) => ReactNode) | undefined"
+            },
+            "description": "The format function of the value label's value.",
+            "defaultValue": {
+              "value": "(x) => x"
+            },
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "src/components/Slider/Slider.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SliderProps",
+                "fileName": "src/components/Slider/Slider.types.ts"
+              }
+            ]
+          },
+          "name": {
+            "name": "name",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Name attribute of the hidden `input` element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "src/components/Slider/Slider.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SliderProps",
+                "fileName": "src/components/Slider/Slider.types.ts"
+              }
+            ]
+          },
+          "tabIndex": {
+            "name": "tabIndex",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Tab index attribute of the hidden `input` element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "src/components/Slider/Slider.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SliderProps",
+                "fileName": "src/components/Slider/Slider.types.ts"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": false,
+            "type": {
+              "name": "(event: Event, value: number | number[], activeThumb: number) => void"
+            },
+            "description": "Callback function that is fired when the slider's value changed.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "src/components/Slider/Slider.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SliderProps",
+                "fileName": "src/components/Slider/Slider.types.ts"
+              }
+            ]
+          },
+          "onChangeCommitted": {
+            "name": "onChangeCommitted",
+            "required": false,
+            "type": {
+              "name": "(event: Event | SyntheticEvent<Element, Event>, value: number | number[]) => void"
+            },
+            "description": "Callback function that is fired when the `mouseup` is triggered.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "src/components/Slider/Slider.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SliderProps",
+                "fileName": "src/components/Slider/Slider.types.ts"
+              }
+            ]
+          },
+          "getAriaLabel": {
+            "name": "getAriaLabel",
+            "required": false,
+            "type": {
+              "name": "(index: number) => string"
+            },
+            "description": "Accepts a function which returns a string value that provides a user-friendly name for the thumb labels of the\nslider. This is important for screen reader users.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "src/components/Slider/Slider.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SliderProps",
+                "fileName": "src/components/Slider/Slider.types.ts"
+              }
+            ]
+          },
+          "getAriaValueText": {
+            "name": "getAriaValueText",
+            "required": false,
+            "type": {
+              "name": "(value: number, index: number) => string"
+            },
+            "description": "Accepts a function which returns a string value that provides a user-friendly name for the current value of the\nslider. This is important for screen reader users.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "src/components/Slider/Slider.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SliderProps",
+                "fileName": "src/components/Slider/Slider.types.ts"
+              }
+            ]
+          },
+          "slots": {
+            "name": "slots",
+            "required": false,
+            "type": {
+              "name": "{ root?: ElementType | undefined; rail?: ElementType | undefined; track?: ElementType | undefined; thumb?: ElementType | undefined; mark?: ElementType | undefined; markLabel?: ElementType | undefined; valueLabel?: ElementType | undefined; input?: ElementType | undefined; }"
+            },
+            "description": "The components used for each slot inside.",
+            "defaultValue": {
+              "value": "{}"
+            },
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "src/components/Slider/Slider.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SliderProps",
+                "fileName": "src/components/Slider/Slider.types.ts"
+              }
+            ]
+          },
+          "slotProps": {
+            "name": "slotProps",
+            "required": false,
+            "type": {
+              "name": "{ root?: HTMLAttributes<HTMLSpanElement> | undefined; rail?: HTMLAttributes<HTMLSpanElement> | undefined; ... 5 more ...; input?: HTMLAttributes<...> | undefined; }"
+            },
+            "description": "The extra props for the slot components. You can override the existing props or add new ones.\n\n`slotProps.track.style` and `slotProps.thumb.style` are merged over the styles computed by the positioning logic,\nso setting `left`, `right`, `bottom`, `width` or `height` there breaks the positioning.",
+            "defaultValue": {
+              "value": "{}"
+            },
+            "parent": {
+              "name": "SliderProps",
+              "fileName": "src/components/Slider/Slider.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SliderProps",
+                "fileName": "src/components/Slider/Slider.types.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "aria-label": {
+          "name": "aria-label",
+          "description": "The label of the slider. Use `getAriaLabel` for a range slider.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-labelledby": {
+          "name": "aria-labelledby",
+          "description": "The id of the element containing a label for the slider.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "aria-valuetext": {
+          "name": "aria-valuetext",
+          "description": "A string value that provides a user-friendly name for the current value of the slider. Use `getAriaValueText` for a range slider.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "Class applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Style applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "color": {
+          "name": "color",
+          "description": "The color of the component.",
+          "type": {
+            "required": false,
+            "raw": "\"primary\" | \"secondary\"",
+            "name": "enum",
+            "value": [
+              "primary",
+              "secondary"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"primary\" | \"secondary\""
+            },
+            "defaultValue": {
+              "summary": "'secondary'"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "The size of the component.",
+          "type": {
+            "required": false,
+            "raw": "\"small\" | \"medium\"",
+            "name": "enum",
+            "value": [
+              "small",
+              "medium"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"small\" | \"medium\""
+            },
+            "defaultValue": {
+              "summary": "'medium'"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "The value of the slider. For ranged sliders, provide an array with two values.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "number | readonly number[] | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "number | readonly number[] | undefined"
+            }
+          }
+        },
+        "defaultValue": {
+          "name": "defaultValue",
+          "description": "The default value. Use when the component is not controlled.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "number | readonly number[] | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "number | readonly number[] | undefined"
+            }
+          }
+        },
+        "min": {
+          "name": "min",
+          "description": "The minimum allowed value of the slider. Should not be equal to max.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "0"
+            }
+          }
+        },
+        "max": {
+          "name": "max",
+          "description": "The maximum allowed value of the slider. Should not be equal to min.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "100"
+            }
+          }
+        },
+        "step": {
+          "name": "step",
+          "description": "The granularity with which the slider can step through values. (A \"discrete\" slider.)\nThe `min` prop serves as the origin for the valid values.\nWe recommend (max - min) to be evenly divisible by the step.\n\nWhen step is `null`, the thumb can only be slid onto marks provided with the `marks` prop.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "number | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "number | null | undefined"
+            },
+            "defaultValue": {
+              "summary": "1"
+            }
+          }
+        },
+        "shiftStep": {
+          "name": "shiftStep",
+          "description": "The granularity with which the slider can step through values when using Page Up/Page Down or Shift + Arrow Up/Arrow Down.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "10"
+            }
+          }
+        },
+        "marks": {
+          "name": "marks",
+          "description": "Marks indicate predetermined values to which the user can move the slider.\nIf `true` the marks are spaced according the value of the `step` prop.\nIf an array, it should contain objects with `value` and an optional `label` keys.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "boolean | readonly SliderMark[] | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean | readonly SliderMark[] | undefined"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "track": {
+          "name": "track",
+          "description": "The track presentation:\n\n- `normal` the track renders a bar representing the slider value.\n- `inverted` the track renders a bar representing the remaining slider value.\n- `false` the track renders without a bar.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "false | \"normal\" | \"inverted\" | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "false | \"normal\" | \"inverted\" | undefined"
+            },
+            "defaultValue": {
+              "summary": "'normal'"
+            }
+          }
+        },
+        "orientation": {
+          "name": "orientation",
+          "description": "The component orientation.",
+          "type": {
+            "required": false,
+            "raw": "\"horizontal\" | \"vertical\"",
+            "name": "enum",
+            "value": [
+              "horizontal",
+              "vertical"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"horizontal\" | \"vertical\""
+            },
+            "defaultValue": {
+              "summary": "'horizontal'"
+            }
+          }
+        },
+        "scale": {
+          "name": "scale",
+          "description": "A transformation function, to change the scale of the slider.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(value: number) => number"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: number) => number"
+            },
+            "defaultValue": {
+              "summary": "x => x"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "If `true`, the component is disabled.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "disableSwap": {
+          "name": "disableSwap",
+          "description": "If `true`, the active thumb doesn't swap when moving pointer over a thumb while dragging another thumb.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "valueLabelDisplay": {
+          "name": "valueLabelDisplay",
+          "description": "Controls when the value label is displayed:\n\n- `auto` the value label is displayed when the thumb is hovered or focused.\n- `on` the value label is displayed persistently.\n- `off` the value label is never displayed.",
+          "type": {
+            "required": false,
+            "raw": "\"auto\" | \"off\" | \"on\"",
+            "name": "enum",
+            "value": [
+              "auto",
+              "off",
+              "on"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"auto\" | \"off\" | \"on\""
+            },
+            "defaultValue": {
+              "summary": "'off'"
+            }
+          }
+        },
+        "valueLabelFormat": {
+          "name": "valueLabelFormat",
+          "description": "The format function of the value label's value.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | ((value: number, index: number) => ReactNode) | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | ((value: number, index: number) => ReactNode) | undefined"
+            },
+            "defaultValue": {
+              "summary": "x => x"
+            }
+          }
+        },
+        "name": {
+          "name": "name",
+          "description": "Name attribute of the hidden `input` element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "tabIndex": {
+          "name": "tabIndex",
+          "description": "Tab index attribute of the hidden `input` element.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "Callback function that is fired when the slider's value changed.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(event: Event, value: number | number[], activeThumb: number) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: Event, value: number | number[], activeThumb: number) => void"
+            }
+          }
+        },
+        "onChangeCommitted": {
+          "name": "onChangeCommitted",
+          "description": "Callback function that is fired when the `mouseup` is triggered.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(event: Event | SyntheticEvent<Element, Event>, value: number | number[]) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: Event | SyntheticEvent<Element, Event>, value: number | number[]) => void"
+            }
+          }
+        },
+        "getAriaLabel": {
+          "name": "getAriaLabel",
+          "description": "Accepts a function which returns a string value that provides a user-friendly name for the thumb labels of the\nslider. This is important for screen reader users.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(index: number) => string"
+          },
+          "table": {
+            "type": {
+              "summary": "(index: number) => string"
+            }
+          }
+        },
+        "getAriaValueText": {
+          "name": "getAriaValueText",
+          "description": "Accepts a function which returns a string value that provides a user-friendly name for the current value of the\nslider. This is important for screen reader users.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(value: number, index: number) => string"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: number, index: number) => string"
+            }
+          }
+        },
+        "slots": {
+          "name": "slots",
+          "description": "The components used for each slot inside.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "{ root?: ElementType | undefined; rail?: ElementType | undefined; track?: ElementType | undefined; thumb?: ElementType | undefined; mark?: ElementType | undefined; markLabel?: ElementType | undefined; valueLabel?: ElementType | undefined; input?: ElementType | undefined; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ root?: ElementType | undefined; rail?: ElementType | undefined; track?: ElementType | undefined; thumb?: ElementType | undefined; mark?: ElementType | undefined; markLabel?: ElementType | undefined; valueLabel?: ElementType | undefined; input?: ElementType | undefined; }"
+            },
+            "defaultValue": {
+              "summary": "{  }"
+            }
+          }
+        },
+        "slotProps": {
+          "name": "slotProps",
+          "description": "The extra props for the slot components. You can override the existing props or add new ones.\n\n`slotProps.track.style` and `slotProps.thumb.style` are merged over the styles computed by the positioning logic,\nso setting `left`, `right`, `bottom`, `width` or `height` there breaks the positioning.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "{ root?: HTMLAttributes<HTMLSpanElement> | undefined; rail?: HTMLAttributes<HTMLSpanElement> | undefined; ... 5 more ...; input?: HTMLAttributes<...> | undefined; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ root?: HTMLAttributes<HTMLSpanElement> | undefined; rail?: HTMLAttributes<HTMLSpanElement> | undefined; ... 5 more ...; input?: HTMLAttributes<...> | undefined; }"
+            },
+            "defaultValue": {
+              "summary": "{  }"
+            }
+          }
+        }
+      }
+    }
+  }
+}

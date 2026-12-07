@@ -1,0 +1,75 @@
+{
+  "components": {
+    "components-collapse": {
+      "id": "components-collapse",
+      "name": "Collapse",
+      "path": "./src/components/Collapse/Collapse.stories.tsx",
+      "import": "import { Button, Collapse } from '@esfront/react';",
+      "stories": {
+        "components-collapse--demo": {
+          "id": "components-collapse--demo",
+          "name": "Demo",
+          "snippet": "const Demo = () => {\n  const [isVisible, setVisible] = useState(true);\n\n  const onToggle = () => {\n    setVisible((value) => !value);\n  };\n\n  return (\n    <div style={{ alignItems: 'flex-start', display: 'flex', flexDirection: 'column', gap: '16px' }}>\n      <Button color=\"primary\" variant=\"contained\" onClick={onToggle}>\n        {getToggleButtonText(context)}\n      </Button>\n      <Collapse orientation=\"vertical\" in={isVisible}>\n        <div style={{ backgroundColor: 'var(--es-primary-500)', height: '120px', width: '240px' }} />\n      </Collapse>\n    </div>\n  );\n};",
+          "template": [
+            "const Demo = () => {\n  const [isVisible, setVisible] = useState(true);\n\n  const onToggle = () => {\n    setVisible((value) => !value);\n  };\n\n  return (\n    <div style={{ alignItems: 'flex-start', display: 'flex', flexDirection: 'column', gap: '16px' }}>\n      <Button color=\"primary\" variant=\"contained\" onClick={onToggle}>\n        {getToggleButtonText(context)}\n      </Button>\n      <Collapse",
+            {
+              "kind": "attr",
+              "arg": "orientation",
+              "text": " orientation=\"vertical\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "in",
+                "orientation",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " in={isVisible}>\n        <div style={{ backgroundColor: 'var(--es-primary-500)', height: '120px', width: '240px' }} />\n      </Collapse>\n    </div>\n  );\n};"
+          ]
+        },
+        "components-collapse--collapsed-size": {
+          "id": "components-collapse--collapsed-size",
+          "name": "Collapsed Size",
+          "snippet": "const CollapsedSize = () => {\n  const [isVisible, setVisible] = useState(false);\n\n  const onToggle = () => {\n    setVisible((value) => !value);\n  };\n\n  return (\n    <div style={{ alignItems: 'flex-start', display: 'flex', flexDirection: 'column', gap: '16px' }}>\n      <Button color=\"primary\" variant=\"contained\" onClick={onToggle}>\n        {getToggleButtonText(context)}\n      </Button>\n      <Collapse orientation=\"vertical\" collapsedSize={40} in={isVisible}>\n        <div style={{ backgroundColor: 'var(--es-primary-500)', height: '120px', width: '240px' }} />\n      </Collapse>\n    </div>\n  );\n};",
+          "template": [
+            "const CollapsedSize = () => {\n  const [isVisible, setVisible] = useState(false);\n\n  const onToggle = () => {\n    setVisible((value) => !value);\n  };\n\n  return (\n    <div style={{ alignItems: 'flex-start', display: 'flex', flexDirection: 'column', gap: '16px' }}>\n      <Button color=\"primary\" variant=\"contained\" onClick={onToggle}>\n        {getToggleButtonText(context)}\n      </Button>\n      <Collapse",
+            {
+              "kind": "attr",
+              "arg": "orientation",
+              "text": " orientation=\"vertical\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "collapsedSize",
+              "text": " collapsedSize={40}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "in",
+                "orientation",
+                "collapsedSize",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " in={isVisible}>\n        <div style={{ backgroundColor: 'var(--es-primary-500)', height: '120px', width: '240px' }} />\n      </Collapse>\n    </div>\n  );\n};"
+          ],
+          "description": "The container keeps the `collapsedSize` visible when the transition is out."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

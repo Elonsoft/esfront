@@ -1,0 +1,642 @@
+{
+  "components": {
+    "components-chip": {
+      "id": "components-chip",
+      "path": "./src/components/Chip/Chip.stories.tsx",
+      "name": "Chip",
+      "description": "Chips are compact elements that represent an input, attribute, or action.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Chip",
+        "exportName": "Chip",
+        "filePath": "src/components/Chip/Chip.tsx",
+        "props": {
+          "component": {
+            "name": "component",
+            "required": true,
+            "type": {
+              "name": "ElementType & (ElementType | undefined)"
+            },
+            "description": "The component used for the root node. Either a string to use an HTML element or a component.",
+            "defaultValue": null,
+            "parent": {
+              "name": "OverridableComponent",
+              "fileName": "src/types/OverridableComponent.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/types/OverridableComponent.types.ts"
+              },
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/Chip/Chip.types.ts"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ChipTypeMap",
+              "fileName": "src/components/Chip/Chip.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/Chip/Chip.types.ts"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Class applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ChipTypeMap",
+              "fileName": "src/components/Chip/Chip.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/Chip/Chip.types.ts"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"100\" | \"200\" | \"300\"",
+              "value": [
+                {
+                  "value": "\"100\""
+                },
+                {
+                  "value": "\"200\""
+                },
+                {
+                  "value": "\"300\""
+                }
+              ]
+            },
+            "description": "The size of the component.",
+            "defaultValue": {
+              "value": "'100'"
+            },
+            "parent": {
+              "name": "ChipTypeMap",
+              "fileName": "src/components/Chip/Chip.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/Chip/Chip.types.ts"
+              }
+            ]
+          },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"filled\" | \"outlined\"",
+              "value": [
+                {
+                  "value": "\"filled\""
+                },
+                {
+                  "value": "\"outlined\""
+                }
+              ]
+            },
+            "description": "The variant to use.",
+            "defaultValue": {
+              "value": "'filled'"
+            },
+            "parent": {
+              "name": "ChipTypeMap",
+              "fileName": "src/components/Chip/Chip.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/Chip/Chip.types.ts"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the component is disabled.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ChipTypeMap",
+              "fileName": "src/components/Chip/Chip.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/Chip/Chip.types.ts"
+              }
+            ]
+          },
+          "selected": {
+            "name": "selected",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the component is selected.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ChipTypeMap",
+              "fileName": "src/components/Chip/Chip.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/Chip/Chip.types.ts"
+              }
+            ]
+          },
+          "selectedColor": {
+            "name": "selectedColor",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"colored\" | \"default\"",
+              "value": [
+                {
+                  "value": "\"colored\""
+                },
+                {
+                  "value": "\"default\""
+                }
+              ]
+            },
+            "description": "The color of the selected component.",
+            "defaultValue": {
+              "value": "'default'"
+            },
+            "parent": {
+              "name": "ChipTypeMap",
+              "fileName": "src/components/Chip/Chip.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/Chip/Chip.types.ts"
+              }
+            ]
+          },
+          "clickable": {
+            "name": "clickable",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the chip will appear clickable, even if the onClick prop is not defined. If `false`, the chip will not appear clickable, even if onClick prop is defined.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ChipTypeMap",
+              "fileName": "src/components/Chip/Chip.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/Chip/Chip.types.ts"
+              }
+            ]
+          },
+          "focusableWhenDisabled": {
+            "name": "focusableWhenDisabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, allows the disabled chip to receive focus.",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "ChipTypeMap",
+              "fileName": "src/components/Chip/Chip.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/Chip/Chip.types.ts"
+              }
+            ]
+          },
+          "startIcon": {
+            "name": "startIcon",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Element placed before the children.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ChipTypeMap",
+              "fileName": "src/components/Chip/Chip.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/Chip/Chip.types.ts"
+              }
+            ]
+          },
+          "endIcon": {
+            "name": "endIcon",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Element placed after the children.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ChipTypeMap",
+              "fileName": "src/components/Chip/Chip.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/Chip/Chip.types.ts"
+              }
+            ]
+          },
+          "onDelete": {
+            "name": "onDelete",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "Callback fired when the delete icon is clicked. If set, the delete icon will be shown.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ChipTypeMap",
+              "fileName": "src/components/Chip/Chip.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/Chip/Chip.types.ts"
+              }
+            ]
+          },
+          "onClick": {
+            "name": "onClick",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ChipTypeMap",
+              "fileName": "src/components/Chip/Chip.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/Chip/Chip.types.ts"
+              }
+            ]
+          },
+          "iconDelete": {
+            "name": "iconDelete",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Icon for the delete button.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ChipTypeMap",
+              "fileName": "src/components/Chip/Chip.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/Chip/Chip.types.ts"
+              }
+            ]
+          },
+          "labelDelete": {
+            "name": "labelDelete",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Text for the delete button tooltip.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ChipTypeMap",
+              "fileName": "src/components/Chip/Chip.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/Chip/Chip.types.ts"
+              }
+            ]
+          },
+          "TooltipProps": {
+            "name": "TooltipProps",
+            "required": false,
+            "type": {
+              "name": "Partial<Omit<TooltipProps, \"children\">>"
+            },
+            "description": "Props applied to the delete button Tooltip component.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ChipTypeMap",
+              "fileName": "src/components/Chip/Chip.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/Chip/Chip.types.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "component": {
+          "name": "component",
+          "description": "The component used for the root node. Either a string to use an HTML element or a component.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ElementType & (ElementType | undefined)"
+          },
+          "table": {
+            "type": {
+              "summary": "ElementType & (ElementType | undefined)"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "Class applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "The size of the component.",
+          "type": {
+            "required": false,
+            "raw": "\"100\" | \"200\" | \"300\"",
+            "name": "enum",
+            "value": [
+              "100",
+              "200",
+              "300"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"100\" | \"200\" | \"300\""
+            },
+            "defaultValue": {
+              "summary": "'100'"
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "The variant to use.",
+          "type": {
+            "required": false,
+            "raw": "\"filled\" | \"outlined\"",
+            "name": "enum",
+            "value": [
+              "filled",
+              "outlined"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"filled\" | \"outlined\""
+            },
+            "defaultValue": {
+              "summary": "'filled'"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "If `true`, the component is disabled.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "selected": {
+          "name": "selected",
+          "description": "If `true`, the component is selected.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "selectedColor": {
+          "name": "selectedColor",
+          "description": "The color of the selected component.",
+          "type": {
+            "required": false,
+            "raw": "\"colored\" | \"default\"",
+            "name": "enum",
+            "value": [
+              "colored",
+              "default"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"colored\" | \"default\""
+            },
+            "defaultValue": {
+              "summary": "'default'"
+            }
+          }
+        },
+        "clickable": {
+          "name": "clickable",
+          "description": "If `true`, the chip will appear clickable, even if the onClick prop is not defined. If `false`, the chip will not appear clickable, even if onClick prop is defined.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "focusableWhenDisabled": {
+          "name": "focusableWhenDisabled",
+          "description": "If `true`, allows the disabled chip to receive focus.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "startIcon": {
+          "name": "startIcon",
+          "description": "Element placed before the children.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "endIcon": {
+          "name": "endIcon",
+          "description": "Element placed after the children.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "onDelete": {
+          "name": "onDelete",
+          "description": "Callback fired when the delete icon is clicked. If set, the delete icon will be shown.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onClick": {
+          "name": "onClick",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "iconDelete": {
+          "name": "iconDelete",
+          "description": "Icon for the delete button.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "labelDelete": {
+          "name": "labelDelete",
+          "description": "Text for the delete button tooltip.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "TooltipProps": {
+          "name": "TooltipProps",
+          "description": "Props applied to the delete button Tooltip component.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Partial<Omit<TooltipProps, \"children\">>"
+          },
+          "table": {
+            "type": {
+              "summary": "Partial<Omit<TooltipProps, \"children\">>"
+            }
+          }
+        }
+      }
+    }
+  }
+}

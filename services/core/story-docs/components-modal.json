@@ -1,0 +1,35 @@
+{
+  "components": {
+    "components-modal": {
+      "id": "components-modal",
+      "name": "Modal",
+      "path": "./src/components/Modal/Modal.stories.tsx",
+      "import": "import { Button, Fade, Modal } from '@esfront/react';",
+      "stories": {
+        "components-modal--demo": {
+          "id": "components-modal--demo",
+          "name": "Demo",
+          "snippet": "const Demo = () => {\n  const [isOpen, setOpen] = useState(false);\n\n  const onOpen = () => {\n    setOpen(true);\n  };\n\n  const onClose = () => {\n    setOpen(false);\n  };\n\n  return (\n    <div style={{ alignItems: 'flex-start', display: 'flex', flexDirection: 'column', gap: '16px' }}>\n      <Button color=\"primary\" variant=\"contained\" onClick={onOpen}>\n        {getText(context, 'Open', 'Открыть')}\n      </Button>\n      <Modal closeAfterTransition open={isOpen} onClose={onClose}>\n        <Fade appear in={isOpen}>\n          <div\n            style={{\n              backgroundColor: 'var(--es-surface-600)',\n              borderRadius: '8px',\n              boxShadow: 'var(--es-shadow-down-900)',\n              color: 'var(--es-mono-a-a900)',\n              left: '50%',\n              padding: '24px',\n              position: 'absolute',\n              top: '50%',\n              transform: 'translate(-50%, -50%)',\n            }}\n          >\n            {getText(\n              context,\n              'Press escape or click the backdrop to close.',\n              'Нажмите escape или на подложку чтобы закрыть.'\n            )}\n          </div>\n        </Fade>\n      </Modal>\n    </div>\n  );\n};",
+          "template": [
+            "const Demo = () => {\n  const [isOpen, setOpen] = useState(false);\n\n  const onOpen = () => {\n    setOpen(true);\n  };\n\n  const onClose = () => {\n    setOpen(false);\n  };\n\n  return (\n    <div style={{ alignItems: 'flex-start', display: 'flex', flexDirection: 'column', gap: '16px' }}>\n      <Button color=\"primary\" variant=\"contained\" onClick={onOpen}>\n        {getText(context, 'Open', 'Открыть')}\n      </Button>\n      <Modal",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "closeAfterTransition",
+                "open",
+                "onClose",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " closeAfterTransition open={isOpen} onClose={onClose}>\n        <Fade appear in={isOpen}>\n          <div\n            style={{\n              backgroundColor: 'var(--es-surface-600)',\n              borderRadius: '8px',\n              boxShadow: 'var(--es-shadow-down-900)',\n              color: 'var(--es-mono-a-a900)',\n              left: '50%',\n              padding: '24px',\n              position: 'absolute',\n              top: '50%',\n              transform: 'translate(-50%, -50%)',\n            }}\n          >\n            {getText(\n              context,\n              'Press escape or click the backdrop to close.',\n              'Нажмите escape или на подложку чтобы закрыть.'\n            )}\n          </div>\n        </Fade>\n      </Modal>\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

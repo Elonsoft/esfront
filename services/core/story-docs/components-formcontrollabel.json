@@ -1,0 +1,37 @@
+{
+  "components": {
+    "components-formcontrollabel": {
+      "id": "components-formcontrollabel",
+      "name": "FormControlLabel",
+      "path": "./src/components/FormControlLabel/FormControlLabel.stories.tsx",
+      "import": "import {\n  Checkbox,\n  Radio as ESRadio,\n  FormControlLabel,\n  FormField,\n  FormFieldHelperText,\n  RadioGroup,\n} from '@esfront/react';",
+      "stories": {
+        "components-formcontrollabel--demo": {
+          "id": "components-formcontrollabel--demo",
+          "name": "Demo",
+          "snippet": "const Demo = (args) => {\n  const props = {\n    label: args.label || 'Control',\n    labelPlacement: args.labelPlacement,\n    slotProps: {\n      typography: {\n        className: args.size === 'small' ? 'body100' : 'subtitle1',\n      },\n    },\n  };\n\n  return (\n    <div className=\"flex flex-col align-items-start gap-16\">\n      <FormControlLabel control={<Checkbox disabled={args.disabled} size={args.size} />} {...props} />\n      <FormControlLabel control={<Checkbox disabled={args.disabled} size={args.size} />} {...props} />\n      <FormControlLabel control={<Checkbox disabled={args.disabled} size={args.size} />} {...props} />\n    </div>\n  );\n};",
+          "template": [
+            "const Demo = (args) => {\n  const props = {\n    label: args.label || 'Control',\n    labelPlacement: args.labelPlacement,\n    slotProps: {\n      typography: {\n        className: args.size === 'small' ? 'body100' : 'subtitle1',\n      },\n    },\n  };\n\n  return (\n    <div className=\"flex flex-col align-items-start gap-16\">\n      <FormControlLabel control={<Checkbox disabled={args.disabled} size={args.size} />} {...props} />\n      <FormControlLabel control={<Checkbox disabled={args.disabled} size={args.size} />} {...props} />\n      <FormControlLabel control={<Checkbox disabled={args.disabled} size={args.size} />} {...props} />\n    </div>\n  );\n};"
+          ]
+        },
+        "components-formcontrollabel--radio": {
+          "id": "components-formcontrollabel--radio",
+          "name": "Radio",
+          "snippet": "const Radio = (args) => {\n  const props = {\n    label: args.label || 'Control',\n    labelPlacement: args.labelPlacement,\n    slotProps: {\n      typography: {\n        className: args.size === 'small' ? 'body100' : 'subtitle1',\n      },\n    },\n  };\n\n  return (\n    <RadioGroup\n      aria-labelledby=\"demo-radio-buttons-group-label\"\n      defaultValue=\"female\"\n      name=\"radio-buttons-group\"\n      style={{\n        gap: '16px',\n      }}\n    >\n      <FormControlLabel\n        control={<ESRadio disabled={args.disabled} name=\"radio\" size={args.size} value=\"1\" />}\n        {...props}\n      />\n      <FormControlLabel\n        control={<ESRadio disabled={args.disabled} name=\"radio\" size={args.size} value=\"2\" />}\n        {...props}\n      />\n      <FormControlLabel\n        control={<ESRadio disabled={args.disabled} name=\"radio\" size={args.size} value=\"3\" />}\n        {...props}\n      />\n    </RadioGroup>\n  );\n};",
+          "template": [
+            "const Radio = (args) => {\n  const props = {\n    label: args.label || 'Control',\n    labelPlacement: args.labelPlacement,\n    slotProps: {\n      typography: {\n        className: args.size === 'small' ? 'body100' : 'subtitle1',\n      },\n    },\n  };\n\n  return (\n    <RadioGroup\n      aria-labelledby=\"demo-radio-buttons-group-label\"\n      defaultValue=\"female\"\n      name=\"radio-buttons-group\"\n      style={{\n        gap: '16px',\n      }}\n    >\n      <FormControlLabel\n        control={<ESRadio disabled={args.disabled} name=\"radio\" size={args.size} value=\"1\" />}\n        {...props}\n      />\n      <FormControlLabel\n        control={<ESRadio disabled={args.disabled} name=\"radio\" size={args.size} value=\"2\" />}\n        {...props}\n      />\n      <FormControlLabel\n        control={<ESRadio disabled={args.disabled} name=\"radio\" size={args.size} value=\"3\" />}\n        {...props}\n      />\n    </RadioGroup>\n  );\n};"
+          ]
+        },
+        "components-formcontrollabel--helper-text": {
+          "id": "components-formcontrollabel--helper-text",
+          "name": "Helper Text",
+          "snippet": "const HelperText = (args) => {\n  return (\n    <div className=\"flex flex-col align-items-start gap-16\">\n      <FormField>\n        <FormControlLabel control={<Checkbox size=\"large\" />} label={args.label || 'Control'} />\n        <FormFieldHelperText style={{ margin: '2px 0 0 32px', padding: 0 }}>Helper text</FormFieldHelperText>\n      </FormField>\n      <FormField>\n        <FormControlLabel control={<Checkbox size=\"medium\" />} label={args.label || 'Control'} />\n        <FormFieldHelperText style={{ margin: '2px 0 0 28px', padding: 0 }}>Helper text</FormFieldHelperText>\n      </FormField>\n      <FormField>\n        <FormControlLabel\n          control={<Checkbox size=\"small\" />}\n          label={args.label || 'Control'}\n          slotProps={{ typography: { className: 'body100' } }}\n        />\n        <FormFieldHelperText style={{ margin: '4px 0 0 24px', padding: 0 }}>Helper text</FormFieldHelperText>\n      </FormField>\n    </div>\n  );\n};",
+          "template": [
+            "const HelperText = (args) => {\n  return (\n    <div className=\"flex flex-col align-items-start gap-16\">\n      <FormField>\n        <FormControlLabel control={<Checkbox size=\"large\" />} label={args.label || 'Control'} />\n        <FormFieldHelperText style={{ margin: '2px 0 0 32px', padding: 0 }}>Helper text</FormFieldHelperText>\n      </FormField>\n      <FormField>\n        <FormControlLabel control={<Checkbox size=\"medium\" />} label={args.label || 'Control'} />\n        <FormFieldHelperText style={{ margin: '2px 0 0 28px', padding: 0 }}>Helper text</FormFieldHelperText>\n      </FormField>\n      <FormField>\n        <FormControlLabel\n          control={<Checkbox size=\"small\" />}\n          label={args.label || 'Control'}\n          slotProps={{ typography: { className: 'body100' } }}\n        />\n        <FormFieldHelperText style={{ margin: '4px 0 0 24px', padding: 0 }}>Helper text</FormFieldHelperText>\n      </FormField>\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

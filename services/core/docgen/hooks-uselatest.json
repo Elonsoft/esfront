@@ -1,0 +1,14 @@
+{
+  "components": {
+    "hooks-uselatest": {
+      "id": "hooks-uselatest",
+      "path": "./src/hooks/useLatest/useLatest.stories.tsx",
+      "name": "useLatest",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nsrc/hooks/useLatest/useLatest.stories.tsx: (7:0)\n> 7 | const meta: Meta = {\n    | ^\n\n./src/hooks/useLatest/useLatest.stories.tsx:\nimport { useEffect, useState } from 'react';\n\nimport { Meta, StoryObj } from '@storybook/react-vite';\n\nimport { useLatest } from './useLatest';\n\nconst meta: Meta = {\n  tags: ['autodocs'],\n  title: 'Hooks/useLatest',\n  parameters: {\n    references: ['useLatest'],\n  },\n};\n\nexport default meta;\n\ntype Story = StoryObj;\n\nexport const Demo: Story = {\n  render: function Render() {\n    const [count, setCount] = useState(0);\n\n    const latestCallback = useLatest(() => {\n      setCount(count + 1);\n    });\n\n    useEffect(() => {\n      const onClick = () => {\n        latestCallback.current();\n      };\n\n      document.addEventListener('click', onClick);\n\n      return () => {\n        document.removeEventListener('click', onClick);\n      };\n    }, []);\n\n    return (\n      <div className=\"body100\">\n        Count of clicks on this page: <b>{count}</b>.\n      </div>\n    );\n  },\n};\n"
+      }
+    }
+  }
+}

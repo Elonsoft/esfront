@@ -1,0 +1,14 @@
+{
+  "components": {
+    "hooks-usepermission": {
+      "id": "hooks-usepermission",
+      "path": "./src/hooks/usePermission/usePermission.stories.tsx",
+      "name": "usePermission",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nsrc/hooks/usePermission/usePermission.stories.tsx: (22:0)\n> 22 | const meta: Meta = {\n     | ^\n\n./src/hooks/usePermission/usePermission.stories.tsx:\nimport { useState } from 'react';\n\nimport { Meta, StoryObj } from '@storybook/react-vite';\n\nimport { usePermission } from './usePermission';\n\nimport { AutocompleteField } from '../../components/AutocompleteField';\n\nconst PERMISSIONS = [\n  'camera',\n  'geolocation',\n  'microphone',\n  'midi',\n  'notifications',\n  'persistent-storage',\n  'push',\n  'screen-wake-lock',\n  'speaker',\n  'xr-spatial-tracking',\n];\n\nconst meta: Meta = {\n  tags: ['autodocs'],\n  title: 'Hooks/usePermission',\n  parameters: {\n    references: ['usePermission'],\n  },\n};\n\nexport default meta;\n\ntype Story = StoryObj;\n\nexport const Demo: Story = {\n  render: function Render() {\n    const [permission, setPermission] = useState<any>('camera');\n    const state = usePermission({ name: permission });\n\n    return (\n      <>\n        <div style={{ maxWidth: '320px' }}>\n          <AutocompleteField\n            fullWidth\n            getOptionLabel={(option: string) => option}\n            getOptionValue={(option: string) => option}\n            label=\"Permission\"\n            options={PERMISSIONS}\n            size=\"500\"\n            value={permission}\n            onChange={(value) => setPermission(value)}\n          />\n        </div>\n        <div className=\"body200 mt-8\">Permission status: {JSON.stringify(state, null, 2)}</div>\n      </>\n    );\n  },\n};\n"
+      }
+    }
+  }
+}

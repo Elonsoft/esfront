@@ -1,0 +1,80 @@
+{
+  "components": {
+    "components-textfield": {
+      "id": "components-textfield",
+      "name": "TextField",
+      "path": "./src/components/TextField/TextField.stories.tsx",
+      "import": "import { FormFieldAdornment, IconAtLineW500, TextField } from '@esfront/react';",
+      "stories": {
+        "components-textfield--demo": {
+          "id": "components-textfield--demo",
+          "name": "Demo",
+          "snippet": "const Demo = ({ startAdornment, endAdornment, ...args }, context) => {\n  const [value, setValue] = useState('');\n\n  const StartAdornment = startAdornment ? (\n    <FormFieldAdornment position=\"start\">\n      <IconAtLineW500 />\n    </FormFieldAdornment>\n  ) : null;\n\n  const EndAdornment = endAdornment ? (\n    <FormFieldAdornment position=\"end\">\n      <IconAtLineW500 />\n    </FormFieldAdornment>\n  ) : null;\n\n  return (\n    <TextField\n      variant=\"outlined-notched\" size=\"700\" required={false} disabled={false} error={false} fullWidth={false}\n      endAdornment={EndAdornment}\n      helperText={args.helperText || getHelperText(context)}\n      label={args.label || getLabelText(context)}\n      placeholder={args.placeholder || getPlaceholderText(context)}\n      startAdornment={StartAdornment}\n      value={value}\n      onChange={(e) => setValue(e.target.value)}\n    />\n  );\n};",
+          "template": [
+            "const Demo = ({ startAdornment, endAdornment, ...args }, context) => {\n  const [value, setValue] = useState('');\n\n  const StartAdornment = startAdornment ? (\n    <FormFieldAdornment position=\"start\">\n      <IconAtLineW500 />\n    </FormFieldAdornment>\n  ) : null;\n\n  const EndAdornment = endAdornment ? (\n    <FormFieldAdornment position=\"end\">\n      <IconAtLineW500 />\n    </FormFieldAdornment>\n  ) : null;\n\n  return (\n    <TextField",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n      variant=\"outlined-notched\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"700\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "required",
+              "text": " required={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "error",
+              "text": " error={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "fullWidth",
+              "text": " fullWidth={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "endAdornment",
+                "helperText",
+                "label",
+                "placeholder",
+                "startAdornment",
+                "value",
+                "onChange",
+                "variant",
+                "size",
+                "required",
+                "disabled",
+                "error",
+                "fullWidth"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n      endAdornment={EndAdornment}\n      helperText={args.helperText || getHelperText(context)}\n      label={args.label || getLabelText(context)}\n      placeholder={args.placeholder || getPlaceholderText(context)}\n      startAdornment={StartAdornment}\n      value={value}\n      onChange={(e) => setValue(e.target.value)}\n    />\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

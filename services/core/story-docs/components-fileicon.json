@@ -1,0 +1,165 @@
+{
+  "components": {
+    "components-fileicon": {
+      "id": "components-fileicon",
+      "name": "FileIcon",
+      "path": "./src/components/FileIcon/FileIcon.stories.tsx",
+      "import": "import { FileIcon, FileIconBadge, FileIconText } from '@esfront/react';",
+      "stories": {
+        "components-fileicon--demo": {
+          "id": "components-fileicon--demo",
+          "name": "Demo",
+          "snippet": "const Demo = (args) => {\n  return (\n    <div\n      style={{\n        display: 'flex',\n        alignItems: 'center',\n        gap: '16px',\n      }}\n    >\n      <FileIcon height={args.height} icon={FileIconIconVariant} width={args.width} />\n      <FileIcon height={args.height} icon={FileIconIconVariant} width={args.width}>\n        <FileIconText>DOCX</FileIconText>\n      </FileIcon>\n      <FileIcon height={args.height} width={args.width} />\n      <FileIcon height={args.height} width={args.width}>\n        <FileIconText>DOCX</FileIconText>\n      </FileIcon>\n      <FileIcon height={args.height} icon={FileIconIconVariant} width={args.width}>\n        <FileIconBadge color=\"#ff0000\" size=\"md\">\n          RAR\n        </FileIconBadge>\n      </FileIcon>\n      <FileIcon height={args.height} width={args.width}>\n        <FileIconBadge color=\"#ff0000\" size=\"md\">\n          RAR\n        </FileIconBadge>\n      </FileIcon>\n    </div>\n  );\n};",
+          "template": [
+            "const Demo = (args) => {\n  return (\n    <div\n      style={{\n        display: 'flex',\n        alignItems: 'center',\n        gap: '16px',\n      }}\n    >\n      <FileIcon",
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": " height={args.height}",
+              "space": " "
+            },
+            " icon={FileIconIconVariant}",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={args.width}",
+              "space": " "
+            },
+            " />\n      <FileIcon",
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": " height={args.height}",
+              "space": " "
+            },
+            " icon={FileIconIconVariant}",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={args.width}",
+              "space": " "
+            },
+            ">\n        <FileIconText>",
+            {
+              "kind": "text",
+              "arg": "textChildren",
+              "text": "DOCX"
+            },
+            "</FileIconText>\n      </FileIcon>\n      <FileIcon",
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": " height={args.height}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={args.width}",
+              "space": " "
+            },
+            " />\n      <FileIcon",
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": " height={args.height}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={args.width}",
+              "space": " "
+            },
+            ">\n        <FileIconText>",
+            {
+              "kind": "text",
+              "arg": "textChildren",
+              "text": "DOCX"
+            },
+            "</FileIconText>\n      </FileIcon>\n      <FileIcon",
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": " height={args.height}",
+              "space": " "
+            },
+            " icon={FileIconIconVariant}",
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={args.width}",
+              "space": " "
+            },
+            ">\n        <FileIconBadge",
+            {
+              "kind": "attr",
+              "arg": "badgeColor",
+              "name": "color",
+              "text": " color=\"#ff0000\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "badgeSize",
+              "name": "size",
+              "text": " size=\"md\"",
+              "space": " "
+            },
+            ">\n          ",
+            {
+              "kind": "text",
+              "arg": "badgeChildren",
+              "text": "RAR"
+            },
+            "\n        </FileIconBadge>\n      </FileIcon>\n      <FileIcon",
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": " height={args.height}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "width",
+              "text": " width={args.width}",
+              "space": " "
+            },
+            ">\n        <FileIconBadge",
+            {
+              "kind": "attr",
+              "arg": "badgeColor",
+              "name": "color",
+              "text": " color=\"#ff0000\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "badgeSize",
+              "name": "size",
+              "text": " size=\"md\"",
+              "space": " "
+            },
+            ">\n          ",
+            {
+              "kind": "text",
+              "arg": "badgeChildren",
+              "text": "RAR"
+            },
+            "\n        </FileIconBadge>\n      </FileIcon>\n    </div>\n  );\n};"
+          ]
+        },
+        "components-fileicon--sizes": {
+          "id": "components-fileicon--sizes",
+          "name": "Sizes",
+          "snippet": "const Sizes = () => {\n  return (\n    <div\n      style={{\n        display: 'flex',\n        alignItems: 'center',\n        gap: '16px',\n      }}\n    >\n      <FileIcon>\n        <FileIconBadge color=\"red\" size=\"md\">\n          ZIP\n        </FileIconBadge>\n      </FileIcon>\n      <FileIcon height={44} width={33}>\n        <FileIconBadge color=\"purple\" size=\"sm\">\n          RAR\n        </FileIconBadge>\n      </FileIcon>\n      <FileIcon height={40} width={30}>\n        <FileIconBadge color=\"#9672FF\" size=\"sm\">\n          RAR\n        </FileIconBadge>\n      </FileIcon>\n      <FileIcon height={36} width={27}>\n        <FileIconBadge color=\"#9672FF\" size=\"sm\">\n          RAR\n        </FileIconBadge>\n      </FileIcon>\n      <FileIcon icon={FileIconIconVariant}>\n        <FileIconBadge color=\"red\" size=\"md\">\n          ZIP\n        </FileIconBadge>\n      </FileIcon>\n      <FileIcon height={44} icon={FileIconIconVariant} width={33}>\n        <FileIconBadge color=\"purple\" size=\"sm\">\n          RAR\n        </FileIconBadge>\n      </FileIcon>\n      <FileIcon height={40} icon={FileIconIconVariant} width={30}>\n        <FileIconBadge color=\"#9672FF\" size=\"sm\">\n          RAR\n        </FileIconBadge>\n      </FileIcon>\n      <FileIcon height={36} icon={FileIconIconVariant} width={27}>\n        <FileIconBadge color=\"#9672FF\" size=\"sm\">\n          RAR\n        </FileIconBadge>\n      </FileIcon>\n    </div>\n  );\n};",
+          "template": [
+            "const Sizes = () => {\n  return (\n    <div\n      style={{\n        display: 'flex',\n        alignItems: 'center',\n        gap: '16px',\n      }}\n    >\n      <FileIcon>\n        <FileIconBadge color=\"red\" size=\"md\">\n          ZIP\n        </FileIconBadge>\n      </FileIcon>\n      <FileIcon height={44} width={33}>\n        <FileIconBadge color=\"purple\" size=\"sm\">\n          RAR\n        </FileIconBadge>\n      </FileIcon>\n      <FileIcon height={40} width={30}>\n        <FileIconBadge color=\"#9672FF\" size=\"sm\">\n          RAR\n        </FileIconBadge>\n      </FileIcon>\n      <FileIcon height={36} width={27}>\n        <FileIconBadge color=\"#9672FF\" size=\"sm\">\n          RAR\n        </FileIconBadge>\n      </FileIcon>\n      <FileIcon icon={FileIconIconVariant}>\n        <FileIconBadge color=\"red\" size=\"md\">\n          ZIP\n        </FileIconBadge>\n      </FileIcon>\n      <FileIcon height={44} icon={FileIconIconVariant} width={33}>\n        <FileIconBadge color=\"purple\" size=\"sm\">\n          RAR\n        </FileIconBadge>\n      </FileIcon>\n      <FileIcon height={40} icon={FileIconIconVariant} width={30}>\n        <FileIconBadge color=\"#9672FF\" size=\"sm\">\n          RAR\n        </FileIconBadge>\n      </FileIcon>\n      <FileIcon height={36} icon={FileIconIconVariant} width={27}>\n        <FileIconBadge color=\"#9672FF\" size=\"sm\">\n          RAR\n        </FileIconBadge>\n      </FileIcon>\n    </div>\n  );\n};"
+          ],
+          "description": "Children element automatically positioned in visual center depending on component size."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

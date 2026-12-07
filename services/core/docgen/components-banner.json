@@ -1,0 +1,497 @@
+{
+  "components": {
+    "components-banner": {
+      "id": "components-banner",
+      "path": "./src/components/Banner/Banner.stories.tsx",
+      "name": "Banner",
+      "description": "An banner displays a short, important message in a way that attracts the user's attention without interrupting the user's task.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Banner",
+        "exportName": "Banner",
+        "filePath": "src/components/Banner/index.ts",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "BannerProps",
+              "fileName": "src/components/Banner/Banner.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BannerProps",
+                "fileName": "src/components/Banner/Banner.types.ts"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Class applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BannerProps",
+              "fileName": "src/components/Banner/Banner.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BannerProps",
+                "fileName": "src/components/Banner/Banner.types.ts"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Style applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BannerProps",
+              "fileName": "src/components/Banner/Banner.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BannerProps",
+                "fileName": "src/components/Banner/Banner.types.ts"
+              }
+            ]
+          },
+          "icon": {
+            "name": "icon",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The icon displayed before the message.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BannerProps",
+              "fileName": "src/components/Banner/Banner.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BannerProps",
+                "fileName": "src/components/Banner/Banner.types.ts"
+              }
+            ]
+          },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"colored\" | \"mono-b\"",
+              "value": [
+                {
+                  "value": "\"colored\""
+                },
+                {
+                  "value": "\"mono-b\""
+                }
+              ]
+            },
+            "description": "The variant to use.",
+            "defaultValue": {
+              "value": "'colored'"
+            },
+            "parent": {
+              "name": "BannerProps",
+              "fileName": "src/components/Banner/Banner.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BannerProps",
+                "fileName": "src/components/Banner/Banner.types.ts"
+              }
+            ]
+          },
+          "severity": {
+            "name": "severity",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"success\" | \"warning\" | \"error\" | \"info\"",
+              "value": [
+                {
+                  "value": "\"success\""
+                },
+                {
+                  "value": "\"warning\""
+                },
+                {
+                  "value": "\"error\""
+                },
+                {
+                  "value": "\"info\""
+                }
+              ]
+            },
+            "description": "The severity of the alert. This defines the color and icon used.",
+            "defaultValue": {
+              "value": "'success'"
+            },
+            "parent": {
+              "name": "BannerProps",
+              "fileName": "src/components/Banner/Banner.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BannerProps",
+                "fileName": "src/components/Banner/Banner.types.ts"
+              }
+            ]
+          },
+          "color": {
+            "name": "color",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"success\" | \"warning\" | \"error\" | \"info\" | \"mono-a\" | \"primary\" | \"secondary\"",
+              "value": [
+                {
+                  "value": "\"success\""
+                },
+                {
+                  "value": "\"warning\""
+                },
+                {
+                  "value": "\"error\""
+                },
+                {
+                  "value": "\"info\""
+                },
+                {
+                  "value": "\"mono-a\""
+                },
+                {
+                  "value": "\"primary\""
+                },
+                {
+                  "value": "\"secondary\""
+                }
+              ]
+            },
+            "description": "The color of the component. Unless provided, the value is taken from the `severity` prop.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BannerProps",
+              "fileName": "src/components/Banner/Banner.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BannerProps",
+                "fileName": "src/components/Banner/Banner.types.ts"
+              }
+            ]
+          },
+          "breakpoint": {
+            "name": "breakpoint",
+            "required": false,
+            "type": {
+              "name": "string | null | undefined"
+            },
+            "description": "The breakpoint at which the flex items are ordered along the cross axis.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BannerProps",
+              "fileName": "src/components/Banner/Banner.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BannerProps",
+                "fileName": "src/components/Banner/Banner.types.ts"
+              }
+            ]
+          },
+          "action": {
+            "name": "action",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The action to display. It renders after the message, at the end of the alert.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BannerProps",
+              "fileName": "src/components/Banner/Banner.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BannerProps",
+                "fileName": "src/components/Banner/Banner.types.ts"
+              }
+            ]
+          },
+          "actions": {
+            "name": "actions",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The action to display. It renders after the message, at the end of the alert.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BannerProps",
+              "fileName": "src/components/Banner/Banner.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BannerProps",
+                "fileName": "src/components/Banner/Banner.types.ts"
+              }
+            ]
+          },
+          "iconMapping": {
+            "name": "iconMapping",
+            "required": false,
+            "type": {
+              "name": "Record<\"success\" | \"warning\" | \"error\" | \"info\", ReactNode>"
+            },
+            "description": "The component maps the severity prop to a range of different icons.\nIf you wish to change this mapping, you can provide your own.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BannerProps",
+              "fileName": "src/components/Banner/Banner.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "BannerProps",
+                "fileName": "src/components/Banner/Banner.types.ts"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLDivElement> | undefined"
+            },
+            "description": "Allows getting a ref to the component instance.\nOnce the component unmounts, React will set `ref.current` to `null`\n(or call the ref with `null` if you passed a callback ref).",
+            "defaultValue": null,
+            "parent": {
+              "name": "RefAttributes",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "RefAttributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "Class applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Style applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "icon": {
+          "name": "icon",
+          "description": "The icon displayed before the message.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "The variant to use.",
+          "type": {
+            "required": false,
+            "raw": "\"colored\" | \"mono-b\"",
+            "name": "enum",
+            "value": [
+              "colored",
+              "mono-b"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"colored\" | \"mono-b\""
+            },
+            "defaultValue": {
+              "summary": "'colored'"
+            }
+          }
+        },
+        "severity": {
+          "name": "severity",
+          "description": "The severity of the alert. This defines the color and icon used.",
+          "type": {
+            "required": false,
+            "raw": "\"success\" | \"warning\" | \"error\" | \"info\"",
+            "name": "enum",
+            "value": [
+              "success",
+              "warning",
+              "error",
+              "info"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"success\" | \"warning\" | \"error\" | \"info\""
+            },
+            "defaultValue": {
+              "summary": "'success'"
+            }
+          }
+        },
+        "color": {
+          "name": "color",
+          "description": "The color of the component. Unless provided, the value is taken from the `severity` prop.",
+          "type": {
+            "required": false,
+            "raw": "\"success\" | \"warning\" | \"error\" | \"info\" | \"mono-a\" | \"primary\" | \"secondary\"",
+            "name": "enum",
+            "value": [
+              "success",
+              "warning",
+              "error",
+              "info",
+              "mono-a",
+              "primary",
+              "secondary"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"success\" | \"warning\" | \"error\" | \"info\" | \"mono-a\" | \"primary\" | \"secondary\""
+            }
+          }
+        },
+        "breakpoint": {
+          "name": "breakpoint",
+          "description": "The breakpoint at which the flex items are ordered along the cross axis.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | null | undefined"
+            }
+          }
+        },
+        "action": {
+          "name": "action",
+          "description": "The action to display. It renders after the message, at the end of the alert.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "actions": {
+          "name": "actions",
+          "description": "The action to display. It renders after the message, at the end of the alert.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "iconMapping": {
+          "name": "iconMapping",
+          "description": "The component maps the severity prop to a range of different icons.\nIf you wish to change this mapping, you can provide your own.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Record<\"success\" | \"warning\" | \"error\" | \"info\", ReactNode>"
+          },
+          "table": {
+            "type": {
+              "summary": "Record<\"success\" | \"warning\" | \"error\" | \"info\", ReactNode>"
+            }
+          }
+        }
+      }
+    }
+  }
+}

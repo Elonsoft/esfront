@@ -1,0 +1,1265 @@
+{
+  "components": {
+    "components-tooltip": {
+      "id": "components-tooltip",
+      "path": "./src/components/Tooltip/Tooltip.stories.tsx",
+      "name": "Tooltip",
+      "description": "Tooltips display informative text when the user hovers over, focuses on, or taps an element.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Tooltip",
+        "exportName": "Tooltip",
+        "filePath": "src/components/Tooltip/index.ts",
+        "props": {
+          "arrow": {
+            "name": "arrow",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, adds an arrow to the tooltip.",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "TooltipProps",
+              "fileName": "src/components/Tooltip/Tooltip.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TooltipProps",
+                "fileName": "src/components/Tooltip/Tooltip.types.ts"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Tooltip reference element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TooltipProps",
+              "fileName": "src/components/Tooltip/Tooltip.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TooltipProps",
+                "fileName": "src/components/Tooltip/Tooltip.types.ts"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Class applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TooltipProps",
+              "fileName": "src/components/Tooltip/Tooltip.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TooltipProps",
+                "fileName": "src/components/Tooltip/Tooltip.types.ts"
+              }
+            ]
+          },
+          "color": {
+            "name": "color",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"error\" | \"info\" | \"mono-a-a600\" | \"mono-b\" | \"mono-b-a600\" | \"primary\" | \"secondary\" | \"success\" | \"warning\" | \"white-a600\"",
+              "value": [
+                {
+                  "value": "\"error\""
+                },
+                {
+                  "value": "\"info\""
+                },
+                {
+                  "value": "\"mono-a-a600\""
+                },
+                {
+                  "value": "\"mono-b\""
+                },
+                {
+                  "value": "\"mono-b-a600\""
+                },
+                {
+                  "value": "\"primary\""
+                },
+                {
+                  "value": "\"secondary\""
+                },
+                {
+                  "value": "\"success\""
+                },
+                {
+                  "value": "\"warning\""
+                },
+                {
+                  "value": "\"white-a600\""
+                }
+              ]
+            },
+            "description": "The color of the component.",
+            "defaultValue": {
+              "value": "'monoAA600'"
+            },
+            "parent": {
+              "name": "TooltipProps",
+              "fileName": "src/components/Tooltip/Tooltip.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TooltipProps",
+                "fileName": "src/components/Tooltip/Tooltip.types.ts"
+              }
+            ]
+          },
+          "describeChild": {
+            "name": "describeChild",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Set to `true` if the `title` acts as an accessible description.\nBy default the `title` acts as an accessible label for the child.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "TooltipProps",
+              "fileName": "src/components/Tooltip/Tooltip.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TooltipProps",
+                "fileName": "src/components/Tooltip/Tooltip.types.ts"
+              }
+            ]
+          },
+          "disableFocusListener": {
+            "name": "disableFocusListener",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Do not respond to focus-visible events.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "TooltipProps",
+              "fileName": "src/components/Tooltip/Tooltip.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TooltipProps",
+                "fileName": "src/components/Tooltip/Tooltip.types.ts"
+              }
+            ]
+          },
+          "disableHoverListener": {
+            "name": "disableHoverListener",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Do not respond to hover events.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "TooltipProps",
+              "fileName": "src/components/Tooltip/Tooltip.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TooltipProps",
+                "fileName": "src/components/Tooltip/Tooltip.types.ts"
+              }
+            ]
+          },
+          "disableInteractive": {
+            "name": "disableInteractive",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Makes a tooltip not interactive, i.e. it will close when the user\nhovers over the tooltip before the `leaveDelay` is expired.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "TooltipProps",
+              "fileName": "src/components/Tooltip/Tooltip.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TooltipProps",
+                "fileName": "src/components/Tooltip/Tooltip.types.ts"
+              }
+            ]
+          },
+          "disableTouchListener": {
+            "name": "disableTouchListener",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Do not respond to long press touch events.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "TooltipProps",
+              "fileName": "src/components/Tooltip/Tooltip.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TooltipProps",
+                "fileName": "src/components/Tooltip/Tooltip.types.ts"
+              }
+            ]
+          },
+          "enterDelay": {
+            "name": "enterDelay",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "The number of milliseconds to wait before showing the tooltip.\nThis prop won't impact the enter touch delay (`enterTouchDelay`).",
+            "defaultValue": {
+              "value": "100"
+            },
+            "parent": {
+              "name": "TooltipProps",
+              "fileName": "src/components/Tooltip/Tooltip.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TooltipProps",
+                "fileName": "src/components/Tooltip/Tooltip.types.ts"
+              }
+            ]
+          },
+          "enterNextDelay": {
+            "name": "enterNextDelay",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "The number of milliseconds to wait before showing the tooltip when one was already recently opened.",
+            "defaultValue": {
+              "value": "0"
+            },
+            "parent": {
+              "name": "TooltipProps",
+              "fileName": "src/components/Tooltip/Tooltip.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TooltipProps",
+                "fileName": "src/components/Tooltip/Tooltip.types.ts"
+              }
+            ]
+          },
+          "enterTouchDelay": {
+            "name": "enterTouchDelay",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "The number of milliseconds a user must touch the element before showing the tooltip.",
+            "defaultValue": {
+              "value": "700"
+            },
+            "parent": {
+              "name": "TooltipProps",
+              "fileName": "src/components/Tooltip/Tooltip.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TooltipProps",
+                "fileName": "src/components/Tooltip/Tooltip.types.ts"
+              }
+            ]
+          },
+          "followCursor": {
+            "name": "followCursor",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"both\" | \"horizontal\" | \"vertical\"",
+              "value": [
+                {
+                  "value": "\"both\""
+                },
+                {
+                  "value": "\"horizontal\""
+                },
+                {
+                  "value": "\"vertical\""
+                }
+              ]
+            },
+            "description": "If set, the tooltip follow the cursor over the wrapped element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TooltipProps",
+              "fileName": "src/components/Tooltip/Tooltip.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TooltipProps",
+                "fileName": "src/components/Tooltip/Tooltip.types.ts"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "This prop is used to help implement the accessibility logic.\nIf you don't provide this prop. It falls back to a randomly generated id.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TooltipProps",
+              "fileName": "src/components/Tooltip/Tooltip.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TooltipProps",
+                "fileName": "src/components/Tooltip/Tooltip.types.ts"
+              }
+            ]
+          },
+          "leaveDelay": {
+            "name": "leaveDelay",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "The number of milliseconds to wait before hiding the tooltip.\nThis prop won't impact the leave touch delay (`leaveTouchDelay`).",
+            "defaultValue": {
+              "value": "0"
+            },
+            "parent": {
+              "name": "TooltipProps",
+              "fileName": "src/components/Tooltip/Tooltip.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TooltipProps",
+                "fileName": "src/components/Tooltip/Tooltip.types.ts"
+              }
+            ]
+          },
+          "leaveTouchDelay": {
+            "name": "leaveTouchDelay",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "The number of milliseconds after the user stops touching an element before hiding the tooltip.",
+            "defaultValue": {
+              "value": "1500"
+            },
+            "parent": {
+              "name": "TooltipProps",
+              "fileName": "src/components/Tooltip/Tooltip.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TooltipProps",
+                "fileName": "src/components/Tooltip/Tooltip.types.ts"
+              }
+            ]
+          },
+          "onClose": {
+            "name": "onClose",
+            "required": false,
+            "type": {
+              "name": "(event: Event | SyntheticEvent<Element, Event>) => void"
+            },
+            "description": "Callback fired when the component requests to be closed.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TooltipProps",
+              "fileName": "src/components/Tooltip/Tooltip.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TooltipProps",
+                "fileName": "src/components/Tooltip/Tooltip.types.ts"
+              }
+            ]
+          },
+          "onOpen": {
+            "name": "onOpen",
+            "required": false,
+            "type": {
+              "name": "(event: SyntheticEvent<Element, Event>) => void"
+            },
+            "description": "Callback fired when the component requests to be open.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TooltipProps",
+              "fileName": "src/components/Tooltip/Tooltip.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TooltipProps",
+                "fileName": "src/components/Tooltip/Tooltip.types.ts"
+              }
+            ]
+          },
+          "open": {
+            "name": "open",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the component is shown.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TooltipProps",
+              "fileName": "src/components/Tooltip/Tooltip.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TooltipProps",
+                "fileName": "src/components/Tooltip/Tooltip.types.ts"
+              }
+            ]
+          },
+          "placement": {
+            "name": "placement",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"bottom-end\" | \"bottom-start\" | \"bottom\" | \"left-end\" | \"left-start\" | \"left\" | \"right-end\" | \"right-start\" | \"right\" | \"top-end\" | \"top-start\" | \"top\"",
+              "value": [
+                {
+                  "value": "\"bottom-end\""
+                },
+                {
+                  "value": "\"bottom-start\""
+                },
+                {
+                  "value": "\"bottom\""
+                },
+                {
+                  "value": "\"left-end\""
+                },
+                {
+                  "value": "\"left-start\""
+                },
+                {
+                  "value": "\"left\""
+                },
+                {
+                  "value": "\"right-end\""
+                },
+                {
+                  "value": "\"right-start\""
+                },
+                {
+                  "value": "\"right\""
+                },
+                {
+                  "value": "\"top-end\""
+                },
+                {
+                  "value": "\"top-start\""
+                },
+                {
+                  "value": "\"top\""
+                }
+              ]
+            },
+            "description": "Tooltip placement.",
+            "defaultValue": {
+              "value": "'top'"
+            },
+            "parent": {
+              "name": "TooltipProps",
+              "fileName": "src/components/Tooltip/Tooltip.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TooltipProps",
+                "fileName": "src/components/Tooltip/Tooltip.types.ts"
+              }
+            ]
+          },
+          "PopperComponent": {
+            "name": "PopperComponent",
+            "required": false,
+            "type": {
+              "name": "JSXElementConstructor<PopperProps> | undefined"
+            },
+            "description": "The component used for the popper.",
+            "defaultValue": {
+              "value": "Popper"
+            },
+            "parent": {
+              "name": "TooltipProps",
+              "fileName": "src/components/Tooltip/Tooltip.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TooltipProps",
+                "fileName": "src/components/Tooltip/Tooltip.types.ts"
+              }
+            ]
+          },
+          "PopperProps": {
+            "name": "PopperProps",
+            "required": false,
+            "type": {
+              "name": "Partial<PopperProps>"
+            },
+            "description": "Props applied to the Popper element.",
+            "defaultValue": {
+              "value": "{}"
+            },
+            "parent": {
+              "name": "TooltipProps",
+              "fileName": "src/components/Tooltip/Tooltip.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TooltipProps",
+                "fileName": "src/components/Tooltip/Tooltip.types.ts"
+              }
+            ]
+          },
+          "arrowSize": {
+            "name": "arrowSize",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"10\" | \"6\" | \"8\"",
+              "value": [
+                {
+                  "value": "\"10\""
+                },
+                {
+                  "value": "\"6\""
+                },
+                {
+                  "value": "\"8\""
+                }
+              ]
+            },
+            "description": "Size of the arrow element. Applied only when default arrow is used.",
+            "defaultValue": {
+              "value": "'6'"
+            },
+            "parent": {
+              "name": "TooltipProps",
+              "fileName": "src/components/Tooltip/Tooltip.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TooltipProps",
+                "fileName": "src/components/Tooltip/Tooltip.types.ts"
+              }
+            ]
+          },
+          "arrowIconMapping": {
+            "name": "arrowIconMapping",
+            "required": false,
+            "type": {
+              "name": "Record<OverridableStringUnion<\"6\" | \"8\" | \"10\", TooltipPropsArrowSizeOverrides>, { icon: ReactNode; width: number; }>"
+            },
+            "description": "The component maps the arrowSize prop to different icons.\nIf you wish to change this mapping, you can provide your own.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TooltipProps",
+              "fileName": "src/components/Tooltip/Tooltip.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TooltipProps",
+                "fileName": "src/components/Tooltip/Tooltip.types.ts"
+              }
+            ]
+          },
+          "slotProps": {
+            "name": "slotProps",
+            "required": false,
+            "type": {
+              "name": "{ popper?: (Partial<PopperProps> & TooltipComponentsPropsOverrides) | undefined; transition?: (TransitionProps & TooltipComponentsPropsOverrides) | undefined; tooltip?: (HTMLProps<...> & TooltipComponentsPropsOverrides) | undefined; arrow?: (HTMLProps<...> & TooltipComponentsPropsOverrides) | undefined; }"
+            },
+            "description": "The extra props for the slot components.\nYou can override the existing props or add new ones.",
+            "defaultValue": {
+              "value": "{}"
+            },
+            "parent": {
+              "name": "TooltipProps",
+              "fileName": "src/components/Tooltip/Tooltip.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TooltipProps",
+                "fileName": "src/components/Tooltip/Tooltip.types.ts"
+              }
+            ]
+          },
+          "slots": {
+            "name": "slots",
+            "required": false,
+            "type": {
+              "name": "{ popper?: ElementType<PopperProps> | undefined; transition?: ElementType | undefined; tooltip?: ElementType | undefined; arrow?: ElementType | undefined; }"
+            },
+            "description": "The components used for each slot inside.",
+            "defaultValue": {
+              "value": "{}"
+            },
+            "parent": {
+              "name": "TooltipProps",
+              "fileName": "src/components/Tooltip/Tooltip.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TooltipProps",
+                "fileName": "src/components/Tooltip/Tooltip.types.ts"
+              }
+            ]
+          },
+          "title": {
+            "name": "title",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Tooltip title. Zero-length titles string, undefined, null and false are never displayed.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TooltipProps",
+              "fileName": "src/components/Tooltip/Tooltip.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TooltipProps",
+                "fileName": "src/components/Tooltip/Tooltip.types.ts"
+              }
+            ]
+          },
+          "distance": {
+            "name": "distance",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "The distance from the reference element.",
+            "defaultValue": {
+              "value": "4"
+            },
+            "parent": {
+              "name": "TooltipProps",
+              "fileName": "src/components/Tooltip/Tooltip.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TooltipProps",
+                "fileName": "src/components/Tooltip/Tooltip.types.ts"
+              }
+            ]
+          },
+          "TransitionComponent": {
+            "name": "TransitionComponent",
+            "required": false,
+            "type": {
+              "name": "JSXElementConstructor<TransitionProps & { children: ReactNode; }> | undefined"
+            },
+            "description": "The component used for the transition.",
+            "defaultValue": {
+              "value": "Fade"
+            },
+            "parent": {
+              "name": "TooltipProps",
+              "fileName": "src/components/Tooltip/Tooltip.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TooltipProps",
+                "fileName": "src/components/Tooltip/Tooltip.types.ts"
+              }
+            ]
+          },
+          "TransitionProps": {
+            "name": "TransitionProps",
+            "required": false,
+            "type": {
+              "name": "TransitionProps"
+            },
+            "description": "Props applied to the transition element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TooltipProps",
+              "fileName": "src/components/Tooltip/Tooltip.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TooltipProps",
+                "fileName": "src/components/Tooltip/Tooltip.types.ts"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<unknown> | undefined"
+            },
+            "description": "Allows getting a ref to the component instance.\nOnce the component unmounts, React will set `ref.current` to `null`\n(or call the ref with `null` if you passed a callback ref).",
+            "defaultValue": null,
+            "parent": {
+              "name": "RefAttributes",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "RefAttributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "arrow": {
+          "name": "arrow",
+          "description": "If `true`, adds an arrow to the tooltip.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "Tooltip reference element.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "Class applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "color": {
+          "name": "color",
+          "description": "The color of the component.",
+          "type": {
+            "required": false,
+            "raw": "\"error\" | \"info\" | \"mono-a-a600\" | \"mono-b\" | \"mono-b-a600\" | \"primary\" | \"secondary\" | \"success\" | \"warning\" | \"white-a600\"",
+            "name": "enum",
+            "value": [
+              "error",
+              "info",
+              "mono-a-a600",
+              "mono-b",
+              "mono-b-a600",
+              "primary",
+              "secondary",
+              "success",
+              "warning",
+              "white-a600"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"error\" | \"info\" | \"mono-a-a600\" | \"mono-b\" | \"mono-b-a600\" | \"primary\" | \"secondary\" | \"success\" | \"warning\" | \"white-a600\""
+            },
+            "defaultValue": {
+              "summary": "'monoAA600'"
+            }
+          }
+        },
+        "describeChild": {
+          "name": "describeChild",
+          "description": "Set to `true` if the `title` acts as an accessible description.\nBy default the `title` acts as an accessible label for the child.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "disableFocusListener": {
+          "name": "disableFocusListener",
+          "description": "Do not respond to focus-visible events.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "disableHoverListener": {
+          "name": "disableHoverListener",
+          "description": "Do not respond to hover events.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "disableInteractive": {
+          "name": "disableInteractive",
+          "description": "Makes a tooltip not interactive, i.e. it will close when the user\nhovers over the tooltip before the `leaveDelay` is expired.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "disableTouchListener": {
+          "name": "disableTouchListener",
+          "description": "Do not respond to long press touch events.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "enterDelay": {
+          "name": "enterDelay",
+          "description": "The number of milliseconds to wait before showing the tooltip.\nThis prop won't impact the enter touch delay (`enterTouchDelay`).",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "100"
+            }
+          }
+        },
+        "enterNextDelay": {
+          "name": "enterNextDelay",
+          "description": "The number of milliseconds to wait before showing the tooltip when one was already recently opened.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "0"
+            }
+          }
+        },
+        "enterTouchDelay": {
+          "name": "enterTouchDelay",
+          "description": "The number of milliseconds a user must touch the element before showing the tooltip.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "700"
+            }
+          }
+        },
+        "followCursor": {
+          "name": "followCursor",
+          "description": "If set, the tooltip follow the cursor over the wrapped element.",
+          "type": {
+            "required": false,
+            "raw": "\"both\" | \"horizontal\" | \"vertical\"",
+            "name": "enum",
+            "value": [
+              "both",
+              "horizontal",
+              "vertical"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"both\" | \"horizontal\" | \"vertical\""
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "This prop is used to help implement the accessibility logic.\nIf you don't provide this prop. It falls back to a randomly generated id.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "leaveDelay": {
+          "name": "leaveDelay",
+          "description": "The number of milliseconds to wait before hiding the tooltip.\nThis prop won't impact the leave touch delay (`leaveTouchDelay`).",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "0"
+            }
+          }
+        },
+        "leaveTouchDelay": {
+          "name": "leaveTouchDelay",
+          "description": "The number of milliseconds after the user stops touching an element before hiding the tooltip.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "1500"
+            }
+          }
+        },
+        "onClose": {
+          "name": "onClose",
+          "description": "Callback fired when the component requests to be closed.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(event: Event | SyntheticEvent<Element, Event>) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: Event | SyntheticEvent<Element, Event>) => void"
+            }
+          }
+        },
+        "onOpen": {
+          "name": "onOpen",
+          "description": "Callback fired when the component requests to be open.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(event: SyntheticEvent<Element, Event>) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: SyntheticEvent<Element, Event>) => void"
+            }
+          }
+        },
+        "open": {
+          "name": "open",
+          "description": "If `true`, the component is shown.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "placement": {
+          "name": "placement",
+          "description": "Tooltip placement.",
+          "type": {
+            "required": false,
+            "raw": "\"bottom-end\" | \"bottom-start\" | \"bottom\" | \"left-end\" | \"left-start\" | \"left\" | \"right-end\" | \"right-start\" | \"right\" | \"top-end\" | \"top-start\" | \"top\"",
+            "name": "enum",
+            "value": [
+              "bottom-end",
+              "bottom-start",
+              "bottom",
+              "left-end",
+              "left-start",
+              "left",
+              "right-end",
+              "right-start",
+              "right",
+              "top-end",
+              "top-start",
+              "top"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"bottom-end\" | \"bottom-start\" | \"bottom\" | \"left-end\" | \"left-start\" | \"left\" | \"right-end\" | \"right-start\" | \"right\" | \"top-end\" | \"top-start\" | \"top\""
+            },
+            "defaultValue": {
+              "summary": "'top'"
+            }
+          }
+        },
+        "PopperComponent": {
+          "name": "PopperComponent",
+          "description": "The component used for the popper.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "JSXElementConstructor<PopperProps> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "JSXElementConstructor<PopperProps> | undefined"
+            },
+            "defaultValue": {
+              "summary": "Popper"
+            }
+          }
+        },
+        "PopperProps": {
+          "name": "PopperProps",
+          "description": "Props applied to the Popper element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Partial<PopperProps>"
+          },
+          "table": {
+            "type": {
+              "summary": "Partial<PopperProps>"
+            },
+            "defaultValue": {
+              "summary": "{  }"
+            }
+          }
+        },
+        "arrowSize": {
+          "name": "arrowSize",
+          "description": "Size of the arrow element. Applied only when default arrow is used.",
+          "type": {
+            "required": false,
+            "raw": "\"10\" | \"6\" | \"8\"",
+            "name": "enum",
+            "value": [
+              "10",
+              "6",
+              "8"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"10\" | \"6\" | \"8\""
+            },
+            "defaultValue": {
+              "summary": "'6'"
+            }
+          }
+        },
+        "arrowIconMapping": {
+          "name": "arrowIconMapping",
+          "description": "The component maps the arrowSize prop to different icons.\nIf you wish to change this mapping, you can provide your own.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Record<OverridableStringUnion<\"6\" | \"8\" | \"10\", TooltipPropsArrowSizeOverrides>, { icon: ReactNode; width: number; }>"
+          },
+          "table": {
+            "type": {
+              "summary": "Record<OverridableStringUnion<\"6\" | \"8\" | \"10\", TooltipPropsArrowSizeOverrides>, { icon: ReactNode; width: number; }>"
+            }
+          }
+        },
+        "slotProps": {
+          "name": "slotProps",
+          "description": "The extra props for the slot components.\nYou can override the existing props or add new ones.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "{ popper?: (Partial<PopperProps> & TooltipComponentsPropsOverrides) | undefined; transition?: (TransitionProps & TooltipComponentsPropsOverrides) | undefined; tooltip?: (HTMLProps<...> & TooltipComponentsPropsOverrides) | undefined; arrow?: (HTMLProps<...> & TooltipComponentsPropsOverrides) | undefined; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ popper?: (Partial<PopperProps> & TooltipComponentsPropsOverrides) | undefined; transition?: (TransitionProps & TooltipComponentsPropsOverrides) | undefined; tooltip?: (HTMLProps<...> & TooltipComponentsPropsOverrides) | undefined; arrow?: (HTMLProps<...> & TooltipComponentsPropsOverrides) | undefined; }"
+            },
+            "defaultValue": {
+              "summary": "{  }"
+            }
+          }
+        },
+        "slots": {
+          "name": "slots",
+          "description": "The components used for each slot inside.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "{ popper?: ElementType<PopperProps> | undefined; transition?: ElementType | undefined; tooltip?: ElementType | undefined; arrow?: ElementType | undefined; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ popper?: ElementType<PopperProps> | undefined; transition?: ElementType | undefined; tooltip?: ElementType | undefined; arrow?: ElementType | undefined; }"
+            },
+            "defaultValue": {
+              "summary": "{  }"
+            }
+          }
+        },
+        "title": {
+          "name": "title",
+          "description": "Tooltip title. Zero-length titles string, undefined, null and false are never displayed.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "distance": {
+          "name": "distance",
+          "description": "The distance from the reference element.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "4"
+            }
+          }
+        },
+        "TransitionComponent": {
+          "name": "TransitionComponent",
+          "description": "The component used for the transition.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "JSXElementConstructor<TransitionProps & { children: ReactNode; }> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "JSXElementConstructor<TransitionProps & { children: ReactNode; }> | undefined"
+            },
+            "defaultValue": {
+              "summary": "Fade"
+            }
+          }
+        },
+        "TransitionProps": {
+          "name": "TransitionProps",
+          "description": "Props applied to the transition element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "TransitionProps"
+          },
+          "table": {
+            "type": {
+              "summary": "TransitionProps"
+            }
+          }
+        }
+      }
+    }
+  }
+}

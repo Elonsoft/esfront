@@ -1,0 +1,18 @@
+{
+  "components": {
+    "hooks-usepreviousvalue--docs": {
+      "id": "hooks-usepreviousvalue--docs",
+      "name": "hooks-usepreviousvalue--docs",
+      "docs": {
+        "hooks-usepreviousvalue--docs": {
+          "id": "hooks-usepreviousvalue--docs",
+          "name": "Docs",
+          "path": "./src/hooks/usePreviousValue/usePreviousValue.mdx",
+          "title": "Hooks/usePreviousValue",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport { DocsTabs } from '~storybook/components/DocsTabs';\n\n<Meta title=\"Hooks/usePreviousValue\" />\n\n# usePreviousValue\n\n<DocsTabs references={['usePreviousValue']} />\n",
+          "summary": "# usePreviousValue"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "components": {
+    "components-badgeplacementcontrol": {
+      "id": "components-badgeplacementcontrol",
+      "name": "BadgePlacementControl",
+      "path": "./src/components/BadgePlacementControl/BadgePlacementControl.stories.tsx",
+      "import": "import { Avatar, Badge, BadgePlacementControl } from '@esfront/react';",
+      "stories": {
+        "components-badgeplacementcontrol--demo": {
+          "id": "components-badgeplacementcontrol--demo",
+          "name": "Demo",
+          "snippet": "const Demo = () => {\n  return (\n    <BadgePlacementControl\n      badge={<Badge color=\"primary\" size=\"600\">\n        1\n      </Badge>}\n      offset={[0, 0]}\n    >\n      <Avatar outlined={false} src=\"./avatar/6.png\" variant=\"square\" />\n    </BadgePlacementControl>\n  );\n};",
+          "template": [
+            "const Demo = () => {\n  return (\n    <BadgePlacementControl",
+            {
+              "kind": "attr",
+              "arg": "badge",
+              "text": "\n      badge={<Badge color=\"primary\" size=\"600\">\n        1\n      </Badge>}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "offset",
+              "text": "\n      offset={[0, 0]}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "badge",
+                "offset",
+                "children"
+              ],
+              "separator": "\n      ",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n    >\n      <Avatar outlined={false} src=\"./avatar/6.png\" variant=\"square\" />\n    </BadgePlacementControl>\n  );\n};"
+          ]
+        },
+        "components-badgeplacementcontrol--circular": {
+          "id": "components-badgeplacementcontrol--circular",
+          "name": "Circular",
+          "snippet": "const Circular = () => {\n  return (\n    <BadgePlacementControl\n      badge={<Badge color=\"primary\" size=\"600\">\n        1\n      </Badge>}\n      offset={[0, 0]}\n      overlap=\"circular\"\n    >\n      <Avatar outlined={false} src=\"./avatar/6.png\" variant=\"circle\" />\n    </BadgePlacementControl>\n  );\n};",
+          "template": [
+            "const Circular = () => {\n  return (\n    <BadgePlacementControl",
+            {
+              "kind": "attr",
+              "arg": "badge",
+              "text": "\n      badge={<Badge color=\"primary\" size=\"600\">\n        1\n      </Badge>}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "offset",
+              "text": "\n      offset={[0, 0]}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "overlap",
+                "badge",
+                "offset",
+                "children"
+              ],
+              "separator": "\n      ",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      overlap=\"circular\"\n    >\n      <Avatar outlined={false} src=\"./avatar/6.png\" variant=\"circle\" />\n    </BadgePlacementControl>\n  );\n};"
+          ],
+          "description": "The prop overlap=\"circular\" can be used to align the badge for children with circular shape."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

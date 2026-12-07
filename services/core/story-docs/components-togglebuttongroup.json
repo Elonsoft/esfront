@@ -1,0 +1,139 @@
+{
+  "components": {
+    "components-togglebuttongroup": {
+      "id": "components-togglebuttongroup",
+      "name": "ToggleButtonGroup",
+      "path": "./src/components/ToggleButtonGroup/ToggleButtonGroup.stories.tsx",
+      "import": "import { IconAtLineW500, IconMenuDownFillW400, ToggleButton, ToggleButtonGroup } from '@esfront/react';",
+      "stories": {
+        "components-togglebuttongroup--demo": {
+          "id": "components-togglebuttongroup--demo",
+          "name": "Demo",
+          "snippet": "const Demo = (args, context) => {\n  const [value, setValue] = useState<string | null>(OPTIONS[0]);\n  const [values, setValues] = useState<string[]>([OPTIONS[0], OPTIONS[1]]);\n\n  const onChange = (_event: MouseEvent, newValue: string | string[] | null) => {\n    if (args.exclusive) {\n      setValue(newValue as string | null);\n    } else {\n      setValues((newValue as string[]) || []);\n    }\n  };\n\n  const icon = args.size === '400' ? <IconAtLineW500 size=\"20px\" /> : <IconAtLineW500 />;\n  const endIcon = args.size === '400' ? <IconMenuDownFillW400 size=\"20px\" /> : <IconMenuDownFillW400 />;\n\n  return (\n    <ToggleButtonGroup\n      exclusive\n      orientation=\"horizontal\"\n      size=\"500\"\n      disabled={false}\n      fullWidth={false}\n      breakpoint=\"0\"\n      value={args.exclusive ? value : values}\n      onChange={onChange}\n    >\n      {OPTIONS.map((option, index) => (\n        <ToggleButton key={option} disabled={index > 2} endIcon={endIcon} startIcon={icon} value={option}>\n          {getText(context)} {index + 1}\n        </ToggleButton>\n      ))}\n    </ToggleButtonGroup>\n  );\n};",
+          "template": [
+            "const Demo = (args, context) => {\n  const [value, setValue] = useState<string | null>(OPTIONS[0]);\n  const [values, setValues] = useState<string[]>([OPTIONS[0], OPTIONS[1]]);\n\n  const onChange = (_event: MouseEvent, newValue: string | string[] | null) => {\n    if (args.exclusive) {\n      setValue(newValue as string | null);\n    } else {\n      setValues((newValue as string[]) || []);\n    }\n  };\n\n  const icon = args.size === '400' ? <IconAtLineW500 size=\"20px\" /> : <IconAtLineW500 />;\n  const endIcon = args.size === '400' ? <IconMenuDownFillW400 size=\"20px\" /> : <IconMenuDownFillW400 />;\n\n  return (\n    <ToggleButtonGroup",
+            {
+              "kind": "attr",
+              "arg": "exclusive",
+              "text": "\n      exclusive",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "orientation",
+              "text": "\n      orientation=\"horizontal\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n      size=\"500\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n      disabled={false}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "fullWidth",
+              "text": "\n      fullWidth={false}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "breakpoint",
+              "text": "\n      breakpoint=\"0\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "onChange",
+                "exclusive",
+                "orientation",
+                "size",
+                "disabled",
+                "fullWidth",
+                "breakpoint",
+                "children"
+              ],
+              "separator": "\n      ",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      value={args.exclusive ? value : values}\n      onChange={onChange}\n    >\n      {OPTIONS.map((option, index) => (\n        <ToggleButton key={option} disabled={index > 2} endIcon={endIcon} startIcon={icon} value={option}>\n          {getText(context)} {index + 1}\n        </ToggleButton>\n      ))}\n    </ToggleButtonGroup>\n  );\n};"
+          ]
+        },
+        "components-togglebuttongroup--icons": {
+          "id": "components-togglebuttongroup--icons",
+          "name": "Icons",
+          "snippet": "const Icons = (args, context) => {\n  const [value, setValue] = useState<string | null>(OPTIONS[0]);\n\n  const onChange = (_event: MouseEvent, newValue: string | string[] | null) => {\n    setValue(newValue as string | null);\n  };\n\n  const icon = args.size === '400' ? <IconAtLineW500 size=\"20px\" /> : <IconAtLineW500 />;\n  const endIcon = args.size === '400' ? <IconMenuDownFillW400 size=\"20px\" /> : <IconMenuDownFillW400 />;\n\n  return (\n    <ToggleButtonGroup\n      exclusive\n      orientation=\"horizontal\"\n      size=\"500\"\n      disabled={false}\n      fullWidth={false}\n      breakpoint=\"0\"\n      value={value}\n      onChange={onChange}\n    >\n      {OPTIONS.map((option, index) => (\n        <ToggleButton\n          key={option}\n          aria-label={`${context.globals.locale === 'en' ? 'Icon' : 'Иконка'} ${index + 1}`}\n          endIcon={endIcon}\n          startIcon={icon}\n          value={option}\n        />\n      ))}\n    </ToggleButtonGroup>\n  );\n};",
+          "template": [
+            "const Icons = (args, context) => {\n  const [value, setValue] = useState<string | null>(OPTIONS[0]);\n\n  const onChange = (_event: MouseEvent, newValue: string | string[] | null) => {\n    setValue(newValue as string | null);\n  };\n\n  const icon = args.size === '400' ? <IconAtLineW500 size=\"20px\" /> : <IconAtLineW500 />;\n  const endIcon = args.size === '400' ? <IconMenuDownFillW400 size=\"20px\" /> : <IconMenuDownFillW400 />;\n\n  return (\n    <ToggleButtonGroup",
+            {
+              "kind": "attr",
+              "arg": "exclusive",
+              "text": "\n      exclusive",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "orientation",
+              "text": "\n      orientation=\"horizontal\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n      size=\"500\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n      disabled={false}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "fullWidth",
+              "text": "\n      fullWidth={false}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attr",
+              "arg": "breakpoint",
+              "text": "\n      breakpoint=\"0\"",
+              "space": "\n      "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "onChange",
+                "exclusive",
+                "orientation",
+                "size",
+                "disabled",
+                "fullWidth",
+                "breakpoint",
+                "children"
+              ],
+              "separator": "\n      ",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      value={value}\n      onChange={onChange}\n    >\n      {OPTIONS.map((option, index) => (\n        <ToggleButton\n          key={option}\n          aria-label={`${context.globals.locale === 'en' ? 'Icon' : 'Иконка'} ${index + 1}`}\n          endIcon={endIcon}\n          startIcon={icon}\n          value={option}\n        />\n      ))}\n    </ToggleButtonGroup>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

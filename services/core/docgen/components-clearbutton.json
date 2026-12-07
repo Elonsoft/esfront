@@ -1,0 +1,221 @@
+{
+  "components": {
+    "components-clearbutton": {
+      "id": "components-clearbutton",
+      "path": "./src/components/ClearButton/ClearButton.stories.tsx",
+      "name": "ClearButton",
+      "description": "A button that clears the value of the field it is placed in.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ClearButton",
+        "exportName": "ClearButton",
+        "filePath": "src/components/ClearButton/index.ts",
+        "props": {
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Class applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ClearButtonProps",
+              "fileName": "src/components/ClearButton/ClearButton.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ClearButtonProps",
+                "fileName": "src/components/ClearButton/ClearButton.types.ts"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Style applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ClearButtonProps",
+              "fileName": "src/components/ClearButton/ClearButton.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ClearButtonProps",
+                "fileName": "src/components/ClearButton/ClearButton.types.ts"
+              }
+            ]
+          },
+          "icon": {
+            "name": "icon",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Icon for the button.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ClearButtonProps",
+              "fileName": "src/components/ClearButton/ClearButton.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ClearButtonProps",
+                "fileName": "src/components/ClearButton/ClearButton.types.ts"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Text for the button aria-label.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ClearButtonProps",
+              "fileName": "src/components/ClearButton/ClearButton.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ClearButtonProps",
+                "fileName": "src/components/ClearButton/ClearButton.types.ts"
+              }
+            ]
+          },
+          "onClick": {
+            "name": "onClick",
+            "required": false,
+            "type": {
+              "name": "(event: MouseEvent<HTMLButtonElement, MouseEvent>) => void"
+            },
+            "description": "Callback fired when the button is clicked.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ClearButtonProps",
+              "fileName": "src/components/ClearButton/ClearButton.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ClearButtonProps",
+                "fileName": "src/components/ClearButton/ClearButton.types.ts"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLButtonElement> | undefined"
+            },
+            "description": "Allows getting a ref to the component instance.\nOnce the component unmounts, React will set `ref.current` to `null`\n(or call the ref with `null` if you passed a callback ref).",
+            "defaultValue": null,
+            "parent": {
+              "name": "RefAttributes",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "RefAttributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "className": {
+          "name": "className",
+          "description": "Class applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Style applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "icon": {
+          "name": "icon",
+          "description": "Icon for the button.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "Text for the button aria-label.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onClick": {
+          "name": "onClick",
+          "description": "Callback fired when the button is clicked.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(event: MouseEvent<HTMLButtonElement, MouseEvent>) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: MouseEvent<HTMLButtonElement, MouseEvent>) => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

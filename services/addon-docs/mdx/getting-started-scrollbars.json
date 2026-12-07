@@ -1,0 +1,18 @@
+{
+  "components": {
+    "getting-started-scrollbars": {
+      "id": "getting-started-scrollbars",
+      "name": "getting-started-scrollbars",
+      "docs": {
+        "getting-started-scrollbars--docs": {
+          "id": "getting-started-scrollbars--docs",
+          "name": "Docs",
+          "path": "./src/documentation/scrollbars.mdx",
+          "title": "Getting Started/Scrollbars",
+          "content": "import { Meta, Story, Canvas, Controls } from '@storybook/addon-docs/blocks';\nimport * as ScrollbarsStories from './scrollbars.stories';\n\nimport { ScrollbarsDemo } from './components/ScrollbarsDemo';\n\n<Meta of={ScrollbarsStories} />\n\n# Scrollbars\n\nOur library provides custom scrollbars for a webkit based browsers.\n\n<Story of={ScrollbarsStories.Scrollbars} />\n",
+          "summary": "# Scrollbars Our library provides custom scrollbars for a webkit based browsers."
+        }
+      }
+    }
+  }
+}

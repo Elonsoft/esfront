@@ -1,0 +1,415 @@
+{
+  "components": {
+    "components-sidebar": {
+      "id": "components-sidebar",
+      "path": "./src/components/Sidebar/Sidebar.stories.tsx",
+      "name": "Sidebar",
+      "description": "The Sidebar component is a fixed-position toggleable slide out box.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Sidebar",
+        "exportName": "Sidebar",
+        "filePath": "src/components/Sidebar/Sidebar.tsx",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SidebarProps",
+              "fileName": "src/components/Sidebar/Sidebar.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SidebarProps",
+                "fileName": "src/components/Sidebar/Sidebar.types.ts"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Class applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SidebarProps",
+              "fileName": "src/components/Sidebar/Sidebar.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SidebarProps",
+                "fileName": "src/components/Sidebar/Sidebar.types.ts"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Style applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SidebarProps",
+              "fileName": "src/components/Sidebar/Sidebar.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SidebarProps",
+                "fileName": "src/components/Sidebar/Sidebar.types.ts"
+              }
+            ]
+          },
+          "open": {
+            "name": "open",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Whether the sidebar should be displayed.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SidebarProps",
+              "fileName": "src/components/Sidebar/Sidebar.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SidebarProps",
+                "fileName": "src/components/Sidebar/Sidebar.types.ts"
+              }
+            ]
+          },
+          "color": {
+            "name": "color",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"default\" | \"primary\" | \"secondary\"",
+              "value": [
+                {
+                  "value": "\"default\""
+                },
+                {
+                  "value": "\"primary\""
+                },
+                {
+                  "value": "\"secondary\""
+                }
+              ]
+            },
+            "description": "The color of the component.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SidebarProps",
+              "fileName": "src/components/Sidebar/Sidebar.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SidebarProps",
+                "fileName": "src/components/Sidebar/Sidebar.types.ts"
+              }
+            ]
+          },
+          "width": {
+            "name": "width",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "The width of the component.",
+            "defaultValue": {
+              "value": "280"
+            },
+            "parent": {
+              "name": "SidebarProps",
+              "fileName": "src/components/Sidebar/Sidebar.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SidebarProps",
+                "fileName": "src/components/Sidebar/Sidebar.types.ts"
+              }
+            ]
+          },
+          "minWidth": {
+            "name": "minWidth",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "The min width of the component.",
+            "defaultValue": {
+              "value": "220"
+            },
+            "parent": {
+              "name": "SidebarProps",
+              "fileName": "src/components/Sidebar/Sidebar.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SidebarProps",
+                "fileName": "src/components/Sidebar/Sidebar.types.ts"
+              }
+            ]
+          },
+          "maxWidth": {
+            "name": "maxWidth",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "The max width of the component.",
+            "defaultValue": {
+              "value": "400"
+            },
+            "parent": {
+              "name": "SidebarProps",
+              "fileName": "src/components/Sidebar/Sidebar.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SidebarProps",
+                "fileName": "src/components/Sidebar/Sidebar.types.ts"
+              }
+            ]
+          },
+          "onWidthChange": {
+            "name": "onWidthChange",
+            "required": false,
+            "type": {
+              "name": "(width: number) => void"
+            },
+            "description": "Callback function that is fired when the cell's width changed.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SidebarProps",
+              "fileName": "src/components/Sidebar/Sidebar.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SidebarProps",
+                "fileName": "src/components/Sidebar/Sidebar.types.ts"
+              }
+            ]
+          },
+          "onWidthChangeCommit": {
+            "name": "onWidthChangeCommit",
+            "required": false,
+            "type": {
+              "name": "(width: number) => void"
+            },
+            "description": "Callback function that is fired when the cell's width finished changing.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SidebarProps",
+              "fileName": "src/components/Sidebar/Sidebar.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SidebarProps",
+                "fileName": "src/components/Sidebar/Sidebar.types.ts"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLDivElement> | undefined"
+            },
+            "description": "Allows getting a ref to the component instance.\nOnce the component unmounts, React will set `ref.current` to `null`\n(or call the ref with `null` if you passed a callback ref).",
+            "defaultValue": null,
+            "parent": {
+              "name": "RefAttributes",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "RefAttributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "Class applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Style applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "open": {
+          "name": "open",
+          "description": "Whether the sidebar should be displayed.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "color": {
+          "name": "color",
+          "description": "The color of the component.",
+          "type": {
+            "required": false,
+            "raw": "\"default\" | \"primary\" | \"secondary\"",
+            "name": "enum",
+            "value": [
+              "default",
+              "primary",
+              "secondary"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"default\" | \"primary\" | \"secondary\""
+            }
+          }
+        },
+        "width": {
+          "name": "width",
+          "description": "The width of the component.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "280"
+            }
+          }
+        },
+        "minWidth": {
+          "name": "minWidth",
+          "description": "The min width of the component.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "220"
+            }
+          }
+        },
+        "maxWidth": {
+          "name": "maxWidth",
+          "description": "The max width of the component.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "400"
+            }
+          }
+        },
+        "onWidthChange": {
+          "name": "onWidthChange",
+          "description": "Callback function that is fired when the cell's width changed.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(width: number) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(width: number) => void"
+            }
+          }
+        },
+        "onWidthChangeCommit": {
+          "name": "onWidthChangeCommit",
+          "description": "Callback function that is fired when the cell's width finished changing.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(width: number) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(width: number) => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

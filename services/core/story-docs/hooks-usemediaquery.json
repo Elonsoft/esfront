@@ -1,0 +1,20 @@
+{
+  "components": {
+    "hooks-usemediaquery": {
+      "id": "hooks-usemediaquery",
+      "name": "useMediaQuery",
+      "path": "./src/hooks/useMediaQuery/useMediaQuery.stories.tsx",
+      "stories": {
+        "hooks-usemediaquery--demo": {
+          "id": "hooks-usemediaquery--demo",
+          "name": "Demo",
+          "snippet": "const Demo = function Render() {\n  return (\n    <div className=\"body100 flex flex-col\">\n      {QUERIES.map((query) => (\n        <Query key={query} query={query} />\n      ))}\n    </div>\n  );\n};",
+          "template": [
+            "const Demo = function Render() {\n  return (\n    <div className=\"body100 flex flex-col\">\n      {QUERIES.map((query) => (\n        <Query key={query} query={query} />\n      ))}\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

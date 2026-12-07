@@ -1,0 +1,21 @@
+{
+  "components": {
+    "hooks-usecallbackthrottle": {
+      "id": "hooks-usecallbackthrottle",
+      "name": "useCallbackThrottle",
+      "path": "./src/hooks/useCallbackThrottle/useCallbackThrottle.stories.tsx",
+      "import": "import { TextField } from '@esfront/react';",
+      "stories": {
+        "hooks-usecallbackthrottle--demo": {
+          "id": "hooks-usecallbackthrottle--demo",
+          "name": "Demo",
+          "snippet": "const Demo = function Render() {\n  const [throttledValue, setThrottledValue] = useState('');\n\n  const onChange = useCallbackThrottle((event: React.ChangeEvent<HTMLInputElement>) => {\n    setThrottledValue(event.target.value);\n  }, 1000);\n\n  return (\n    <div>\n      <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', maxWidth: '320px' }}>\n        <TextField fullWidth label=\"Value\" size=\"500\" onChange={onChange} />\n      </div>\n\n      <div className=\"body200 mt-8\">Throttled value: {throttledValue}</div>\n    </div>\n  );\n};",
+          "template": [
+            "const Demo = function Render() {\n  const [throttledValue, setThrottledValue] = useState('');\n\n  const onChange = useCallbackThrottle((event: React.ChangeEvent<HTMLInputElement>) => {\n    setThrottledValue(event.target.value);\n  }, 1000);\n\n  return (\n    <div>\n      <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', maxWidth: '320px' }}>\n        <TextField fullWidth label=\"Value\" size=\"500\" onChange={onChange} />\n      </div>\n\n      <div className=\"body200 mt-8\">Throttled value: {throttledValue}</div>\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

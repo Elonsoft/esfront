@@ -1,0 +1,175 @@
+{
+  "components": {
+    "components-tag": {
+      "id": "components-tag",
+      "name": "Tag",
+      "path": "./src/components/Tag/Tag.stories.tsx",
+      "import": "import { IconInformationFillW200, Tag } from '@esfront/react';",
+      "stories": {
+        "components-tag--demo": {
+          "id": "components-tag--demo",
+          "name": "Demo",
+          "snippet": "const Demo = () => {\n  return (\n    <div style={{ display: 'flex', gap: '16px' }}>\n      <Tag\n        endIcon={<IconInformationFillW200 container containerSize=\"16px\" />}\n        startIcon={<IconInformationFillW200 container containerSize=\"16px\" />}\n        color=\"primary\" variant=\"overline\">Tag</Tag>\n      <Tag\n        endIcon={<IconInformationFillW200 container containerSize=\"16px\" />}\n        color=\"primary\"\n        variant=\"overline\"\n      >\n        Tag\n      </Tag>\n      <Tag\n        startIcon={<IconInformationFillW200 container containerSize=\"16px\" />}\n        color=\"primary\"\n        variant=\"overline\"\n      >\n        Tag\n      </Tag>\n      <Tag color=\"primary\" variant=\"overline\">Tag</Tag>\n    </div>\n  );\n};",
+          "template": [
+            "const Demo = () => {\n  return (\n    <div style={{ display: 'flex', gap: '16px' }}>\n      <Tag",
+            {
+              "kind": "attr",
+              "arg": "endIcon",
+              "text": "\n        endIcon={<IconInformationFillW200 container containerSize=\"16px\" />}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "startIcon",
+              "text": "\n        startIcon={<IconInformationFillW200 container containerSize=\"16px\" />}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "color",
+              "text": "\n        color=\"primary\"",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"overline\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "endIcon",
+                "startIcon",
+                "color",
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Tag"
+            },
+            "</Tag>\n      <Tag",
+            {
+              "kind": "attr",
+              "arg": "endIcon",
+              "text": "\n        endIcon={<IconInformationFillW200 container containerSize=\"16px\" />}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "color",
+              "text": "\n        color=\"primary\"",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n        variant=\"overline\"",
+              "space": "\n        "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "endIcon",
+                "color",
+                "variant",
+                "children"
+              ],
+              "separator": "\n        ",
+              "text": "",
+              "space": "\n        "
+            },
+            "\n      >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n        Tag",
+              "space": "\n        "
+            },
+            "\n      </Tag>\n      <Tag",
+            {
+              "kind": "attr",
+              "arg": "startIcon",
+              "text": "\n        startIcon={<IconInformationFillW200 container containerSize=\"16px\" />}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "color",
+              "text": "\n        color=\"primary\"",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n        variant=\"overline\"",
+              "space": "\n        "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "startIcon",
+                "color",
+                "variant",
+                "children"
+              ],
+              "separator": "\n        ",
+              "text": "",
+              "space": "\n        "
+            },
+            "\n      >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n        Tag",
+              "space": "\n        "
+            },
+            "\n      </Tag>\n      <Tag",
+            {
+              "kind": "attr",
+              "arg": "color",
+              "text": " color=\"primary\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"overline\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "color",
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Tag"
+            },
+            "</Tag>\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

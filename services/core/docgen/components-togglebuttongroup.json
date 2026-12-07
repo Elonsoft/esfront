@@ -1,0 +1,481 @@
+{
+  "components": {
+    "components-togglebuttongroup": {
+      "id": "components-togglebuttongroup",
+      "path": "./src/components/ToggleButtonGroup/ToggleButtonGroup.stories.tsx",
+      "name": "ToggleButtonGroup",
+      "description": "A Toggle Button can be used to group related options.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ToggleButtonGroup",
+        "exportName": "ToggleButtonGroup",
+        "filePath": "src/components/ToggleButtonGroup/index.ts",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ToggleButtonGroupProps",
+              "fileName": "src/components/ToggleButtonGroup/ToggleButtonGroup.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ToggleButtonGroupProps",
+                "fileName": "src/components/ToggleButtonGroup/ToggleButtonGroup.types.ts"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Class applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ToggleButtonGroupProps",
+              "fileName": "src/components/ToggleButtonGroup/ToggleButtonGroup.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ToggleButtonGroupProps",
+                "fileName": "src/components/ToggleButtonGroup/ToggleButtonGroup.types.ts"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Style applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ToggleButtonGroupProps",
+              "fileName": "src/components/ToggleButtonGroup/ToggleButtonGroup.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ToggleButtonGroupProps",
+                "fileName": "src/components/ToggleButtonGroup/ToggleButtonGroup.types.ts"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "string | string[] | null | undefined"
+            },
+            "description": "The currently selected value within the group or an array of selected values when `exclusive` is `false`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ToggleButtonGroupProps",
+              "fileName": "src/components/ToggleButtonGroup/ToggleButtonGroup.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ToggleButtonGroupProps",
+                "fileName": "src/components/ToggleButtonGroup/ToggleButtonGroup.types.ts"
+              }
+            ]
+          },
+          "exclusive": {
+            "name": "exclusive",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, only one of the child ToggleButton values can be selected.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "ToggleButtonGroupProps",
+              "fileName": "src/components/ToggleButtonGroup/ToggleButtonGroup.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ToggleButtonGroupProps",
+                "fileName": "src/components/ToggleButtonGroup/ToggleButtonGroup.types.ts"
+              }
+            ]
+          },
+          "orientation": {
+            "name": "orientation",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"horizontal\" | \"vertical\"",
+              "value": [
+                {
+                  "value": "\"horizontal\""
+                },
+                {
+                  "value": "\"vertical\""
+                }
+              ]
+            },
+            "description": "The component orientation (layout flow direction).",
+            "defaultValue": {
+              "value": "'horizontal'"
+            },
+            "parent": {
+              "name": "ToggleButtonGroupProps",
+              "fileName": "src/components/ToggleButtonGroup/ToggleButtonGroup.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ToggleButtonGroupProps",
+                "fileName": "src/components/ToggleButtonGroup/ToggleButtonGroup.types.ts"
+              }
+            ]
+          },
+          "breakpoint": {
+            "name": "breakpoint",
+            "required": false,
+            "type": {
+              "name": "string | null | undefined"
+            },
+            "description": "The screen width at which the buttons are ordered in a row.",
+            "defaultValue": {
+              "value": "'0'"
+            },
+            "parent": {
+              "name": "ToggleButtonGroupProps",
+              "fileName": "src/components/ToggleButtonGroup/ToggleButtonGroup.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ToggleButtonGroupProps",
+                "fileName": "src/components/ToggleButtonGroup/ToggleButtonGroup.types.ts"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the component is disabled. This implies that all ToggleButton children will be disabled.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "ToggleButtonGroupProps",
+              "fileName": "src/components/ToggleButtonGroup/ToggleButtonGroup.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ToggleButtonGroupProps",
+                "fileName": "src/components/ToggleButtonGroup/ToggleButtonGroup.types.ts"
+              }
+            ]
+          },
+          "fullWidth": {
+            "name": "fullWidth",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the button group will take up the full width of its container.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "ToggleButtonGroupProps",
+              "fileName": "src/components/ToggleButtonGroup/ToggleButtonGroup.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ToggleButtonGroupProps",
+                "fileName": "src/components/ToggleButtonGroup/ToggleButtonGroup.types.ts"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"400\" | \"500\" | \"600\" | \"700\"",
+              "value": [
+                {
+                  "value": "\"400\""
+                },
+                {
+                  "value": "\"500\""
+                },
+                {
+                  "value": "\"600\""
+                },
+                {
+                  "value": "\"700\""
+                }
+              ]
+            },
+            "description": "The size of the component.",
+            "defaultValue": {
+              "value": "'500'"
+            },
+            "parent": {
+              "name": "ToggleButtonGroupProps",
+              "fileName": "src/components/ToggleButtonGroup/ToggleButtonGroup.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ToggleButtonGroupProps",
+                "fileName": "src/components/ToggleButtonGroup/ToggleButtonGroup.types.ts"
+              }
+            ]
+          },
+          "onChange": {
+            "name": "onChange",
+            "required": false,
+            "type": {
+              "name": "(event: MouseEvent<Element, MouseEvent>, value: string | string[] | null) => void"
+            },
+            "description": "Callback fired when the value changes.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ToggleButtonGroupProps",
+              "fileName": "src/components/ToggleButtonGroup/ToggleButtonGroup.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ToggleButtonGroupProps",
+                "fileName": "src/components/ToggleButtonGroup/ToggleButtonGroup.types.ts"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLDivElement> | undefined"
+            },
+            "description": "Allows getting a ref to the component instance.\nOnce the component unmounts, React will set `ref.current` to `null`\n(or call the ref with `null` if you passed a callback ref).",
+            "defaultValue": null,
+            "parent": {
+              "name": "RefAttributes",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "RefAttributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "Class applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Style applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "The currently selected value within the group or an array of selected values when `exclusive` is `false`.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | string[] | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | string[] | null | undefined"
+            }
+          }
+        },
+        "exclusive": {
+          "name": "exclusive",
+          "description": "If `true`, only one of the child ToggleButton values can be selected.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "orientation": {
+          "name": "orientation",
+          "description": "The component orientation (layout flow direction).",
+          "type": {
+            "required": false,
+            "raw": "\"horizontal\" | \"vertical\"",
+            "name": "enum",
+            "value": [
+              "horizontal",
+              "vertical"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"horizontal\" | \"vertical\""
+            },
+            "defaultValue": {
+              "summary": "'horizontal'"
+            }
+          }
+        },
+        "breakpoint": {
+          "name": "breakpoint",
+          "description": "The screen width at which the buttons are ordered in a row.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | null | undefined"
+            },
+            "defaultValue": {
+              "summary": "'0'"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "If `true`, the component is disabled. This implies that all ToggleButton children will be disabled.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "fullWidth": {
+          "name": "fullWidth",
+          "description": "If `true`, the button group will take up the full width of its container.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "The size of the component.",
+          "type": {
+            "required": false,
+            "raw": "\"400\" | \"500\" | \"600\" | \"700\"",
+            "name": "enum",
+            "value": [
+              "400",
+              "500",
+              "600",
+              "700"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"400\" | \"500\" | \"600\" | \"700\""
+            },
+            "defaultValue": {
+              "summary": "'500'"
+            }
+          }
+        },
+        "onChange": {
+          "name": "onChange",
+          "description": "Callback fired when the value changes.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(event: MouseEvent<Element, MouseEvent>, value: string | string[] | null) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: MouseEvent<Element, MouseEvent>, value: string | string[] | null) => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

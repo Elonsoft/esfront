@@ -1,0 +1,52 @@
+{
+  "components": {
+    "components-badge": {
+      "id": "components-badge",
+      "name": "Badge",
+      "path": "./src/components/Badge/Badge.stories.tsx",
+      "import": "import { Badge } from '@esfront/react';",
+      "stories": {
+        "components-badge--demo": {
+          "id": "components-badge--demo",
+          "name": "Demo",
+          "snippet": "const Demo = () => {\n  return <Badge size=\"700\" color=\"mono-a\">1</Badge>;\n};",
+          "template": [
+            "const Demo = () => {\n  return <Badge",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"700\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "color",
+              "text": " color=\"mono-a\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "size",
+                "color",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "1"
+            },
+            "</Badge>;\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

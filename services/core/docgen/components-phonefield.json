@@ -1,0 +1,3953 @@
+{
+  "components": {
+    "components-phonefield": {
+      "id": "components-phonefield",
+      "path": "./src/components/PhoneField/PhoneField.stories.tsx",
+      "name": "PhoneField",
+      "description": "A text field for entering a phone number, with a country selector and per-country formatting.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "PhoneField",
+        "exportName": "PhoneField",
+        "filePath": "src/components/PhoneField/index.ts",
+        "props": {
+          "countries": {
+            "name": "countries",
+            "required": true,
+            "type": {
+              "name": "CountryCode[]",
+              "element": {
+                "name": "enum",
+                "raw": "\"AC\" | \"AD\" | \"AE\" | \"AF\" | \"AG\" | \"AI\" | \"AL\" | \"AM\" | \"AO\" | \"AR\" | \"AS\" | \"AT\" | \"AU\" | \"AW\" | \"AX\" | \"AZ\" | \"BA\" | \"BB\" | \"BD\" | \"BE\" | \"BF\" | \"BG\" | \"BH\" | \"BI\" | \"BJ\" | \"BL\" | \"BM\" | \"BN\" | \"BO\" | \"BQ\" | \"BR\" | \"BS\" | \"BT\" | \"BW\" | \"BY\" | \"BZ\" | \"CA\" | \"CC\" | \"CD\" | \"CF\" | \"CG\" | \"CH\" | \"CI\" | \"CK\" | \"CL\" | \"CM\" | \"CN\" | \"CO\" | \"CR\" | \"CU\" | \"CV\" | \"CW\" | \"CX\" | \"CY\" | \"CZ\" | \"DE\" | \"DJ\" | \"DK\" | \"DM\" | \"DO\" | \"DZ\" | \"EC\" | \"EE\" | \"EG\" | \"EH\" | \"ER\" | \"ES\" | \"ET\" | \"FI\" | \"FJ\" | \"FK\" | \"FM\" | \"FO\" | \"FR\" | \"GA\" | \"GB\" | \"GD\" | \"GE\" | \"GF\" | \"GG\" | \"GH\" | \"GI\" | \"GL\" | \"GM\" | \"GN\" | \"GP\" | \"GQ\" | \"GR\" | \"GT\" | \"GU\" | \"GW\" | \"GY\" | \"HK\" | \"HN\" | \"HR\" | \"HT\" | \"HU\" | \"ID\" | \"IE\" | \"IL\" | \"IM\" | \"IN\" | \"IO\" | \"IQ\" | \"IR\" | \"IS\" | \"IT\" | \"JE\" | \"JM\" | \"JO\" | \"JP\" | \"KE\" | \"KG\" | \"KH\" | \"KI\" | \"KM\" | \"KN\" | \"KP\" | \"KR\" | \"KW\" | \"KY\" | \"KZ\" | \"LA\" | \"LB\" | \"LC\" | \"LI\" | \"LK\" | \"LR\" | \"LS\" | \"LT\" | \"LU\" | \"LV\" | \"LY\" | \"MA\" | \"MC\" | \"MD\" | \"ME\" | \"MF\" | \"MG\" | \"MH\" | \"MK\" | \"ML\" | \"MM\" | \"MN\" | \"MO\" | \"MP\" | \"MQ\" | \"MR\" | \"MS\" | \"MT\" | \"MU\" | \"MV\" | \"MW\" | \"MX\" | \"MY\" | \"MZ\" | \"NA\" | \"NC\" | \"NE\" | \"NF\" | \"NG\" | \"NI\" | \"NL\" | \"NO\" | \"NP\" | \"NR\" | \"NU\" | \"NZ\" | \"OM\" | \"PA\" | \"PE\" | \"PF\" | \"PG\" | \"PH\" | \"PK\" | \"PL\" | \"PM\" | \"PR\" | \"PS\" | \"PT\" | \"PW\" | \"PY\" | \"QA\" | \"RE\" | \"RO\" | \"RS\" | \"RU\" | \"RW\" | \"SA\" | \"SB\" | \"SC\" | \"SD\" | \"SE\" | \"SG\" | \"SH\" | \"SI\" | \"SJ\" | \"SK\" | \"SL\" | \"SM\" | \"SN\" | \"SO\" | \"SR\" | \"SS\" | \"ST\" | \"SV\" | \"SX\" | \"SY\" | \"SZ\" | \"TA\" | \"TC\" | \"TD\" | \"TG\" | \"TH\" | \"TJ\" | \"TK\" | \"TL\" | \"TM\" | \"TN\" | \"TO\" | \"TR\" | \"TT\" | \"TV\" | \"TW\" | \"TZ\" | \"UA\" | \"UG\" | \"US\" | \"UY\" | \"UZ\" | \"VA\" | \"VC\" | \"VE\" | \"VG\" | \"VI\" | \"VN\" | \"VU\" | \"WF\" | \"WS\" | \"XK\" | \"YE\" | \"YT\" | \"ZA\" | \"ZM\" | \"ZW\"",
+                "value": [
+                  {
+                    "value": "\"AC\""
+                  },
+                  {
+                    "value": "\"AD\""
+                  },
+                  {
+                    "value": "\"AE\""
+                  },
+                  {
+                    "value": "\"AF\""
+                  },
+                  {
+                    "value": "\"AG\""
+                  },
+                  {
+                    "value": "\"AI\""
+                  },
+                  {
+                    "value": "\"AL\""
+                  },
+                  {
+                    "value": "\"AM\""
+                  },
+                  {
+                    "value": "\"AO\""
+                  },
+                  {
+                    "value": "\"AR\""
+                  },
+                  {
+                    "value": "\"AS\""
+                  },
+                  {
+                    "value": "\"AT\""
+                  },
+                  {
+                    "value": "\"AU\""
+                  },
+                  {
+                    "value": "\"AW\""
+                  },
+                  {
+                    "value": "\"AX\""
+                  },
+                  {
+                    "value": "\"AZ\""
+                  },
+                  {
+                    "value": "\"BA\""
+                  },
+                  {
+                    "value": "\"BB\""
+                  },
+                  {
+                    "value": "\"BD\""
+                  },
+                  {
+                    "value": "\"BE\""
+                  },
+                  {
+                    "value": "\"BF\""
+                  },
+                  {
+                    "value": "\"BG\""
+                  },
+                  {
+                    "value": "\"BH\""
+                  },
+                  {
+                    "value": "\"BI\""
+                  },
+                  {
+                    "value": "\"BJ\""
+                  },
+                  {
+                    "value": "\"BL\""
+                  },
+                  {
+                    "value": "\"BM\""
+                  },
+                  {
+                    "value": "\"BN\""
+                  },
+                  {
+                    "value": "\"BO\""
+                  },
+                  {
+                    "value": "\"BQ\""
+                  },
+                  {
+                    "value": "\"BR\""
+                  },
+                  {
+                    "value": "\"BS\""
+                  },
+                  {
+                    "value": "\"BT\""
+                  },
+                  {
+                    "value": "\"BW\""
+                  },
+                  {
+                    "value": "\"BY\""
+                  },
+                  {
+                    "value": "\"BZ\""
+                  },
+                  {
+                    "value": "\"CA\""
+                  },
+                  {
+                    "value": "\"CC\""
+                  },
+                  {
+                    "value": "\"CD\""
+                  },
+                  {
+                    "value": "\"CF\""
+                  },
+                  {
+                    "value": "\"CG\""
+                  },
+                  {
+                    "value": "\"CH\""
+                  },
+                  {
+                    "value": "\"CI\""
+                  },
+                  {
+                    "value": "\"CK\""
+                  },
+                  {
+                    "value": "\"CL\""
+                  },
+                  {
+                    "value": "\"CM\""
+                  },
+                  {
+                    "value": "\"CN\""
+                  },
+                  {
+                    "value": "\"CO\""
+                  },
+                  {
+                    "value": "\"CR\""
+                  },
+                  {
+                    "value": "\"CU\""
+                  },
+                  {
+                    "value": "\"CV\""
+                  },
+                  {
+                    "value": "\"CW\""
+                  },
+                  {
+                    "value": "\"CX\""
+                  },
+                  {
+                    "value": "\"CY\""
+                  },
+                  {
+                    "value": "\"CZ\""
+                  },
+                  {
+                    "value": "\"DE\""
+                  },
+                  {
+                    "value": "\"DJ\""
+                  },
+                  {
+                    "value": "\"DK\""
+                  },
+                  {
+                    "value": "\"DM\""
+                  },
+                  {
+                    "value": "\"DO\""
+                  },
+                  {
+                    "value": "\"DZ\""
+                  },
+                  {
+                    "value": "\"EC\""
+                  },
+                  {
+                    "value": "\"EE\""
+                  },
+                  {
+                    "value": "\"EG\""
+                  },
+                  {
+                    "value": "\"EH\""
+                  },
+                  {
+                    "value": "\"ER\""
+                  },
+                  {
+                    "value": "\"ES\""
+                  },
+                  {
+                    "value": "\"ET\""
+                  },
+                  {
+                    "value": "\"FI\""
+                  },
+                  {
+                    "value": "\"FJ\""
+                  },
+                  {
+                    "value": "\"FK\""
+                  },
+                  {
+                    "value": "\"FM\""
+                  },
+                  {
+                    "value": "\"FO\""
+                  },
+                  {
+                    "value": "\"FR\""
+                  },
+                  {
+                    "value": "\"GA\""
+                  },
+                  {
+                    "value": "\"GB\""
+                  },
+                  {
+                    "value": "\"GD\""
+                  },
+                  {
+                    "value": "\"GE\""
+                  },
+                  {
+                    "value": "\"GF\""
+                  },
+                  {
+                    "value": "\"GG\""
+                  },
+                  {
+                    "value": "\"GH\""
+                  },
+                  {
+                    "value": "\"GI\""
+                  },
+                  {
+                    "value": "\"GL\""
+                  },
+                  {
+                    "value": "\"GM\""
+                  },
+                  {
+                    "value": "\"GN\""
+                  },
+                  {
+                    "value": "\"GP\""
+                  },
+                  {
+                    "value": "\"GQ\""
+                  },
+                  {
+                    "value": "\"GR\""
+                  },
+                  {
+                    "value": "\"GT\""
+                  },
+                  {
+                    "value": "\"GU\""
+                  },
+                  {
+                    "value": "\"GW\""
+                  },
+                  {
+                    "value": "\"GY\""
+                  },
+                  {
+                    "value": "\"HK\""
+                  },
+                  {
+                    "value": "\"HN\""
+                  },
+                  {
+                    "value": "\"HR\""
+                  },
+                  {
+                    "value": "\"HT\""
+                  },
+                  {
+                    "value": "\"HU\""
+                  },
+                  {
+                    "value": "\"ID\""
+                  },
+                  {
+                    "value": "\"IE\""
+                  },
+                  {
+                    "value": "\"IL\""
+                  },
+                  {
+                    "value": "\"IM\""
+                  },
+                  {
+                    "value": "\"IN\""
+                  },
+                  {
+                    "value": "\"IO\""
+                  },
+                  {
+                    "value": "\"IQ\""
+                  },
+                  {
+                    "value": "\"IR\""
+                  },
+                  {
+                    "value": "\"IS\""
+                  },
+                  {
+                    "value": "\"IT\""
+                  },
+                  {
+                    "value": "\"JE\""
+                  },
+                  {
+                    "value": "\"JM\""
+                  },
+                  {
+                    "value": "\"JO\""
+                  },
+                  {
+                    "value": "\"JP\""
+                  },
+                  {
+                    "value": "\"KE\""
+                  },
+                  {
+                    "value": "\"KG\""
+                  },
+                  {
+                    "value": "\"KH\""
+                  },
+                  {
+                    "value": "\"KI\""
+                  },
+                  {
+                    "value": "\"KM\""
+                  },
+                  {
+                    "value": "\"KN\""
+                  },
+                  {
+                    "value": "\"KP\""
+                  },
+                  {
+                    "value": "\"KR\""
+                  },
+                  {
+                    "value": "\"KW\""
+                  },
+                  {
+                    "value": "\"KY\""
+                  },
+                  {
+                    "value": "\"KZ\""
+                  },
+                  {
+                    "value": "\"LA\""
+                  },
+                  {
+                    "value": "\"LB\""
+                  },
+                  {
+                    "value": "\"LC\""
+                  },
+                  {
+                    "value": "\"LI\""
+                  },
+                  {
+                    "value": "\"LK\""
+                  },
+                  {
+                    "value": "\"LR\""
+                  },
+                  {
+                    "value": "\"LS\""
+                  },
+                  {
+                    "value": "\"LT\""
+                  },
+                  {
+                    "value": "\"LU\""
+                  },
+                  {
+                    "value": "\"LV\""
+                  },
+                  {
+                    "value": "\"LY\""
+                  },
+                  {
+                    "value": "\"MA\""
+                  },
+                  {
+                    "value": "\"MC\""
+                  },
+                  {
+                    "value": "\"MD\""
+                  },
+                  {
+                    "value": "\"ME\""
+                  },
+                  {
+                    "value": "\"MF\""
+                  },
+                  {
+                    "value": "\"MG\""
+                  },
+                  {
+                    "value": "\"MH\""
+                  },
+                  {
+                    "value": "\"MK\""
+                  },
+                  {
+                    "value": "\"ML\""
+                  },
+                  {
+                    "value": "\"MM\""
+                  },
+                  {
+                    "value": "\"MN\""
+                  },
+                  {
+                    "value": "\"MO\""
+                  },
+                  {
+                    "value": "\"MP\""
+                  },
+                  {
+                    "value": "\"MQ\""
+                  },
+                  {
+                    "value": "\"MR\""
+                  },
+                  {
+                    "value": "\"MS\""
+                  },
+                  {
+                    "value": "\"MT\""
+                  },
+                  {
+                    "value": "\"MU\""
+                  },
+                  {
+                    "value": "\"MV\""
+                  },
+                  {
+                    "value": "\"MW\""
+                  },
+                  {
+                    "value": "\"MX\""
+                  },
+                  {
+                    "value": "\"MY\""
+                  },
+                  {
+                    "value": "\"MZ\""
+                  },
+                  {
+                    "value": "\"NA\""
+                  },
+                  {
+                    "value": "\"NC\""
+                  },
+                  {
+                    "value": "\"NE\""
+                  },
+                  {
+                    "value": "\"NF\""
+                  },
+                  {
+                    "value": "\"NG\""
+                  },
+                  {
+                    "value": "\"NI\""
+                  },
+                  {
+                    "value": "\"NL\""
+                  },
+                  {
+                    "value": "\"NO\""
+                  },
+                  {
+                    "value": "\"NP\""
+                  },
+                  {
+                    "value": "\"NR\""
+                  },
+                  {
+                    "value": "\"NU\""
+                  },
+                  {
+                    "value": "\"NZ\""
+                  },
+                  {
+                    "value": "\"OM\""
+                  },
+                  {
+                    "value": "\"PA\""
+                  },
+                  {
+                    "value": "\"PE\""
+                  },
+                  {
+                    "value": "\"PF\""
+                  },
+                  {
+                    "value": "\"PG\""
+                  },
+                  {
+                    "value": "\"PH\""
+                  },
+                  {
+                    "value": "\"PK\""
+                  },
+                  {
+                    "value": "\"PL\""
+                  },
+                  {
+                    "value": "\"PM\""
+                  },
+                  {
+                    "value": "\"PR\""
+                  },
+                  {
+                    "value": "\"PS\""
+                  },
+                  {
+                    "value": "\"PT\""
+                  },
+                  {
+                    "value": "\"PW\""
+                  },
+                  {
+                    "value": "\"PY\""
+                  },
+                  {
+                    "value": "\"QA\""
+                  },
+                  {
+                    "value": "\"RE\""
+                  },
+                  {
+                    "value": "\"RO\""
+                  },
+                  {
+                    "value": "\"RS\""
+                  },
+                  {
+                    "value": "\"RU\""
+                  },
+                  {
+                    "value": "\"RW\""
+                  },
+                  {
+                    "value": "\"SA\""
+                  },
+                  {
+                    "value": "\"SB\""
+                  },
+                  {
+                    "value": "\"SC\""
+                  },
+                  {
+                    "value": "\"SD\""
+                  },
+                  {
+                    "value": "\"SE\""
+                  },
+                  {
+                    "value": "\"SG\""
+                  },
+                  {
+                    "value": "\"SH\""
+                  },
+                  {
+                    "value": "\"SI\""
+                  },
+                  {
+                    "value": "\"SJ\""
+                  },
+                  {
+                    "value": "\"SK\""
+                  },
+                  {
+                    "value": "\"SL\""
+                  },
+                  {
+                    "value": "\"SM\""
+                  },
+                  {
+                    "value": "\"SN\""
+                  },
+                  {
+                    "value": "\"SO\""
+                  },
+                  {
+                    "value": "\"SR\""
+                  },
+                  {
+                    "value": "\"SS\""
+                  },
+                  {
+                    "value": "\"ST\""
+                  },
+                  {
+                    "value": "\"SV\""
+                  },
+                  {
+                    "value": "\"SX\""
+                  },
+                  {
+                    "value": "\"SY\""
+                  },
+                  {
+                    "value": "\"SZ\""
+                  },
+                  {
+                    "value": "\"TA\""
+                  },
+                  {
+                    "value": "\"TC\""
+                  },
+                  {
+                    "value": "\"TD\""
+                  },
+                  {
+                    "value": "\"TG\""
+                  },
+                  {
+                    "value": "\"TH\""
+                  },
+                  {
+                    "value": "\"TJ\""
+                  },
+                  {
+                    "value": "\"TK\""
+                  },
+                  {
+                    "value": "\"TL\""
+                  },
+                  {
+                    "value": "\"TM\""
+                  },
+                  {
+                    "value": "\"TN\""
+                  },
+                  {
+                    "value": "\"TO\""
+                  },
+                  {
+                    "value": "\"TR\""
+                  },
+                  {
+                    "value": "\"TT\""
+                  },
+                  {
+                    "value": "\"TV\""
+                  },
+                  {
+                    "value": "\"TW\""
+                  },
+                  {
+                    "value": "\"TZ\""
+                  },
+                  {
+                    "value": "\"UA\""
+                  },
+                  {
+                    "value": "\"UG\""
+                  },
+                  {
+                    "value": "\"US\""
+                  },
+                  {
+                    "value": "\"UY\""
+                  },
+                  {
+                    "value": "\"UZ\""
+                  },
+                  {
+                    "value": "\"VA\""
+                  },
+                  {
+                    "value": "\"VC\""
+                  },
+                  {
+                    "value": "\"VE\""
+                  },
+                  {
+                    "value": "\"VG\""
+                  },
+                  {
+                    "value": "\"VI\""
+                  },
+                  {
+                    "value": "\"VN\""
+                  },
+                  {
+                    "value": "\"VU\""
+                  },
+                  {
+                    "value": "\"WF\""
+                  },
+                  {
+                    "value": "\"WS\""
+                  },
+                  {
+                    "value": "\"XK\""
+                  },
+                  {
+                    "value": "\"YE\""
+                  },
+                  {
+                    "value": "\"YT\""
+                  },
+                  {
+                    "value": "\"ZA\""
+                  },
+                  {
+                    "value": "\"ZM\""
+                  },
+                  {
+                    "value": "\"ZW\""
+                  }
+                ]
+              }
+            },
+            "description": "An array of accepted countries.",
+            "defaultValue": null,
+            "parent": {
+              "name": "PhoneFieldProps",
+              "fileName": "src/components/PhoneField/PhoneField.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/PhoneField/PhoneField.types.ts"
+              }
+            ]
+          },
+          "defaultCountry": {
+            "name": "defaultCountry",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"AC\" | \"AD\" | \"AE\" | \"AF\" | \"AG\" | \"AI\" | \"AL\" | \"AM\" | \"AO\" | \"AR\" | \"AS\" | \"AT\" | \"AU\" | \"AW\" | \"AX\" | \"AZ\" | \"BA\" | \"BB\" | \"BD\" | \"BE\" | \"BF\" | \"BG\" | \"BH\" | \"BI\" | \"BJ\" | \"BL\" | \"BM\" | \"BN\" | \"BO\" | \"BQ\" | \"BR\" | \"BS\" | \"BT\" | \"BW\" | \"BY\" | \"BZ\" | \"CA\" | \"CC\" | \"CD\" | \"CF\" | \"CG\" | \"CH\" | \"CI\" | \"CK\" | \"CL\" | \"CM\" | \"CN\" | \"CO\" | \"CR\" | \"CU\" | \"CV\" | \"CW\" | \"CX\" | \"CY\" | \"CZ\" | \"DE\" | \"DJ\" | \"DK\" | \"DM\" | \"DO\" | \"DZ\" | \"EC\" | \"EE\" | \"EG\" | \"EH\" | \"ER\" | \"ES\" | \"ET\" | \"FI\" | \"FJ\" | \"FK\" | \"FM\" | \"FO\" | \"FR\" | \"GA\" | \"GB\" | \"GD\" | \"GE\" | \"GF\" | \"GG\" | \"GH\" | \"GI\" | \"GL\" | \"GM\" | \"GN\" | \"GP\" | \"GQ\" | \"GR\" | \"GT\" | \"GU\" | \"GW\" | \"GY\" | \"HK\" | \"HN\" | \"HR\" | \"HT\" | \"HU\" | \"ID\" | \"IE\" | \"IL\" | \"IM\" | \"IN\" | \"IO\" | \"IQ\" | \"IR\" | \"IS\" | \"IT\" | \"JE\" | \"JM\" | \"JO\" | \"JP\" | \"KE\" | \"KG\" | \"KH\" | \"KI\" | \"KM\" | \"KN\" | \"KP\" | \"KR\" | \"KW\" | \"KY\" | \"KZ\" | \"LA\" | \"LB\" | \"LC\" | \"LI\" | \"LK\" | \"LR\" | \"LS\" | \"LT\" | \"LU\" | \"LV\" | \"LY\" | \"MA\" | \"MC\" | \"MD\" | \"ME\" | \"MF\" | \"MG\" | \"MH\" | \"MK\" | \"ML\" | \"MM\" | \"MN\" | \"MO\" | \"MP\" | \"MQ\" | \"MR\" | \"MS\" | \"MT\" | \"MU\" | \"MV\" | \"MW\" | \"MX\" | \"MY\" | \"MZ\" | \"NA\" | \"NC\" | \"NE\" | \"NF\" | \"NG\" | \"NI\" | \"NL\" | \"NO\" | \"NP\" | \"NR\" | \"NU\" | \"NZ\" | \"OM\" | \"PA\" | \"PE\" | \"PF\" | \"PG\" | \"PH\" | \"PK\" | \"PL\" | \"PM\" | \"PR\" | \"PS\" | \"PT\" | \"PW\" | \"PY\" | \"QA\" | \"RE\" | \"RO\" | \"RS\" | \"RU\" | \"RW\" | \"SA\" | \"SB\" | \"SC\" | \"SD\" | \"SE\" | \"SG\" | \"SH\" | \"SI\" | \"SJ\" | \"SK\" | \"SL\" | \"SM\" | \"SN\" | \"SO\" | \"SR\" | \"SS\" | \"ST\" | \"SV\" | \"SX\" | \"SY\" | \"SZ\" | \"TA\" | \"TC\" | \"TD\" | \"TG\" | \"TH\" | \"TJ\" | \"TK\" | \"TL\" | \"TM\" | \"TN\" | \"TO\" | \"TR\" | \"TT\" | \"TV\" | \"TW\" | \"TZ\" | \"UA\" | \"UG\" | \"US\" | \"UY\" | \"UZ\" | \"VA\" | \"VC\" | \"VE\" | \"VG\" | \"VI\" | \"VN\" | \"VU\" | \"WF\" | \"WS\" | \"XK\" | \"YE\" | \"YT\" | \"ZA\" | \"ZM\" | \"ZW\"",
+              "value": [
+                {
+                  "value": "\"AC\""
+                },
+                {
+                  "value": "\"AD\""
+                },
+                {
+                  "value": "\"AE\""
+                },
+                {
+                  "value": "\"AF\""
+                },
+                {
+                  "value": "\"AG\""
+                },
+                {
+                  "value": "\"AI\""
+                },
+                {
+                  "value": "\"AL\""
+                },
+                {
+                  "value": "\"AM\""
+                },
+                {
+                  "value": "\"AO\""
+                },
+                {
+                  "value": "\"AR\""
+                },
+                {
+                  "value": "\"AS\""
+                },
+                {
+                  "value": "\"AT\""
+                },
+                {
+                  "value": "\"AU\""
+                },
+                {
+                  "value": "\"AW\""
+                },
+                {
+                  "value": "\"AX\""
+                },
+                {
+                  "value": "\"AZ\""
+                },
+                {
+                  "value": "\"BA\""
+                },
+                {
+                  "value": "\"BB\""
+                },
+                {
+                  "value": "\"BD\""
+                },
+                {
+                  "value": "\"BE\""
+                },
+                {
+                  "value": "\"BF\""
+                },
+                {
+                  "value": "\"BG\""
+                },
+                {
+                  "value": "\"BH\""
+                },
+                {
+                  "value": "\"BI\""
+                },
+                {
+                  "value": "\"BJ\""
+                },
+                {
+                  "value": "\"BL\""
+                },
+                {
+                  "value": "\"BM\""
+                },
+                {
+                  "value": "\"BN\""
+                },
+                {
+                  "value": "\"BO\""
+                },
+                {
+                  "value": "\"BQ\""
+                },
+                {
+                  "value": "\"BR\""
+                },
+                {
+                  "value": "\"BS\""
+                },
+                {
+                  "value": "\"BT\""
+                },
+                {
+                  "value": "\"BW\""
+                },
+                {
+                  "value": "\"BY\""
+                },
+                {
+                  "value": "\"BZ\""
+                },
+                {
+                  "value": "\"CA\""
+                },
+                {
+                  "value": "\"CC\""
+                },
+                {
+                  "value": "\"CD\""
+                },
+                {
+                  "value": "\"CF\""
+                },
+                {
+                  "value": "\"CG\""
+                },
+                {
+                  "value": "\"CH\""
+                },
+                {
+                  "value": "\"CI\""
+                },
+                {
+                  "value": "\"CK\""
+                },
+                {
+                  "value": "\"CL\""
+                },
+                {
+                  "value": "\"CM\""
+                },
+                {
+                  "value": "\"CN\""
+                },
+                {
+                  "value": "\"CO\""
+                },
+                {
+                  "value": "\"CR\""
+                },
+                {
+                  "value": "\"CU\""
+                },
+                {
+                  "value": "\"CV\""
+                },
+                {
+                  "value": "\"CW\""
+                },
+                {
+                  "value": "\"CX\""
+                },
+                {
+                  "value": "\"CY\""
+                },
+                {
+                  "value": "\"CZ\""
+                },
+                {
+                  "value": "\"DE\""
+                },
+                {
+                  "value": "\"DJ\""
+                },
+                {
+                  "value": "\"DK\""
+                },
+                {
+                  "value": "\"DM\""
+                },
+                {
+                  "value": "\"DO\""
+                },
+                {
+                  "value": "\"DZ\""
+                },
+                {
+                  "value": "\"EC\""
+                },
+                {
+                  "value": "\"EE\""
+                },
+                {
+                  "value": "\"EG\""
+                },
+                {
+                  "value": "\"EH\""
+                },
+                {
+                  "value": "\"ER\""
+                },
+                {
+                  "value": "\"ES\""
+                },
+                {
+                  "value": "\"ET\""
+                },
+                {
+                  "value": "\"FI\""
+                },
+                {
+                  "value": "\"FJ\""
+                },
+                {
+                  "value": "\"FK\""
+                },
+                {
+                  "value": "\"FM\""
+                },
+                {
+                  "value": "\"FO\""
+                },
+                {
+                  "value": "\"FR\""
+                },
+                {
+                  "value": "\"GA\""
+                },
+                {
+                  "value": "\"GB\""
+                },
+                {
+                  "value": "\"GD\""
+                },
+                {
+                  "value": "\"GE\""
+                },
+                {
+                  "value": "\"GF\""
+                },
+                {
+                  "value": "\"GG\""
+                },
+                {
+                  "value": "\"GH\""
+                },
+                {
+                  "value": "\"GI\""
+                },
+                {
+                  "value": "\"GL\""
+                },
+                {
+                  "value": "\"GM\""
+                },
+                {
+                  "value": "\"GN\""
+                },
+                {
+                  "value": "\"GP\""
+                },
+                {
+                  "value": "\"GQ\""
+                },
+                {
+                  "value": "\"GR\""
+                },
+                {
+                  "value": "\"GT\""
+                },
+                {
+                  "value": "\"GU\""
+                },
+                {
+                  "value": "\"GW\""
+                },
+                {
+                  "value": "\"GY\""
+                },
+                {
+                  "value": "\"HK\""
+                },
+                {
+                  "value": "\"HN\""
+                },
+                {
+                  "value": "\"HR\""
+                },
+                {
+                  "value": "\"HT\""
+                },
+                {
+                  "value": "\"HU\""
+                },
+                {
+                  "value": "\"ID\""
+                },
+                {
+                  "value": "\"IE\""
+                },
+                {
+                  "value": "\"IL\""
+                },
+                {
+                  "value": "\"IM\""
+                },
+                {
+                  "value": "\"IN\""
+                },
+                {
+                  "value": "\"IO\""
+                },
+                {
+                  "value": "\"IQ\""
+                },
+                {
+                  "value": "\"IR\""
+                },
+                {
+                  "value": "\"IS\""
+                },
+                {
+                  "value": "\"IT\""
+                },
+                {
+                  "value": "\"JE\""
+                },
+                {
+                  "value": "\"JM\""
+                },
+                {
+                  "value": "\"JO\""
+                },
+                {
+                  "value": "\"JP\""
+                },
+                {
+                  "value": "\"KE\""
+                },
+                {
+                  "value": "\"KG\""
+                },
+                {
+                  "value": "\"KH\""
+                },
+                {
+                  "value": "\"KI\""
+                },
+                {
+                  "value": "\"KM\""
+                },
+                {
+                  "value": "\"KN\""
+                },
+                {
+                  "value": "\"KP\""
+                },
+                {
+                  "value": "\"KR\""
+                },
+                {
+                  "value": "\"KW\""
+                },
+                {
+                  "value": "\"KY\""
+                },
+                {
+                  "value": "\"KZ\""
+                },
+                {
+                  "value": "\"LA\""
+                },
+                {
+                  "value": "\"LB\""
+                },
+                {
+                  "value": "\"LC\""
+                },
+                {
+                  "value": "\"LI\""
+                },
+                {
+                  "value": "\"LK\""
+                },
+                {
+                  "value": "\"LR\""
+                },
+                {
+                  "value": "\"LS\""
+                },
+                {
+                  "value": "\"LT\""
+                },
+                {
+                  "value": "\"LU\""
+                },
+                {
+                  "value": "\"LV\""
+                },
+                {
+                  "value": "\"LY\""
+                },
+                {
+                  "value": "\"MA\""
+                },
+                {
+                  "value": "\"MC\""
+                },
+                {
+                  "value": "\"MD\""
+                },
+                {
+                  "value": "\"ME\""
+                },
+                {
+                  "value": "\"MF\""
+                },
+                {
+                  "value": "\"MG\""
+                },
+                {
+                  "value": "\"MH\""
+                },
+                {
+                  "value": "\"MK\""
+                },
+                {
+                  "value": "\"ML\""
+                },
+                {
+                  "value": "\"MM\""
+                },
+                {
+                  "value": "\"MN\""
+                },
+                {
+                  "value": "\"MO\""
+                },
+                {
+                  "value": "\"MP\""
+                },
+                {
+                  "value": "\"MQ\""
+                },
+                {
+                  "value": "\"MR\""
+                },
+                {
+                  "value": "\"MS\""
+                },
+                {
+                  "value": "\"MT\""
+                },
+                {
+                  "value": "\"MU\""
+                },
+                {
+                  "value": "\"MV\""
+                },
+                {
+                  "value": "\"MW\""
+                },
+                {
+                  "value": "\"MX\""
+                },
+                {
+                  "value": "\"MY\""
+                },
+                {
+                  "value": "\"MZ\""
+                },
+                {
+                  "value": "\"NA\""
+                },
+                {
+                  "value": "\"NC\""
+                },
+                {
+                  "value": "\"NE\""
+                },
+                {
+                  "value": "\"NF\""
+                },
+                {
+                  "value": "\"NG\""
+                },
+                {
+                  "value": "\"NI\""
+                },
+                {
+                  "value": "\"NL\""
+                },
+                {
+                  "value": "\"NO\""
+                },
+                {
+                  "value": "\"NP\""
+                },
+                {
+                  "value": "\"NR\""
+                },
+                {
+                  "value": "\"NU\""
+                },
+                {
+                  "value": "\"NZ\""
+                },
+                {
+                  "value": "\"OM\""
+                },
+                {
+                  "value": "\"PA\""
+                },
+                {
+                  "value": "\"PE\""
+                },
+                {
+                  "value": "\"PF\""
+                },
+                {
+                  "value": "\"PG\""
+                },
+                {
+                  "value": "\"PH\""
+                },
+                {
+                  "value": "\"PK\""
+                },
+                {
+                  "value": "\"PL\""
+                },
+                {
+                  "value": "\"PM\""
+                },
+                {
+                  "value": "\"PR\""
+                },
+                {
+                  "value": "\"PS\""
+                },
+                {
+                  "value": "\"PT\""
+                },
+                {
+                  "value": "\"PW\""
+                },
+                {
+                  "value": "\"PY\""
+                },
+                {
+                  "value": "\"QA\""
+                },
+                {
+                  "value": "\"RE\""
+                },
+                {
+                  "value": "\"RO\""
+                },
+                {
+                  "value": "\"RS\""
+                },
+                {
+                  "value": "\"RU\""
+                },
+                {
+                  "value": "\"RW\""
+                },
+                {
+                  "value": "\"SA\""
+                },
+                {
+                  "value": "\"SB\""
+                },
+                {
+                  "value": "\"SC\""
+                },
+                {
+                  "value": "\"SD\""
+                },
+                {
+                  "value": "\"SE\""
+                },
+                {
+                  "value": "\"SG\""
+                },
+                {
+                  "value": "\"SH\""
+                },
+                {
+                  "value": "\"SI\""
+                },
+                {
+                  "value": "\"SJ\""
+                },
+                {
+                  "value": "\"SK\""
+                },
+                {
+                  "value": "\"SL\""
+                },
+                {
+                  "value": "\"SM\""
+                },
+                {
+                  "value": "\"SN\""
+                },
+                {
+                  "value": "\"SO\""
+                },
+                {
+                  "value": "\"SR\""
+                },
+                {
+                  "value": "\"SS\""
+                },
+                {
+                  "value": "\"ST\""
+                },
+                {
+                  "value": "\"SV\""
+                },
+                {
+                  "value": "\"SX\""
+                },
+                {
+                  "value": "\"SY\""
+                },
+                {
+                  "value": "\"SZ\""
+                },
+                {
+                  "value": "\"TA\""
+                },
+                {
+                  "value": "\"TC\""
+                },
+                {
+                  "value": "\"TD\""
+                },
+                {
+                  "value": "\"TG\""
+                },
+                {
+                  "value": "\"TH\""
+                },
+                {
+                  "value": "\"TJ\""
+                },
+                {
+                  "value": "\"TK\""
+                },
+                {
+                  "value": "\"TL\""
+                },
+                {
+                  "value": "\"TM\""
+                },
+                {
+                  "value": "\"TN\""
+                },
+                {
+                  "value": "\"TO\""
+                },
+                {
+                  "value": "\"TR\""
+                },
+                {
+                  "value": "\"TT\""
+                },
+                {
+                  "value": "\"TV\""
+                },
+                {
+                  "value": "\"TW\""
+                },
+                {
+                  "value": "\"TZ\""
+                },
+                {
+                  "value": "\"UA\""
+                },
+                {
+                  "value": "\"UG\""
+                },
+                {
+                  "value": "\"US\""
+                },
+                {
+                  "value": "\"UY\""
+                },
+                {
+                  "value": "\"UZ\""
+                },
+                {
+                  "value": "\"VA\""
+                },
+                {
+                  "value": "\"VC\""
+                },
+                {
+                  "value": "\"VE\""
+                },
+                {
+                  "value": "\"VG\""
+                },
+                {
+                  "value": "\"VI\""
+                },
+                {
+                  "value": "\"VN\""
+                },
+                {
+                  "value": "\"VU\""
+                },
+                {
+                  "value": "\"WF\""
+                },
+                {
+                  "value": "\"WS\""
+                },
+                {
+                  "value": "\"XK\""
+                },
+                {
+                  "value": "\"YE\""
+                },
+                {
+                  "value": "\"YT\""
+                },
+                {
+                  "value": "\"ZA\""
+                },
+                {
+                  "value": "\"ZM\""
+                },
+                {
+                  "value": "\"ZW\""
+                }
+              ]
+            },
+            "description": "Country to select by default.",
+            "defaultValue": null,
+            "parent": {
+              "name": "PhoneFieldProps",
+              "fileName": "src/components/PhoneField/PhoneField.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/PhoneField/PhoneField.types.ts"
+              }
+            ]
+          },
+          "preferredCountries": {
+            "name": "preferredCountries",
+            "required": false,
+            "type": {
+              "name": "CountryCode[]",
+              "element": {
+                "name": "enum",
+                "raw": "\"AC\" | \"AD\" | \"AE\" | \"AF\" | \"AG\" | \"AI\" | \"AL\" | \"AM\" | \"AO\" | \"AR\" | \"AS\" | \"AT\" | \"AU\" | \"AW\" | \"AX\" | \"AZ\" | \"BA\" | \"BB\" | \"BD\" | \"BE\" | \"BF\" | \"BG\" | \"BH\" | \"BI\" | \"BJ\" | \"BL\" | \"BM\" | \"BN\" | \"BO\" | \"BQ\" | \"BR\" | \"BS\" | \"BT\" | \"BW\" | \"BY\" | \"BZ\" | \"CA\" | \"CC\" | \"CD\" | \"CF\" | \"CG\" | \"CH\" | \"CI\" | \"CK\" | \"CL\" | \"CM\" | \"CN\" | \"CO\" | \"CR\" | \"CU\" | \"CV\" | \"CW\" | \"CX\" | \"CY\" | \"CZ\" | \"DE\" | \"DJ\" | \"DK\" | \"DM\" | \"DO\" | \"DZ\" | \"EC\" | \"EE\" | \"EG\" | \"EH\" | \"ER\" | \"ES\" | \"ET\" | \"FI\" | \"FJ\" | \"FK\" | \"FM\" | \"FO\" | \"FR\" | \"GA\" | \"GB\" | \"GD\" | \"GE\" | \"GF\" | \"GG\" | \"GH\" | \"GI\" | \"GL\" | \"GM\" | \"GN\" | \"GP\" | \"GQ\" | \"GR\" | \"GT\" | \"GU\" | \"GW\" | \"GY\" | \"HK\" | \"HN\" | \"HR\" | \"HT\" | \"HU\" | \"ID\" | \"IE\" | \"IL\" | \"IM\" | \"IN\" | \"IO\" | \"IQ\" | \"IR\" | \"IS\" | \"IT\" | \"JE\" | \"JM\" | \"JO\" | \"JP\" | \"KE\" | \"KG\" | \"KH\" | \"KI\" | \"KM\" | \"KN\" | \"KP\" | \"KR\" | \"KW\" | \"KY\" | \"KZ\" | \"LA\" | \"LB\" | \"LC\" | \"LI\" | \"LK\" | \"LR\" | \"LS\" | \"LT\" | \"LU\" | \"LV\" | \"LY\" | \"MA\" | \"MC\" | \"MD\" | \"ME\" | \"MF\" | \"MG\" | \"MH\" | \"MK\" | \"ML\" | \"MM\" | \"MN\" | \"MO\" | \"MP\" | \"MQ\" | \"MR\" | \"MS\" | \"MT\" | \"MU\" | \"MV\" | \"MW\" | \"MX\" | \"MY\" | \"MZ\" | \"NA\" | \"NC\" | \"NE\" | \"NF\" | \"NG\" | \"NI\" | \"NL\" | \"NO\" | \"NP\" | \"NR\" | \"NU\" | \"NZ\" | \"OM\" | \"PA\" | \"PE\" | \"PF\" | \"PG\" | \"PH\" | \"PK\" | \"PL\" | \"PM\" | \"PR\" | \"PS\" | \"PT\" | \"PW\" | \"PY\" | \"QA\" | \"RE\" | \"RO\" | \"RS\" | \"RU\" | \"RW\" | \"SA\" | \"SB\" | \"SC\" | \"SD\" | \"SE\" | \"SG\" | \"SH\" | \"SI\" | \"SJ\" | \"SK\" | \"SL\" | \"SM\" | \"SN\" | \"SO\" | \"SR\" | \"SS\" | \"ST\" | \"SV\" | \"SX\" | \"SY\" | \"SZ\" | \"TA\" | \"TC\" | \"TD\" | \"TG\" | \"TH\" | \"TJ\" | \"TK\" | \"TL\" | \"TM\" | \"TN\" | \"TO\" | \"TR\" | \"TT\" | \"TV\" | \"TW\" | \"TZ\" | \"UA\" | \"UG\" | \"US\" | \"UY\" | \"UZ\" | \"VA\" | \"VC\" | \"VE\" | \"VG\" | \"VI\" | \"VN\" | \"VU\" | \"WF\" | \"WS\" | \"XK\" | \"YE\" | \"YT\" | \"ZA\" | \"ZM\" | \"ZW\"",
+                "value": [
+                  {
+                    "value": "\"AC\""
+                  },
+                  {
+                    "value": "\"AD\""
+                  },
+                  {
+                    "value": "\"AE\""
+                  },
+                  {
+                    "value": "\"AF\""
+                  },
+                  {
+                    "value": "\"AG\""
+                  },
+                  {
+                    "value": "\"AI\""
+                  },
+                  {
+                    "value": "\"AL\""
+                  },
+                  {
+                    "value": "\"AM\""
+                  },
+                  {
+                    "value": "\"AO\""
+                  },
+                  {
+                    "value": "\"AR\""
+                  },
+                  {
+                    "value": "\"AS\""
+                  },
+                  {
+                    "value": "\"AT\""
+                  },
+                  {
+                    "value": "\"AU\""
+                  },
+                  {
+                    "value": "\"AW\""
+                  },
+                  {
+                    "value": "\"AX\""
+                  },
+                  {
+                    "value": "\"AZ\""
+                  },
+                  {
+                    "value": "\"BA\""
+                  },
+                  {
+                    "value": "\"BB\""
+                  },
+                  {
+                    "value": "\"BD\""
+                  },
+                  {
+                    "value": "\"BE\""
+                  },
+                  {
+                    "value": "\"BF\""
+                  },
+                  {
+                    "value": "\"BG\""
+                  },
+                  {
+                    "value": "\"BH\""
+                  },
+                  {
+                    "value": "\"BI\""
+                  },
+                  {
+                    "value": "\"BJ\""
+                  },
+                  {
+                    "value": "\"BL\""
+                  },
+                  {
+                    "value": "\"BM\""
+                  },
+                  {
+                    "value": "\"BN\""
+                  },
+                  {
+                    "value": "\"BO\""
+                  },
+                  {
+                    "value": "\"BQ\""
+                  },
+                  {
+                    "value": "\"BR\""
+                  },
+                  {
+                    "value": "\"BS\""
+                  },
+                  {
+                    "value": "\"BT\""
+                  },
+                  {
+                    "value": "\"BW\""
+                  },
+                  {
+                    "value": "\"BY\""
+                  },
+                  {
+                    "value": "\"BZ\""
+                  },
+                  {
+                    "value": "\"CA\""
+                  },
+                  {
+                    "value": "\"CC\""
+                  },
+                  {
+                    "value": "\"CD\""
+                  },
+                  {
+                    "value": "\"CF\""
+                  },
+                  {
+                    "value": "\"CG\""
+                  },
+                  {
+                    "value": "\"CH\""
+                  },
+                  {
+                    "value": "\"CI\""
+                  },
+                  {
+                    "value": "\"CK\""
+                  },
+                  {
+                    "value": "\"CL\""
+                  },
+                  {
+                    "value": "\"CM\""
+                  },
+                  {
+                    "value": "\"CN\""
+                  },
+                  {
+                    "value": "\"CO\""
+                  },
+                  {
+                    "value": "\"CR\""
+                  },
+                  {
+                    "value": "\"CU\""
+                  },
+                  {
+                    "value": "\"CV\""
+                  },
+                  {
+                    "value": "\"CW\""
+                  },
+                  {
+                    "value": "\"CX\""
+                  },
+                  {
+                    "value": "\"CY\""
+                  },
+                  {
+                    "value": "\"CZ\""
+                  },
+                  {
+                    "value": "\"DE\""
+                  },
+                  {
+                    "value": "\"DJ\""
+                  },
+                  {
+                    "value": "\"DK\""
+                  },
+                  {
+                    "value": "\"DM\""
+                  },
+                  {
+                    "value": "\"DO\""
+                  },
+                  {
+                    "value": "\"DZ\""
+                  },
+                  {
+                    "value": "\"EC\""
+                  },
+                  {
+                    "value": "\"EE\""
+                  },
+                  {
+                    "value": "\"EG\""
+                  },
+                  {
+                    "value": "\"EH\""
+                  },
+                  {
+                    "value": "\"ER\""
+                  },
+                  {
+                    "value": "\"ES\""
+                  },
+                  {
+                    "value": "\"ET\""
+                  },
+                  {
+                    "value": "\"FI\""
+                  },
+                  {
+                    "value": "\"FJ\""
+                  },
+                  {
+                    "value": "\"FK\""
+                  },
+                  {
+                    "value": "\"FM\""
+                  },
+                  {
+                    "value": "\"FO\""
+                  },
+                  {
+                    "value": "\"FR\""
+                  },
+                  {
+                    "value": "\"GA\""
+                  },
+                  {
+                    "value": "\"GB\""
+                  },
+                  {
+                    "value": "\"GD\""
+                  },
+                  {
+                    "value": "\"GE\""
+                  },
+                  {
+                    "value": "\"GF\""
+                  },
+                  {
+                    "value": "\"GG\""
+                  },
+                  {
+                    "value": "\"GH\""
+                  },
+                  {
+                    "value": "\"GI\""
+                  },
+                  {
+                    "value": "\"GL\""
+                  },
+                  {
+                    "value": "\"GM\""
+                  },
+                  {
+                    "value": "\"GN\""
+                  },
+                  {
+                    "value": "\"GP\""
+                  },
+                  {
+                    "value": "\"GQ\""
+                  },
+                  {
+                    "value": "\"GR\""
+                  },
+                  {
+                    "value": "\"GT\""
+                  },
+                  {
+                    "value": "\"GU\""
+                  },
+                  {
+                    "value": "\"GW\""
+                  },
+                  {
+                    "value": "\"GY\""
+                  },
+                  {
+                    "value": "\"HK\""
+                  },
+                  {
+                    "value": "\"HN\""
+                  },
+                  {
+                    "value": "\"HR\""
+                  },
+                  {
+                    "value": "\"HT\""
+                  },
+                  {
+                    "value": "\"HU\""
+                  },
+                  {
+                    "value": "\"ID\""
+                  },
+                  {
+                    "value": "\"IE\""
+                  },
+                  {
+                    "value": "\"IL\""
+                  },
+                  {
+                    "value": "\"IM\""
+                  },
+                  {
+                    "value": "\"IN\""
+                  },
+                  {
+                    "value": "\"IO\""
+                  },
+                  {
+                    "value": "\"IQ\""
+                  },
+                  {
+                    "value": "\"IR\""
+                  },
+                  {
+                    "value": "\"IS\""
+                  },
+                  {
+                    "value": "\"IT\""
+                  },
+                  {
+                    "value": "\"JE\""
+                  },
+                  {
+                    "value": "\"JM\""
+                  },
+                  {
+                    "value": "\"JO\""
+                  },
+                  {
+                    "value": "\"JP\""
+                  },
+                  {
+                    "value": "\"KE\""
+                  },
+                  {
+                    "value": "\"KG\""
+                  },
+                  {
+                    "value": "\"KH\""
+                  },
+                  {
+                    "value": "\"KI\""
+                  },
+                  {
+                    "value": "\"KM\""
+                  },
+                  {
+                    "value": "\"KN\""
+                  },
+                  {
+                    "value": "\"KP\""
+                  },
+                  {
+                    "value": "\"KR\""
+                  },
+                  {
+                    "value": "\"KW\""
+                  },
+                  {
+                    "value": "\"KY\""
+                  },
+                  {
+                    "value": "\"KZ\""
+                  },
+                  {
+                    "value": "\"LA\""
+                  },
+                  {
+                    "value": "\"LB\""
+                  },
+                  {
+                    "value": "\"LC\""
+                  },
+                  {
+                    "value": "\"LI\""
+                  },
+                  {
+                    "value": "\"LK\""
+                  },
+                  {
+                    "value": "\"LR\""
+                  },
+                  {
+                    "value": "\"LS\""
+                  },
+                  {
+                    "value": "\"LT\""
+                  },
+                  {
+                    "value": "\"LU\""
+                  },
+                  {
+                    "value": "\"LV\""
+                  },
+                  {
+                    "value": "\"LY\""
+                  },
+                  {
+                    "value": "\"MA\""
+                  },
+                  {
+                    "value": "\"MC\""
+                  },
+                  {
+                    "value": "\"MD\""
+                  },
+                  {
+                    "value": "\"ME\""
+                  },
+                  {
+                    "value": "\"MF\""
+                  },
+                  {
+                    "value": "\"MG\""
+                  },
+                  {
+                    "value": "\"MH\""
+                  },
+                  {
+                    "value": "\"MK\""
+                  },
+                  {
+                    "value": "\"ML\""
+                  },
+                  {
+                    "value": "\"MM\""
+                  },
+                  {
+                    "value": "\"MN\""
+                  },
+                  {
+                    "value": "\"MO\""
+                  },
+                  {
+                    "value": "\"MP\""
+                  },
+                  {
+                    "value": "\"MQ\""
+                  },
+                  {
+                    "value": "\"MR\""
+                  },
+                  {
+                    "value": "\"MS\""
+                  },
+                  {
+                    "value": "\"MT\""
+                  },
+                  {
+                    "value": "\"MU\""
+                  },
+                  {
+                    "value": "\"MV\""
+                  },
+                  {
+                    "value": "\"MW\""
+                  },
+                  {
+                    "value": "\"MX\""
+                  },
+                  {
+                    "value": "\"MY\""
+                  },
+                  {
+                    "value": "\"MZ\""
+                  },
+                  {
+                    "value": "\"NA\""
+                  },
+                  {
+                    "value": "\"NC\""
+                  },
+                  {
+                    "value": "\"NE\""
+                  },
+                  {
+                    "value": "\"NF\""
+                  },
+                  {
+                    "value": "\"NG\""
+                  },
+                  {
+                    "value": "\"NI\""
+                  },
+                  {
+                    "value": "\"NL\""
+                  },
+                  {
+                    "value": "\"NO\""
+                  },
+                  {
+                    "value": "\"NP\""
+                  },
+                  {
+                    "value": "\"NR\""
+                  },
+                  {
+                    "value": "\"NU\""
+                  },
+                  {
+                    "value": "\"NZ\""
+                  },
+                  {
+                    "value": "\"OM\""
+                  },
+                  {
+                    "value": "\"PA\""
+                  },
+                  {
+                    "value": "\"PE\""
+                  },
+                  {
+                    "value": "\"PF\""
+                  },
+                  {
+                    "value": "\"PG\""
+                  },
+                  {
+                    "value": "\"PH\""
+                  },
+                  {
+                    "value": "\"PK\""
+                  },
+                  {
+                    "value": "\"PL\""
+                  },
+                  {
+                    "value": "\"PM\""
+                  },
+                  {
+                    "value": "\"PR\""
+                  },
+                  {
+                    "value": "\"PS\""
+                  },
+                  {
+                    "value": "\"PT\""
+                  },
+                  {
+                    "value": "\"PW\""
+                  },
+                  {
+                    "value": "\"PY\""
+                  },
+                  {
+                    "value": "\"QA\""
+                  },
+                  {
+                    "value": "\"RE\""
+                  },
+                  {
+                    "value": "\"RO\""
+                  },
+                  {
+                    "value": "\"RS\""
+                  },
+                  {
+                    "value": "\"RU\""
+                  },
+                  {
+                    "value": "\"RW\""
+                  },
+                  {
+                    "value": "\"SA\""
+                  },
+                  {
+                    "value": "\"SB\""
+                  },
+                  {
+                    "value": "\"SC\""
+                  },
+                  {
+                    "value": "\"SD\""
+                  },
+                  {
+                    "value": "\"SE\""
+                  },
+                  {
+                    "value": "\"SG\""
+                  },
+                  {
+                    "value": "\"SH\""
+                  },
+                  {
+                    "value": "\"SI\""
+                  },
+                  {
+                    "value": "\"SJ\""
+                  },
+                  {
+                    "value": "\"SK\""
+                  },
+                  {
+                    "value": "\"SL\""
+                  },
+                  {
+                    "value": "\"SM\""
+                  },
+                  {
+                    "value": "\"SN\""
+                  },
+                  {
+                    "value": "\"SO\""
+                  },
+                  {
+                    "value": "\"SR\""
+                  },
+                  {
+                    "value": "\"SS\""
+                  },
+                  {
+                    "value": "\"ST\""
+                  },
+                  {
+                    "value": "\"SV\""
+                  },
+                  {
+                    "value": "\"SX\""
+                  },
+                  {
+                    "value": "\"SY\""
+                  },
+                  {
+                    "value": "\"SZ\""
+                  },
+                  {
+                    "value": "\"TA\""
+                  },
+                  {
+                    "value": "\"TC\""
+                  },
+                  {
+                    "value": "\"TD\""
+                  },
+                  {
+                    "value": "\"TG\""
+                  },
+                  {
+                    "value": "\"TH\""
+                  },
+                  {
+                    "value": "\"TJ\""
+                  },
+                  {
+                    "value": "\"TK\""
+                  },
+                  {
+                    "value": "\"TL\""
+                  },
+                  {
+                    "value": "\"TM\""
+                  },
+                  {
+                    "value": "\"TN\""
+                  },
+                  {
+                    "value": "\"TO\""
+                  },
+                  {
+                    "value": "\"TR\""
+                  },
+                  {
+                    "value": "\"TT\""
+                  },
+                  {
+                    "value": "\"TV\""
+                  },
+                  {
+                    "value": "\"TW\""
+                  },
+                  {
+                    "value": "\"TZ\""
+                  },
+                  {
+                    "value": "\"UA\""
+                  },
+                  {
+                    "value": "\"UG\""
+                  },
+                  {
+                    "value": "\"US\""
+                  },
+                  {
+                    "value": "\"UY\""
+                  },
+                  {
+                    "value": "\"UZ\""
+                  },
+                  {
+                    "value": "\"VA\""
+                  },
+                  {
+                    "value": "\"VC\""
+                  },
+                  {
+                    "value": "\"VE\""
+                  },
+                  {
+                    "value": "\"VG\""
+                  },
+                  {
+                    "value": "\"VI\""
+                  },
+                  {
+                    "value": "\"VN\""
+                  },
+                  {
+                    "value": "\"VU\""
+                  },
+                  {
+                    "value": "\"WF\""
+                  },
+                  {
+                    "value": "\"WS\""
+                  },
+                  {
+                    "value": "\"XK\""
+                  },
+                  {
+                    "value": "\"YE\""
+                  },
+                  {
+                    "value": "\"YT\""
+                  },
+                  {
+                    "value": "\"ZA\""
+                  },
+                  {
+                    "value": "\"ZM\""
+                  },
+                  {
+                    "value": "\"ZW\""
+                  }
+                ]
+              }
+            },
+            "description": "An array of countries to display at the top of the dropdown list.",
+            "defaultValue": null,
+            "parent": {
+              "name": "PhoneFieldProps",
+              "fileName": "src/components/PhoneField/PhoneField.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/PhoneField/PhoneField.types.ts"
+              }
+            ]
+          },
+          "whitelist": {
+            "name": "whitelist",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If true, user can input only phones from countries list.",
+            "defaultValue": null,
+            "parent": {
+              "name": "PhoneFieldProps",
+              "fileName": "src/components/PhoneField/PhoneField.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/PhoneField/PhoneField.types.ts"
+              }
+            ]
+          },
+          "getCountryFlag": {
+            "name": "getCountryFlag",
+            "required": false,
+            "type": {
+              "name": "(code: CountryCode | null) => ReactNode"
+            },
+            "description": "Used to determine the flag icon for a given country code.",
+            "defaultValue": null,
+            "parent": {
+              "name": "PhoneFieldProps",
+              "fileName": "src/components/PhoneField/PhoneField.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/PhoneField/PhoneField.types.ts"
+              }
+            ]
+          },
+          "getCountryDisplayName": {
+            "name": "getCountryDisplayName",
+            "required": false,
+            "type": {
+              "name": "(code: CountryCode) => string"
+            },
+            "description": "Used to determine the country display name for a given country code.",
+            "defaultValue": null,
+            "parent": {
+              "name": "PhoneFieldProps",
+              "fileName": "src/components/PhoneField/PhoneField.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/PhoneField/PhoneField.types.ts"
+              }
+            ]
+          },
+          "labelMenu": {
+            "name": "labelMenu",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Text for the menu button aria-label.",
+            "defaultValue": null,
+            "parent": {
+              "name": "PhoneFieldProps",
+              "fileName": "src/components/PhoneField/PhoneField.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/PhoneField/PhoneField.types.ts"
+              }
+            ]
+          },
+          "iconMenuArrow": {
+            "name": "iconMenuArrow",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Icon for the menu button drop down arrow.",
+            "defaultValue": null,
+            "parent": {
+              "name": "PhoneFieldProps",
+              "fileName": "src/components/PhoneField/PhoneField.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/PhoneField/PhoneField.types.ts"
+              }
+            ]
+          },
+          "MenuProps": {
+            "name": "MenuProps",
+            "required": false,
+            "type": {
+              "name": "Partial<Omit<AutocompleteMenuProps<any>, \"actions\" | \"options\" | \"getOptionLabel\" | \"getOptionValue\" | \"getOptionDisabled\" | \"groupBy\" | \"value\" | \"onChange\" | \"getDisplayValue\" | \"multiple\">>"
+            },
+            "description": "Props applied to the menu component.",
+            "defaultValue": null,
+            "parent": {
+              "name": "PhoneFieldProps",
+              "fileName": "src/components/PhoneField/PhoneField.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/PhoneField/PhoneField.types.ts"
+              }
+            ]
+          },
+          "onBeforeInput": {
+            "name": "onBeforeInput",
+            "required": false,
+            "type": {
+              "name": "(event: InputEvent) => void"
+            },
+            "description": "Callback fired when the value is about to be modified.",
+            "defaultValue": null,
+            "parent": {
+              "name": "PhoneFieldProps",
+              "fileName": "src/components/PhoneField/PhoneField.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/PhoneField/PhoneField.types.ts"
+              }
+            ]
+          },
+          "onInput": {
+            "name": "onInput",
+            "required": false,
+            "type": {
+              "name": "(event: Event) => void"
+            },
+            "description": "Callback fired when the value has been changed as a direct result of a user action.\nPhoneField uses this event in order to modify browser autocomplete.",
+            "defaultValue": null,
+            "parent": {
+              "name": "PhoneFieldProps",
+              "fileName": "src/components/PhoneField/PhoneField.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "src/components/PhoneField/PhoneField.types.ts"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Class applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextFieldProps",
+              "fileName": "src/components/TextField/TextField.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TextFieldProps",
+                "fileName": "src/components/TextField/TextField.types.ts"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Style applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextFieldProps",
+              "fileName": "src/components/TextField/TextField.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TextFieldProps",
+                "fileName": "src/components/TextField/TextField.types.ts"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Id of the input. The label, the helper text and the input are wired together with it.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextFieldProps",
+              "fileName": "src/components/TextField/TextField.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TextFieldProps",
+                "fileName": "src/components/TextField/TextField.types.ts"
+              }
+            ]
+          },
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Content of the label.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextFieldProps",
+              "fileName": "src/components/TextField/TextField.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TextFieldProps",
+                "fileName": "src/components/TextField/TextField.types.ts"
+              }
+            ]
+          },
+          "helperText": {
+            "name": "helperText",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Content of the helper text rendered below the field.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextFieldProps",
+              "fileName": "src/components/TextField/TextField.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TextFieldProps",
+                "fileName": "src/components/TextField/TextField.types.ts"
+              }
+            ]
+          },
+          "startAdornment": {
+            "name": "startAdornment",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Element rendered before the input. Wrap it in a `FormFieldAdornment` with `position=\"start\"`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextFieldProps",
+              "fileName": "src/components/TextField/TextField.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TextFieldProps",
+                "fileName": "src/components/TextField/TextField.types.ts"
+              }
+            ]
+          },
+          "endAdornment": {
+            "name": "endAdornment",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Element rendered after the input. Wrap it in a `FormFieldAdornment` with `position=\"end\"`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextFieldProps",
+              "fileName": "src/components/TextField/TextField.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TextFieldProps",
+                "fileName": "src/components/TextField/TextField.types.ts"
+              }
+            ]
+          },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"filled\" | \"outlined\" | \"outlined-notched\"",
+              "value": [
+                {
+                  "value": "\"filled\""
+                },
+                {
+                  "value": "\"outlined\""
+                },
+                {
+                  "value": "\"outlined-notched\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextFieldProps",
+              "fileName": "src/components/TextField/TextField.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TextFieldProps",
+                "fileName": "src/components/TextField/TextField.types.ts"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"1000\" | \"400\" | \"500\" | \"600\" | \"700\" | \"800\" | \"900\"",
+              "value": [
+                {
+                  "value": "\"1000\""
+                },
+                {
+                  "value": "\"400\""
+                },
+                {
+                  "value": "\"500\""
+                },
+                {
+                  "value": "\"600\""
+                },
+                {
+                  "value": "\"700\""
+                },
+                {
+                  "value": "\"800\""
+                },
+                {
+                  "value": "\"900\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextFieldProps",
+              "fileName": "src/components/TextField/TextField.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TextFieldProps",
+                "fileName": "src/components/TextField/TextField.types.ts"
+              }
+            ]
+          },
+          "required": {
+            "name": "required",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextFieldProps",
+              "fileName": "src/components/TextField/TextField.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TextFieldProps",
+                "fileName": "src/components/TextField/TextField.types.ts"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextFieldProps",
+              "fileName": "src/components/TextField/TextField.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TextFieldProps",
+                "fileName": "src/components/TextField/TextField.types.ts"
+              }
+            ]
+          },
+          "error": {
+            "name": "error",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextFieldProps",
+              "fileName": "src/components/TextField/TextField.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TextFieldProps",
+                "fileName": "src/components/TextField/TextField.types.ts"
+              }
+            ]
+          },
+          "fullWidth": {
+            "name": "fullWidth",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextFieldProps",
+              "fileName": "src/components/TextField/TextField.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TextFieldProps",
+                "fileName": "src/components/TextField/TextField.types.ts"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "string | number | readonly string[] | undefined"
+            },
+            "description": "Value of the input, which turns it into a controlled component. Omit it and pass `defaultValue` instead to keep the\ninput uncontrolled.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextFieldProps",
+              "fileName": "src/components/TextField/TextField.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TextFieldProps",
+                "fileName": "src/components/TextField/TextField.types.ts"
+              }
+            ]
+          },
+          "inputRef": {
+            "name": "inputRef",
+            "required": false,
+            "type": {
+              "name": "Ref<FormFieldInputElement> | undefined"
+            },
+            "description": "Ref forwarded to the input. The ref of the component itself points at the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextFieldProps",
+              "fileName": "src/components/TextField/TextField.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TextFieldProps",
+                "fileName": "src/components/TextField/TextField.types.ts"
+              }
+            ]
+          },
+          "multiline": {
+            "name": "multiline",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, a `textarea` that grows with its content is rendered instead of an `input`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "FormFieldInputProps",
+              "fileName": "src/components/FormField/FormFieldInput/FormFieldInput.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "FormFieldInputProps",
+                "fileName": "src/components/FormField/FormFieldInput/FormFieldInput.types.ts"
+              }
+            ]
+          },
+          "rows": {
+            "name": "rows",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Number of rows the textarea is tall before it starts to grow. Only applies together with `multiline`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "FormFieldInputProps",
+              "fileName": "src/components/FormField/FormFieldInput/FormFieldInput.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "FormFieldInputProps",
+                "fileName": "src/components/FormField/FormFieldInput/FormFieldInput.types.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "countries": {
+          "name": "countries",
+          "description": "An array of accepted countries.",
+          "type": {
+            "required": true,
+            "raw": "CountryCode[]",
+            "name": "array",
+            "value": {
+              "raw": "\"AC\" | \"AD\" | \"AE\" | \"AF\" | \"AG\" | \"AI\" | \"AL\" | \"AM\" | \"AO\" | \"AR\" | \"AS\" | \"AT\" | \"AU\" | \"AW\" | \"AX\" | \"AZ\" | \"BA\" | \"BB\" | \"BD\" | \"BE\" | \"BF\" | \"BG\" | \"BH\" | \"BI\" | \"BJ\" | \"BL\" | \"BM\" | \"BN\" | \"BO\" | \"BQ\" | \"BR\" | \"BS\" | \"BT\" | \"BW\" | \"BY\" | \"BZ\" | \"CA\" | \"CC\" | \"CD\" | \"CF\" | \"CG\" | \"CH\" | \"CI\" | \"CK\" | \"CL\" | \"CM\" | \"CN\" | \"CO\" | \"CR\" | \"CU\" | \"CV\" | \"CW\" | \"CX\" | \"CY\" | \"CZ\" | \"DE\" | \"DJ\" | \"DK\" | \"DM\" | \"DO\" | \"DZ\" | \"EC\" | \"EE\" | \"EG\" | \"EH\" | \"ER\" | \"ES\" | \"ET\" | \"FI\" | \"FJ\" | \"FK\" | \"FM\" | \"FO\" | \"FR\" | \"GA\" | \"GB\" | \"GD\" | \"GE\" | \"GF\" | \"GG\" | \"GH\" | \"GI\" | \"GL\" | \"GM\" | \"GN\" | \"GP\" | \"GQ\" | \"GR\" | \"GT\" | \"GU\" | \"GW\" | \"GY\" | \"HK\" | \"HN\" | \"HR\" | \"HT\" | \"HU\" | \"ID\" | \"IE\" | \"IL\" | \"IM\" | \"IN\" | \"IO\" | \"IQ\" | \"IR\" | \"IS\" | \"IT\" | \"JE\" | \"JM\" | \"JO\" | \"JP\" | \"KE\" | \"KG\" | \"KH\" | \"KI\" | \"KM\" | \"KN\" | \"KP\" | \"KR\" | \"KW\" | \"KY\" | \"KZ\" | \"LA\" | \"LB\" | \"LC\" | \"LI\" | \"LK\" | \"LR\" | \"LS\" | \"LT\" | \"LU\" | \"LV\" | \"LY\" | \"MA\" | \"MC\" | \"MD\" | \"ME\" | \"MF\" | \"MG\" | \"MH\" | \"MK\" | \"ML\" | \"MM\" | \"MN\" | \"MO\" | \"MP\" | \"MQ\" | \"MR\" | \"MS\" | \"MT\" | \"MU\" | \"MV\" | \"MW\" | \"MX\" | \"MY\" | \"MZ\" | \"NA\" | \"NC\" | \"NE\" | \"NF\" | \"NG\" | \"NI\" | \"NL\" | \"NO\" | \"NP\" | \"NR\" | \"NU\" | \"NZ\" | \"OM\" | \"PA\" | \"PE\" | \"PF\" | \"PG\" | \"PH\" | \"PK\" | \"PL\" | \"PM\" | \"PR\" | \"PS\" | \"PT\" | \"PW\" | \"PY\" | \"QA\" | \"RE\" | \"RO\" | \"RS\" | \"RU\" | \"RW\" | \"SA\" | \"SB\" | \"SC\" | \"SD\" | \"SE\" | \"SG\" | \"SH\" | \"SI\" | \"SJ\" | \"SK\" | \"SL\" | \"SM\" | \"SN\" | \"SO\" | \"SR\" | \"SS\" | \"ST\" | \"SV\" | \"SX\" | \"SY\" | \"SZ\" | \"TA\" | \"TC\" | \"TD\" | \"TG\" | \"TH\" | \"TJ\" | \"TK\" | \"TL\" | \"TM\" | \"TN\" | \"TO\" | \"TR\" | \"TT\" | \"TV\" | \"TW\" | \"TZ\" | \"UA\" | \"UG\" | \"US\" | \"UY\" | \"UZ\" | \"VA\" | \"VC\" | \"VE\" | \"VG\" | \"VI\" | \"VN\" | \"VU\" | \"WF\" | \"WS\" | \"XK\" | \"YE\" | \"YT\" | \"ZA\" | \"ZM\" | \"ZW\"",
+              "name": "enum",
+              "value": [
+                "AC",
+                "AD",
+                "AE",
+                "AF",
+                "AG",
+                "AI",
+                "AL",
+                "AM",
+                "AO",
+                "AR",
+                "AS",
+                "AT",
+                "AU",
+                "AW",
+                "AX",
+                "AZ",
+                "BA",
+                "BB",
+                "BD",
+                "BE",
+                "BF",
+                "BG",
+                "BH",
+                "BI",
+                "BJ",
+                "BL",
+                "BM",
+                "BN",
+                "BO",
+                "BQ",
+                "BR",
+                "BS",
+                "BT",
+                "BW",
+                "BY",
+                "BZ",
+                "CA",
+                "CC",
+                "CD",
+                "CF",
+                "CG",
+                "CH",
+                "CI",
+                "CK",
+                "CL",
+                "CM",
+                "CN",
+                "CO",
+                "CR",
+                "CU",
+                "CV",
+                "CW",
+                "CX",
+                "CY",
+                "CZ",
+                "DE",
+                "DJ",
+                "DK",
+                "DM",
+                "DO",
+                "DZ",
+                "EC",
+                "EE",
+                "EG",
+                "EH",
+                "ER",
+                "ES",
+                "ET",
+                "FI",
+                "FJ",
+                "FK",
+                "FM",
+                "FO",
+                "FR",
+                "GA",
+                "GB",
+                "GD",
+                "GE",
+                "GF",
+                "GG",
+                "GH",
+                "GI",
+                "GL",
+                "GM",
+                "GN",
+                "GP",
+                "GQ",
+                "GR",
+                "GT",
+                "GU",
+                "GW",
+                "GY",
+                "HK",
+                "HN",
+                "HR",
+                "HT",
+                "HU",
+                "ID",
+                "IE",
+                "IL",
+                "IM",
+                "IN",
+                "IO",
+                "IQ",
+                "IR",
+                "IS",
+                "IT",
+                "JE",
+                "JM",
+                "JO",
+                "JP",
+                "KE",
+                "KG",
+                "KH",
+                "KI",
+                "KM",
+                "KN",
+                "KP",
+                "KR",
+                "KW",
+                "KY",
+                "KZ",
+                "LA",
+                "LB",
+                "LC",
+                "LI",
+                "LK",
+                "LR",
+                "LS",
+                "LT",
+                "LU",
+                "LV",
+                "LY",
+                "MA",
+                "MC",
+                "MD",
+                "ME",
+                "MF",
+                "MG",
+                "MH",
+                "MK",
+                "ML",
+                "MM",
+                "MN",
+                "MO",
+                "MP",
+                "MQ",
+                "MR",
+                "MS",
+                "MT",
+                "MU",
+                "MV",
+                "MW",
+                "MX",
+                "MY",
+                "MZ",
+                "NA",
+                "NC",
+                "NE",
+                "NF",
+                "NG",
+                "NI",
+                "NL",
+                "NO",
+                "NP",
+                "NR",
+                "NU",
+                "NZ",
+                "OM",
+                "PA",
+                "PE",
+                "PF",
+                "PG",
+                "PH",
+                "PK",
+                "PL",
+                "PM",
+                "PR",
+                "PS",
+                "PT",
+                "PW",
+                "PY",
+                "QA",
+                "RE",
+                "RO",
+                "RS",
+                "RU",
+                "RW",
+                "SA",
+                "SB",
+                "SC",
+                "SD",
+                "SE",
+                "SG",
+                "SH",
+                "SI",
+                "SJ",
+                "SK",
+                "SL",
+                "SM",
+                "SN",
+                "SO",
+                "SR",
+                "SS",
+                "ST",
+                "SV",
+                "SX",
+                "SY",
+                "SZ",
+                "TA",
+                "TC",
+                "TD",
+                "TG",
+                "TH",
+                "TJ",
+                "TK",
+                "TL",
+                "TM",
+                "TN",
+                "TO",
+                "TR",
+                "TT",
+                "TV",
+                "TW",
+                "TZ",
+                "UA",
+                "UG",
+                "US",
+                "UY",
+                "UZ",
+                "VA",
+                "VC",
+                "VE",
+                "VG",
+                "VI",
+                "VN",
+                "VU",
+                "WF",
+                "WS",
+                "XK",
+                "YE",
+                "YT",
+                "ZA",
+                "ZM",
+                "ZW"
+              ]
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "CountryCode[]"
+            }
+          }
+        },
+        "defaultCountry": {
+          "name": "defaultCountry",
+          "description": "Country to select by default.",
+          "type": {
+            "required": false,
+            "raw": "\"AC\" | \"AD\" | \"AE\" | \"AF\" | \"AG\" | \"AI\" | \"AL\" | \"AM\" | \"AO\" | \"AR\" | \"AS\" | \"AT\" | \"AU\" | \"AW\" | \"AX\" | \"AZ\" | \"BA\" | \"BB\" | \"BD\" | \"BE\" | \"BF\" | \"BG\" | \"BH\" | \"BI\" | \"BJ\" | \"BL\" | \"BM\" | \"BN\" | \"BO\" | \"BQ\" | \"BR\" | \"BS\" | \"BT\" | \"BW\" | \"BY\" | \"BZ\" | \"CA\" | \"CC\" | \"CD\" | \"CF\" | \"CG\" | \"CH\" | \"CI\" | \"CK\" | \"CL\" | \"CM\" | \"CN\" | \"CO\" | \"CR\" | \"CU\" | \"CV\" | \"CW\" | \"CX\" | \"CY\" | \"CZ\" | \"DE\" | \"DJ\" | \"DK\" | \"DM\" | \"DO\" | \"DZ\" | \"EC\" | \"EE\" | \"EG\" | \"EH\" | \"ER\" | \"ES\" | \"ET\" | \"FI\" | \"FJ\" | \"FK\" | \"FM\" | \"FO\" | \"FR\" | \"GA\" | \"GB\" | \"GD\" | \"GE\" | \"GF\" | \"GG\" | \"GH\" | \"GI\" | \"GL\" | \"GM\" | \"GN\" | \"GP\" | \"GQ\" | \"GR\" | \"GT\" | \"GU\" | \"GW\" | \"GY\" | \"HK\" | \"HN\" | \"HR\" | \"HT\" | \"HU\" | \"ID\" | \"IE\" | \"IL\" | \"IM\" | \"IN\" | \"IO\" | \"IQ\" | \"IR\" | \"IS\" | \"IT\" | \"JE\" | \"JM\" | \"JO\" | \"JP\" | \"KE\" | \"KG\" | \"KH\" | \"KI\" | \"KM\" | \"KN\" | \"KP\" | \"KR\" | \"KW\" | \"KY\" | \"KZ\" | \"LA\" | \"LB\" | \"LC\" | \"LI\" | \"LK\" | \"LR\" | \"LS\" | \"LT\" | \"LU\" | \"LV\" | \"LY\" | \"MA\" | \"MC\" | \"MD\" | \"ME\" | \"MF\" | \"MG\" | \"MH\" | \"MK\" | \"ML\" | \"MM\" | \"MN\" | \"MO\" | \"MP\" | \"MQ\" | \"MR\" | \"MS\" | \"MT\" | \"MU\" | \"MV\" | \"MW\" | \"MX\" | \"MY\" | \"MZ\" | \"NA\" | \"NC\" | \"NE\" | \"NF\" | \"NG\" | \"NI\" | \"NL\" | \"NO\" | \"NP\" | \"NR\" | \"NU\" | \"NZ\" | \"OM\" | \"PA\" | \"PE\" | \"PF\" | \"PG\" | \"PH\" | \"PK\" | \"PL\" | \"PM\" | \"PR\" | \"PS\" | \"PT\" | \"PW\" | \"PY\" | \"QA\" | \"RE\" | \"RO\" | \"RS\" | \"RU\" | \"RW\" | \"SA\" | \"SB\" | \"SC\" | \"SD\" | \"SE\" | \"SG\" | \"SH\" | \"SI\" | \"SJ\" | \"SK\" | \"SL\" | \"SM\" | \"SN\" | \"SO\" | \"SR\" | \"SS\" | \"ST\" | \"SV\" | \"SX\" | \"SY\" | \"SZ\" | \"TA\" | \"TC\" | \"TD\" | \"TG\" | \"TH\" | \"TJ\" | \"TK\" | \"TL\" | \"TM\" | \"TN\" | \"TO\" | \"TR\" | \"TT\" | \"TV\" | \"TW\" | \"TZ\" | \"UA\" | \"UG\" | \"US\" | \"UY\" | \"UZ\" | \"VA\" | \"VC\" | \"VE\" | \"VG\" | \"VI\" | \"VN\" | \"VU\" | \"WF\" | \"WS\" | \"XK\" | \"YE\" | \"YT\" | \"ZA\" | \"ZM\" | \"ZW\"",
+            "name": "enum",
+            "value": [
+              "AC",
+              "AD",
+              "AE",
+              "AF",
+              "AG",
+              "AI",
+              "AL",
+              "AM",
+              "AO",
+              "AR",
+              "AS",
+              "AT",
+              "AU",
+              "AW",
+              "AX",
+              "AZ",
+              "BA",
+              "BB",
+              "BD",
+              "BE",
+              "BF",
+              "BG",
+              "BH",
+              "BI",
+              "BJ",
+              "BL",
+              "BM",
+              "BN",
+              "BO",
+              "BQ",
+              "BR",
+              "BS",
+              "BT",
+              "BW",
+              "BY",
+              "BZ",
+              "CA",
+              "CC",
+              "CD",
+              "CF",
+              "CG",
+              "CH",
+              "CI",
+              "CK",
+              "CL",
+              "CM",
+              "CN",
+              "CO",
+              "CR",
+              "CU",
+              "CV",
+              "CW",
+              "CX",
+              "CY",
+              "CZ",
+              "DE",
+              "DJ",
+              "DK",
+              "DM",
+              "DO",
+              "DZ",
+              "EC",
+              "EE",
+              "EG",
+              "EH",
+              "ER",
+              "ES",
+              "ET",
+              "FI",
+              "FJ",
+              "FK",
+              "FM",
+              "FO",
+              "FR",
+              "GA",
+              "GB",
+              "GD",
+              "GE",
+              "GF",
+              "GG",
+              "GH",
+              "GI",
+              "GL",
+              "GM",
+              "GN",
+              "GP",
+              "GQ",
+              "GR",
+              "GT",
+              "GU",
+              "GW",
+              "GY",
+              "HK",
+              "HN",
+              "HR",
+              "HT",
+              "HU",
+              "ID",
+              "IE",
+              "IL",
+              "IM",
+              "IN",
+              "IO",
+              "IQ",
+              "IR",
+              "IS",
+              "IT",
+              "JE",
+              "JM",
+              "JO",
+              "JP",
+              "KE",
+              "KG",
+              "KH",
+              "KI",
+              "KM",
+              "KN",
+              "KP",
+              "KR",
+              "KW",
+              "KY",
+              "KZ",
+              "LA",
+              "LB",
+              "LC",
+              "LI",
+              "LK",
+              "LR",
+              "LS",
+              "LT",
+              "LU",
+              "LV",
+              "LY",
+              "MA",
+              "MC",
+              "MD",
+              "ME",
+              "MF",
+              "MG",
+              "MH",
+              "MK",
+              "ML",
+              "MM",
+              "MN",
+              "MO",
+              "MP",
+              "MQ",
+              "MR",
+              "MS",
+              "MT",
+              "MU",
+              "MV",
+              "MW",
+              "MX",
+              "MY",
+              "MZ",
+              "NA",
+              "NC",
+              "NE",
+              "NF",
+              "NG",
+              "NI",
+              "NL",
+              "NO",
+              "NP",
+              "NR",
+              "NU",
+              "NZ",
+              "OM",
+              "PA",
+              "PE",
+              "PF",
+              "PG",
+              "PH",
+              "PK",
+              "PL",
+              "PM",
+              "PR",
+              "PS",
+              "PT",
+              "PW",
+              "PY",
+              "QA",
+              "RE",
+              "RO",
+              "RS",
+              "RU",
+              "RW",
+              "SA",
+              "SB",
+              "SC",
+              "SD",
+              "SE",
+              "SG",
+              "SH",
+              "SI",
+              "SJ",
+              "SK",
+              "SL",
+              "SM",
+              "SN",
+              "SO",
+              "SR",
+              "SS",
+              "ST",
+              "SV",
+              "SX",
+              "SY",
+              "SZ",
+              "TA",
+              "TC",
+              "TD",
+              "TG",
+              "TH",
+              "TJ",
+              "TK",
+              "TL",
+              "TM",
+              "TN",
+              "TO",
+              "TR",
+              "TT",
+              "TV",
+              "TW",
+              "TZ",
+              "UA",
+              "UG",
+              "US",
+              "UY",
+              "UZ",
+              "VA",
+              "VC",
+              "VE",
+              "VG",
+              "VI",
+              "VN",
+              "VU",
+              "WF",
+              "WS",
+              "XK",
+              "YE",
+              "YT",
+              "ZA",
+              "ZM",
+              "ZW"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"AC\" | \"AD\" | \"AE\" | \"AF\" | \"AG\" | \"AI\" | \"AL\" | \"AM\" | \"AO\" | \"AR\" | \"AS\" | \"AT\" | \"AU\" | \"AW\" | \"AX\" | \"AZ\" | \"BA\" | \"BB\" | \"BD\" | \"BE\" | \"BF\" | \"BG\" | \"BH\" | \"BI\" | \"BJ\" | \"BL\" | \"BM\" | \"BN\" | \"BO\" | \"BQ\" | \"BR\" | \"BS\" | \"BT\" | \"BW\" | \"BY\" | \"BZ\" | \"CA\" | \"CC\" | \"CD\" | \"CF\" | \"CG\" | \"CH\" | \"CI\" | \"CK\" | \"CL\" | \"CM\" | \"CN\" | \"CO\" | \"CR\" | \"CU\" | \"CV\" | \"CW\" | \"CX\" | \"CY\" | \"CZ\" | \"DE\" | \"DJ\" | \"DK\" | \"DM\" | \"DO\" | \"DZ\" | \"EC\" | \"EE\" | \"EG\" | \"EH\" | \"ER\" | \"ES\" | \"ET\" | \"FI\" | \"FJ\" | \"FK\" | \"FM\" | \"FO\" | \"FR\" | \"GA\" | \"GB\" | \"GD\" | \"GE\" | \"GF\" | \"GG\" | \"GH\" | \"GI\" | \"GL\" | \"GM\" | \"GN\" | \"GP\" | \"GQ\" | \"GR\" | \"GT\" | \"GU\" | \"GW\" | \"GY\" | \"HK\" | \"HN\" | \"HR\" | \"HT\" | \"HU\" | \"ID\" | \"IE\" | \"IL\" | \"IM\" | \"IN\" | \"IO\" | \"IQ\" | \"IR\" | \"IS\" | \"IT\" | \"JE\" | \"JM\" | \"JO\" | \"JP\" | \"KE\" | \"KG\" | \"KH\" | \"KI\" | \"KM\" | \"KN\" | \"KP\" | \"KR\" | \"KW\" | \"KY\" | \"KZ\" | \"LA\" | \"LB\" | \"LC\" | \"LI\" | \"LK\" | \"LR\" | \"LS\" | \"LT\" | \"LU\" | \"LV\" | \"LY\" | \"MA\" | \"MC\" | \"MD\" | \"ME\" | \"MF\" | \"MG\" | \"MH\" | \"MK\" | \"ML\" | \"MM\" | \"MN\" | \"MO\" | \"MP\" | \"MQ\" | \"MR\" | \"MS\" | \"MT\" | \"MU\" | \"MV\" | \"MW\" | \"MX\" | \"MY\" | \"MZ\" | \"NA\" | \"NC\" | \"NE\" | \"NF\" | \"NG\" | \"NI\" | \"NL\" | \"NO\" | \"NP\" | \"NR\" | \"NU\" | \"NZ\" | \"OM\" | \"PA\" | \"PE\" | \"PF\" | \"PG\" | \"PH\" | \"PK\" | \"PL\" | \"PM\" | \"PR\" | \"PS\" | \"PT\" | \"PW\" | \"PY\" | \"QA\" | \"RE\" | \"RO\" | \"RS\" | \"RU\" | \"RW\" | \"SA\" | \"SB\" | \"SC\" | \"SD\" | \"SE\" | \"SG\" | \"SH\" | \"SI\" | \"SJ\" | \"SK\" | \"SL\" | \"SM\" | \"SN\" | \"SO\" | \"SR\" | \"SS\" | \"ST\" | \"SV\" | \"SX\" | \"SY\" | \"SZ\" | \"TA\" | \"TC\" | \"TD\" | \"TG\" | \"TH\" | \"TJ\" | \"TK\" | \"TL\" | \"TM\" | \"TN\" | \"TO\" | \"TR\" | \"TT\" | \"TV\" | \"TW\" | \"TZ\" | \"UA\" | \"UG\" | \"US\" | \"UY\" | \"UZ\" | \"VA\" | \"VC\" | \"VE\" | \"VG\" | \"VI\" | \"VN\" | \"VU\" | \"WF\" | \"WS\" | \"XK\" | \"YE\" | \"YT\" | \"ZA\" | \"ZM\" | \"ZW\""
+            }
+          }
+        },
+        "preferredCountries": {
+          "name": "preferredCountries",
+          "description": "An array of countries to display at the top of the dropdown list.",
+          "type": {
+            "required": false,
+            "raw": "CountryCode[]",
+            "name": "array",
+            "value": {
+              "raw": "\"AC\" | \"AD\" | \"AE\" | \"AF\" | \"AG\" | \"AI\" | \"AL\" | \"AM\" | \"AO\" | \"AR\" | \"AS\" | \"AT\" | \"AU\" | \"AW\" | \"AX\" | \"AZ\" | \"BA\" | \"BB\" | \"BD\" | \"BE\" | \"BF\" | \"BG\" | \"BH\" | \"BI\" | \"BJ\" | \"BL\" | \"BM\" | \"BN\" | \"BO\" | \"BQ\" | \"BR\" | \"BS\" | \"BT\" | \"BW\" | \"BY\" | \"BZ\" | \"CA\" | \"CC\" | \"CD\" | \"CF\" | \"CG\" | \"CH\" | \"CI\" | \"CK\" | \"CL\" | \"CM\" | \"CN\" | \"CO\" | \"CR\" | \"CU\" | \"CV\" | \"CW\" | \"CX\" | \"CY\" | \"CZ\" | \"DE\" | \"DJ\" | \"DK\" | \"DM\" | \"DO\" | \"DZ\" | \"EC\" | \"EE\" | \"EG\" | \"EH\" | \"ER\" | \"ES\" | \"ET\" | \"FI\" | \"FJ\" | \"FK\" | \"FM\" | \"FO\" | \"FR\" | \"GA\" | \"GB\" | \"GD\" | \"GE\" | \"GF\" | \"GG\" | \"GH\" | \"GI\" | \"GL\" | \"GM\" | \"GN\" | \"GP\" | \"GQ\" | \"GR\" | \"GT\" | \"GU\" | \"GW\" | \"GY\" | \"HK\" | \"HN\" | \"HR\" | \"HT\" | \"HU\" | \"ID\" | \"IE\" | \"IL\" | \"IM\" | \"IN\" | \"IO\" | \"IQ\" | \"IR\" | \"IS\" | \"IT\" | \"JE\" | \"JM\" | \"JO\" | \"JP\" | \"KE\" | \"KG\" | \"KH\" | \"KI\" | \"KM\" | \"KN\" | \"KP\" | \"KR\" | \"KW\" | \"KY\" | \"KZ\" | \"LA\" | \"LB\" | \"LC\" | \"LI\" | \"LK\" | \"LR\" | \"LS\" | \"LT\" | \"LU\" | \"LV\" | \"LY\" | \"MA\" | \"MC\" | \"MD\" | \"ME\" | \"MF\" | \"MG\" | \"MH\" | \"MK\" | \"ML\" | \"MM\" | \"MN\" | \"MO\" | \"MP\" | \"MQ\" | \"MR\" | \"MS\" | \"MT\" | \"MU\" | \"MV\" | \"MW\" | \"MX\" | \"MY\" | \"MZ\" | \"NA\" | \"NC\" | \"NE\" | \"NF\" | \"NG\" | \"NI\" | \"NL\" | \"NO\" | \"NP\" | \"NR\" | \"NU\" | \"NZ\" | \"OM\" | \"PA\" | \"PE\" | \"PF\" | \"PG\" | \"PH\" | \"PK\" | \"PL\" | \"PM\" | \"PR\" | \"PS\" | \"PT\" | \"PW\" | \"PY\" | \"QA\" | \"RE\" | \"RO\" | \"RS\" | \"RU\" | \"RW\" | \"SA\" | \"SB\" | \"SC\" | \"SD\" | \"SE\" | \"SG\" | \"SH\" | \"SI\" | \"SJ\" | \"SK\" | \"SL\" | \"SM\" | \"SN\" | \"SO\" | \"SR\" | \"SS\" | \"ST\" | \"SV\" | \"SX\" | \"SY\" | \"SZ\" | \"TA\" | \"TC\" | \"TD\" | \"TG\" | \"TH\" | \"TJ\" | \"TK\" | \"TL\" | \"TM\" | \"TN\" | \"TO\" | \"TR\" | \"TT\" | \"TV\" | \"TW\" | \"TZ\" | \"UA\" | \"UG\" | \"US\" | \"UY\" | \"UZ\" | \"VA\" | \"VC\" | \"VE\" | \"VG\" | \"VI\" | \"VN\" | \"VU\" | \"WF\" | \"WS\" | \"XK\" | \"YE\" | \"YT\" | \"ZA\" | \"ZM\" | \"ZW\"",
+              "name": "enum",
+              "value": [
+                "AC",
+                "AD",
+                "AE",
+                "AF",
+                "AG",
+                "AI",
+                "AL",
+                "AM",
+                "AO",
+                "AR",
+                "AS",
+                "AT",
+                "AU",
+                "AW",
+                "AX",
+                "AZ",
+                "BA",
+                "BB",
+                "BD",
+                "BE",
+                "BF",
+                "BG",
+                "BH",
+                "BI",
+                "BJ",
+                "BL",
+                "BM",
+                "BN",
+                "BO",
+                "BQ",
+                "BR",
+                "BS",
+                "BT",
+                "BW",
+                "BY",
+                "BZ",
+                "CA",
+                "CC",
+                "CD",
+                "CF",
+                "CG",
+                "CH",
+                "CI",
+                "CK",
+                "CL",
+                "CM",
+                "CN",
+                "CO",
+                "CR",
+                "CU",
+                "CV",
+                "CW",
+                "CX",
+                "CY",
+                "CZ",
+                "DE",
+                "DJ",
+                "DK",
+                "DM",
+                "DO",
+                "DZ",
+                "EC",
+                "EE",
+                "EG",
+                "EH",
+                "ER",
+                "ES",
+                "ET",
+                "FI",
+                "FJ",
+                "FK",
+                "FM",
+                "FO",
+                "FR",
+                "GA",
+                "GB",
+                "GD",
+                "GE",
+                "GF",
+                "GG",
+                "GH",
+                "GI",
+                "GL",
+                "GM",
+                "GN",
+                "GP",
+                "GQ",
+                "GR",
+                "GT",
+                "GU",
+                "GW",
+                "GY",
+                "HK",
+                "HN",
+                "HR",
+                "HT",
+                "HU",
+                "ID",
+                "IE",
+                "IL",
+                "IM",
+                "IN",
+                "IO",
+                "IQ",
+                "IR",
+                "IS",
+                "IT",
+                "JE",
+                "JM",
+                "JO",
+                "JP",
+                "KE",
+                "KG",
+                "KH",
+                "KI",
+                "KM",
+                "KN",
+                "KP",
+                "KR",
+                "KW",
+                "KY",
+                "KZ",
+                "LA",
+                "LB",
+                "LC",
+                "LI",
+                "LK",
+                "LR",
+                "LS",
+                "LT",
+                "LU",
+                "LV",
+                "LY",
+                "MA",
+                "MC",
+                "MD",
+                "ME",
+                "MF",
+                "MG",
+                "MH",
+                "MK",
+                "ML",
+                "MM",
+                "MN",
+                "MO",
+                "MP",
+                "MQ",
+                "MR",
+                "MS",
+                "MT",
+                "MU",
+                "MV",
+                "MW",
+                "MX",
+                "MY",
+                "MZ",
+                "NA",
+                "NC",
+                "NE",
+                "NF",
+                "NG",
+                "NI",
+                "NL",
+                "NO",
+                "NP",
+                "NR",
+                "NU",
+                "NZ",
+                "OM",
+                "PA",
+                "PE",
+                "PF",
+                "PG",
+                "PH",
+                "PK",
+                "PL",
+                "PM",
+                "PR",
+                "PS",
+                "PT",
+                "PW",
+                "PY",
+                "QA",
+                "RE",
+                "RO",
+                "RS",
+                "RU",
+                "RW",
+                "SA",
+                "SB",
+                "SC",
+                "SD",
+                "SE",
+                "SG",
+                "SH",
+                "SI",
+                "SJ",
+                "SK",
+                "SL",
+                "SM",
+                "SN",
+                "SO",
+                "SR",
+                "SS",
+                "ST",
+                "SV",
+                "SX",
+                "SY",
+                "SZ",
+                "TA",
+                "TC",
+                "TD",
+                "TG",
+                "TH",
+                "TJ",
+                "TK",
+                "TL",
+                "TM",
+                "TN",
+                "TO",
+                "TR",
+                "TT",
+                "TV",
+                "TW",
+                "TZ",
+                "UA",
+                "UG",
+                "US",
+                "UY",
+                "UZ",
+                "VA",
+                "VC",
+                "VE",
+                "VG",
+                "VI",
+                "VN",
+                "VU",
+                "WF",
+                "WS",
+                "XK",
+                "YE",
+                "YT",
+                "ZA",
+                "ZM",
+                "ZW"
+              ]
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "CountryCode[]"
+            }
+          }
+        },
+        "whitelist": {
+          "name": "whitelist",
+          "description": "If true, user can input only phones from countries list.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "getCountryFlag": {
+          "name": "getCountryFlag",
+          "description": "Used to determine the flag icon for a given country code.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(code: CountryCode | null) => ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "(code: CountryCode | null) => ReactNode"
+            }
+          }
+        },
+        "getCountryDisplayName": {
+          "name": "getCountryDisplayName",
+          "description": "Used to determine the country display name for a given country code.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(code: CountryCode) => string"
+          },
+          "table": {
+            "type": {
+              "summary": "(code: CountryCode) => string"
+            }
+          }
+        },
+        "labelMenu": {
+          "name": "labelMenu",
+          "description": "Text for the menu button aria-label.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "iconMenuArrow": {
+          "name": "iconMenuArrow",
+          "description": "Icon for the menu button drop down arrow.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "MenuProps": {
+          "name": "MenuProps",
+          "description": "Props applied to the menu component.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Partial<Omit<AutocompleteMenuProps<any>, \"actions\" | \"options\" | \"getOptionLabel\" | \"getOptionValue\" | \"getOptionDisabled\" | \"groupBy\" | \"value\" | \"onChange\" | \"getDisplayValue\" | \"multiple\">>"
+          },
+          "table": {
+            "type": {
+              "summary": "Partial<Omit<AutocompleteMenuProps<any>, \"actions\" | \"options\" | \"getOptionLabel\" | \"getOptionValue\" | \"getOptionDisabled\" | \"groupBy\" | \"value\" | \"onChange\" | \"getDisplayValue\" | \"multiple\">>"
+            }
+          }
+        },
+        "onBeforeInput": {
+          "name": "onBeforeInput",
+          "description": "Callback fired when the value is about to be modified.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(event: InputEvent) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: InputEvent) => void"
+            }
+          }
+        },
+        "onInput": {
+          "name": "onInput",
+          "description": "Callback fired when the value has been changed as a direct result of a user action.\nPhoneField uses this event in order to modify browser autocomplete.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(event: Event) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: Event) => void"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "Class applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Style applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "Id of the input. The label, the helper text and the input are wired together with it.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "description": "Content of the label.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "helperText": {
+          "name": "helperText",
+          "description": "Content of the helper text rendered below the field.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "startAdornment": {
+          "name": "startAdornment",
+          "description": "Element rendered before the input. Wrap it in a `FormFieldAdornment` with `position=\"start\"`.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "endAdornment": {
+          "name": "endAdornment",
+          "description": "Element rendered after the input. Wrap it in a `FormFieldAdornment` with `position=\"end\"`.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"filled\" | \"outlined\" | \"outlined-notched\"",
+            "name": "enum",
+            "value": [
+              "filled",
+              "outlined",
+              "outlined-notched"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"filled\" | \"outlined\" | \"outlined-notched\""
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"1000\" | \"400\" | \"500\" | \"600\" | \"700\" | \"800\" | \"900\"",
+            "name": "enum",
+            "value": [
+              "1000",
+              "400",
+              "500",
+              "600",
+              "700",
+              "800",
+              "900"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"1000\" | \"400\" | \"500\" | \"600\" | \"700\" | \"800\" | \"900\""
+            }
+          }
+        },
+        "required": {
+          "name": "required",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "error": {
+          "name": "error",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "fullWidth": {
+          "name": "fullWidth",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "Value of the input, which turns it into a controlled component. Omit it and pass `defaultValue` instead to keep the\ninput uncontrolled.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | number | readonly string[] | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | number | readonly string[] | undefined"
+            }
+          }
+        },
+        "inputRef": {
+          "name": "inputRef",
+          "description": "Ref forwarded to the input. The ref of the component itself points at the root element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Ref<FormFieldInputElement> | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Ref<FormFieldInputElement> | undefined"
+            }
+          }
+        },
+        "multiline": {
+          "name": "multiline",
+          "description": "If `true`, a `textarea` that grows with its content is rendered instead of an `input`.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "rows": {
+          "name": "rows",
+          "description": "Number of rows the textarea is tall before it starts to grow. Only applies together with `multiline`.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        }
+      }
+    }
+  }
+}

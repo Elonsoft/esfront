@@ -1,0 +1,21 @@
+{
+  "components": {
+    "components-button": {
+      "id": "components-button",
+      "name": "Button",
+      "path": "./src/components/Button/Button.stories.tsx",
+      "import": "import { Button, IconChevronDownLineW400 } from '@esfront/react';",
+      "stories": {
+        "components-button--demo": {
+          "id": "components-button--demo",
+          "name": "Demo",
+          "snippet": "const Demo = (\n  { TouchRipplePropsCenter, TouchRipplePropsPressGrowDuration, TouchRipplePropsMinimumPressDuration, ...args },\n  context\n) => {\n  const text = getText(context);\n  const icon =\n    args.size === '100' ? (\n      <IconChevronDownLineW400 size=\"12px\" />\n    ) : args.size === '200' ? (\n      <IconChevronDownLineW400 size=\"16px\" />\n    ) : args.size === '300' ? (\n      <IconChevronDownLineW400 size=\"20px\" />\n    ) : (\n      <IconChevronDownLineW400 />\n    );\n\n  const backgroundColor = args.color === 'mono-b' || args.color === 'white' ? 'var(--es-mono-a-a800)' : undefined;\n\n  const props = {\n    ...args,\n    TouchRippleProps: {\n      center: TouchRipplePropsCenter,\n      pressGrowDuration: TouchRipplePropsPressGrowDuration,\n      minimumPressDuration: TouchRipplePropsMinimumPressDuration,\n    },\n  };\n\n  return (\n    <div\n      style={{\n        display: 'grid',\n        gap: '16px',\n        gridAutoFlow: 'column',\n        justifyContent: 'flex-start',\n        marginBottom: '16px',\n        padding: '10px 0px 10px 10px',\n        backgroundColor,\n      }}\n    >\n      <Button {...props}>{text}</Button>\n      <Button {...props} endIcon={icon} startIcon={icon}>\n        {text}\n      </Button>\n      <Button {...props}>{icon}</Button>\n    </div>\n  );\n};",
+          "template": [
+            "const Demo = (\n  { TouchRipplePropsCenter, TouchRipplePropsPressGrowDuration, TouchRipplePropsMinimumPressDuration, ...args },\n  context\n) => {\n  const text = getText(context);\n  const icon =\n    args.size === '100' ? (\n      <IconChevronDownLineW400 size=\"12px\" />\n    ) : args.size === '200' ? (\n      <IconChevronDownLineW400 size=\"16px\" />\n    ) : args.size === '300' ? (\n      <IconChevronDownLineW400 size=\"20px\" />\n    ) : (\n      <IconChevronDownLineW400 />\n    );\n\n  const backgroundColor = args.color === 'mono-b' || args.color === 'white' ? 'var(--es-mono-a-a800)' : undefined;\n\n  const props = {\n    ...args,\n    TouchRippleProps: {\n      center: TouchRipplePropsCenter,\n      pressGrowDuration: TouchRipplePropsPressGrowDuration,\n      minimumPressDuration: TouchRipplePropsMinimumPressDuration,\n    },\n  };\n\n  return (\n    <div\n      style={{\n        display: 'grid',\n        gap: '16px',\n        gridAutoFlow: 'column',\n        justifyContent: 'flex-start',\n        marginBottom: '16px',\n        padding: '10px 0px 10px 10px',\n        backgroundColor,\n      }}\n    >\n      <Button {...props}>{text}</Button>\n      <Button {...props} endIcon={icon} startIcon={icon}>\n        {text}\n      </Button>\n      <Button {...props}>{icon}</Button>\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

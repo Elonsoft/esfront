@@ -1,0 +1,20 @@
+{
+  "components": {
+    "hooks-usegeolocation": {
+      "id": "hooks-usegeolocation",
+      "name": "useGeolocation",
+      "path": "./src/hooks/useGeolocation/useGeolocation.stories.tsx",
+      "stories": {
+        "hooks-usegeolocation--demo": {
+          "id": "hooks-usegeolocation--demo",
+          "name": "Demo",
+          "snippet": "const Demo = function Render() {\n  const { position, error, loading } = useGeolocation();\n\n  return (\n    <div className=\"body100\">\n      {!!loading && <div>Loading...</div>}\n      {!!position && (\n        <>\n          <div>Latitude: {position.coords.latitude}</div>\n          <div>Longitude: {position.coords.longitude}</div>\n        </>\n      )}\n      {!!error && <div>Error: {error.message}</div>}\n    </div>\n  );\n};",
+          "template": [
+            "const Demo = function Render() {\n  const { position, error, loading } = useGeolocation();\n\n  return (\n    <div className=\"body100\">\n      {!!loading && <div>Loading...</div>}\n      {!!position && (\n        <>\n          <div>Latitude: {position.coords.latitude}</div>\n          <div>Longitude: {position.coords.longitude}</div>\n        </>\n      )}\n      {!!error && <div>Error: {error.message}</div>}\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

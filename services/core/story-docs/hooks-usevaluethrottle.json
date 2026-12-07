@@ -1,0 +1,21 @@
+{
+  "components": {
+    "hooks-usevaluethrottle": {
+      "id": "hooks-usevaluethrottle",
+      "name": "useValueThrottle",
+      "path": "./src/hooks/useValueThrottle/useValueThrottle.stories.tsx",
+      "import": "import { TextField } from '@esfront/react';",
+      "stories": {
+        "hooks-usevaluethrottle--demo": {
+          "id": "hooks-usevaluethrottle--demo",
+          "name": "Demo",
+          "snippet": "const Demo = function Render() {\n  const [value, setValue] = useState('');\n\n  const throttledValue = useValueThrottle(value, 1000);\n\n  return (\n    <div>\n      <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', maxWidth: '320px' }}>\n        <TextField\n          fullWidth\n          label=\"Value\"\n          size=\"500\"\n          value={value}\n          onChange={(event) => setValue(event.target.value)}\n        />\n      </div>\n\n      <div className=\"body200 mt-8\">Value: {value}</div>\n\n      <div className=\"body200 mt-8\">Throttled value: {throttledValue}</div>\n    </div>\n  );\n};",
+          "template": [
+            "const Demo = function Render() {\n  const [value, setValue] = useState('');\n\n  const throttledValue = useValueThrottle(value, 1000);\n\n  return (\n    <div>\n      <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', maxWidth: '320px' }}>\n        <TextField\n          fullWidth\n          label=\"Value\"\n          size=\"500\"\n          value={value}\n          onChange={(event) => setValue(event.target.value)}\n        />\n      </div>\n\n      <div className=\"body200 mt-8\">Value: {value}</div>\n\n      <div className=\"body200 mt-8\">Throttled value: {throttledValue}</div>\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,138 @@
+{
+  "components": {
+    "components-avatar": {
+      "id": "components-avatar",
+      "name": "Avatar",
+      "path": "./src/components/Avatar/Avatar.stories.tsx",
+      "import": "import { Avatar, IconAccountFillW500Lc, IconAccountRoundedFillW500Lc } from '@esfront/react';",
+      "stories": {
+        "components-avatar--demo": {
+          "id": "components-avatar--demo",
+          "name": "Demo",
+          "snippet": "const Demo = ({ children, src, ...args }) => {\n  return (\n    <div className=\"flex flex-col gap-12\">\n      <Avatar src=\"./avatar/6.png\" size={40} variant=\"square\" outlined>\n        {children}\n      </Avatar>\n      <Avatar src=\"./avatar/6.png\" size={40} variant=\"square\" outlined>{children}</Avatar>\n      <Avatar src=\"./avatar/6.png\" size={40} variant=\"square\" outlined>\n        {args.variant === 'circle' ? <IconAccountRoundedFillW500Lc /> : <IconAccountFillW500Lc />}\n      </Avatar>\n    </div>\n  );\n};",
+          "template": [
+            "const Demo = ({ children, src, ...args }) => {\n  return (\n    <div className=\"flex flex-col gap-12\">\n      <Avatar",
+            {
+              "kind": "attr",
+              "arg": "src",
+              "text": " src=\"./avatar/6.png\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={40}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"square\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "outlined",
+              "text": " outlined",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "src",
+                "size",
+                "variant",
+                "outlined",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n        {children}\n      </Avatar>\n      <Avatar",
+            {
+              "kind": "attr",
+              "arg": "src",
+              "text": " src=\"./avatar/6.png\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={40}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"square\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "outlined",
+              "text": " outlined",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "src",
+                "size",
+                "variant",
+                "outlined",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">{children}</Avatar>\n      <Avatar",
+            {
+              "kind": "attr",
+              "arg": "src",
+              "text": " src=\"./avatar/6.png\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={40}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"square\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "outlined",
+              "text": " outlined",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "src",
+                "size",
+                "variant",
+                "outlined",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n        {args.variant === 'circle' ? <IconAccountRoundedFillW500Lc /> : <IconAccountFillW500Lc />}\n      </Avatar>\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

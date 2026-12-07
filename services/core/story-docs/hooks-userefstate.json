@@ -1,0 +1,20 @@
+{
+  "components": {
+    "hooks-userefstate": {
+      "id": "hooks-userefstate",
+      "name": "useRefState",
+      "path": "./src/hooks/useRefState/useRefState.stories.tsx",
+      "stories": {
+        "hooks-userefstate--demo": {
+          "id": "hooks-userefstate--demo",
+          "name": "Demo",
+          "snippet": "const Demo = function Render() {\n  const [isMounted, setMounted] = useState(false);\n  const [width, setWidth] = useState(0);\n\n  // A plain `useRef` would not work here: the box is mounted after the first render, and writing\n  // to a ref does not re-render, so `useResizeObserver` would never pick the node up.\n  const [box, setBox] = useRefState<HTMLDivElement>();\n\n  useResizeObserver(box, (entries) => {\n    setWidth(entries[0].target.clientWidth);\n  });\n\n  return (\n    <div className=\"flex flex-col gap-16\" style={{ alignItems: 'flex-start' }}>\n      <label className=\"body100 flex gap-8\">\n        <input checked={isMounted} type=\"checkbox\" onChange={() => setMounted((value) => !value)} />\n        Mount the observed box\n      </label>\n      {isMounted && (\n        <div\n          ref={setBox}\n          className=\"body100\"\n          style={{\n            resize: 'horizontal',\n            overflow: 'auto',\n            width: '200px',\n            padding: '8px',\n            border: '1px solid var(--es-mono-a-a150)',\n            borderRadius: '4px',\n          }}\n        >\n          Drag my bottom right corner\n        </div>\n      )}\n      <div className=\"body100\">Observed width: {width}px</div>\n    </div>\n  );\n};",
+          "template": [
+            "const Demo = function Render() {\n  const [isMounted, setMounted] = useState(false);\n  const [width, setWidth] = useState(0);\n\n  // A plain `useRef` would not work here: the box is mounted after the first render, and writing\n  // to a ref does not re-render, so `useResizeObserver` would never pick the node up.\n  const [box, setBox] = useRefState<HTMLDivElement>();\n\n  useResizeObserver(box, (entries) => {\n    setWidth(entries[0].target.clientWidth);\n  });\n\n  return (\n    <div className=\"flex flex-col gap-16\" style={{ alignItems: 'flex-start' }}>\n      <label className=\"body100 flex gap-8\">\n        <input checked={isMounted} type=\"checkbox\" onChange={() => setMounted((value) => !value)} />\n        Mount the observed box\n      </label>\n      {isMounted && (\n        <div\n          ref={setBox}\n          className=\"body100\"\n          style={{\n            resize: 'horizontal',\n            overflow: 'auto',\n            width: '200px',\n            padding: '8px',\n            border: '1px solid var(--es-mono-a-a150)',\n            borderRadius: '4px',\n          }}\n        >\n          Drag my bottom right corner\n        </div>\n      )}\n      <div className=\"body100\">Observed width: {width}px</div>\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

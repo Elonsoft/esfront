@@ -1,0 +1,21 @@
+{
+  "components": {
+    "hooks-usesessionstorage": {
+      "id": "hooks-usesessionstorage",
+      "name": "useSessionStorage",
+      "path": "./src/hooks/useSessionStorage/useSessionStorage.stories.tsx",
+      "import": "import { Button, TextField } from '@esfront/react';",
+      "stories": {
+        "hooks-usesessionstorage--demo": {
+          "id": "hooks-usesessionstorage--demo",
+          "name": "Demo",
+          "snippet": "const Demo = function Render() {\n  const [value, update, remove] = useSessionStorage('useSessionStorage', '');\n\n  return (\n    <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', maxWidth: '360px' }}>\n      <TextField\n        fullWidth\n        aria-label=\"SessionStorage\"\n        helperText=\"This input's value is saved inside the sessionStorage in 'useSessionStorage' key.\"\n        size=\"500\"\n        value={value || ''}\n        variant=\"outlined\"\n        onChange={(event) => update(event.target.value)}\n      />\n      <Button color=\"primary\" size=\"400\" variant=\"contained\" onClick={() => remove()}>\n        Remove\n      </Button>\n    </div>\n  );\n};",
+          "template": [
+            "const Demo = function Render() {\n  const [value, update, remove] = useSessionStorage('useSessionStorage', '');\n\n  return (\n    <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', maxWidth: '360px' }}>\n      <TextField\n        fullWidth\n        aria-label=\"SessionStorage\"\n        helperText=\"This input's value is saved inside the sessionStorage in 'useSessionStorage' key.\"\n        size=\"500\"\n        value={value || ''}\n        variant=\"outlined\"\n        onChange={(event) => update(event.target.value)}\n      />\n      <Button color=\"primary\" size=\"400\" variant=\"contained\" onClick={() => remove()}>\n        Remove\n      </Button>\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

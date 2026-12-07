@@ -1,0 +1,99 @@
+{
+  "components": {
+    "components-drawer": {
+      "id": "components-drawer",
+      "name": "Drawer",
+      "path": "./src/components/Drawer/Drawer.stories.tsx",
+      "import": "import { Button, DialogContent, DialogTitle, Drawer } from '@esfront/react';",
+      "stories": {
+        "components-drawer--demo": {
+          "id": "components-drawer--demo",
+          "name": "Demo",
+          "snippet": "const Demo = () => {\n  const [isOpen, setOpen] = useState(false);\n\n  const onOpen = () => {\n    setOpen(true);\n  };\n\n  const onClose = () => {\n    setOpen(false);\n  };\n\n  return (\n    <>\n      <Button color=\"primary\" variant=\"contained\" onClick={onOpen}>\n        {getOpenButtonText(context)}\n      </Button>\n      <Drawer\n        anchor=\"right\"\n        variant=\"temporary\"\n        hideBackdrop={false}\n        open={isOpen}\n        slotProps={{ paper: { style: { width: 320 } } }}\n        onClose={onClose}\n      >\n        <DialogTitle sticky>{getHeadingText(context)}</DialogTitle>\n        <DialogContent>\n          <div className=\"body200\">{TEXT}</div>\n        </DialogContent>\n      </Drawer>\n    </>\n  );\n};",
+          "template": [
+            "const Demo = () => {\n  const [isOpen, setOpen] = useState(false);\n\n  const onOpen = () => {\n    setOpen(true);\n  };\n\n  const onClose = () => {\n    setOpen(false);\n  };\n\n  return (\n    <>\n      <Button color=\"primary\" variant=\"contained\" onClick={onOpen}>\n        {getOpenButtonText(context)}\n      </Button>\n      <Drawer",
+            {
+              "kind": "attr",
+              "arg": "anchor",
+              "text": "\n        anchor=\"right\"",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n        variant=\"temporary\"",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "hideBackdrop",
+              "text": "\n        hideBackdrop={false}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "open",
+                "slotProps",
+                "onClose",
+                "anchor",
+                "variant",
+                "hideBackdrop",
+                "children"
+              ],
+              "separator": "\n        ",
+              "text": "",
+              "space": "\n        "
+            },
+            "\n        open={isOpen}\n        slotProps={{ paper: { style: { width: 320 } } }}\n        onClose={onClose}\n      >\n        <DialogTitle sticky>{getHeadingText(context)}</DialogTitle>\n        <DialogContent>\n          <div className=\"body200\">{TEXT}</div>\n        </DialogContent>\n      </Drawer>\n    </>\n  );\n};"
+          ]
+        },
+        "components-drawer--persistent": {
+          "id": "components-drawer--persistent",
+          "name": "Persistent",
+          "snippet": "const Persistent = () => {\n  const [isOpen, setOpen] = useState(true);\n\n  const onToggle = () => {\n    setOpen((isOpen) => !isOpen);\n  };\n\n  return (\n    <div style={{ display: 'flex', height: 400, margin: '-16px', overflowX: 'hidden' }}>\n      <div style={{ flexGrow: 1, padding: 16 }}>\n        <Button className=\"mb-16\" color=\"primary\" variant=\"contained\" onClick={onToggle}>\n          {getToggleButtonText(context)}\n        </Button>\n        <div className=\"body200\">{TEXT}</div>\n      </div>\n      <Drawer\n        anchor=\"right\"\n        variant=\"persistent\"\n        hideBackdrop={false}\n        open={isOpen}\n        slotProps={{ paper: { style: { width: 320 } } }}\n      >\n        <DialogTitle sticky>{getHeadingText(context)}</DialogTitle>\n        <DialogContent>\n          <div className=\"body200\">{TEXT}</div>\n        </DialogContent>\n      </Drawer>\n    </div>\n  );\n};",
+          "template": [
+            "const Persistent = () => {\n  const [isOpen, setOpen] = useState(true);\n\n  const onToggle = () => {\n    setOpen((isOpen) => !isOpen);\n  };\n\n  return (\n    <div style={{ display: 'flex', height: 400, margin: '-16px', overflowX: 'hidden' }}>\n      <div style={{ flexGrow: 1, padding: 16 }}>\n        <Button className=\"mb-16\" color=\"primary\" variant=\"contained\" onClick={onToggle}>\n          {getToggleButtonText(context)}\n        </Button>\n        <div className=\"body200\">{TEXT}</div>\n      </div>\n      <Drawer",
+            {
+              "kind": "attr",
+              "arg": "anchor",
+              "text": "\n        anchor=\"right\"",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n        variant=\"persistent\"",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "hideBackdrop",
+              "text": "\n        hideBackdrop={false}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "open",
+                "slotProps",
+                "anchor",
+                "variant",
+                "hideBackdrop",
+                "children"
+              ],
+              "separator": "\n        ",
+              "text": "",
+              "space": "\n        "
+            },
+            "\n        open={isOpen}\n        slotProps={{ paper: { style: { width: 320 } } }}\n      >\n        <DialogTitle sticky>{getHeadingText(context)}</DialogTitle>\n        <DialogContent>\n          <div className=\"body200\">{TEXT}</div>\n        </DialogContent>\n      </Drawer>\n    </div>\n  );\n};"
+          ],
+          "description": "A `persistent` drawer stays in the document flow, so it can be laid out next to the page content without any\nadditional positioning."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

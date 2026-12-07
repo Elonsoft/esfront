@@ -1,0 +1,14 @@
+{
+  "components": {
+    "hooks-usemutationobserver": {
+      "id": "hooks-usemutationobserver",
+      "path": "./src/hooks/useMutationObserver/useMutationObserver.stories.tsx",
+      "name": "useMutationObserver",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nsrc/hooks/useMutationObserver/useMutationObserver.stories.tsx: (9:0)\n> 9 | const meta: Meta = {\n    | ^\n\n./src/hooks/useMutationObserver/useMutationObserver.stories.tsx:\nimport { useRef, useState } from 'react';\n\nimport { Meta, StoryObj } from '@storybook/react-vite';\n\nimport { useMutationObserver } from './useMutationObserver';\n\nimport { Button } from '../../components/Button';\n\nconst meta: Meta = {\n  tags: ['autodocs'],\n  title: 'Hooks/useMutationObserver',\n  parameters: {\n    references: ['useMutationObserver'],\n  },\n};\n\nexport default meta;\n\ntype Story = StoryObj;\n\nexport const Demo: Story = {\n  render: function Render() {\n    const ref = useRef<HTMLDivElement | null>(null);\n    const [mutated, setMutated] = useState<string | null>(null);\n\n    useMutationObserver(\n      ref,\n      (entries) => {\n        setMutated(entries[0].attributeName);\n      },\n      {\n        attributes: true,\n      }\n    );\n\n    return (\n      <div>\n        <Button\n          color=\"primary\"\n          size=\"400\"\n          variant=\"contained\"\n          onClick={() => {\n            if (ref.current) {\n              ref.current.setAttribute('id', 'useMutationObserver');\n            }\n          }}\n        >\n          Set ID\n        </Button>\n        <div ref={ref} className=\"body100 mt-8\">\n          Attribute mutated: <b>{mutated}</b>\n        </div>\n      </div>\n    );\n  },\n};\n"
+      }
+    }
+  }
+}

@@ -1,0 +1,352 @@
+{
+  "components": {
+    "components-price": {
+      "id": "components-price",
+      "path": "./src/components/Price/Price.stories.tsx",
+      "name": "Price",
+      "description": "Display price of the product.",
+      "jsDocTags": {
+        "deprecated": [
+          "Render the price yourself and wrap it in `CrossLine` to show an old price."
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "Price",
+        "exportName": "Price",
+        "filePath": "src/components/Price/index.ts",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PriceProps",
+              "fileName": "src/components/Price/Price.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "PriceProps",
+                "fileName": "src/components/Price/Price.types.ts"
+              }
+            ]
+          },
+          "currency": {
+            "name": "currency",
+            "required": true,
+            "type": {
+              "name": "string"
+            },
+            "description": "The currency to use in formatting. Possible values are the ISO 4217 currency codes.",
+            "defaultValue": null,
+            "parent": {
+              "name": "PriceProps",
+              "fileName": "src/components/Price/Price.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "PriceProps",
+                "fileName": "src/components/Price/Price.types.ts"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Class applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "PriceProps",
+              "fileName": "src/components/Price/Price.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "PriceProps",
+                "fileName": "src/components/Price/Price.types.ts"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Style applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "PriceProps",
+              "fileName": "src/components/Price/Price.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "PriceProps",
+                "fileName": "src/components/Price/Price.types.ts"
+              }
+            ]
+          },
+          "old": {
+            "name": "old",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If true, the price is old.",
+            "defaultValue": null,
+            "parent": {
+              "name": "PriceProps",
+              "fileName": "src/components/Price/Price.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "PriceProps",
+                "fileName": "src/components/Price/Price.types.ts"
+              }
+            ]
+          },
+          "locales": {
+            "name": "locales",
+            "required": false,
+            "type": {
+              "name": "LocalesArgument"
+            },
+            "description": "A string with a BCP 47 language tag, or an array of such strings.",
+            "defaultValue": null,
+            "parent": {
+              "name": "PriceProps",
+              "fileName": "src/components/Price/Price.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "PriceProps",
+                "fileName": "src/components/Price/Price.types.ts"
+              }
+            ]
+          },
+          "minimumFractionDigits": {
+            "name": "minimumFractionDigits",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "The minimum number of fraction digits to use.",
+            "defaultValue": null,
+            "parent": {
+              "name": "PriceProps",
+              "fileName": "src/components/Price/Price.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "PriceProps",
+                "fileName": "src/components/Price/Price.types.ts"
+              }
+            ]
+          },
+          "maximumFractionDigits": {
+            "name": "maximumFractionDigits",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "The maximum number of fraction digits to use.",
+            "defaultValue": null,
+            "parent": {
+              "name": "PriceProps",
+              "fileName": "src/components/Price/Price.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "PriceProps",
+                "fileName": "src/components/Price/Price.types.ts"
+              }
+            ]
+          },
+          "disableMicrodata": {
+            "name": "disableMicrodata",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If true, the microdata meta tags will not be rendered.",
+            "defaultValue": null,
+            "parent": {
+              "name": "PriceProps",
+              "fileName": "src/components/Price/Price.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "PriceProps",
+                "fileName": "src/components/Price/Price.types.ts"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLDivElement> | undefined"
+            },
+            "description": "Allows getting a ref to the component instance.\nOnce the component unmounts, React will set `ref.current` to `null`\n(or call the ref with `null` if you passed a callback ref).",
+            "defaultValue": null,
+            "parent": {
+              "name": "RefAttributes",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "RefAttributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "currency": {
+          "name": "currency",
+          "description": "The currency to use in formatting. Possible values are the ISO 4217 currency codes.",
+          "type": {
+            "required": true,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "Class applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Style applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "old": {
+          "name": "old",
+          "description": "If true, the price is old.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "locales": {
+          "name": "locales",
+          "description": "A string with a BCP 47 language tag, or an array of such strings.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "LocalesArgument"
+          },
+          "table": {
+            "type": {
+              "summary": "LocalesArgument"
+            }
+          }
+        },
+        "minimumFractionDigits": {
+          "name": "minimumFractionDigits",
+          "description": "The minimum number of fraction digits to use.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "maximumFractionDigits": {
+          "name": "maximumFractionDigits",
+          "description": "The maximum number of fraction digits to use.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "disableMicrodata": {
+          "name": "disableMicrodata",
+          "description": "If true, the microdata meta tags will not be rendered.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

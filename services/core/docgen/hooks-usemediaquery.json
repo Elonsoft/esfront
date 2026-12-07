@@ -1,0 +1,14 @@
+{
+  "components": {
+    "hooks-usemediaquery": {
+      "id": "hooks-usemediaquery",
+      "path": "./src/hooks/useMediaQuery/useMediaQuery.stories.tsx",
+      "name": "useMediaQuery",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nsrc/hooks/useMediaQuery/useMediaQuery.stories.tsx: (5:0)\n> 5 | const meta: Meta = {\n    | ^\n\n./src/hooks/useMediaQuery/useMediaQuery.stories.tsx:\nimport { Meta, StoryObj } from '@storybook/react-vite';\n\nimport { useMediaQuery } from './useMediaQuery';\n\nconst meta: Meta = {\n  tags: ['autodocs'],\n  title: 'Hooks/useMediaQuery',\n  parameters: {\n    references: ['useMediaQuery'],\n  },\n};\n\nexport default meta;\n\ntype Story = StoryObj;\n\nconst QUERIES = ['(min-width: 640px)', '(min-width: 1280px)', '(hover: none) and (pointer: coarse)'];\n\nconst Query = ({ query }: { query: string }) => {\n  const matches = useMediaQuery(query);\n\n  return (\n    <div>\n      <code>{query}</code> is <b>{String(matches)}</b>.\n    </div>\n  );\n};\n\nexport const Demo: Story = {\n  render: function Render() {\n    return (\n      <div className=\"body100 flex flex-col\">\n        {QUERIES.map((query) => (\n          <Query key={query} query={query} />\n        ))}\n      </div>\n    );\n  },\n};\n"
+      }
+    }
+  }
+}

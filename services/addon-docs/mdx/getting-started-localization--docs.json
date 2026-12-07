@@ -1,0 +1,18 @@
+{
+  "components": {
+    "getting-started-localization--docs": {
+      "id": "getting-started-localization--docs",
+      "name": "getting-started-localization--docs",
+      "docs": {
+        "getting-started-localization--docs": {
+          "id": "getting-started-localization--docs",
+          "name": "Docs",
+          "path": "./src/documentation/localization.mdx",
+          "title": "Getting Started/Localization",
+          "content": "import { Meta, Story, Canvas, Controls } from '@storybook/addon-docs/blocks';\n\n<Meta\n  title=\"Getting Started/Localization\"\n  parameters={{\n    viewMode: 'docs',\n  }}\n/>\n\n# Localization\n\nThe default locale is English. If you want to use other locales, pass the locale components to the\n`DefaultPropsProvider` to configure the locale text globally:\n\n```tsx\nimport { DefaultPropsProvider, FormatSize, ru } from '@esfront/react';\n\nconst Application = () => {\n  return (\n    <DefaultPropsProvider value={ru.components}>\n      <FormatSize>1024</FormatSize>\n    </DefaultPropsProvider>\n  );\n};\n```\n\nA locale is an ordinary provider value, so spread it before your own defaults if you have any:\n\n```tsx\n<DefaultPropsProvider value={{ ...ru.components, ESDrawer: { defaultProps: { anchor: 'right' } } }}>\n```\n\nYou can [find the source](https://github.com/Elonsoft/esfront/blob/master/packages/react/src/components/locale/index.ts)\nin the GitHub repository.\n\nTo create your own translation, or to customize the English text, copy this file to your project, make any changes\nneeded and import the locale from there.\n",
+          "summary": "# Localization The default locale is English. If you want to use other locales, pass the l..."
+        }
+      }
+    }
+  }
+}

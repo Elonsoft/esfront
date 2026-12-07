@@ -1,0 +1,285 @@
+{
+  "components": {
+    "components-sidenav": {
+      "id": "components-sidenav",
+      "path": "./src/components/Sidenav/Sidenav.stories.tsx",
+      "name": "Sidenav",
+      "description": "The Sidenav component is a fixed-position toggleable slide out box.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Sidenav",
+        "exportName": "Sidenav",
+        "filePath": "src/components/Sidenav/Sidenav.tsx",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "[ReactNode, ReactNode]"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SidenavProps",
+              "fileName": "src/components/Sidenav/Sidenav.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SidenavProps",
+                "fileName": "src/components/Sidenav/Sidenav.types.ts"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Class applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SidenavProps",
+              "fileName": "src/components/Sidenav/Sidenav.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SidenavProps",
+                "fileName": "src/components/Sidenav/Sidenav.types.ts"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Style applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SidenavProps",
+              "fileName": "src/components/Sidenav/Sidenav.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SidenavProps",
+                "fileName": "src/components/Sidenav/Sidenav.types.ts"
+              }
+            ]
+          },
+          "open": {
+            "name": "open",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Whether the sidebar should be displayed.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SidenavProps",
+              "fileName": "src/components/Sidenav/Sidenav.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SidenavProps",
+                "fileName": "src/components/Sidenav/Sidenav.types.ts"
+              }
+            ]
+          },
+          "disableEscapeKeyDown": {
+            "name": "disableEscapeKeyDown",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If true, hitting escape will not fire the onClose callback.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SidenavProps",
+              "fileName": "src/components/Sidenav/Sidenav.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SidenavProps",
+                "fileName": "src/components/Sidenav/Sidenav.types.ts"
+              }
+            ]
+          },
+          "disableItemHover": {
+            "name": "disableItemHover",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If true, hovering over `SidenavItem` won't change the selected element when open=true.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SidenavProps",
+              "fileName": "src/components/Sidenav/Sidenav.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SidenavProps",
+                "fileName": "src/components/Sidenav/Sidenav.types.ts"
+              }
+            ]
+          },
+          "onClose": {
+            "name": "onClose",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "Callback fired when the component requests to be closed.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SidenavProps",
+              "fileName": "src/components/Sidenav/Sidenav.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "SidenavProps",
+                "fileName": "src/components/Sidenav/Sidenav.types.ts"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLDivElement> | undefined"
+            },
+            "description": "Allows getting a ref to the component instance.\nOnce the component unmounts, React will set `ref.current` to `null`\n(or call the ref with `null` if you passed a callback ref).",
+            "defaultValue": null,
+            "parent": {
+              "name": "RefAttributes",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "RefAttributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "[ReactNode, ReactNode]"
+          },
+          "table": {
+            "type": {
+              "summary": "[ReactNode, ReactNode]"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "Class applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Style applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "open": {
+          "name": "open",
+          "description": "Whether the sidebar should be displayed.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "disableEscapeKeyDown": {
+          "name": "disableEscapeKeyDown",
+          "description": "If true, hitting escape will not fire the onClose callback.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "disableItemHover": {
+          "name": "disableItemHover",
+          "description": "If true, hovering over `SidenavItem` won't change the selected element when open=true.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "onClose": {
+          "name": "onClose",
+          "description": "Callback fired when the component requests to be closed.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

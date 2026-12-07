@@ -1,0 +1,14 @@
+{
+  "components": {
+    "hooks-usecallbackthrottle": {
+      "id": "hooks-usecallbackthrottle",
+      "path": "./src/hooks/useCallbackThrottle/useCallbackThrottle.stories.tsx",
+      "name": "useCallbackThrottle",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nsrc/hooks/useCallbackThrottle/useCallbackThrottle.stories.tsx: (9:0)\n> 9 | const meta: Meta = {\n    | ^\n\n./src/hooks/useCallbackThrottle/useCallbackThrottle.stories.tsx:\nimport { useState } from 'react';\n\nimport { Meta, StoryObj } from '@storybook/react-vite';\n\nimport { useCallbackThrottle } from './useCallbackThrottle';\n\nimport { TextField } from '../../components/TextField';\n\nconst meta: Meta = {\n  tags: ['autodocs'],\n  title: 'Hooks/useCallbackThrottle',\n  parameters: {\n    references: ['useCallbackThrottle'],\n  },\n};\n\nexport default meta;\n\ntype Story = StoryObj;\n\nexport const Demo: Story = {\n  render: function Render() {\n    const [throttledValue, setThrottledValue] = useState('');\n\n    const onChange = useCallbackThrottle((event: React.ChangeEvent<HTMLInputElement>) => {\n      setThrottledValue(event.target.value);\n    }, 1000);\n\n    return (\n      <div>\n        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', maxWidth: '320px' }}>\n          <TextField fullWidth label=\"Value\" size=\"500\" onChange={onChange} />\n        </div>\n\n        <div className=\"body200 mt-8\">Throttled value: {throttledValue}</div>\n      </div>\n    );\n  },\n};\n"
+      }
+    }
+  }
+}

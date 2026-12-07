@@ -1,0 +1,21 @@
+{
+  "components": {
+    "hooks-usepermission": {
+      "id": "hooks-usepermission",
+      "name": "usePermission",
+      "path": "./src/hooks/usePermission/usePermission.stories.tsx",
+      "import": "import { AutocompleteField } from '@esfront/react';",
+      "stories": {
+        "hooks-usepermission--demo": {
+          "id": "hooks-usepermission--demo",
+          "name": "Demo",
+          "snippet": "const Demo = function Render() {\n  const [permission, setPermission] = useState<any>('camera');\n  const state = usePermission({ name: permission });\n\n  return (\n    <>\n      <div style={{ maxWidth: '320px' }}>\n        <AutocompleteField\n          fullWidth\n          getOptionLabel={(option: string) => option}\n          getOptionValue={(option: string) => option}\n          label=\"Permission\"\n          options={PERMISSIONS}\n          size=\"500\"\n          value={permission}\n          onChange={(value) => setPermission(value)}\n        />\n      </div>\n      <div className=\"body200 mt-8\">Permission status: {JSON.stringify(state, null, 2)}</div>\n    </>\n  );\n};",
+          "template": [
+            "const Demo = function Render() {\n  const [permission, setPermission] = useState<any>('camera');\n  const state = usePermission({ name: permission });\n\n  return (\n    <>\n      <div style={{ maxWidth: '320px' }}>\n        <AutocompleteField\n          fullWidth\n          getOptionLabel={(option: string) => option}\n          getOptionValue={(option: string) => option}\n          label=\"Permission\"\n          options={PERMISSIONS}\n          size=\"500\"\n          value={permission}\n          onChange={(value) => setPermission(value)}\n        />\n      </div>\n      <div className=\"body200 mt-8\">Permission status: {JSON.stringify(state, null, 2)}</div>\n    </>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

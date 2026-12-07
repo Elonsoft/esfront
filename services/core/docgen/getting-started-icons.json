@@ -1,0 +1,14 @@
+{
+  "components": {
+    "getting-started-icons": {
+      "id": "getting-started-icons",
+      "path": "./src/documentation/icons.stories.tsx",
+      "name": "Icons",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nsrc/documentation/icons.stories.tsx: (3:0)\n> 3 | export default {\n    | ^\n\n./src/documentation/icons.stories.tsx:\nimport { IconsDemo } from './components/IconsDemo';\n\nexport default {\n  title: 'Getting Started/Icons',\n\n  parameters: {\n    viewMode: 'docs',\n  },\n};\n\nexport const Icons = {\n  render: () => <IconsDemo />,\n};\n"
+      }
+    }
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "components": {
+    "components-phonefield": {
+      "id": "components-phonefield",
+      "name": "PhoneField",
+      "path": "./src/components/PhoneField/PhoneField.stories.tsx",
+      "import": "import { Button, DocsPage, IconGlobalLineW500, PhoneField } from '@esfront/react';\nimport { Markdown } from '@storybook/addon-docs/blocks';",
+      "stories": {
+        "components-phonefield--demo": {
+          "id": "components-phonefield--demo",
+          "name": "Demo",
+          "snippet": "const Demo = () => {\n  return (\n    <PhoneField\n      countries={['RU', 'KZ', 'US', 'GB', 'AT', 'GE', 'VU']}\n      getCountryFlag={getDemoCountryFlag}\n      label={getLabel(context)}\n      style={{ width: '250px', marginTop: '30px' }}\n    />\n  );\n};",
+          "template": [
+            "const Demo = () => {\n  return (\n    <PhoneField",
+            {
+              "kind": "attr",
+              "arg": "countries",
+              "text": "\n      countries={['RU', 'KZ', 'US', 'GB', 'AT', 'GE', 'VU']}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "getCountryFlag",
+                "label",
+                "style",
+                "countries"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n      getCountryFlag={getDemoCountryFlag}\n      label={getLabel(context)}\n      style={{ width: '250px', marginTop: '30px' }}\n    />\n  );\n};"
+          ]
+        },
+        "components-phonefield--controlled": {
+          "id": "components-phonefield--controlled",
+          "name": "Controlled",
+          "snippet": "const Controlled = () => {\n  const [value, setValue] = useState('+7950');\n\n  return (\n    <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '8px' }}>\n      <div>\n        <PhoneField\n          countries={['RU', 'KZ', 'US', 'GB', 'AT', 'GE', 'VU']}\n          getCountryFlag={getDemoCountryFlag}\n          label={getLabel(context)}\n          style={{ width: '250px', marginTop: '30px' }}\n          value={value}\n          onChange={(e) => setValue(e.target.value)}\n        />\n      </div>\n      <div>{value}</div>\n      <Button size=\"200\" variant=\"outlined\" onClick={() => setValue('+79509999999')}>\n        +79509999999\n      </Button>\n      <Button size=\"200\" variant=\"outlined\" onClick={() => setValue('+44 21 2312 3123')}>\n        +442123123123\n      </Button>\n    </div>\n  );\n};",
+          "template": [
+            "const Controlled = () => {\n  const [value, setValue] = useState('+7950');\n\n  return (\n    <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '8px' }}>\n      <div>\n        <PhoneField",
+            {
+              "kind": "attr",
+              "arg": "countries",
+              "text": "\n          countries={['RU', 'KZ', 'US', 'GB', 'AT', 'GE', 'VU']}",
+              "space": "\n          "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "getCountryFlag",
+                "label",
+                "style",
+                "value",
+                "onChange",
+                "countries"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n          getCountryFlag={getDemoCountryFlag}\n          label={getLabel(context)}\n          style={{ width: '250px', marginTop: '30px' }}\n          value={value}\n          onChange={(e) => setValue(e.target.value)}\n        />\n      </div>\n      <div>{value}</div>\n      <Button size=\"200\" variant=\"outlined\" onClick={() => setValue('+79509999999')}>\n        +79509999999\n      </Button>\n      <Button size=\"200\" variant=\"outlined\" onClick={() => setValue('+44 21 2312 3123')}>\n        +442123123123\n      </Button>\n    </div>\n  );\n};"
+          ]
+        },
+        "components-phonefield--default-country": {
+          "id": "components-phonefield--default-country",
+          "name": "Default Country",
+          "snippet": "const DefaultCountry = () => {\n  return (\n    <PhoneField\n      countries={['RU', 'KZ', 'US', 'GB', 'AT', 'GE', 'VU']}\n      defaultCountry=\"RU\"\n      getCountryFlag={getDemoCountryFlag}\n      label={getLabel(context)}\n      style={{ width: '250px', marginTop: '30px' }}\n    />\n  );\n};",
+          "template": [
+            "const DefaultCountry = () => {\n  return (\n    <PhoneField",
+            {
+              "kind": "attr",
+              "arg": "countries",
+              "text": "\n      countries={['RU', 'KZ', 'US', 'GB', 'AT', 'GE', 'VU']}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "defaultCountry",
+                "getCountryFlag",
+                "label",
+                "style",
+                "countries"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n      defaultCountry=\"RU\"\n      getCountryFlag={getDemoCountryFlag}\n      label={getLabel(context)}\n      style={{ width: '250px', marginTop: '30px' }}\n    />\n  );\n};"
+          ]
+        },
+        "components-phonefield--all-countries": {
+          "id": "components-phonefield--all-countries",
+          "name": "All Countries",
+          "snippet": "const AllCountries = () => {\n  return (\n    <PhoneField\n      countries={COUNTRIES}\n      getCountryFlag={getCountryFlag}\n      label={getLabel(context)}\n      style={{ width: '250px', marginTop: '30px' }}\n    />\n  );\n};",
+          "template": [
+            "const AllCountries = () => {\n  return (\n    <PhoneField",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "countries",
+                "getCountryFlag",
+                "label",
+                "style"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n      countries={COUNTRIES}\n      getCountryFlag={getCountryFlag}\n      label={getLabel(context)}\n      style={{ width: '250px', marginTop: '30px' }}\n    />\n  );\n};"
+          ]
+        },
+        "components-phonefield--single-country": {
+          "id": "components-phonefield--single-country",
+          "name": "Single Country",
+          "snippet": "const SingleCountry = () => {\n  return (\n    <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '16px' }}>\n      <PhoneField\n        countries={['RU']}\n        getCountryFlag={getCountryFlag}\n        label={getLabel(context)}\n      />\n      <PhoneField\n        countries={['GB']}\n        getCountryFlag={getCountryFlag}\n        label={getLabel(context)}\n      />\n    </div>\n  );\n};",
+          "template": [
+            "const SingleCountry = () => {\n  return (\n    <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '16px' }}>\n      <PhoneField",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "countries",
+                "getCountryFlag",
+                "label"
+              ],
+              "separator": "\n        ",
+              "text": "",
+              "space": "\n        "
+            },
+            "\n        countries={['RU']}\n        getCountryFlag={getCountryFlag}\n        label={getLabel(context)}\n      />\n      <PhoneField",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "countries",
+                "getCountryFlag",
+                "label"
+              ],
+              "separator": "\n        ",
+              "text": "",
+              "space": "\n        "
+            },
+            "\n        countries={['GB']}\n        getCountryFlag={getCountryFlag}\n        label={getLabel(context)}\n      />\n    </div>\n  );\n};"
+          ]
+        },
+        "components-phonefield--without-button": {
+          "id": "components-phonefield--without-button",
+          "name": "Without Button",
+          "snippet": "const WithoutButton = () => {\n  return <PhoneField\n    countries={['RU']}\n    label={getLabel(context)}\n    startAdornment={null}\n  />;\n};",
+          "template": [
+            "const WithoutButton = () => {\n  return <PhoneField",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "countries",
+                "label",
+                "startAdornment"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n    countries={['RU']}\n    label={getLabel(context)}\n    startAdornment={null}\n  />;\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

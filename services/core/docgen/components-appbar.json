@@ -1,0 +1,254 @@
+{
+  "components": {
+    "components-appbar": {
+      "id": "components-appbar",
+      "path": "./src/components/AppBar/AppBar.stories.tsx",
+      "name": "AppBar",
+      "description": "The AppBar displays information and actions relating to the current screen.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "AppBar",
+        "exportName": "AppBar",
+        "filePath": "src/components/AppBar/index.ts",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "AppBarProps",
+              "fileName": "src/components/AppBar/AppBar.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AppBarProps",
+                "fileName": "src/components/AppBar/AppBar.types.ts"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Class applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AppBarProps",
+              "fileName": "src/components/AppBar/AppBar.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AppBarProps",
+                "fileName": "src/components/AppBar/AppBar.types.ts"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Style applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AppBarProps",
+              "fileName": "src/components/AppBar/AppBar.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AppBarProps",
+                "fileName": "src/components/AppBar/AppBar.types.ts"
+              }
+            ]
+          },
+          "startAdornment": {
+            "name": "startAdornment",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Element placed before the children.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AppBarProps",
+              "fileName": "src/components/AppBar/AppBar.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AppBarProps",
+                "fileName": "src/components/AppBar/AppBar.types.ts"
+              }
+            ]
+          },
+          "endAdornment": {
+            "name": "endAdornment",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Element placed after the children.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AppBarProps",
+              "fileName": "src/components/AppBar/AppBar.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AppBarProps",
+                "fileName": "src/components/AppBar/AppBar.types.ts"
+              }
+            ]
+          },
+          "prominent": {
+            "name": "prominent",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If true, the children will be show below the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "AppBarProps",
+              "fileName": "src/components/AppBar/AppBar.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "AppBarProps",
+                "fileName": "src/components/AppBar/AppBar.types.ts"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLDivElement> | undefined"
+            },
+            "description": "Allows getting a ref to the component instance.\nOnce the component unmounts, React will set `ref.current` to `null`\n(or call the ref with `null` if you passed a callback ref).",
+            "defaultValue": null,
+            "parent": {
+              "name": "RefAttributes",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "RefAttributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "Class applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Style applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "startAdornment": {
+          "name": "startAdornment",
+          "description": "Element placed before the children.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "endAdornment": {
+          "name": "endAdornment",
+          "description": "Element placed after the children.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "prominent": {
+          "name": "prominent",
+          "description": "If true, the children will be show below the root element.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

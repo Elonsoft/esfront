@@ -1,0 +1,21 @@
+{
+  "components": {
+    "components-fileinfo": {
+      "id": "components-fileinfo",
+      "name": "FileInfo",
+      "path": "./src/components/FileInfo/FileInfo.stories.tsx",
+      "import": "import {\n  FileIcon,\n  FileIconBadge,\n  FileInfo,\n  FileInfoContent,\n  FileInfoMeta,\n  FileInfoMetaSeparator,\n  FileInfoName,\n  FormatDate,\n  FormatSize,\n} from '@esfront/react';",
+      "stories": {
+        "components-fileinfo--demo": {
+          "id": "components-fileinfo--demo",
+          "name": "Demo",
+          "snippet": "const Demo = () => {\n  return (\n    <FileInfo>\n      <FileIcon>\n        <FileIconBadge color=\"red\">RAR</FileIconBadge>\n      </FileIcon>\n      <FileInfoContent>\n        <FileInfoName onDelete={() => {}}>File_name.rar</FileInfoName>\n        <FileInfoMeta>\n          <FormatSize>{10 ** 10}</FormatSize>\n          <FileInfoMetaSeparator />\n          <FormatDate format=\"fullDateTime\">2021-01-30T13:00:00.000Z</FormatDate>\n        </FileInfoMeta>\n      </FileInfoContent>\n    </FileInfo>\n  );\n};",
+          "template": [
+            "const Demo = () => {\n  return (\n    <FileInfo>\n      <FileIcon>\n        <FileIconBadge color=\"red\">RAR</FileIconBadge>\n      </FileIcon>\n      <FileInfoContent>\n        <FileInfoName onDelete={() => {}}>File_name.rar</FileInfoName>\n        <FileInfoMeta>\n          <FormatSize>{10 ** 10}</FormatSize>\n          <FileInfoMetaSeparator />\n          <FormatDate format=\"fullDateTime\">2021-01-30T13:00:00.000Z</FormatDate>\n        </FileInfoMeta>\n      </FileInfoContent>\n    </FileInfo>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

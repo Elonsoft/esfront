@@ -1,0 +1,17 @@
+{
+  "components": {
+    "discover-more-migration--docs": {
+      "id": "discover-more-migration--docs",
+      "name": "discover-more-migration--docs",
+      "docs": {
+        "discover-more-migration--docs": {
+          "id": "discover-more-migration--docs",
+          "name": "Docs",
+          "path": "./src/documentation/MIGRATION.mdx",
+          "title": "Discover More/MIGRATION",
+          "content": "import { Meta, Markdown } from '@storybook/addon-docs/blocks';\n\nimport Migration from '/MIGRATION.md?raw';\n\n<Meta title=\"Discover More/MIGRATION\" />\n\n<Markdown>{Migration}</Markdown>\n"
+        }
+      }
+    }
+  }
+}

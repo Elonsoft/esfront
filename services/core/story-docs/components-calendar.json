@@ -1,0 +1,225 @@
+{
+  "components": {
+    "components-calendar": {
+      "id": "components-calendar",
+      "name": "Calendar",
+      "path": "./src/components/Calendar/Calendar.stories.tsx",
+      "import": "import { Calendar, CalendarHead } from '@esfront/react';",
+      "stories": {
+        "components-calendar--demo": {
+          "id": "components-calendar--demo",
+          "name": "Demo",
+          "snippet": "const Demo = (args) => {\n  const [selection, setSelection] = useState<[Date, Date | null] | null>(null);\n\n  const onSelectionChange = useCallback(\n    (date: Date) => {\n      setSelection([date, null]);\n    },\n    [selection]\n  );\n\n  return (\n    <div style={{ borderRadius: '8px', boxShadow: 'var(--es-shadow-down-600)', maxWidth: '400px' }}>\n      <CalendarHead weekStart={1} />\n      <Calendar\n        month={1}\n        rows={args.rows}\n        selection={selection}\n        showNextMonth={args.showNextMonth}\n        showPrevMonth={args.showPrevMonth}\n        weekStart={1}\n        year={2024}\n        onSelectionChange={onSelectionChange}\n      />\n    </div>\n  );\n};",
+          "template": [
+            "const Demo = (args) => {\n  const [selection, setSelection] = useState<[Date, Date | null] | null>(null);\n\n  const onSelectionChange = useCallback(\n    (date: Date) => {\n      setSelection([date, null]);\n    },\n    [selection]\n  );\n\n  return (\n    <div style={{ borderRadius: '8px', boxShadow: 'var(--es-shadow-down-600)', maxWidth: '400px' }}>\n      <CalendarHead",
+            {
+              "kind": "attr",
+              "arg": "weekStart",
+              "text": " weekStart={1}",
+              "space": " "
+            },
+            " />\n      <Calendar",
+            {
+              "kind": "attr",
+              "arg": "month",
+              "text": "\n        month={1}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "rows",
+              "text": "\n        rows={args.rows}",
+              "space": "\n        "
+            },
+            "\n        selection={selection}",
+            {
+              "kind": "attr",
+              "arg": "showNextMonth",
+              "text": "\n        showNextMonth={args.showNextMonth}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "showPrevMonth",
+              "text": "\n        showPrevMonth={args.showPrevMonth}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "weekStart",
+              "text": "\n        weekStart={1}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "year",
+              "text": "\n        year={2024}",
+              "space": "\n        "
+            },
+            "\n        onSelectionChange={onSelectionChange}\n      />\n    </div>\n  );\n};"
+          ]
+        },
+        "components-calendar--range": {
+          "id": "components-calendar--range",
+          "name": "Range",
+          "snippet": "const Range = (args) => {\n  const { selection, hover, onSelectionChange, onHover, onHoverDelete } = useRangeDatePicker();\n\n  return (\n    <div\n      style={{ borderRadius: '8px', boxShadow: 'var(--es-shadow-down-600)', maxWidth: '400px' }}\n      onMouseLeave={onHoverDelete}\n    >\n      <CalendarHead weekStart={1} />\n      <Calendar\n        hover={hover}\n        month={1}\n        rows={args.rows}\n        selection={selection}\n        showNextMonth={args.showNextMonth}\n        showPrevMonth={args.showPrevMonth}\n        weekStart={1}\n        year={2024}\n        onHover={onHover}\n        onSelectionChange={onSelectionChange}\n      />\n    </div>\n  );\n};",
+          "template": [
+            "const Range = (args) => {\n  const { selection, hover, onSelectionChange, onHover, onHoverDelete } = useRangeDatePicker();\n\n  return (\n    <div\n      style={{ borderRadius: '8px', boxShadow: 'var(--es-shadow-down-600)', maxWidth: '400px' }}\n      onMouseLeave={onHoverDelete}\n    >\n      <CalendarHead",
+            {
+              "kind": "attr",
+              "arg": "weekStart",
+              "text": " weekStart={1}",
+              "space": " "
+            },
+            " />\n      <Calendar\n        hover={hover}",
+            {
+              "kind": "attr",
+              "arg": "month",
+              "text": "\n        month={1}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "rows",
+              "text": "\n        rows={args.rows}",
+              "space": "\n        "
+            },
+            "\n        selection={selection}",
+            {
+              "kind": "attr",
+              "arg": "showNextMonth",
+              "text": "\n        showNextMonth={args.showNextMonth}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "showPrevMonth",
+              "text": "\n        showPrevMonth={args.showPrevMonth}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "weekStart",
+              "text": "\n        weekStart={1}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "year",
+              "text": "\n        year={2024}",
+              "space": "\n        "
+            },
+            "\n        onHover={onHover}\n        onSelectionChange={onSelectionChange}\n      />\n    </div>\n  );\n};"
+          ],
+          "description": "We can select a range of dates."
+        },
+        "components-calendar--dual-range": {
+          "id": "components-calendar--dual-range",
+          "name": "Dual Range",
+          "snippet": "const DualRange = (args) => {\n  const { selection, hover, onSelectionChange, onHover, onHoverDelete } = useRangeDatePicker();\n\n  return (\n    <div\n      style={{ borderRadius: '8px', boxShadow: 'var(--es-shadow-down-600)', maxWidth: '800px', display: 'flex' }}\n      onMouseLeave={onHoverDelete}\n    >\n      <div style={{ borderRight: '1px solid var(--es-mono-a-a100)', flexGrow: 1 }}>\n        <CalendarHead weekStart={1} />\n        <Calendar\n          showPrevMonth\n          hover={hover}\n          month={1}\n          rows={args.rows}\n          selection={selection}\n          weekStart={1}\n          year={2024}\n          onHover={onHover}\n          onSelectionChange={onSelectionChange}\n        />\n      </div>\n      <div style={{ flexGrow: 1 }}>\n        <CalendarHead weekStart={1} />\n        <Calendar\n          showNextMonth\n          hover={hover}\n          month={2}\n          rows={args.rows}\n          selection={selection}\n          weekStart={1}\n          year={2024}\n          onHover={onHover}\n          onSelectionChange={onSelectionChange}\n        />\n      </div>\n    </div>\n  );\n};",
+          "template": [
+            "const DualRange = (args) => {\n  const { selection, hover, onSelectionChange, onHover, onHoverDelete } = useRangeDatePicker();\n\n  return (\n    <div\n      style={{ borderRadius: '8px', boxShadow: 'var(--es-shadow-down-600)', maxWidth: '800px', display: 'flex' }}\n      onMouseLeave={onHoverDelete}\n    >\n      <div style={{ borderRight: '1px solid var(--es-mono-a-a100)', flexGrow: 1 }}>\n        <CalendarHead",
+            {
+              "kind": "attr",
+              "arg": "weekStart",
+              "text": " weekStart={1}",
+              "space": " "
+            },
+            " />\n        <Calendar\n          showPrevMonth\n          hover={hover}\n          month={1}",
+            {
+              "kind": "attr",
+              "arg": "rows",
+              "text": "\n          rows={args.rows}",
+              "space": "\n          "
+            },
+            "\n          selection={selection}",
+            {
+              "kind": "attr",
+              "arg": "weekStart",
+              "text": "\n          weekStart={1}",
+              "space": "\n          "
+            },
+            "\n          year={2024}\n          onHover={onHover}\n          onSelectionChange={onSelectionChange}\n        />\n      </div>\n      <div style={{ flexGrow: 1 }}>\n        <CalendarHead",
+            {
+              "kind": "attr",
+              "arg": "weekStart",
+              "text": " weekStart={1}",
+              "space": " "
+            },
+            " />\n        <Calendar\n          showNextMonth\n          hover={hover}\n          month={2}",
+            {
+              "kind": "attr",
+              "arg": "rows",
+              "text": "\n          rows={args.rows}",
+              "space": "\n          "
+            },
+            "\n          selection={selection}",
+            {
+              "kind": "attr",
+              "arg": "weekStart",
+              "text": "\n          weekStart={1}",
+              "space": "\n          "
+            },
+            "\n          year={2024}\n          onHover={onHover}\n          onSelectionChange={onSelectionChange}\n        />\n      </div>\n    </div>\n  );\n};"
+          ],
+          "description": "We can use multiple calendars side-by-side."
+        },
+        "components-calendar--disabled-and-tooltips": {
+          "id": "components-calendar--disabled-and-tooltips",
+          "name": "Disabled And Tooltips",
+          "snippet": "const DisabledAndTooltips = (args, context) => {\n  const locale = (context.globals.locale || 'en') as 'en' | 'ru';\n\n  const { adapter } = useDateAdapterContext();\n  const { selection, hover, onSelectionChange, onHover, onHoverDelete } = useRangeDatePicker();\n\n  return (\n    <div\n      style={{ borderRadius: '8px', boxShadow: 'var(--es-shadow-down-600)', maxWidth: '400px' }}\n      onMouseLeave={onHoverDelete}\n    >\n      <CalendarHead weekStart={1} />\n      <Calendar\n        getButtonDisabled={(date) => {\n          if (\n            (date.getFullYear() === 2024 && date.getMonth() === 1 && date.getDate() === 9) ||\n            (date.getFullYear() === 2024 && date.getMonth() === 0 && date.getDate() === 30)\n          ) {\n            return true;\n          }\n\n          return false;\n        }}\n        getButtonTooltipProps={(date) => {\n          if (\n            (date.getFullYear() === 2024 && date.getMonth() === 1 && date.getDate() === 9) ||\n            (date.getFullYear() === 2024 && date.getMonth() === 0 && date.getDate() === 30)\n          ) {\n            return {\n              title: locale === 'ru' ? 'Дата уже забронирована' : 'The date is already booked',\n            };\n          }\n\n          if (selection && selection[0] && !selection[1] && hover && adapter?.isSameDay(date, hover)) {\n            return {\n              title: locale === 'ru' ? 'N суток' : 'N days',\n            };\n          }\n\n          return {};\n        }}\n        hover={hover}\n        month={1}\n        rows={args.rows}\n        selection={selection}\n        showNextMonth={args.showNextMonth}\n        showPrevMonth={args.showPrevMonth}\n        weekStart={1}\n        year={2024}\n        onHover={onHover}\n        onSelectionChange={onSelectionChange}\n      />\n    </div>\n  );\n};",
+          "template": [
+            "const DisabledAndTooltips = (args, context) => {\n  const locale = (context.globals.locale || 'en') as 'en' | 'ru';\n\n  const { adapter } = useDateAdapterContext();\n  const { selection, hover, onSelectionChange, onHover, onHoverDelete } = useRangeDatePicker();\n\n  return (\n    <div\n      style={{ borderRadius: '8px', boxShadow: 'var(--es-shadow-down-600)', maxWidth: '400px' }}\n      onMouseLeave={onHoverDelete}\n    >\n      <CalendarHead",
+            {
+              "kind": "attr",
+              "arg": "weekStart",
+              "text": " weekStart={1}",
+              "space": " "
+            },
+            " />\n      <Calendar\n        getButtonDisabled={(date) => {\n          if (\n            (date.getFullYear() === 2024 && date.getMonth() === 1 && date.getDate() === 9) ||\n            (date.getFullYear() === 2024 && date.getMonth() === 0 && date.getDate() === 30)\n          ) {\n            return true;\n          }\n\n          return false;\n        }}\n        getButtonTooltipProps={(date) => {\n          if (\n            (date.getFullYear() === 2024 && date.getMonth() === 1 && date.getDate() === 9) ||\n            (date.getFullYear() === 2024 && date.getMonth() === 0 && date.getDate() === 30)\n          ) {\n            return {\n              title: locale === 'ru' ? 'Дата уже забронирована' : 'The date is already booked',\n            };\n          }\n\n          if (selection && selection[0] && !selection[1] && hover && adapter?.isSameDay(date, hover)) {\n            return {\n              title: locale === 'ru' ? 'N суток' : 'N days',\n            };\n          }\n\n          return {};\n        }}\n        hover={hover}",
+            {
+              "kind": "attr",
+              "arg": "month",
+              "text": "\n        month={1}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "rows",
+              "text": "\n        rows={args.rows}",
+              "space": "\n        "
+            },
+            "\n        selection={selection}",
+            {
+              "kind": "attr",
+              "arg": "showNextMonth",
+              "text": "\n        showNextMonth={args.showNextMonth}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "showPrevMonth",
+              "text": "\n        showPrevMonth={args.showPrevMonth}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "weekStart",
+              "text": "\n        weekStart={1}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "year",
+              "text": "\n        year={2024}",
+              "space": "\n        "
+            },
+            "\n        onHover={onHover}\n        onSelectionChange={onSelectionChange}\n      />\n    </div>\n  );\n};"
+          ],
+          "description": "We can disable certain dates and show tooltips."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

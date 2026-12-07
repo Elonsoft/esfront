@@ -1,0 +1,672 @@
+{
+  "components": {
+    "components-collapse": {
+      "id": "components-collapse",
+      "path": "./src/components/Collapse/Collapse.stories.tsx",
+      "name": "Collapse",
+      "description": "The Collapse transition expands a container from a collapsed size to the size of its content.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Collapse",
+        "exportName": "Collapse",
+        "filePath": "src/components/Collapse/Collapse.tsx",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CollapseProps",
+              "fileName": "src/components/Collapse/Collapse.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "CollapseProps",
+                "fileName": "src/components/Collapse/Collapse.types.ts"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Class applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CollapseProps",
+              "fileName": "src/components/Collapse/Collapse.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "CollapseProps",
+                "fileName": "src/components/Collapse/Collapse.types.ts"
+              }
+            ]
+          },
+          "collapsedSize": {
+            "name": "collapsedSize",
+            "required": false,
+            "type": {
+              "name": "string | number | undefined"
+            },
+            "description": "The size of the container when collapsed. A number is interpreted as pixels.",
+            "defaultValue": {
+              "value": "'0px'"
+            },
+            "parent": {
+              "name": "CollapseProps",
+              "fileName": "src/components/Collapse/Collapse.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "CollapseProps",
+                "fileName": "src/components/Collapse/Collapse.types.ts"
+              }
+            ]
+          },
+          "in": {
+            "name": "in",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the component will transition in.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CollapseProps",
+              "fileName": "src/components/Collapse/Collapse.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "CollapseProps",
+                "fileName": "src/components/Collapse/Collapse.types.ts"
+              }
+            ]
+          },
+          "orientation": {
+            "name": "orientation",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"horizontal\" | \"vertical\"",
+              "value": [
+                {
+                  "value": "\"horizontal\""
+                },
+                {
+                  "value": "\"vertical\""
+                }
+              ]
+            },
+            "description": "The transition orientation.",
+            "defaultValue": {
+              "value": "'vertical'"
+            },
+            "parent": {
+              "name": "CollapseProps",
+              "fileName": "src/components/Collapse/Collapse.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "CollapseProps",
+                "fileName": "src/components/Collapse/Collapse.types.ts"
+              }
+            ]
+          },
+          "timeout": {
+            "name": "timeout",
+            "required": false,
+            "type": {
+              "name": "number | { appear?: number | undefined; enter?: number | undefined; exit?: number | undefined; } | { appear?: number | undefined; enter?: number | undefined; exit?: number | undefined; } | \"auto\" | undefined"
+            },
+            "description": "The duration for the transition, in milliseconds.\nYou may specify a single timeout for all transitions, or individually with an object.\nSet to `'auto'` to calculate the duration from the size of the content.",
+            "defaultValue": {
+              "value": "duration.standard"
+            },
+            "parent": {
+              "name": "CollapseProps",
+              "fileName": "src/components/Collapse/Collapse.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "CollapseProps",
+                "fileName": "src/components/Collapse/Collapse.types.ts"
+              }
+            ]
+          },
+          "mountOnEnter": {
+            "name": "mountOnEnter",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "By default the child component is mounted immediately along with the\nparent Transition component. If you want to \"lazy mount\" the component on\nthe first `in={true}` you can set `mountOnEnter`. After the first enter\ntransition the component will stay mounted, even on \"exited\", unless you\nalso specify `unmountOnExit`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTransitionProps",
+              "fileName": "../../node_modules/@types/react-transition-group/Transition.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseTransitionProps",
+                "fileName": "../../node_modules/@types/react-transition-group/Transition.d.ts"
+              }
+            ]
+          },
+          "unmountOnExit": {
+            "name": "unmountOnExit",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "By default the child component stays mounted after it reaches the\n'exited' state. Set `unmountOnExit` if you'd prefer to unmount the\ncomponent after it finishes exiting.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTransitionProps",
+              "fileName": "../../node_modules/@types/react-transition-group/Transition.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseTransitionProps",
+                "fileName": "../../node_modules/@types/react-transition-group/Transition.d.ts"
+              }
+            ]
+          },
+          "onEnter": {
+            "name": "onEnter",
+            "required": false,
+            "type": {
+              "name": "(node: HTMLElement, isAppearing: boolean) => void"
+            },
+            "description": "Callback fired before the \"entering\" status is applied. An extra\nparameter `isAppearing` is supplied to indicate if the enter stage is\noccurring on the initial mount",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTransitionProps",
+              "fileName": "../../node_modules/@types/react-transition-group/Transition.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseTransitionProps",
+                "fileName": "../../node_modules/@types/react-transition-group/Transition.d.ts"
+              }
+            ]
+          },
+          "onEntering": {
+            "name": "onEntering",
+            "required": false,
+            "type": {
+              "name": "(node: HTMLElement, isAppearing: boolean) => void"
+            },
+            "description": "Callback fired after the \"entering\" status is applied. An extra parameter\nisAppearing is supplied to indicate if the enter stage is occurring on\nthe initial mount",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTransitionProps",
+              "fileName": "../../node_modules/@types/react-transition-group/Transition.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseTransitionProps",
+                "fileName": "../../node_modules/@types/react-transition-group/Transition.d.ts"
+              }
+            ]
+          },
+          "onEntered": {
+            "name": "onEntered",
+            "required": false,
+            "type": {
+              "name": "(node: HTMLElement, isAppearing: boolean) => void"
+            },
+            "description": "Callback fired after the \"entered\" status is applied. An extra parameter\nisAppearing is supplied to indicate if the enter stage is occurring on\nthe initial mount",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTransitionProps",
+              "fileName": "../../node_modules/@types/react-transition-group/Transition.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseTransitionProps",
+                "fileName": "../../node_modules/@types/react-transition-group/Transition.d.ts"
+              }
+            ]
+          },
+          "onExit": {
+            "name": "onExit",
+            "required": false,
+            "type": {
+              "name": "(node: HTMLElement) => void"
+            },
+            "description": "Callback fired before the \"exiting\" status is applied.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTransitionProps",
+              "fileName": "../../node_modules/@types/react-transition-group/Transition.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseTransitionProps",
+                "fileName": "../../node_modules/@types/react-transition-group/Transition.d.ts"
+              }
+            ]
+          },
+          "onExiting": {
+            "name": "onExiting",
+            "required": false,
+            "type": {
+              "name": "(node: HTMLElement) => void"
+            },
+            "description": "Callback fired after the \"exiting\" status is applied.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTransitionProps",
+              "fileName": "../../node_modules/@types/react-transition-group/Transition.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseTransitionProps",
+                "fileName": "../../node_modules/@types/react-transition-group/Transition.d.ts"
+              }
+            ]
+          },
+          "onExited": {
+            "name": "onExited",
+            "required": false,
+            "type": {
+              "name": "(node: HTMLElement) => void"
+            },
+            "description": "Callback fired after the \"exited\" status is applied.",
+            "defaultValue": null,
+            "parent": {
+              "name": "BaseTransitionProps",
+              "fileName": "../../node_modules/@types/react-transition-group/Transition.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "BaseTransitionProps",
+                "fileName": "../../node_modules/@types/react-transition-group/Transition.d.ts"
+              }
+            ]
+          },
+          "easing": {
+            "name": "easing",
+            "required": false,
+            "type": {
+              "name": "string | { enter?: string | undefined; exit?: string | undefined; } | undefined"
+            },
+            "description": "The transition timing function.\nYou may specify a single easing or an object containing enter and exit values.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TransitionEasingProps",
+              "fileName": "src/transitions/transition.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "TransitionEasingProps",
+                "fileName": "src/transitions/transition.types.ts"
+              }
+            ]
+          },
+          "addEndListener": {
+            "name": "addEndListener",
+            "required": false,
+            "type": {
+              "name": "(node: HTMLElement, done: () => void) => void"
+            },
+            "description": "Add a custom transition end trigger. Called with the transitioning DOM\nnode and a done callback. Allows for more fine grained transition end\nlogic. Note: Timeouts are still used as a fallback if provided.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TimeoutProps",
+              "fileName": "../../node_modules/@types/react-transition-group/Transition.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TimeoutProps",
+                "fileName": "../../node_modules/@types/react-transition-group/Transition.d.ts"
+              },
+              {
+                "name": "EndListenerProps",
+                "fileName": "../../node_modules/@types/react-transition-group/Transition.d.ts"
+              }
+            ]
+          },
+          "appear": {
+            "name": "appear",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Normally a component is not transitioned if it is shown when the\n`<Transition>` component mounts. If you want to transition on the first\nmount set  appear to true, and the component will transition in as soon\nas the `<Transition>` mounts. Note: there are no specific \"appear\" states.\nappear only adds an additional enter transition.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TransitionActions",
+              "fileName": "../../node_modules/@types/react-transition-group/Transition.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TransitionActions",
+                "fileName": "../../node_modules/@types/react-transition-group/Transition.d.ts"
+              }
+            ]
+          },
+          "enter": {
+            "name": "enter",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Enable or disable enter transitions.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TransitionActions",
+              "fileName": "../../node_modules/@types/react-transition-group/Transition.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TransitionActions",
+                "fileName": "../../node_modules/@types/react-transition-group/Transition.d.ts"
+              }
+            ]
+          },
+          "exit": {
+            "name": "exit",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Enable or disable exit transitions.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TransitionActions",
+              "fileName": "../../node_modules/@types/react-transition-group/Transition.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "TransitionActions",
+                "fileName": "../../node_modules/@types/react-transition-group/Transition.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "Class applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "collapsedSize": {
+          "name": "collapsedSize",
+          "description": "The size of the container when collapsed. A number is interpreted as pixels.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | number | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | number | undefined"
+            },
+            "defaultValue": {
+              "summary": "'0px'"
+            }
+          }
+        },
+        "in": {
+          "name": "in",
+          "description": "If `true`, the component will transition in.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "orientation": {
+          "name": "orientation",
+          "description": "The transition orientation.",
+          "type": {
+            "required": false,
+            "raw": "\"horizontal\" | \"vertical\"",
+            "name": "enum",
+            "value": [
+              "horizontal",
+              "vertical"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"horizontal\" | \"vertical\""
+            },
+            "defaultValue": {
+              "summary": "'vertical'"
+            }
+          }
+        },
+        "timeout": {
+          "name": "timeout",
+          "description": "The duration for the transition, in milliseconds.\nYou may specify a single timeout for all transitions, or individually with an object.\nSet to `'auto'` to calculate the duration from the size of the content.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "number | { appear?: number | undefined; enter?: number | undefined; exit?: number | undefined; } | { appear?: number | undefined; enter?: number | undefined; exit?: number | undefined; } | \"auto\" | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "number | { appear?: number | undefined; enter?: number | undefined; exit?: number | undefined; } | { appear?: number | undefined; enter?: number | undefined; exit?: number | undefined; } | \"auto\" | undefined"
+            },
+            "defaultValue": {
+              "summary": "duration.standard"
+            }
+          }
+        },
+        "mountOnEnter": {
+          "name": "mountOnEnter",
+          "description": "By default the child component is mounted immediately along with the\nparent Transition component. If you want to \"lazy mount\" the component on\nthe first `in={true}` you can set `mountOnEnter`. After the first enter\ntransition the component will stay mounted, even on \"exited\", unless you\nalso specify `unmountOnExit`.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "unmountOnExit": {
+          "name": "unmountOnExit",
+          "description": "By default the child component stays mounted after it reaches the\n'exited' state. Set `unmountOnExit` if you'd prefer to unmount the\ncomponent after it finishes exiting.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "onEnter": {
+          "name": "onEnter",
+          "description": "Callback fired before the \"entering\" status is applied. An extra\nparameter `isAppearing` is supplied to indicate if the enter stage is\noccurring on the initial mount",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(node: HTMLElement, isAppearing: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(node: HTMLElement, isAppearing: boolean) => void"
+            }
+          }
+        },
+        "onEntering": {
+          "name": "onEntering",
+          "description": "Callback fired after the \"entering\" status is applied. An extra parameter\nisAppearing is supplied to indicate if the enter stage is occurring on\nthe initial mount",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(node: HTMLElement, isAppearing: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(node: HTMLElement, isAppearing: boolean) => void"
+            }
+          }
+        },
+        "onEntered": {
+          "name": "onEntered",
+          "description": "Callback fired after the \"entered\" status is applied. An extra parameter\nisAppearing is supplied to indicate if the enter stage is occurring on\nthe initial mount",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(node: HTMLElement, isAppearing: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(node: HTMLElement, isAppearing: boolean) => void"
+            }
+          }
+        },
+        "onExit": {
+          "name": "onExit",
+          "description": "Callback fired before the \"exiting\" status is applied.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(node: HTMLElement) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(node: HTMLElement) => void"
+            }
+          }
+        },
+        "onExiting": {
+          "name": "onExiting",
+          "description": "Callback fired after the \"exiting\" status is applied.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(node: HTMLElement) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(node: HTMLElement) => void"
+            }
+          }
+        },
+        "onExited": {
+          "name": "onExited",
+          "description": "Callback fired after the \"exited\" status is applied.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(node: HTMLElement) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(node: HTMLElement) => void"
+            }
+          }
+        },
+        "easing": {
+          "name": "easing",
+          "description": "The transition timing function.\nYou may specify a single easing or an object containing enter and exit values.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "string | { enter?: string | undefined; exit?: string | undefined; } | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "string | { enter?: string | undefined; exit?: string | undefined; } | undefined"
+            }
+          }
+        },
+        "addEndListener": {
+          "name": "addEndListener",
+          "description": "Add a custom transition end trigger. Called with the transitioning DOM\nnode and a done callback. Allows for more fine grained transition end\nlogic. Note: Timeouts are still used as a fallback if provided.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(node: HTMLElement, done: () => void) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(node: HTMLElement, done: () => void) => void"
+            }
+          }
+        },
+        "appear": {
+          "name": "appear",
+          "description": "Normally a component is not transitioned if it is shown when the\n`<Transition>` component mounts. If you want to transition on the first\nmount set  appear to true, and the component will transition in as soon\nas the `<Transition>` mounts. Note: there are no specific \"appear\" states.\nappear only adds an additional enter transition.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "enter": {
+          "name": "enter",
+          "description": "Enable or disable enter transitions.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "exit": {
+          "name": "exit",
+          "description": "Enable or disable exit transitions.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

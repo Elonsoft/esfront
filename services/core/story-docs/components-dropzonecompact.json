@@ -1,0 +1,34 @@
+{
+  "components": {
+    "components-dropzonecompact": {
+      "id": "components-dropzonecompact",
+      "name": "DropzoneCompact",
+      "path": "./src/components/DropzoneCompact/DropzoneCompact.stories.tsx",
+      "import": "import { Button, DropzoneCompact } from '@esfront/react';",
+      "stories": {
+        "components-dropzonecompact--demo": {
+          "id": "components-dropzonecompact--demo",
+          "name": "Demo",
+          "snippet": "const Demo = (args, context) => {\n  const onDrop = () => {\n    console.info('DROP');\n  };\n\n  return (\n    <>\n      <Button disableTouchRipple draggable color=\"tertiary\" size=\"500\" variant=\"contained\">\n        {getButtonText(context)}\n      </Button>\n      <DropzoneCompact className=\"mt-16\" onDrop={onDrop}>\n        {getText(args, context)}\n      </DropzoneCompact>\n    </>\n  );\n};",
+          "template": [
+            "const Demo = (args, context) => {\n  const onDrop = () => {\n    console.info('DROP');\n  };\n\n  return (\n    <>\n      <Button disableTouchRipple draggable color=\"tertiary\" size=\"500\" variant=\"contained\">\n        {getButtonText(context)}\n      </Button>\n      <DropzoneCompact",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "className",
+                "onDrop",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " className=\"mt-16\" onDrop={onDrop}>\n        {getText(args, context)}\n      </DropzoneCompact>\n    </>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

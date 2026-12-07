@@ -1,0 +1,14 @@
+{
+  "components": {
+    "hooks-useevent": {
+      "id": "hooks-useevent",
+      "path": "./src/hooks/useEvent/useEvent.stories.tsx",
+      "name": "useEvent",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nsrc/hooks/useEvent/useEvent.stories.tsx: (10:0)\n> 10 | const meta: Meta = {\n     | ^\n\n./src/hooks/useEvent/useEvent.stories.tsx:\nimport { useState } from 'react';\n\nimport { Meta, StoryObj } from '@storybook/react-vite';\n\nimport { useEvent } from './useEvent';\n\nimport { Button } from '../../components/Button';\nimport { TextField } from '../../components/TextField';\n\nconst meta: Meta = {\n  tags: ['autodocs'],\n  title: 'Hooks/useEvent',\n  parameters: {\n    references: ['useEvent'],\n  },\n};\n\nexport default meta;\n\ntype Story = StoryObj;\n\nexport const Demo: Story = {\n  render: function Render() {\n    const [message, setMessage] = useState('');\n    const [text, setText] = useState('');\n    const [count, setCount] = useState(0);\n\n    function Chat() {\n      const onClick = useEvent(() => {\n        setMessage(text);\n        setCount(count + 1);\n      });\n\n      return (\n        <Button color=\"primary\" style={{ width: '220px' }} onClick={onClick}>\n          Click {!!count && count}\n        </Button>\n      );\n    }\n\n    return (\n      <>\n        <div style={{ display: 'flex', gap: '16px', alignItems: 'center' }}>\n          <TextField\n            fullWidth\n            label=\"Value\"\n            size=\"500\"\n            value={text}\n            onChange={(event) => setText(event.target.value)}\n          />\n          <Chat />\n        </div>\n        <div style={{ margin: '8px' }}>Text: {text}</div>\n        <div style={{ margin: '8px' }}>Message: {message}</div>\n      </>\n    );\n  },\n};\n"
+      }
+    }
+  }
+}

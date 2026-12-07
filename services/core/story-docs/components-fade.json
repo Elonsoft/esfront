@@ -1,0 +1,33 @@
+{
+  "components": {
+    "components-fade": {
+      "id": "components-fade",
+      "name": "Fade",
+      "path": "./src/components/Fade/Fade.stories.tsx",
+      "import": "import { Button, Fade } from '@esfront/react';",
+      "stories": {
+        "components-fade--demo": {
+          "id": "components-fade--demo",
+          "name": "Demo",
+          "snippet": "const Demo = () => {\n  const [isVisible, setVisible] = useState(true);\n\n  const onToggle = () => {\n    setVisible((value) => !value);\n  };\n\n  return (\n    <div style={{ alignItems: 'flex-start', display: 'flex', flexDirection: 'column', gap: '16px' }}>\n      <Button color=\"primary\" variant=\"contained\" onClick={onToggle}>\n        {getToggleButtonText(context)}\n      </Button>\n      <Fade in={isVisible}>\n        <div style={{ backgroundColor: 'var(--es-primary-500)', height: '120px', width: '120px' }} />\n      </Fade>\n    </div>\n  );\n};",
+          "template": [
+            "const Demo = () => {\n  const [isVisible, setVisible] = useState(true);\n\n  const onToggle = () => {\n    setVisible((value) => !value);\n  };\n\n  return (\n    <div style={{ alignItems: 'flex-start', display: 'flex', flexDirection: 'column', gap: '16px' }}>\n      <Button color=\"primary\" variant=\"contained\" onClick={onToggle}>\n        {getToggleButtonText(context)}\n      </Button>\n      <Fade",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "in",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " in={isVisible}>\n        <div style={{ backgroundColor: 'var(--es-primary-500)', height: '120px', width: '120px' }} />\n      </Fade>\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

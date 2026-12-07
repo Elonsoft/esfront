@@ -1,0 +1,14 @@
+{
+  "components": {
+    "hooks-usevaluethrottle": {
+      "id": "hooks-usevaluethrottle",
+      "path": "./src/hooks/useValueThrottle/useValueThrottle.stories.tsx",
+      "name": "useValueThrottle",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nsrc/hooks/useValueThrottle/useValueThrottle.stories.tsx: (9:0)\n> 9 | const meta: Meta = {\n    | ^\n\n./src/hooks/useValueThrottle/useValueThrottle.stories.tsx:\nimport { useState } from 'react';\n\nimport { Meta, StoryObj } from '@storybook/react-vite';\n\nimport { useValueThrottle } from './useValueThrottle';\n\nimport { TextField } from '../../components/TextField';\n\nconst meta: Meta = {\n  tags: ['autodocs'],\n  title: 'Hooks/useValueThrottle',\n  parameters: {\n    references: ['useValueThrottle'],\n  },\n};\n\nexport default meta;\n\ntype Story = StoryObj;\n\nexport const Demo: Story = {\n  render: function Render() {\n    const [value, setValue] = useState('');\n\n    const throttledValue = useValueThrottle(value, 1000);\n\n    return (\n      <div>\n        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', maxWidth: '320px' }}>\n          <TextField\n            fullWidth\n            label=\"Value\"\n            size=\"500\"\n            value={value}\n            onChange={(event) => setValue(event.target.value)}\n          />\n        </div>\n\n        <div className=\"body200 mt-8\">Value: {value}</div>\n\n        <div className=\"body200 mt-8\">Throttled value: {throttledValue}</div>\n      </div>\n    );\n  },\n};\n"
+      }
+    }
+  }
+}

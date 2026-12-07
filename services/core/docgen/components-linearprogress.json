@@ -1,0 +1,350 @@
+{
+  "components": {
+    "components-linearprogress": {
+      "id": "components-linearprogress",
+      "path": "./src/components/LinearProgress/LinearProgress.stories.tsx",
+      "name": "LinearProgress",
+      "description": "Express an unspecified wait time or display the length of a process.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "LinearProgress",
+        "exportName": "LinearProgress",
+        "filePath": "src/components/LinearProgress/index.ts",
+        "props": {
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Class applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LinearProgressProps",
+              "fileName": "src/components/LinearProgress/LinearProgress.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "LinearProgressProps",
+                "fileName": "src/components/LinearProgress/LinearProgress.types.ts"
+              }
+            ]
+          },
+          "style": {
+            "name": "style",
+            "required": false,
+            "type": {
+              "name": "CSSProperties"
+            },
+            "description": "Style applied to the root element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LinearProgressProps",
+              "fileName": "src/components/LinearProgress/LinearProgress.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "LinearProgressProps",
+                "fileName": "src/components/LinearProgress/LinearProgress.types.ts"
+              }
+            ]
+          },
+          "color": {
+            "name": "color",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"primary\" | \"secondary\" | \"error\" | \"info\" | \"success\" | \"warning\" | \"inherit\"",
+              "value": [
+                {
+                  "value": "\"primary\""
+                },
+                {
+                  "value": "\"secondary\""
+                },
+                {
+                  "value": "\"error\""
+                },
+                {
+                  "value": "\"info\""
+                },
+                {
+                  "value": "\"success\""
+                },
+                {
+                  "value": "\"warning\""
+                },
+                {
+                  "value": "\"inherit\""
+                }
+              ]
+            },
+            "description": "The color of the component.",
+            "defaultValue": {
+              "value": "'primary'"
+            },
+            "parent": {
+              "name": "LinearProgressProps",
+              "fileName": "src/components/LinearProgress/LinearProgress.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "LinearProgressProps",
+                "fileName": "src/components/LinearProgress/LinearProgress.types.ts"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "The value of the progress indicator for the determinate and buffer variants.\nValue between 0 and 100.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LinearProgressProps",
+              "fileName": "src/components/LinearProgress/LinearProgress.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "LinearProgressProps",
+                "fileName": "src/components/LinearProgress/LinearProgress.types.ts"
+              }
+            ]
+          },
+          "valueBuffer": {
+            "name": "valueBuffer",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "The value for the buffer variant.\nValue between 0 and 100.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LinearProgressProps",
+              "fileName": "src/components/LinearProgress/LinearProgress.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "LinearProgressProps",
+                "fileName": "src/components/LinearProgress/LinearProgress.types.ts"
+              }
+            ]
+          },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"determinate\" | \"indeterminate\" | \"buffer\"",
+              "value": [
+                {
+                  "value": "\"determinate\""
+                },
+                {
+                  "value": "\"indeterminate\""
+                },
+                {
+                  "value": "\"buffer\""
+                }
+              ]
+            },
+            "description": "The variant to use.\nUse indeterminate or query when there is no progress value.",
+            "defaultValue": {
+              "value": "'indeterminate'"
+            },
+            "parent": {
+              "name": "LinearProgressProps",
+              "fileName": "src/components/LinearProgress/LinearProgress.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "LinearProgressProps",
+                "fileName": "src/components/LinearProgress/LinearProgress.types.ts"
+              }
+            ]
+          },
+          "width": {
+            "name": "width",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "The width of the progress line.",
+            "defaultValue": {
+              "value": "4"
+            },
+            "parent": {
+              "name": "LinearProgressProps",
+              "fileName": "src/components/LinearProgress/LinearProgress.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "LinearProgressProps",
+                "fileName": "src/components/LinearProgress/LinearProgress.types.ts"
+              }
+            ]
+          },
+          "ref": {
+            "name": "ref",
+            "required": false,
+            "type": {
+              "name": "Ref<HTMLButtonElement> | undefined"
+            },
+            "description": "Allows getting a ref to the component instance.\nOnce the component unmounts, React will set `ref.current` to `null`\n(or call the ref with `null` if you passed a callback ref).",
+            "defaultValue": null,
+            "parent": {
+              "name": "RefAttributes",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "RefAttributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          },
+          "key": {
+            "name": "key",
+            "required": false,
+            "type": {
+              "name": "Key | null | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "Attributes",
+              "fileName": "../../node_modules/@types/react/index.d.ts"
+            },
+            "declarations": [
+              {
+                "name": "Attributes",
+                "fileName": "../../node_modules/@types/react/index.d.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "className": {
+          "name": "className",
+          "description": "Class applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "style": {
+          "name": "style",
+          "description": "Style applied to the root element.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CSSProperties"
+          },
+          "table": {
+            "type": {
+              "summary": "CSSProperties"
+            }
+          }
+        },
+        "color": {
+          "name": "color",
+          "description": "The color of the component.",
+          "type": {
+            "required": false,
+            "raw": "\"primary\" | \"secondary\" | \"error\" | \"info\" | \"success\" | \"warning\" | \"inherit\"",
+            "name": "enum",
+            "value": [
+              "primary",
+              "secondary",
+              "error",
+              "info",
+              "success",
+              "warning",
+              "inherit"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"primary\" | \"secondary\" | \"error\" | \"info\" | \"success\" | \"warning\" | \"inherit\""
+            },
+            "defaultValue": {
+              "summary": "'primary'"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "The value of the progress indicator for the determinate and buffer variants.\nValue between 0 and 100.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "valueBuffer": {
+          "name": "valueBuffer",
+          "description": "The value for the buffer variant.\nValue between 0 and 100.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "The variant to use.\nUse indeterminate or query when there is no progress value.",
+          "type": {
+            "required": false,
+            "raw": "\"determinate\" | \"indeterminate\" | \"buffer\"",
+            "name": "enum",
+            "value": [
+              "determinate",
+              "indeterminate",
+              "buffer"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"determinate\" | \"indeterminate\" | \"buffer\""
+            },
+            "defaultValue": {
+              "summary": "'indeterminate'"
+            }
+          }
+        },
+        "width": {
+          "name": "width",
+          "description": "The width of the progress line.",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "4"
+            }
+          }
+        }
+      }
+    }
+  }
+}

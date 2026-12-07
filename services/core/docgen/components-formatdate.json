@@ -1,0 +1,231 @@
+{
+  "components": {
+    "components-formatdate": {
+      "id": "components-formatdate",
+      "path": "./src/components/FormatDate/FormatDate.stories.tsx",
+      "name": "FormatDate",
+      "description": "This component formats the date with the format string.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "FormatDate",
+        "exportName": "FormatDate",
+        "filePath": "src/components/FormatDate/index.ts",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "string | number"
+            },
+            "description": "Date string to format.",
+            "defaultValue": null,
+            "parent": {
+              "name": "FormatDateProps",
+              "fileName": "src/components/FormatDate/FormatDate.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "FormatDateProps",
+                "fileName": "src/components/FormatDate/FormatDate.types.ts"
+              }
+            ]
+          },
+          "format": {
+            "name": "format",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"dayOfMonth\" | \"fullDate\" | \"fullDateTime\" | \"fullDateTime12h\" | \"fullDateTime24h\" | \"fullDateWithWeekday\" | \"fullTime\" | \"fullTime12h\" | \"fullTime24h\" | \"hours12h\" | \"hours24h\" | \"keyboardDate\" | \"keyboardDateTime\" | \"keyboardDateTime12h\" | \"keyboardDateTime24h\" | \"minutes\" | \"month\" | \"monthAndDate\" | \"monthAndYear\" | \"monthShort\" | \"normalDate\" | \"normalDateWithWeekday\" | \"seconds\" | \"shortDate\" | \"weekday\" | \"weekdayShort\" | \"year\"",
+              "value": [
+                {
+                  "value": "\"dayOfMonth\""
+                },
+                {
+                  "value": "\"fullDate\""
+                },
+                {
+                  "value": "\"fullDateTime\""
+                },
+                {
+                  "value": "\"fullDateTime12h\""
+                },
+                {
+                  "value": "\"fullDateTime24h\""
+                },
+                {
+                  "value": "\"fullDateWithWeekday\""
+                },
+                {
+                  "value": "\"fullTime\""
+                },
+                {
+                  "value": "\"fullTime12h\""
+                },
+                {
+                  "value": "\"fullTime24h\""
+                },
+                {
+                  "value": "\"hours12h\""
+                },
+                {
+                  "value": "\"hours24h\""
+                },
+                {
+                  "value": "\"keyboardDate\""
+                },
+                {
+                  "value": "\"keyboardDateTime\""
+                },
+                {
+                  "value": "\"keyboardDateTime12h\""
+                },
+                {
+                  "value": "\"keyboardDateTime24h\""
+                },
+                {
+                  "value": "\"minutes\""
+                },
+                {
+                  "value": "\"month\""
+                },
+                {
+                  "value": "\"monthAndDate\""
+                },
+                {
+                  "value": "\"monthAndYear\""
+                },
+                {
+                  "value": "\"monthShort\""
+                },
+                {
+                  "value": "\"normalDate\""
+                },
+                {
+                  "value": "\"normalDateWithWeekday\""
+                },
+                {
+                  "value": "\"seconds\""
+                },
+                {
+                  "value": "\"shortDate\""
+                },
+                {
+                  "value": "\"weekday\""
+                },
+                {
+                  "value": "\"weekdayShort\""
+                },
+                {
+                  "value": "\"year\""
+                }
+              ]
+            },
+            "description": "Format with predefined format string.",
+            "defaultValue": null,
+            "parent": {
+              "name": "FormatDateProps",
+              "fileName": "src/components/FormatDate/FormatDate.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "FormatDateProps",
+                "fileName": "src/components/FormatDate/FormatDate.types.ts"
+              }
+            ]
+          },
+          "formatString": {
+            "name": "formatString",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Format with custom format string.",
+            "defaultValue": null,
+            "parent": {
+              "name": "FormatDateProps",
+              "fileName": "src/components/FormatDate/FormatDate.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "FormatDateProps",
+                "fileName": "src/components/FormatDate/FormatDate.types.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "Date string to format.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "string | number"
+          },
+          "table": {
+            "type": {
+              "summary": "string | number"
+            }
+          }
+        },
+        "format": {
+          "name": "format",
+          "description": "Format with predefined format string.",
+          "type": {
+            "required": false,
+            "raw": "\"dayOfMonth\" | \"fullDate\" | \"fullDateTime\" | \"fullDateTime12h\" | \"fullDateTime24h\" | \"fullDateWithWeekday\" | \"fullTime\" | \"fullTime12h\" | \"fullTime24h\" | \"hours12h\" | \"hours24h\" | \"keyboardDate\" | \"keyboardDateTime\" | \"keyboardDateTime12h\" | \"keyboardDateTime24h\" | \"minutes\" | \"month\" | \"monthAndDate\" | \"monthAndYear\" | \"monthShort\" | \"normalDate\" | \"normalDateWithWeekday\" | \"seconds\" | \"shortDate\" | \"weekday\" | \"weekdayShort\" | \"year\"",
+            "name": "enum",
+            "value": [
+              "dayOfMonth",
+              "fullDate",
+              "fullDateTime",
+              "fullDateTime12h",
+              "fullDateTime24h",
+              "fullDateWithWeekday",
+              "fullTime",
+              "fullTime12h",
+              "fullTime24h",
+              "hours12h",
+              "hours24h",
+              "keyboardDate",
+              "keyboardDateTime",
+              "keyboardDateTime12h",
+              "keyboardDateTime24h",
+              "minutes",
+              "month",
+              "monthAndDate",
+              "monthAndYear",
+              "monthShort",
+              "normalDate",
+              "normalDateWithWeekday",
+              "seconds",
+              "shortDate",
+              "weekday",
+              "weekdayShort",
+              "year"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"dayOfMonth\" | \"fullDate\" | \"fullDateTime\" | \"fullDateTime12h\" | \"fullDateTime24h\" | \"fullDateWithWeekday\" | \"fullTime\" | \"fullTime12h\" | \"fullTime24h\" | \"hours12h\" | \"hours24h\" | \"keyboardDate\" | \"keyboardDateTime\" | \"keyboardDateTime12h\" | \"keyboardDateTime24h\" | \"minutes\" | \"month\" | \"monthAndDate\" | \"monthAndYear\" | \"monthShort\" | \"normalDate\" | \"normalDateWithWeekday\" | \"seconds\" | \"shortDate\" | \"weekday\" | \"weekdayShort\" | \"year\""
+            }
+          }
+        },
+        "formatString": {
+          "name": "formatString",
+          "description": "Format with custom format string.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "components": {
+    "components-avatargroup": {
+      "id": "components-avatargroup",
+      "name": "AvatarGroup",
+      "path": "./src/components/AvatarGroup/AvatarGroup.stories.tsx",
+      "import": "import { Avatar, AvatarGroup, Button, Tooltip } from '@esfront/react';",
+      "stories": {
+        "components-avatargroup--demo": {
+          "id": "components-avatargroup--demo",
+          "name": "Demo",
+          "snippet": "const Demo = (args) => {\n  return (\n    <AvatarGroup cutoutWidth={args.cutoutWidth} direction={args.direction} size={args.size} spacing={args.spacing}>\n      <Avatar alt=\"John Sharp\" src=\"./avatar/1.png\" />\n      <Avatar alt=\"John Sharp\" src=\"./avatar/2.png\" />\n      <Avatar alt=\"John Sharp\" src=\"./avatar/3.png\" />\n      <Avatar alt=\"John Sharp\" src=\"./avatar/4.png\" />\n      <Avatar alt=\"John Sharp\" src=\"./avatar/5.png\" />\n    </AvatarGroup>\n  );\n};",
+          "template": [
+            "const Demo = (args) => {\n  return (\n    <AvatarGroup",
+            {
+              "kind": "attr",
+              "arg": "cutoutWidth",
+              "text": " cutoutWidth={args.cutoutWidth}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "direction",
+              "text": " direction={args.direction}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size={args.size}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "spacing",
+              "text": " spacing={args.spacing}",
+              "space": " "
+            },
+            ">\n      <Avatar alt=\"John Sharp\" src=\"./avatar/1.png\" />\n      <Avatar alt=\"John Sharp\" src=\"./avatar/2.png\" />\n      <Avatar alt=\"John Sharp\" src=\"./avatar/3.png\" />\n      <Avatar alt=\"John Sharp\" src=\"./avatar/4.png\" />\n      <Avatar alt=\"John Sharp\" src=\"./avatar/5.png\" />\n    </AvatarGroup>\n  );\n};"
+          ]
+        },
+        "components-avatargroup--children": {
+          "id": "components-avatargroup--children",
+          "name": "Children",
+          "snippet": "const Children = () => {\n  return (\n    <AvatarGroup cutoutWidth={5} size={56} spacing={-20}>\n      <Tooltip arrow placement=\"top\" title=\"John Sharp\">\n        <Avatar alt=\"John Sharp\" src=\"./avatar/1.png\" />\n      </Tooltip>\n      <Tooltip arrow placement=\"top\" title=\"Sharp John\">\n        <Avatar alt=\"Sharp John\" src=\"./avatar/2.png\" />\n      </Tooltip>\n      <Tooltip arrow placement=\"top\" title=\"John Sharp\">\n        <Avatar alt=\"John Sharp\" src=\"./avatar/3.png\" />\n      </Tooltip>\n      <Tooltip arrow placement=\"top\" title=\"Sharp John\">\n        <Avatar alt=\"Sharp John\" src=\"./avatar/4.png\" />\n      </Tooltip>\n      <Tooltip arrow placement=\"top\" title=\"John Sharp\">\n        <Avatar alt=\"John Sharp\" src=\"./avatar/5.png\" />\n      </Tooltip>\n      <Button color=\"tertiary\" size=\"700\" variant=\"contained\">\n        +5\n      </Button>\n    </AvatarGroup>\n  );\n};",
+          "template": [
+            "const Children = () => {\n  return (\n    <AvatarGroup cutoutWidth={5} size={56} spacing={-20}>\n      <Tooltip arrow placement=\"top\" title=\"John Sharp\">\n        <Avatar alt=\"John Sharp\" src=\"./avatar/1.png\" />\n      </Tooltip>\n      <Tooltip arrow placement=\"top\" title=\"Sharp John\">\n        <Avatar alt=\"Sharp John\" src=\"./avatar/2.png\" />\n      </Tooltip>\n      <Tooltip arrow placement=\"top\" title=\"John Sharp\">\n        <Avatar alt=\"John Sharp\" src=\"./avatar/3.png\" />\n      </Tooltip>\n      <Tooltip arrow placement=\"top\" title=\"Sharp John\">\n        <Avatar alt=\"Sharp John\" src=\"./avatar/4.png\" />\n      </Tooltip>\n      <Tooltip arrow placement=\"top\" title=\"John Sharp\">\n        <Avatar alt=\"John Sharp\" src=\"./avatar/5.png\" />\n      </Tooltip>\n      <Button color=\"tertiary\" size=\"700\" variant=\"contained\">\n        +5\n      </Button>\n    </AvatarGroup>\n  );\n};"
+          ],
+          "description": "We can use `AvatarGroup` not only with the `Avatar` component."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

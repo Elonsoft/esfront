@@ -1,0 +1,89 @@
+{
+  "components": {
+    "components-chip": {
+      "id": "components-chip",
+      "name": "Chip",
+      "path": "./src/components/Chip/Chip.stories.tsx",
+      "import": "import { Avatar, Chip, IconAtLineW500 } from '@esfront/react';",
+      "stories": {
+        "components-chip--demo": {
+          "id": "components-chip--demo",
+          "name": "Demo",
+          "snippet": "const Demo = (args, context) => {\n  const [isChipDeleted, setChipDeleted] = useState(false);\n\n  const locale = (context.globals.locale || 'en') as 'en' | 'ru';\n  const size = ICON_SIZE_MAP[args.size || '100'];\n\n  return (\n    <div style={{ display: 'flex', gap: '16px', paddingTop: '32px' }}>\n      <Chip component=\"button\">\n        {locale === 'ru' ? 'Иванов Иван Иванович' : 'John Doe'}\n      </Chip>\n      {isChipDeleted || (\n        <Chip\n          component=\"button\"\n          startIcon={<Avatar size={size} src=\"./avatar/6.png\" variant=\"circle\" />}\n          onDelete={() => setChipDeleted(true)}\n          {...args}\n        >\n          {locale === 'ru' ? 'Петров Петр Петрович' : 'John Smith'}\n        </Chip>\n      )}\n      <Chip\n        component=\"button\"\n        startIcon={<Avatar size={size} src=\"./avatar/6.png\" variant=\"circle\" />}\n      >\n        {locale === 'ru' ? 'Сергеев Сергей Сергеевич' : 'John Wick'}\n      </Chip>\n      <Chip\n        component=\"button\"\n        startIcon={<IconAtLineW500 size=\"24px\" style={{ color: 'var(--es-mono-a-a500)' }} />}\n      >\n        {locale === 'ru' ? 'Алексеев Алексей Алексеевич' : 'John Lennon'}\n      </Chip>\n    </div>\n  );\n};",
+          "template": [
+            "const Demo = (args, context) => {\n  const [isChipDeleted, setChipDeleted] = useState(false);\n\n  const locale = (context.globals.locale || 'en') as 'en' | 'ru';\n  const size = ICON_SIZE_MAP[args.size || '100'];\n\n  return (\n    <div style={{ display: 'flex', gap: '16px', paddingTop: '32px' }}>\n      <Chip",
+            {
+              "kind": "attr",
+              "arg": "component",
+              "text": " component=\"button\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "component",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n        {locale === 'ru' ? 'Иванов Иван Иванович' : 'John Doe'}\n      </Chip>\n      {isChipDeleted || (\n        <Chip\n          component=\"button\"\n          startIcon={<Avatar size={size} src=\"./avatar/6.png\" variant=\"circle\" />}\n          onDelete={() => setChipDeleted(true)}\n          {...args}\n        >\n          {locale === 'ru' ? 'Петров Петр Петрович' : 'John Smith'}\n        </Chip>\n      )}\n      <Chip",
+            {
+              "kind": "attr",
+              "arg": "component",
+              "text": "\n        component=\"button\"",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "startIcon",
+              "text": "\n        startIcon={<Avatar size={size} src=\"./avatar/6.png\" variant=\"circle\" />}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "component",
+                "startIcon",
+                "children"
+              ],
+              "separator": "\n        ",
+              "text": "",
+              "space": "\n        "
+            },
+            "\n      >\n        {locale === 'ru' ? 'Сергеев Сергей Сергеевич' : 'John Wick'}\n      </Chip>\n      <Chip",
+            {
+              "kind": "attr",
+              "arg": "component",
+              "text": "\n        component=\"button\"",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "startIcon",
+              "text": "\n        startIcon={<IconAtLineW500 size=\"24px\" style={{ color: 'var(--es-mono-a-a500)' }} />}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "component",
+                "startIcon",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n      >\n        {locale === 'ru' ? 'Алексеев Алексей Алексеевич' : 'John Lennon'}\n      </Chip>\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

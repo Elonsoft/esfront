@@ -1,0 +1,38 @@
+{
+  "components": {
+    "components-radio": {
+      "id": "components-radio",
+      "name": "Radio",
+      "path": "./src/components/Radio/Radio.stories.tsx",
+      "import": "import { Radio } from '@esfront/react';",
+      "stories": {
+        "components-radio--demo": {
+          "id": "components-radio--demo",
+          "name": "Demo",
+          "snippet": "const Demo = () => {\n  return <Radio color=\"primary\" />;\n};",
+          "template": [
+            "const Demo = () => {\n  return <Radio",
+            {
+              "kind": "attr",
+              "arg": "color",
+              "text": " color=\"primary\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "color"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

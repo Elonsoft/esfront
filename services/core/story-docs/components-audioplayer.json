@@ -1,0 +1,47 @@
+{
+  "components": {
+    "components-audioplayer": {
+      "id": "components-audioplayer",
+      "name": "AudioPlayer",
+      "path": "./src/components/AudioPlayer/AudioPlayer.stories.tsx",
+      "import": "import { AudioPlayer, AudioPlayerProvider } from '@esfront/react';",
+      "stories": {
+        "components-audioplayer--demo": {
+          "id": "components-audioplayer--demo",
+          "name": "Demo",
+          "snippet": "const Demo = () => {\n  return (\n    <div className=\"pt-16\">\n      <AudioPlayerProvider>\n        <AudioPlayer src=\"https://www.fesliyanstudios.com/musicfiles/2019-06-12_-_Homework_-_David_Fesliyan.mp3\" />\n      </AudioPlayerProvider>\n    </div>\n  );\n};",
+          "template": [
+            "const Demo = () => {\n  return (\n    <div className=\"pt-16\">\n      <AudioPlayerProvider>\n        <AudioPlayer",
+            {
+              "kind": "attr",
+              "arg": "src",
+              "text": " src=\"https://www.fesliyanstudios.com/musicfiles/2019-06-12_-_Homework_-_David_Fesliyan.mp3\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "src"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n      </AudioPlayerProvider>\n    </div>\n  );\n};"
+          ]
+        },
+        "components-audioplayer--imperative-actions": {
+          "id": "components-audioplayer--imperative-actions",
+          "name": "Imperative Actions",
+          "snippet": "const ImperativeActions = function Render() {\n  const firstAudioRef = useRef<HTMLAudioElement | null>(null);\n  const secondAudioRef = useRef<HTMLAudioElement | null>(null);\n\n  const onFirstPlay = () => {\n    if (secondAudioRef.current) {\n      secondAudioRef.current.pause();\n    }\n  };\n\n  const onFirstEnded = () => {\n    if (secondAudioRef.current) {\n      // eslint-disable-next-line storybook/context-in-play-function\n      secondAudioRef.current.play();\n    }\n  };\n\n  const onSecondPlay = () => {\n    if (firstAudioRef.current) {\n      firstAudioRef.current.pause();\n    }\n  };\n\n  return (\n    <div className=\"pt-16\">\n      <AudioPlayerProvider>\n        <AudioPlayer\n          audioRef={firstAudioRef}\n          src=\"https://www.fesliyanstudios.com/musicfiles/2019-06-12_-_Homework_-_David_Fesliyan.mp3\"\n          onEnded={onFirstEnded}\n          onPlay={onFirstPlay}\n        />\n        <br />\n        <AudioPlayer\n          audioRef={secondAudioRef}\n          src=\"https://www.fesliyanstudios.com/musicfiles/2020-11-16_-_Down_Days_-_www.FesliyanStudios.com_David_Renda/2020-11-16_-_Down_Days_-_www.FesliyanStudios.com_David_Renda.mp3\"\n          onPlay={onSecondPlay}\n        />\n      </AudioPlayerProvider>\n    </div>\n  );\n};",
+          "template": [
+            "const ImperativeActions = function Render() {\n  const firstAudioRef = useRef<HTMLAudioElement | null>(null);\n  const secondAudioRef = useRef<HTMLAudioElement | null>(null);\n\n  const onFirstPlay = () => {\n    if (secondAudioRef.current) {\n      secondAudioRef.current.pause();\n    }\n  };\n\n  const onFirstEnded = () => {\n    if (secondAudioRef.current) {\n      // eslint-disable-next-line storybook/context-in-play-function\n      secondAudioRef.current.play();\n    }\n  };\n\n  const onSecondPlay = () => {\n    if (firstAudioRef.current) {\n      firstAudioRef.current.pause();\n    }\n  };\n\n  return (\n    <div className=\"pt-16\">\n      <AudioPlayerProvider>\n        <AudioPlayer\n          audioRef={firstAudioRef}\n          src=\"https://www.fesliyanstudios.com/musicfiles/2019-06-12_-_Homework_-_David_Fesliyan.mp3\"\n          onEnded={onFirstEnded}\n          onPlay={onFirstPlay}\n        />\n        <br />\n        <AudioPlayer\n          audioRef={secondAudioRef}\n          src=\"https://www.fesliyanstudios.com/musicfiles/2020-11-16_-_Down_Days_-_www.FesliyanStudios.com_David_Renda/2020-11-16_-_Down_Days_-_www.FesliyanStudios.com_David_Renda.mp3\"\n          onPlay={onSecondPlay}\n        />\n      </AudioPlayerProvider>\n    </div>\n  );\n};"
+          ],
+          "description": "We can use `audioRef` in order to interact directly with audio element and call it's imperative actions. For example,\nstopping one audio track when another is played."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

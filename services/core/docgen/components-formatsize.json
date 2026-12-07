@@ -1,0 +1,182 @@
+{
+  "components": {
+    "components-formatsize": {
+      "id": "components-formatsize",
+      "path": "./src/components/FormatSize/FormatSize.stories.tsx",
+      "name": "FormatSize",
+      "description": "This component formats the size based on the metric or binary unit prefix.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "FormatSize",
+        "exportName": "FormatSize",
+        "filePath": "src/components/FormatSize/index.ts",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "string | number"
+            },
+            "description": "Size in bytes to format.",
+            "defaultValue": null,
+            "parent": {
+              "name": "FormatSizeProps",
+              "fileName": "src/components/FormatSize/FormatSize.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "FormatSizeProps",
+                "fileName": "src/components/FormatSize/FormatSize.types.ts"
+              }
+            ]
+          },
+          "prefix": {
+            "name": "prefix",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"metric\" | \"binary\"",
+              "value": [
+                {
+                  "value": "\"metric\""
+                },
+                {
+                  "value": "\"binary\""
+                }
+              ]
+            },
+            "description": "Use powers of 10 or powers of 2.",
+            "defaultValue": {
+              "value": "'metric'"
+            },
+            "parent": {
+              "name": "FormatSizeProps",
+              "fileName": "src/components/FormatSize/FormatSize.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "FormatSizeProps",
+                "fileName": "src/components/FormatSize/FormatSize.types.ts"
+              }
+            ]
+          },
+          "metricUnits": {
+            "name": "metricUnits",
+            "required": false,
+            "type": {
+              "name": "string[]",
+              "element": {
+                "name": "string"
+              }
+            },
+            "description": "Units for the metric prefix.",
+            "defaultValue": null,
+            "parent": {
+              "name": "FormatSizeProps",
+              "fileName": "src/components/FormatSize/FormatSize.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "FormatSizeProps",
+                "fileName": "src/components/FormatSize/FormatSize.types.ts"
+              }
+            ]
+          },
+          "binaryUnits": {
+            "name": "binaryUnits",
+            "required": false,
+            "type": {
+              "name": "string[]",
+              "element": {
+                "name": "string"
+              }
+            },
+            "description": "Units for the binary prefix.",
+            "defaultValue": null,
+            "parent": {
+              "name": "FormatSizeProps",
+              "fileName": "src/components/FormatSize/FormatSize.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "FormatSizeProps",
+                "fileName": "src/components/FormatSize/FormatSize.types.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "Size in bytes to format.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "string | number"
+          },
+          "table": {
+            "type": {
+              "summary": "string | number"
+            }
+          }
+        },
+        "prefix": {
+          "name": "prefix",
+          "description": "Use powers of 10 or powers of 2.",
+          "type": {
+            "required": false,
+            "raw": "\"metric\" | \"binary\"",
+            "name": "enum",
+            "value": [
+              "metric",
+              "binary"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"metric\" | \"binary\""
+            },
+            "defaultValue": {
+              "summary": "'metric'"
+            }
+          }
+        },
+        "metricUnits": {
+          "name": "metricUnits",
+          "description": "Units for the metric prefix.",
+          "type": {
+            "required": false,
+            "raw": "string[]",
+            "name": "array",
+            "value": {
+              "name": "string"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "string[]"
+            }
+          }
+        },
+        "binaryUnits": {
+          "name": "binaryUnits",
+          "description": "Units for the binary prefix.",
+          "type": {
+            "required": false,
+            "raw": "string[]",
+            "name": "array",
+            "value": {
+              "name": "string"
+            }
+          },
+          "table": {
+            "type": {
+              "summary": "string[]"
+            }
+          }
+        }
+      }
+    }
+  }
+}

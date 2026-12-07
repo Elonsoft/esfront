@@ -1,0 +1,626 @@
+{
+  "components": {
+    "components-modal": {
+      "id": "components-modal",
+      "path": "./src/components/Modal/Modal.stories.tsx",
+      "name": "Modal",
+      "description": "The Modal is a lower-level construct that renders its children above the rest of the page, locks the focus inside of\nthem and dims the content behind. Prefer the Dialog or the BottomSheet when building a dialog.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Modal",
+        "exportName": "Modal",
+        "filePath": "src/components/Modal/Modal.tsx",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactElement<any, any>"
+            },
+            "description": "A single child content element.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ModalProps",
+              "fileName": "src/components/Modal/Modal.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ModalProps",
+                "fileName": "src/components/Modal/Modal.types.ts"
+              }
+            ]
+          },
+          "open": {
+            "name": "open",
+            "required": true,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the component is shown.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ModalProps",
+              "fileName": "src/components/Modal/Modal.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ModalProps",
+                "fileName": "src/components/Modal/Modal.types.ts"
+              }
+            ]
+          },
+          "container": {
+            "name": "container",
+            "required": false,
+            "type": {
+              "name": "Element | (() => Element | null) | null | undefined"
+            },
+            "description": "An HTML element or function that returns one. The `container` will have the portal children appended to it.\n\nYou can also provide a callback, which is called in a react layout effect. This lets you set the container from a\nref, and also makes server-side rendering possible.\n\nBy default, it uses the body of the top-level document object, so it's simply `document.body` most of the time.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ModalProps",
+              "fileName": "src/components/Modal/Modal.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ModalProps",
+                "fileName": "src/components/Modal/Modal.types.ts"
+              }
+            ]
+          },
+          "closeAfterTransition": {
+            "name": "closeAfterTransition",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "When set to `true` the Modal waits until a nested Transition is completed before closing.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "ModalProps",
+              "fileName": "src/components/Modal/Modal.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ModalProps",
+                "fileName": "src/components/Modal/Modal.types.ts"
+              }
+            ]
+          },
+          "disableAutoFocus": {
+            "name": "disableAutoFocus",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the modal will not automatically shift focus to itself when it opens, and replace it to the last\nfocused element when it closes. This also works correctly with any modal children that have the `disableAutoFocus`\nprop.\n\nGenerally this should never be set to `true` as it makes the modal less accessible to assistive technologies, like\nscreen readers.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "ModalProps",
+              "fileName": "src/components/Modal/Modal.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ModalProps",
+                "fileName": "src/components/Modal/Modal.types.ts"
+              }
+            ]
+          },
+          "disableEnforceFocus": {
+            "name": "disableEnforceFocus",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the modal will not prevent focus from leaving the modal while open.\n\nGenerally this should never be set to `true` as it makes the modal less accessible to assistive technologies, like\nscreen readers.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "ModalProps",
+              "fileName": "src/components/Modal/Modal.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ModalProps",
+                "fileName": "src/components/Modal/Modal.types.ts"
+              }
+            ]
+          },
+          "disableEscapeKeyDown": {
+            "name": "disableEscapeKeyDown",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, hitting escape will not fire the `onClose` callback.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "ModalProps",
+              "fileName": "src/components/Modal/Modal.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ModalProps",
+                "fileName": "src/components/Modal/Modal.types.ts"
+              }
+            ]
+          },
+          "disablePortal": {
+            "name": "disablePortal",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "The `children` will be under the DOM hierarchy of the parent component.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "ModalProps",
+              "fileName": "src/components/Modal/Modal.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ModalProps",
+                "fileName": "src/components/Modal/Modal.types.ts"
+              }
+            ]
+          },
+          "disableRestoreFocus": {
+            "name": "disableRestoreFocus",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the modal will not restore focus to the previously focused element once the modal is hidden or\nunmounted.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "ModalProps",
+              "fileName": "src/components/Modal/Modal.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ModalProps",
+                "fileName": "src/components/Modal/Modal.types.ts"
+              }
+            ]
+          },
+          "disableScrollLock": {
+            "name": "disableScrollLock",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Disable the scroll lock behavior.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "ModalProps",
+              "fileName": "src/components/Modal/Modal.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ModalProps",
+                "fileName": "src/components/Modal/Modal.types.ts"
+              }
+            ]
+          },
+          "hideBackdrop": {
+            "name": "hideBackdrop",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "If `true`, the backdrop is not rendered.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "ModalProps",
+              "fileName": "src/components/Modal/Modal.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ModalProps",
+                "fileName": "src/components/Modal/Modal.types.ts"
+              }
+            ]
+          },
+          "keepMounted": {
+            "name": "keepMounted",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Always keep the children in the DOM. This prop can be useful in SEO situations or when you want to maximize the\nresponsiveness of the Modal.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "ModalProps",
+              "fileName": "src/components/Modal/Modal.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ModalProps",
+                "fileName": "src/components/Modal/Modal.types.ts"
+              }
+            ]
+          },
+          "onClose": {
+            "name": "onClose",
+            "required": false,
+            "type": {
+              "name": "(event: object, reason: \"backdropClick\" | \"escapeKeyDown\") => void"
+            },
+            "description": "Callback fired when the component requests to be closed. The `reason` parameter can optionally be used to control\nthe response to `onClose`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ModalProps",
+              "fileName": "src/components/Modal/Modal.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ModalProps",
+                "fileName": "src/components/Modal/Modal.types.ts"
+              }
+            ]
+          },
+          "onTransitionEnter": {
+            "name": "onTransitionEnter",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "A function called when a transition enters.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ModalProps",
+              "fileName": "src/components/Modal/Modal.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ModalProps",
+                "fileName": "src/components/Modal/Modal.types.ts"
+              }
+            ]
+          },
+          "onTransitionExited": {
+            "name": "onTransitionExited",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "A function called when a transition has exited.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ModalProps",
+              "fileName": "src/components/Modal/Modal.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ModalProps",
+                "fileName": "src/components/Modal/Modal.types.ts"
+              }
+            ]
+          },
+          "slots": {
+            "name": "slots",
+            "required": false,
+            "type": {
+              "name": "{ root?: ElementType | undefined; backdrop?: ElementType | undefined; }"
+            },
+            "description": "The components used for each slot inside.",
+            "defaultValue": {
+              "value": "{}"
+            },
+            "parent": {
+              "name": "ModalProps",
+              "fileName": "src/components/Modal/Modal.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ModalProps",
+                "fileName": "src/components/Modal/Modal.types.ts"
+              }
+            ]
+          },
+          "slotProps": {
+            "name": "slotProps",
+            "required": false,
+            "type": {
+              "name": "{ root?: HTMLAttributes<HTMLDivElement> | undefined; backdrop?: Partial<BackdropProps> | undefined; }"
+            },
+            "description": "The extra props for the slot components. You can override the existing props or add new ones.",
+            "defaultValue": {
+              "value": "{}"
+            },
+            "parent": {
+              "name": "ModalProps",
+              "fileName": "src/components/Modal/Modal.types.ts"
+            },
+            "declarations": [
+              {
+                "name": "ModalProps",
+                "fileName": "src/components/Modal/Modal.types.ts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "A single child content element.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactElement<any, any>"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactElement<any, any>"
+            }
+          }
+        },
+        "open": {
+          "name": "open",
+          "description": "If `true`, the component is shown.",
+          "type": {
+            "required": true,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "container": {
+          "name": "container",
+          "description": "An HTML element or function that returns one. The `container` will have the portal children appended to it.\n\nYou can also provide a callback, which is called in a react layout effect. This lets you set the container from a\nref, and also makes server-side rendering possible.\n\nBy default, it uses the body of the top-level document object, so it's simply `document.body` most of the time.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "Element | (() => Element | null) | null | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "Element | (() => Element | null) | null | undefined"
+            }
+          }
+        },
+        "closeAfterTransition": {
+          "name": "closeAfterTransition",
+          "description": "When set to `true` the Modal waits until a nested Transition is completed before closing.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "disableAutoFocus": {
+          "name": "disableAutoFocus",
+          "description": "If `true`, the modal will not automatically shift focus to itself when it opens, and replace it to the last\nfocused element when it closes. This also works correctly with any modal children that have the `disableAutoFocus`\nprop.\n\nGenerally this should never be set to `true` as it makes the modal less accessible to assistive technologies, like\nscreen readers.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "disableEnforceFocus": {
+          "name": "disableEnforceFocus",
+          "description": "If `true`, the modal will not prevent focus from leaving the modal while open.\n\nGenerally this should never be set to `true` as it makes the modal less accessible to assistive technologies, like\nscreen readers.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "disableEscapeKeyDown": {
+          "name": "disableEscapeKeyDown",
+          "description": "If `true`, hitting escape will not fire the `onClose` callback.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "disablePortal": {
+          "name": "disablePortal",
+          "description": "The `children` will be under the DOM hierarchy of the parent component.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "disableRestoreFocus": {
+          "name": "disableRestoreFocus",
+          "description": "If `true`, the modal will not restore focus to the previously focused element once the modal is hidden or\nunmounted.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "disableScrollLock": {
+          "name": "disableScrollLock",
+          "description": "Disable the scroll lock behavior.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "hideBackdrop": {
+          "name": "hideBackdrop",
+          "description": "If `true`, the backdrop is not rendered.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "keepMounted": {
+          "name": "keepMounted",
+          "description": "Always keep the children in the DOM. This prop can be useful in SEO situations or when you want to maximize the\nresponsiveness of the Modal.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "onClose": {
+          "name": "onClose",
+          "description": "Callback fired when the component requests to be closed. The `reason` parameter can optionally be used to control\nthe response to `onClose`.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(event: object, reason: \"backdropClick\" | \"escapeKeyDown\") => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(event: object, reason: \"backdropClick\" | \"escapeKeyDown\") => void"
+            }
+          }
+        },
+        "onTransitionEnter": {
+          "name": "onTransitionEnter",
+          "description": "A function called when a transition enters.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "onTransitionExited": {
+          "name": "onTransitionExited",
+          "description": "A function called when a transition has exited.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "slots": {
+          "name": "slots",
+          "description": "The components used for each slot inside.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "{ root?: ElementType | undefined; backdrop?: ElementType | undefined; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ root?: ElementType | undefined; backdrop?: ElementType | undefined; }"
+            },
+            "defaultValue": {
+              "summary": "{  }"
+            }
+          }
+        },
+        "slotProps": {
+          "name": "slotProps",
+          "description": "The extra props for the slot components. You can override the existing props or add new ones.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "{ root?: HTMLAttributes<HTMLDivElement> | undefined; backdrop?: Partial<BackdropProps> | undefined; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ root?: HTMLAttributes<HTMLDivElement> | undefined; backdrop?: Partial<BackdropProps> | undefined; }"
+            },
+            "defaultValue": {
+              "summary": "{  }"
+            }
+          }
+        }
+      }
+    }
+  }
+}

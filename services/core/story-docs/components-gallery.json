@@ -1,0 +1,35 @@
+{
+  "components": {
+    "components-gallery": {
+      "id": "components-gallery",
+      "name": "Gallery",
+      "path": "./src/components/Gallery/Gallery.stories.tsx",
+      "import": "import {\n  Button,\n  FormatDate,\n  FormatSize,\n  Gallery,\n  GalleryActions,\n  GalleryActionsButton,\n  GalleryActionsButtonGroup,\n  GalleryDescription,\n  GalleryMeta,\n  GalleryMetaSeparator,\n  GalleryMetaText,\n  GalleryPanel,\n  GallerySwiper,\n  GallerySwiperImage,\n  GalleryThumbnails,\n  GalleryThumbnailsImage,\n  GalleryTooltip,\n  IconDotsVerticalLineW500,\n  IconDownloadLineW400,\n  IconShareLineW400,\n} from '@esfront/react';",
+      "stories": {
+        "components-gallery--demo": {
+          "id": "components-gallery--demo",
+          "name": "Demo",
+          "snippet": "const Demo = () => {\n  const locale = context.globals.locale as 'en' | 'ru';\n  const { t } = useI18N(locale);\n\n  const isTablet = useMediaQuery('(min-width: 640px)');\n  const [isOpen, setOpen] = useState(false);\n\n  const onOpen = () => {\n    setOpen(true);\n  };\n\n  const onClose = useCallback(() => {\n    setOpen(false);\n  }, [isOpen, setOpen]);\n\n  return (\n    <>\n      <Button color=\"primary\" variant=\"contained\" onClick={onOpen}>\n        {t('open')}\n      </Button>\n      <Gallery items={ITEMS} open={isOpen} onClose={onClose}>\n        <GalleryPanel direction=\"row\" position=\"top\">\n          {(item: Item, index) => (\n            <>\n              <GalleryMeta>\n                <GalleryMetaText primary>\n                  Просмотр {index + 1} из {ITEMS.length}\n                </GalleryMetaText>\n                <GalleryMetaText>\n                  <FormatDate format=\"fullDateTime24h\">{item.date}</FormatDate>\n                  <GalleryMetaSeparator />\n                  <FormatSize>{item.size}</FormatSize>\n                </GalleryMetaText>\n              </GalleryMeta>\n              <GalleryActions>\n                {isTablet ? (\n                  <GalleryActionsButtonGroup>\n                    <GalleryTooltip color=\"white-a600\" distance={8} title={t('download')}>\n                      <GalleryActionsButton size=\"500\">\n                        <IconDownloadLineW400 />\n                      </GalleryActionsButton>\n                    </GalleryTooltip>\n                    <GalleryTooltip color=\"white-a600\" distance={8} title={t('share')}>\n                      <GalleryActionsButton size=\"500\">\n                        <IconShareLineW400 />\n                      </GalleryActionsButton>\n                    </GalleryTooltip>\n                  </GalleryActionsButtonGroup>\n                ) : (\n                  <GalleryTooltip color=\"white-a600\" distance={8} title={t('menu')}>\n                    <GalleryActionsButton size=\"500\">\n                      <IconDotsVerticalLineW500 />\n                    </GalleryActionsButton>\n                  </GalleryTooltip>\n                )}\n              </GalleryActions>\n            </>\n          )}\n        </GalleryPanel>\n        <GallerySwiper>{(item: Item) => <GallerySwiperImage key={item.id} src={item.src} />}</GallerySwiper>\n        <GalleryPanel direction=\"column\" position=\"bottom\">\n          {(item: Item) => (\n            <>\n              <GalleryDescription>{item.description}</GalleryDescription>\n              <GalleryThumbnails>\n                {(item: Item) => <GalleryThumbnailsImage key={item.id} src={item.src} />}\n              </GalleryThumbnails>\n            </>\n          )}\n        </GalleryPanel>\n      </Gallery>\n    </>\n  );\n};",
+          "template": [
+            "const Demo = () => {\n  const locale = context.globals.locale as 'en' | 'ru';\n  const { t } = useI18N(locale);\n\n  const isTablet = useMediaQuery('(min-width: 640px)');\n  const [isOpen, setOpen] = useState(false);\n\n  const onOpen = () => {\n    setOpen(true);\n  };\n\n  const onClose = useCallback(() => {\n    setOpen(false);\n  }, [isOpen, setOpen]);\n\n  return (\n    <>\n      <Button color=\"primary\" variant=\"contained\" onClick={onOpen}>\n        {t('open')}\n      </Button>\n      <Gallery",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "items",
+                "open",
+                "onClose",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " items={ITEMS} open={isOpen} onClose={onClose}>\n        <GalleryPanel direction=\"row\" position=\"top\">\n          {(item: Item, index) => (\n            <>\n              <GalleryMeta>\n                <GalleryMetaText primary>\n                  Просмотр {index + 1} из {ITEMS.length}\n                </GalleryMetaText>\n                <GalleryMetaText>\n                  <FormatDate format=\"fullDateTime24h\">{item.date}</FormatDate>\n                  <GalleryMetaSeparator />\n                  <FormatSize>{item.size}</FormatSize>\n                </GalleryMetaText>\n              </GalleryMeta>\n              <GalleryActions>\n                {isTablet ? (\n                  <GalleryActionsButtonGroup>\n                    <GalleryTooltip color=\"white-a600\" distance={8} title={t('download')}>\n                      <GalleryActionsButton size=\"500\">\n                        <IconDownloadLineW400 />\n                      </GalleryActionsButton>\n                    </GalleryTooltip>\n                    <GalleryTooltip color=\"white-a600\" distance={8} title={t('share')}>\n                      <GalleryActionsButton size=\"500\">\n                        <IconShareLineW400 />\n                      </GalleryActionsButton>\n                    </GalleryTooltip>\n                  </GalleryActionsButtonGroup>\n                ) : (\n                  <GalleryTooltip color=\"white-a600\" distance={8} title={t('menu')}>\n                    <GalleryActionsButton size=\"500\">\n                      <IconDotsVerticalLineW500 />\n                    </GalleryActionsButton>\n                  </GalleryTooltip>\n                )}\n              </GalleryActions>\n            </>\n          )}\n        </GalleryPanel>\n        <GallerySwiper>{(item: Item) => <GallerySwiperImage key={item.id} src={item.src} />}</GallerySwiper>\n        <GalleryPanel direction=\"column\" position=\"bottom\">\n          {(item: Item) => (\n            <>\n              <GalleryDescription>{item.description}</GalleryDescription>\n              <GalleryThumbnails>\n                {(item: Item) => <GalleryThumbnailsImage key={item.id} src={item.src} />}\n              </GalleryThumbnails>\n            </>\n          )}\n        </GalleryPanel>\n      </Gallery>\n    </>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

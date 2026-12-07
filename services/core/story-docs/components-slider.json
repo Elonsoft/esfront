@@ -1,0 +1,623 @@
+{
+  "components": {
+    "components-slider": {
+      "id": "components-slider",
+      "name": "Slider",
+      "path": "./src/components/Slider/Slider.stories.tsx",
+      "import": "import { Slider } from '@esfront/react';",
+      "stories": {
+        "components-slider--demo": {
+          "id": "components-slider--demo",
+          "name": "Demo",
+          "snippet": "const Demo = () => {\n  const [value, setValue] = useState<number[]>([20, 60]);\n\n  const onChange = (_event: Event, newValue: number | number[]) => {\n    setValue(newValue as number[]);\n  };\n\n  const styleHorizontal = { height: `${height}px` };\n  const styleVertical = { height: '100%', width: `${height}px` };\n\n  return (\n    <div style={{ display: 'grid', gap: '24px', gridAutoFlow: 'row', maxWidth: '400px', paddingTop: '16px' }}>\n      <Slider\n        max={100}\n        min={0}\n        style={styleHorizontal}\n        color=\"secondary\"\n        size=\"medium\"\n        track=\"normal\"\n        valueLabelDisplay=\"auto\"\n        disabled={false}\n        height={4}\n      />\n      <Slider\n        marks={MARKS}\n        max={50}\n        min={0}\n        step={null}\n        style={styleHorizontal}\n        color=\"secondary\"\n        size=\"medium\"\n        track=\"normal\"\n        valueLabelDisplay=\"auto\"\n        disabled={false}\n        height={4}\n      />\n      <Slider\n        max={100}\n        min={0}\n        style={styleHorizontal}\n        value={value}\n        onChange={onChange}\n        color=\"secondary\"\n        size=\"medium\"\n        track=\"normal\"\n        valueLabelDisplay=\"auto\"\n        disabled={false}\n        height={4}\n      />\n      <Slider\n        marks={MARKS_LABELED}\n        max={100}\n        min={0}\n        step={25}\n        style={styleHorizontal}\n        color=\"secondary\"\n        size=\"medium\"\n        track=\"normal\"\n        valueLabelDisplay=\"auto\"\n        disabled={false}\n        height={4}\n      />\n      <div style={{ display: 'grid', gap: '24px', gridAutoFlow: 'column', height: '150px', justifyContent: 'start' }}>\n        <Slider\n          max={100}\n          min={0}\n          orientation=\"vertical\"\n          style={styleVertical}\n          color=\"secondary\"\n          size=\"medium\"\n          track=\"normal\"\n          valueLabelDisplay=\"auto\"\n          disabled={false}\n          height={4}\n        />\n        <Slider\n          marks={MARKS}\n          max={50}\n          min={0}\n          orientation=\"vertical\"\n          step={null}\n          style={styleVertical}\n          color=\"secondary\"\n          size=\"medium\"\n          track=\"normal\"\n          valueLabelDisplay=\"auto\"\n          disabled={false}\n          height={4}\n        />\n        <Slider\n          max={100}\n          min={0}\n          orientation=\"vertical\"\n          style={styleVertical}\n          value={value}\n          onChange={onChange}\n          color=\"secondary\" size=\"medium\" track=\"normal\" valueLabelDisplay=\"auto\" disabled={false} height={4}\n        />\n      </div>\n    </div>\n  );\n};",
+          "template": [
+            "const Demo = () => {\n  const [value, setValue] = useState<number[]>([20, 60]);\n\n  const onChange = (_event: Event, newValue: number | number[]) => {\n    setValue(newValue as number[]);\n  };\n\n  const styleHorizontal = { height: `${height}px` };\n  const styleVertical = { height: '100%', width: `${height}px` };\n\n  return (\n    <div style={{ display: 'grid', gap: '24px', gridAutoFlow: 'row', maxWidth: '400px', paddingTop: '16px' }}>\n      <Slider",
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n        max={100}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": "\n        min={0}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "style",
+              "text": "\n        style={styleHorizontal}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "color",
+              "text": "\n        color=\"secondary\"",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n        size=\"medium\"",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "track",
+              "text": "\n        track=\"normal\"",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "valueLabelDisplay",
+              "text": "\n        valueLabelDisplay=\"auto\"",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n        disabled={false}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n        height={4}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "max",
+                "min",
+                "style",
+                "color",
+                "size",
+                "track",
+                "valueLabelDisplay",
+                "disabled",
+                "height"
+              ],
+              "separator": "\n        ",
+              "text": "",
+              "space": "\n        "
+            },
+            "\n      />\n      <Slider",
+            {
+              "kind": "attr",
+              "arg": "marks",
+              "text": "\n        marks={MARKS}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n        max={50}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": "\n        min={0}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": "\n        step={null}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "style",
+              "text": "\n        style={styleHorizontal}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "color",
+              "text": "\n        color=\"secondary\"",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n        size=\"medium\"",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "track",
+              "text": "\n        track=\"normal\"",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "valueLabelDisplay",
+              "text": "\n        valueLabelDisplay=\"auto\"",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n        disabled={false}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n        height={4}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "marks",
+                "max",
+                "min",
+                "step",
+                "style",
+                "color",
+                "size",
+                "track",
+                "valueLabelDisplay",
+                "disabled",
+                "height"
+              ],
+              "separator": "\n        ",
+              "text": "",
+              "space": "\n        "
+            },
+            "\n      />\n      <Slider",
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n        max={100}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": "\n        min={0}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "style",
+              "text": "\n        style={styleHorizontal}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n        value={value}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n        onChange={onChange}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "color",
+              "text": "\n        color=\"secondary\"",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n        size=\"medium\"",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "track",
+              "text": "\n        track=\"normal\"",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "valueLabelDisplay",
+              "text": "\n        valueLabelDisplay=\"auto\"",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n        disabled={false}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n        height={4}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "max",
+                "min",
+                "style",
+                "value",
+                "onChange",
+                "color",
+                "size",
+                "track",
+                "valueLabelDisplay",
+                "disabled",
+                "height"
+              ],
+              "separator": "\n        ",
+              "text": "",
+              "space": "\n        "
+            },
+            "\n      />\n      <Slider",
+            {
+              "kind": "attr",
+              "arg": "marks",
+              "text": "\n        marks={MARKS_LABELED}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n        max={100}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": "\n        min={0}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": "\n        step={25}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "style",
+              "text": "\n        style={styleHorizontal}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "color",
+              "text": "\n        color=\"secondary\"",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n        size=\"medium\"",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "track",
+              "text": "\n        track=\"normal\"",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "valueLabelDisplay",
+              "text": "\n        valueLabelDisplay=\"auto\"",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n        disabled={false}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n        height={4}",
+              "space": "\n        "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "marks",
+                "max",
+                "min",
+                "step",
+                "style",
+                "color",
+                "size",
+                "track",
+                "valueLabelDisplay",
+                "disabled",
+                "height"
+              ],
+              "separator": "\n        ",
+              "text": "",
+              "space": "\n        "
+            },
+            "\n      />\n      <div style={{ display: 'grid', gap: '24px', gridAutoFlow: 'column', height: '150px', justifyContent: 'start' }}>\n        <Slider",
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n          max={100}",
+              "space": "\n          "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": "\n          min={0}",
+              "space": "\n          "
+            },
+            {
+              "kind": "attr",
+              "arg": "orientation",
+              "text": "\n          orientation=\"vertical\"",
+              "space": "\n          "
+            },
+            {
+              "kind": "attr",
+              "arg": "style",
+              "text": "\n          style={styleVertical}",
+              "space": "\n          "
+            },
+            {
+              "kind": "attr",
+              "arg": "color",
+              "text": "\n          color=\"secondary\"",
+              "space": "\n          "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n          size=\"medium\"",
+              "space": "\n          "
+            },
+            {
+              "kind": "attr",
+              "arg": "track",
+              "text": "\n          track=\"normal\"",
+              "space": "\n          "
+            },
+            {
+              "kind": "attr",
+              "arg": "valueLabelDisplay",
+              "text": "\n          valueLabelDisplay=\"auto\"",
+              "space": "\n          "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n          disabled={false}",
+              "space": "\n          "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n          height={4}",
+              "space": "\n          "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "max",
+                "min",
+                "orientation",
+                "style",
+                "color",
+                "size",
+                "track",
+                "valueLabelDisplay",
+                "disabled",
+                "height"
+              ],
+              "separator": "\n          ",
+              "text": "",
+              "space": "\n          "
+            },
+            "\n        />\n        <Slider",
+            {
+              "kind": "attr",
+              "arg": "marks",
+              "text": "\n          marks={MARKS}",
+              "space": "\n          "
+            },
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n          max={50}",
+              "space": "\n          "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": "\n          min={0}",
+              "space": "\n          "
+            },
+            {
+              "kind": "attr",
+              "arg": "orientation",
+              "text": "\n          orientation=\"vertical\"",
+              "space": "\n          "
+            },
+            {
+              "kind": "attr",
+              "arg": "step",
+              "text": "\n          step={null}",
+              "space": "\n          "
+            },
+            {
+              "kind": "attr",
+              "arg": "style",
+              "text": "\n          style={styleVertical}",
+              "space": "\n          "
+            },
+            {
+              "kind": "attr",
+              "arg": "color",
+              "text": "\n          color=\"secondary\"",
+              "space": "\n          "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n          size=\"medium\"",
+              "space": "\n          "
+            },
+            {
+              "kind": "attr",
+              "arg": "track",
+              "text": "\n          track=\"normal\"",
+              "space": "\n          "
+            },
+            {
+              "kind": "attr",
+              "arg": "valueLabelDisplay",
+              "text": "\n          valueLabelDisplay=\"auto\"",
+              "space": "\n          "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n          disabled={false}",
+              "space": "\n          "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": "\n          height={4}",
+              "space": "\n          "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "marks",
+                "max",
+                "min",
+                "orientation",
+                "step",
+                "style",
+                "color",
+                "size",
+                "track",
+                "valueLabelDisplay",
+                "disabled",
+                "height"
+              ],
+              "separator": "\n          ",
+              "text": "",
+              "space": "\n          "
+            },
+            "\n        />\n        <Slider",
+            {
+              "kind": "attr",
+              "arg": "max",
+              "text": "\n          max={100}",
+              "space": "\n          "
+            },
+            {
+              "kind": "attr",
+              "arg": "min",
+              "text": "\n          min={0}",
+              "space": "\n          "
+            },
+            {
+              "kind": "attr",
+              "arg": "orientation",
+              "text": "\n          orientation=\"vertical\"",
+              "space": "\n          "
+            },
+            {
+              "kind": "attr",
+              "arg": "style",
+              "text": "\n          style={styleVertical}",
+              "space": "\n          "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n          value={value}",
+              "space": "\n          "
+            },
+            {
+              "kind": "attr",
+              "arg": "onChange",
+              "text": "\n          onChange={onChange}",
+              "space": "\n          "
+            },
+            {
+              "kind": "attr",
+              "arg": "color",
+              "text": "\n          color=\"secondary\"",
+              "space": "\n          "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"medium\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "track",
+              "text": " track=\"normal\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "valueLabelDisplay",
+              "text": " valueLabelDisplay=\"auto\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled={false}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "height",
+              "text": " height={4}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "max",
+                "min",
+                "orientation",
+                "style",
+                "value",
+                "onChange",
+                "color",
+                "size",
+                "track",
+                "valueLabelDisplay",
+                "disabled",
+                "height"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            "\n        />\n      </div>\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

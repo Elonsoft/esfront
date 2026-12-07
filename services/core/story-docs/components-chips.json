@@ -1,0 +1,40 @@
+{
+  "components": {
+    "components-chips": {
+      "id": "components-chips",
+      "name": "Chips",
+      "path": "./src/components/Chips/Chips.stories.tsx",
+      "import": "import { Chip, Chips } from '@esfront/react';",
+      "stories": {
+        "components-chips--demo": {
+          "id": "components-chips--demo",
+          "name": "Demo",
+          "snippet": "const Demo = (args, context) => {\n  return (\n    <Chips key={args.maxLines} className=\"pt-32\">\n      {chips.map((chip) => (\n        <Chip {...args} key={chip}>\n          {context.globals.locale === 'ru' ? 'Иванов Иван' : 'John Doe'} {chip}\n        </Chip>\n      ))}\n    </Chips>\n  );\n};",
+          "template": [
+            "const Demo = (args, context) => {\n  return (\n    <Chips",
+            {
+              "kind": "attr",
+              "arg": "key",
+              "text": " key={args.maxLines}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "key",
+                "className",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " className=\"pt-32\">\n      {chips.map((chip) => (\n        <Chip {...args} key={chip}>\n          {context.globals.locale === 'ru' ? 'Иванов Иван' : 'John Doe'} {chip}\n        </Chip>\n      ))}\n    </Chips>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

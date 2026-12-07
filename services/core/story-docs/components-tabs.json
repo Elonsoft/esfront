@@ -1,0 +1,34 @@
+{
+  "components": {
+    "components-tabs": {
+      "id": "components-tabs",
+      "name": "Tabs",
+      "path": "./src/components/Tabs/Tabs.stories.tsx",
+      "import": "import { IconAtLineW500, Tab, Tabs } from '@esfront/react';",
+      "stories": {
+        "components-tabs--demo": {
+          "id": "components-tabs--demo",
+          "name": "Demo",
+          "snippet": "const Demo = () => {\n  const [value, setValue] = useState(0);\n\n  const tabRefs = useRef<Array<HTMLButtonElement | undefined>>([]);\n\n  const locale = (context.globals.locale || 'en') as 'en' | 'ru';\n\n  const handleChange = (event: SyntheticEvent, newValue: number) => {\n    setValue(newValue);\n  };\n\n  return (\n    <div className=\"tabs-story-gap\" style={{ '--tabs-story-gap': `${gap}px` } as CSSProperties}>\n      <Tabs value={value} onChange={handleChange}>\n        {(locale === 'en' ? tabsData.en : tabsData.ru).map((label, index) => (\n          <Tab\n            key={index}\n            ref={(el) => {\n              tabRefs.current[index] = el || undefined;\n            }}\n            endIcon={<IconAtLineW500 size=\"24px\" />}\n            label={label}\n            startIcon={<IconAtLineW500 size=\"24px\" />}\n          />\n        ))}\n      </Tabs>\n    </div>\n  );\n};",
+          "template": [
+            "const Demo = () => {\n  const [value, setValue] = useState(0);\n\n  const tabRefs = useRef<Array<HTMLButtonElement | undefined>>([]);\n\n  const locale = (context.globals.locale || 'en') as 'en' | 'ru';\n\n  const handleChange = (event: SyntheticEvent, newValue: number) => {\n    setValue(newValue);\n  };\n\n  return (\n    <div className=\"tabs-story-gap\" style={{ '--tabs-story-gap': `${gap}px` } as CSSProperties}>\n      <Tabs",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "value",
+                "onChange",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " value={value} onChange={handleChange}>\n        {(locale === 'en' ? tabsData.en : tabsData.ru).map((label, index) => (\n          <Tab\n            key={index}\n            ref={(el) => {\n              tabRefs.current[index] = el || undefined;\n            }}\n            endIcon={<IconAtLineW500 size=\"24px\" />}\n            label={label}\n            startIcon={<IconAtLineW500 size=\"24px\" />}\n          />\n        ))}\n      </Tabs>\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

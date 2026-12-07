@@ -1,0 +1,18 @@
+{
+  "components": {
+    "hooks-usetimeout--docs": {
+      "id": "hooks-usetimeout--docs",
+      "name": "hooks-usetimeout--docs",
+      "docs": {
+        "hooks-usetimeout--docs": {
+          "id": "hooks-usetimeout--docs",
+          "name": "Docs",
+          "path": "./src/hooks/useTimeout/useTimeout.mdx",
+          "title": "Hooks/useTimeout",
+          "content": "import { Meta } from '@storybook/addon-docs/blocks';\nimport { DocsTabs } from '~storybook/components/DocsTabs';\n\n<Meta title=\"Hooks/useTimeout\" />\n\n# useTimeout\n\n<DocsTabs references={['useTimeout']} />\n",
+          "summary": "# useTimeout"
+        }
+      }
+    }
+  }
+}

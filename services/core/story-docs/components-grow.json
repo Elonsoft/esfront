@@ -1,0 +1,33 @@
+{
+  "components": {
+    "components-grow": {
+      "id": "components-grow",
+      "name": "Grow",
+      "path": "./src/components/Grow/Grow.stories.tsx",
+      "import": "import { Button, Grow } from '@esfront/react';",
+      "stories": {
+        "components-grow--demo": {
+          "id": "components-grow--demo",
+          "name": "Demo",
+          "snippet": "const Demo = () => {\n  const [isVisible, setVisible] = useState(true);\n\n  const onToggle = () => {\n    setVisible((value) => !value);\n  };\n\n  return (\n    <div style={{ alignItems: 'flex-start', display: 'flex', flexDirection: 'column', gap: '16px' }}>\n      <Button color=\"primary\" variant=\"contained\" onClick={onToggle}>\n        {getToggleButtonText(context)}\n      </Button>\n      <Grow in={isVisible}>\n        <div style={{ backgroundColor: 'var(--es-primary-500)', height: '120px', width: '120px' }} />\n      </Grow>\n    </div>\n  );\n};",
+          "template": [
+            "const Demo = () => {\n  const [isVisible, setVisible] = useState(true);\n\n  const onToggle = () => {\n    setVisible((value) => !value);\n  };\n\n  return (\n    <div style={{ alignItems: 'flex-start', display: 'flex', flexDirection: 'column', gap: '16px' }}>\n      <Button color=\"primary\" variant=\"contained\" onClick={onToggle}>\n        {getToggleButtonText(context)}\n      </Button>\n      <Grow",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "in",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " in={isVisible}>\n        <div style={{ backgroundColor: 'var(--es-primary-500)', height: '120px', width: '120px' }} />\n      </Grow>\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

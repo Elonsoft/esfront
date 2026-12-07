@@ -1,0 +1,40 @@
+{
+  "components": {
+    "components-nossr": {
+      "id": "components-nossr",
+      "name": "NoSsr",
+      "path": "./src/components/NoSsr/NoSsr.stories.tsx",
+      "import": "import { NoSsr } from '@esfront/react';",
+      "stories": {
+        "components-nossr--demo": {
+          "id": "components-nossr--demo",
+          "name": "Demo",
+          "snippet": "const Demo = () => {\n  return (\n    <NoSsr\n      defer={false}\n      fallback={<div className=\"body100\">{getFallbackText(context)}</div>}\n    >\n      <div className=\"body100\">{getChildrenText(context)}</div>\n    </NoSsr>\n  );\n};",
+          "template": [
+            "const Demo = () => {\n  return (\n    <NoSsr",
+            {
+              "kind": "attr",
+              "arg": "defer",
+              "text": "\n      defer={false}",
+              "space": "\n      "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "fallback",
+                "defer",
+                "children"
+              ],
+              "separator": "\n      ",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      fallback={<div className=\"body100\">{getFallbackText(context)}</div>}\n    >\n      <div className=\"body100\">{getChildrenText(context)}</div>\n    </NoSsr>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
