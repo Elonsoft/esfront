@@ -30,6 +30,10 @@ export const useCallbackThrottle = <T extends any[]>(callback: (...args: T) => v
         lastRun.current = Date.now();
         callbackRef.current(...args);
       } else {
+        if (timeout.current) {
+          clearTimeout(timeout.current);
+        }
+
         timeout.current = setTimeout(() => {
           lastRun.current = Date.now();
           callbackRef.current(...args);
