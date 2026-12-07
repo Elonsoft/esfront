@@ -65,8 +65,10 @@ export const Chips = ({ ref: inRef, ...inProps }: ChipsProps & RefAttributes<HTM
       return;
     }
 
-    const buttonWidth = button.getBoundingClientRect().width;
+    const previousDisplay = button.style.display;
     button.style.display = 'flex';
+    const buttonWidth = button.getBoundingClientRect().width;
+    button.style.display = previousDisplay;
 
     const getChipLines = (reserveButton: boolean) => {
       const lines: number[] = [];
