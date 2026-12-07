@@ -1,6 +1,6 @@
 'use client';
 
-import { useCallback, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useState } from 'react';
 
 import { AudioPlayerProviderProps, AudioPlayerProviderVolumeStorage } from './AudioPlayerProvider.types';
 
@@ -14,11 +14,19 @@ export class AudioPlayerProviderVolumeStorageLocal implements AudioPlayerProvide
   }
 
   set = (value: string) => {
-    localStorage.setItem(this.key, value);
+    try {
+      localStorage.setItem(this.key, value);
+    } catch {
+      // The storage is not accessible, nothing to write.
+    }
   };
 
   get = () => {
-    return localStorage.getItem(this.key) || '';
+    try {
+      return localStorage.getItem(this.key) || '';
+    } catch {
+      return '';
+    }
   };
 }
 
@@ -34,13 +42,24 @@ export class AudioPlayerProviderVolumeStorageMemory implements AudioPlayerProvid
   };
 }
 
+const DEFAULT_VOLUME = 100;
+
 const DEFAULT_VOLUME_STORAGE = new AudioPlayerProviderVolumeStorageLocal();
 
 /**
  * The provider for the audio player volume storage.
  */
 export const AudioPlayerProvider = ({ children, volumeStorage = DEFAULT_VOLUME_STORAGE }: AudioPlayerProviderProps) => {
-  const [volume, setVolumeState] = useState(+volumeStorage.get() || 100);
+  const [volume, setVolumeState] = useState(DEFAULT_VOLUME);
+
+  useEffect(() => {
+    const storedVolume = +volumeStorage.get();
+
+    if (storedVolume) {
+      // eslint-disable-next-line react-hooks/set-state-in-effect
+      setVolumeState(storedVolume);
+    }
+  }, [volumeStorage]);
 
   const setVolume = useCallback(
     (value: number) => {
