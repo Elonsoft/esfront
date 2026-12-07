@@ -9,10 +9,16 @@
     "node_modules",
     "storybook-static",
     "lib",
+    "./*.cjs",
     "./*.js",
     "./*.ts",
+    ".storybook",
     "src/documentation",
     "src/testing",
-    "src/**/*.spec.tsx"
+    "src/**/*.spec.ts",
+    "src/**/*.spec.tsx",
+    "src/**/*.test.ts",
+    "src/**/*.test.tsx",
+    "src/**/*.stories.tsx"
   ]
 }

@@ -53,6 +53,24 @@ your editor to get real-time feedback.
 
 All five run on the pre-commit hook, and again in CI on every push to a pull request.
 
+### Testing
+
+Tests live in `packages/react` and run with Vitest. The suite has two projects:
+
+- `unit` runs hook and logic tests in jsdom using Testing Library.
+- `storybook` renders every story in Chromium as a smoke test and runs any `play` functions.
+
+```bash
+npm test
+npm run test:unit --workspace=packages/react
+npm run test:storybook --workspace=packages/react
+npm run typecheck
+```
+
+`npm run typecheck` checks TypeScript across the package sources, stories and tests.
+
+Tests are not part of the pre-commit hook. CI runs them automatically on every pull request and on pushes to `master`.
+
 ## Branching
 
 Each new feature should reside in its own branch. Feature branches use `master` as their parent branch. When a feature

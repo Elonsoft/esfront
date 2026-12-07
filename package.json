@@ -22,6 +22,8 @@
     "stylelint": "stylelint '**/*.{css,scss}'",
     "cspell": "cspell --no-progress .",
     "depcruise": "depcruise packages/react/src",
+    "typecheck": "npm run typecheck --workspace=packages/react",
+    "test": "npm run test --workspace=packages/react",
     "husky": "husky install",
     "release": "lerna version --no-push"
   },
@@ -67,7 +69,8 @@
     "stylelint-order": "^7.0.0",
     "stylelint-prettier": "^5.0.3",
     "typescript": "5.9.3",
-    "typescript-eslint": "^8.11.0"
+    "typescript-eslint": "^8.11.0",
+    "vitest": "4.1.12"
   },
   "optionalDependencies": {
     "@nx/nx-darwin-arm64": "20.8.0"
