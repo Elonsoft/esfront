@@ -2,6 +2,7 @@
 
 - [0.17.0 → 0.18.0](#0170--0180)
   - [React 19](#react-19)
+  - [HTML Markup](#html-markup)
 - [0.16.0 → 0.17.0](#0160--0170)
   - [MUI Removal](#mui-removal)
   - [Theme Replacement](#theme-replacement)
@@ -32,6 +33,41 @@ npm install --save-dev @types/react@^19 @types/react-dom@^19
 
 Follow the [official React 19 upgrade guide](https://react.dev/blog/2024/04/25/react-19-upgrade-guide) for the changes
 it requires in your own code.
+
+### HTML Markup
+
+The components now produce valid HTML. Some of them rendered block elements, usually `div`, inside elements that only
+allow phrasing content, or inside a `ul` without an `li`.
+
+The rendered elements have changed, but the visible result is intended to remain the same. Custom CSS selectors, DOM
+tests and layout assumptions may need an update.
+
+- `AutocompleteMenu`: group dividers render as `li` with `role="presentation"`.
+- `AudioPlayer`: the rate menu divider renders as `li` with `role="presentation"`.
+- `ButtonBase`: the wrapper around the children is a `div` for flow-content roots and a `span` otherwise.
+- `CheckboxIcon`: the root changed from `div` to `span`.
+- `DialogClose`: the escape key label changed from `div` to `span`.
+- `Divider`: the root is configurable with the new `component` prop and receives the new `role` prop.
+- `Dropzone`: the heading, heading text, subheading and icon changed from `div` to `span`.
+- `FormControlLabel`: the label changed from `div` to `span`.
+- `MenuGroup`: the root changed from `div` to `li` with `role="presentation"`.
+- `PaginationPages`: every page item is now wrapped in `li.es-pagination-pages__item`.
+- `RadioIcon`: the root and the circle changed from `div` to `span`.
+- `SFSFilters`, `SFSSorting`, `SortingMenu`: labels and badges changed from `div` to `span`.
+- `SidebarItem`, `SidenavItem`: tooltip dividers render as `li` with `role="presentation"`.
+- `SidebarItem`, `SidenavItem`: list items render as `div` instead of `li`.
+- `Slider`: `aria-valuemin` and `aria-valuemax` are omitted when equal to `min` and `max`.
+- `SvgIcon`: the container rendered with `container` changed from `div` to `span`.
+- `Switch`: the thumb changed from `div` to `span`.
+- `TouchRipple`: the root changed from `div` to `span`.
+
+`Divider` can now adapt to its container instead of forcing a hard-coded `div`. The new `component` prop sets the root
+element and the new `role` prop is passed to it. The default root is still `div`. When placed inside a list or a menu,
+render it as a separator of that list:
+
+```tsx
+<Divider component="li" role="presentation" />
+```
 
 ## 0.16.0 → 0.17.0
 
