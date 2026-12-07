@@ -24,7 +24,7 @@ import clsx from 'clsx';
 import { animate } from './animate';
 import { TabScrollButton } from './TabScrollButton';
 
-import { useEnhancedEffect, useEvent } from '../../hooks';
+import { useEnhancedEffect, useEvent, useForkRef } from '../../hooks';
 import { useDefaultProps } from '../../theming';
 import { debounce, ownerDocument, ownerWindow } from '../../utils';
 import { Divider } from '../Divider';
@@ -224,8 +224,10 @@ export const Tabs = ({ ref, ...inProps }: TabsProps & RefAttributes<HTMLDivEleme
     return map;
   }, [childrenProp]);
 
+  const rootRef = useRef<HTMLDivElement>(null);
   const tabsRef = useRef<HTMLDivElement>(null);
   const tabListRef = useRef<HTMLDivElement>(null);
+  const handleRootRef = useForkRef(rootRef, ref);
 
   const getTabsMeta = () => {
     const tabsNode = tabsRef.current;
@@ -472,7 +474,9 @@ export const Tabs = ({ ref, ...inProps }: TabsProps & RefAttributes<HTMLDivEleme
 
   const scrollSelectedIntoView = useEvent((animation: boolean) => {
     const { tabsMeta, tabMeta } = getTabsMeta();
-    const tabScrollButtonOffset = document.querySelector('es-tab-scroll-button')?.getBoundingClientRect().width;
+    const tabScrollButtonOffset = rootRef.current
+      ?.querySelector('.es-tab-scroll-button')
+      ?.getBoundingClientRect().width;
 
     if (!tabMeta || !tabsMeta) {
       return;
@@ -706,7 +710,7 @@ export const Tabs = ({ ref, ...inProps }: TabsProps & RefAttributes<HTMLDivEleme
 
   return (
     <Component
-      ref={ref}
+      ref={handleRootRef}
       className={clsx('es-tabs', className)}
       style={{ ...style, '--es-tabs-scrollbar-width': `-${scrollerStyle.scrollbarWidth}px` } as React.CSSProperties}
     >
