@@ -9,10 +9,10 @@ import { useEnhancedEffect } from '../useEnhancedEffect';
  * @param lock If `true`, the scrolling is blocked.
  * @param container The element to lock.
  */
-export const useScrollLock = (lock: boolean, container: HTMLElement) => {
+export const useScrollLock = (lock: boolean, container: HTMLElement | null | undefined) => {
   useEnhancedEffect(() => {
-    if (lock) {
+    if (lock && container) {
       return lockScroll(container);
     }
-  }, [lock]);
+  }, [lock, container]);
 };

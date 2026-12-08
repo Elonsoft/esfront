@@ -51,7 +51,7 @@ export const AutocompleteMenu = (({ ref, ...inProps }: AutocompleteMenuProps<any
     width,
     offset = [0, 4],
 
-    container = document.body,
+    container = typeof document === 'undefined' ? null : document.body,
     anchorEl,
     open,
     actions,
@@ -296,6 +296,7 @@ export const AutocompleteMenu = (({ ref, ...inProps }: AutocompleteMenuProps<any
       transition
       anchorEl={anchorEl}
       className={clsx(className, 'es-autocomplete-menu')}
+      container={container}
       open={open}
       placement="bottom"
       style={style}
