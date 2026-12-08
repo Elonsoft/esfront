@@ -3,6 +3,26 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [0.18.7](https://github.com/Elonsoft/esfront/compare/@esfront/react@0.18.6...@esfront/react@0.18.7) (2026-12-08)
+
+
+### Features
+
+* **react,useImageHover:** add new hook ([542c22b](https://github.com/Elonsoft/esfront/commit/542c22bb6a89ab9e1e722592a49753608fd2211a))
+
+
+### Bug Fixes
+
+* **react,Chips:** expose toggle state and preserve accessible name ([adcfdfd](https://github.com/Elonsoft/esfront/commit/adcfdfd947963eef33aabcfb1f39e54773f686bd))
+* **react,Chips:** measure toggle button while visible ([978cf42](https://github.com/Elonsoft/esfront/commit/978cf42c7cd839a743c97ac74c92de45aa6d6bd2))
+* **react,Tabs:** use scoped class selector for scroll button offset ([b728e94](https://github.com/Elonsoft/esfront/commit/b728e94daaac0469c6f74db02adb095a735df2fe))
+* **react,useCallbackThrottle:** clear pending trailing timer before rescheduling ([f35f88f](https://github.com/Elonsoft/esfront/commit/f35f88f5a2d994547101426830b4fcdfab505ee6))
+* **react,useMenuAim:** correct submenu corners ([6fd7271](https://github.com/Elonsoft/esfront/commit/6fd727177b418998ac3ee692f8cde1c68efe4208))
+* **react:** make useOnLine and AudioPlayerProvider SSR-safe ([8519b75](https://github.com/Elonsoft/esfront/commit/8519b75310940dbbcb1c53f754fb811684578d2f))
+* **react:** remove capture event listeners with matching options ([b29f82d](https://github.com/Elonsoft/esfront/commit/b29f82dff08b57c261ed1807848b937f5e897020))
+
+
+
 ## [0.18.6](https://github.com/Elonsoft/esfront/compare/@esfront/react@0.18.5...@esfront/react@0.18.6) (2026-12-07)
 
 
