@@ -121,7 +121,7 @@ export const Sidenav = ({ ref, ...inProps }: SidenavProps & React.RefAttributes<
 
   useWindowEventListener('resize', () => open && onClose && onClose());
 
-  const { onMouseMove, onMouseOver, onMouseLeave } = useMenuAim(root, 'left', hover, activate);
+  const { onMouseMove, onMouseOver, onMouseLeave } = useMenuAim(root, 'right', hover, activate);
 
   const value = useMemo(() => {
     return { open, hover, setHover, setItemId, itemId, disableItemHover, onClose };
