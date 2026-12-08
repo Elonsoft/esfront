@@ -1,7 +1,8 @@
 'use client';
 
-import { RefObject, useEffect, useLayoutEffect } from 'react';
+import { RefObject, useEffect } from 'react';
 
+import { useEnhancedEffect } from '../useEnhancedEffect';
 import { useLatest } from '../useLatest';
 import { useResizeObserver } from '../useResizeObserver';
 
@@ -67,10 +68,15 @@ export const useSticky = (
     };
   }, [options.relativeTo]);
 
-  useLayoutEffect(() => {
+  useEnhancedEffect(() => {
     update();
   }, [options.top, options.bottom]);
 
   useResizeObserver(ref, update, { box: 'border-box' });
-  useResizeObserver({ current: options.relativeTo || document.body }, update, { box: 'border-box' });
+
+  useResizeObserver(
+    { current: options.relativeTo || (typeof document === 'undefined' ? null : document.body) },
+    update,
+    { box: 'border-box' }
+  );
 };
