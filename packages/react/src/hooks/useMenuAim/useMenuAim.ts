@@ -1,6 +1,6 @@
 'use client';
 
-import { RefObject, useRef } from 'react';
+import { RefObject, useEffect, useRef } from 'react';
 
 const MOUSE_LOCS_TRACKED = 3;
 const DELAY = 300;
@@ -45,8 +45,8 @@ export const useMenuAim = (
       y: rect.top,
     };
     const lowerLeft = {
-      x: rect.left + rect.width,
-      y: rect.top,
+      x: rect.left,
+      y: rect.top + rect.height,
     };
     const lowerRight = {
       x: rect.left + rect.width,
@@ -84,8 +84,8 @@ export const useMenuAim = (
     let increasingCorner = lowerRight;
 
     if (position === 'left') {
-      decreasingCorner = upperRight;
-      increasingCorner = lowerRight;
+      decreasingCorner = lowerLeft;
+      increasingCorner = upperLeft;
     } else if (position === 'below') {
       decreasingCorner = lowerRight;
       increasingCorner = lowerLeft;
@@ -122,6 +122,14 @@ export const useMenuAim = (
       callback(target);
     }
   };
+
+  useEffect(() => {
+    return () => {
+      if (timeout.current) {
+        clearTimeout(timeout.current);
+      }
+    };
+  }, []);
 
   const onMouseMove = (event: React.MouseEvent<HTMLElement>) => {
     mouseLocs.current.push({ x: event.pageX, y: event.pageY });
