@@ -41,6 +41,8 @@ export type { UseScrollPositionOptions, UseScrollPositionResult } from './useScr
 export { useScrollPosition } from './useScrollPosition';
 export { useScrollSpy } from './useScrollSpy';
 export { useScrollSync } from './useScrollSync';
+export type { ScrollToError, UseScrollToErrorOptions } from './useScrollToError';
+export { useScrollToError } from './useScrollToError';
 export { useSessionStorage } from './useSessionStorage';
 export { useSticky } from './useSticky';
 export { useStuckSentinel } from './useStuckSentinel';
