@@ -1,0 +1,3 @@
+import{u as o,j as e}from"./iframe-DthC5g-h.js";import{T as s}from"./TableFunction-BpkwyacH.js";import"./preload-helper-Dp1pzeXC.js";import"./TableBase-DiYlELlg.js";function r(n){const t={code:"code",pre:"pre",...o(),...n.components};return e.jsxs(e.Fragment,{children:[e.jsx(t.pre,{children:e.jsx(t.code,{className:"language-js",children:`import { useDragOver } from '@esfront/react';
+`})}),`
+`,e.jsx(s,{name:"useDragOver"})]})}function u(n={}){const{wrapper:t}={...o(),...n.components};return t?e.jsx(t,{...n,children:e.jsx(r,{...n})}):r(n)}export{u as default};

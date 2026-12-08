@@ -1,0 +1,28 @@
+import{j as e}from"./iframe-DthC5g-h.js";import{DemoBase as y}from"./Breadcrumbs.stories-BusFQNUl.js";import{c as i}from"./clsx.m-CH7BE6MN.js";import{u as p}from"./useDefaultProps-BxTatoMT.js";import{T as b}from"./TooltipEllipsis-DuqiajOg.js";import{I as f,a as N}from"./IconInformation2FillW400-Dbjpa9fM.js";import{B as g}from"./Button-Bu6tCX1d.js";import{I as v}from"./IconPlusLineW400-BvPo2Inw.js";import"./preload-helper-Dp1pzeXC.js";import"./IconDotsHorizontal2LineW300-DBSw0qGC.js";import"./SvgIcon-KcH3cGNf.js";import"./useEnhancedEffect-DvdIQ7TB.js";import"./useResizeObserver-CLAnka_y.js";import"./Menu-BpVY_uw3.js";import"./MenuItem-Drx2mQpD.js";import"./getScrollbarSize-Bz_XAsBO.js";import"./ownerWindow-DZnlFwEW.js";import"./ownerDocument-By9UUC6B.js";import"./useForkRef-B76vKR34.js";import"./ButtonBase-B1-ZjFr3.js";import"./Popover-CnI5ZZX6.js";import"./debounce-mYveAr4B.js";import"./Modal-C_6DzCDM.js";import"./lockScroll-DuGQjS8C.js";import"./useEvent-Bnp0poA9.js";import"./createChainedFunction-Cp_t5fpS.js";import"./extractEventHandlers-DC_lrI0t.js";import"./Backdrop-WNWXC2Tk.js";import"./Fade-BTj37Y5a.js";import"./utils-WkKRVSMJ.js";import"./getReactElementRef-B5iA01R4.js";import"./createTransition-DYRurcIr.js";import"./Portal-ClCbPWE7.js";import"./setRef-B4em79P6.js";import"./FocusTrap-BThq4UIF.js";import"./Grow-C_Rb8lKz.js";import"./useTimeout-BYIoiukx.js";import"./getAutoHeightDuration-Bbk0NHdI.js";import"./useOverflow-BJxVrekv.js";import"./useMutationObserver-BiMpCvEO.js";import"./Tooltip-D2R_JPkI.js";import"./Popper-C2jVnaAl.js";import"./useControlled-bVQcg145.js";import"./useId-C6k2oPdh.js";const P=({ref:a,...n})=>{const{className:r,children:s,style:o}=p({props:n,name:"ESPageHGroup"});return e.jsx("div",{ref:a,className:i(r,"es-page-h-group"),style:o,children:s})},S=({ref:a,...n})=>{const{className:r,children:s,style:o}=p({props:n,name:"ESPageHGroupActions"});return e.jsx("div",{ref:a,className:i(r,"es-page-h-group-actions"),style:o,children:s})},B=({ref:a,...n})=>{const{className:r,children:s,style:o}=p({props:n,name:"ESPageHGroupBreadcrumbs"});return e.jsx("div",{ref:a,className:i(r,"es-page-h-group-breadcrumbs"),style:o,children:s})},I=({ref:a,...n})=>{var l,u,d;const{className:r,style:s,children:o,maxLines:G=1,endAdornment:m,TooltipProps:t}=p({props:n,name:"ESPageHGroupHeading"});return e.jsxs("div",{ref:a,className:i(r,"es-page-h-group-heading","h2"),children:[e.jsx(b,{arrow:!0,disableInteractive:!0,placement:"top",title:o||!1,...t,slotProps:{...t==null?void 0:t.slotProps,popper:{...(l=t==null?void 0:t.slotProps)==null?void 0:l.popper,className:i("es-page-h-group-heading__tooltip",(d=(u=t==null?void 0:t.slotProps)==null?void 0:u.popper)==null?void 0:d.className)}},children:({ref:j})=>e.jsx("h1",{ref:j,className:"es-page-h-group-heading__title",style:{"--es-page-h-group-heading-max-lines":G,...s},children:o})}),!!m&&e.jsx("div",{className:"es-page-h-group-heading__end-adornment",children:m})]})},L=({ref:a,...n})=>{const{className:r,children:s,style:o}=p({props:n,name:"ESPageHGroupMain"});return e.jsx("div",{ref:a,className:i(r,"es-page-h-group-main"),style:o,children:s})},A=({ref:a,...n})=>{const{className:r,children:s,style:o}=p({props:n,name:"ESPageHGroupStatus"});return e.jsx("div",{ref:a,className:i(r,"es-page-h-group-status","body100"),style:o,children:s})},ye={tags:["autodocs"],component:P,parameters:{references:["PageHGroup","PageHGroupActions","PageHGroupBreadcrumbs","PageHGroupHeading","PageHGroupMain","PageHGroupStatus"]},argTypes:{children:{control:{type:"text"},table:{category:"PageHGroupHeading"}},maxLines:{control:{type:"number"},table:{category:"PageHGroupHeading"}},endAdornment:{table:{category:"PageHGroupHeading"}}}},c={render:(a,n)=>{var s,o;const r=n.globals.locale||"en";return e.jsxs(P,{children:[e.jsx(B,{children:(o=(s=y).render)==null?void 0:o.call(s,{},n)}),e.jsxs(L,{children:[e.jsx(I,{endAdornment:e.jsx(f,{style:{color:"var(--es-mono-a-a400)"}}),maxLines:a.maxLines,children:a.children||(r==="en"?"Schedule":"Расписание")}),e.jsxs(S,{children:[e.jsx(g,{color:"primary",startIcon:e.jsx(v,{}),variant:"contained",children:r==="en"?"Create":"Создать"}),e.jsx(g,{color:"tertiary",variant:"outlined",children:e.jsx(N,{})})]})]}),e.jsx(A,{children:r==="en"?"Link access enabled":"Доступ по ссылке включен"})]})}},be=["Demo"];var H,h,x;c.parameters={...c.parameters,docs:{...(H=c.parameters)==null?void 0:H.docs,source:{originalSource:`{
+  render: (args, context) => {
+    const locale = (context.globals.locale || 'en') as 'en' | 'ru';
+
+    return (
+      <PageHGroup>
+        <PageHGroupBreadcrumbs>{BreadcrumbsDemo.render?.({}, context)}</PageHGroupBreadcrumbs>
+        <PageHGroupMain>
+          <PageHGroupHeading
+            endAdornment={<IconInformation2FillW400 style={{ color: 'var(--es-mono-a-a400)' }} />}
+            maxLines={args.maxLines}
+          >
+            {args.children || (locale === 'en' ? 'Schedule' : 'Расписание')}
+          </PageHGroupHeading>
+          <PageHGroupActions>
+            <Button color="primary" startIcon={<IconPlusLineW400 />} variant="contained">
+              {locale === 'en' ? 'Create' : 'Создать'}
+            </Button>
+            <Button color="tertiary" variant="outlined">
+              <IconDotsHorizontalLineW500 />
+            </Button>
+          </PageHGroupActions>
+        </PageHGroupMain>
+        <PageHGroupStatus>{locale === 'en' ? 'Link access enabled' : 'Доступ по ссылке включен'}</PageHGroupStatus>
+      </PageHGroup>
+    );
+  },
+}`,...(x=(h=c.parameters)==null?void 0:h.docs)==null?void 0:x.source}}};export{c as Demo,be as __namedExportsOrder,ye as default};

@@ -1,1 +1,0 @@
-import{j as r}from"./iframe-BXfFBSsg.js";import{c as i}from"./clsx.m-CH7BE6MN.js";import{u as a}from"./useDefaultProps-BU5bs4XQ.js";const l=({ref:s,...t})=>{const{className:o,style:e,children:m}=a({props:t,name:"ESListItemIcon"});return r.jsx("div",{ref:s,className:i(o,"es-list-item-icon"),style:e,children:m})};export{l as L};

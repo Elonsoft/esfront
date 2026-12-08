@@ -1083,6 +1083,16 @@
         "$ref": "../services/core/story-docs/hooks-usegeolocation.json#/components/hooks-usegeolocation"
       }
     },
+    "hooks-useimagehover": {
+      "id": "hooks-useimagehover",
+      "name": "useImageHover",
+      "docgen": {
+        "$ref": "../services/core/docgen/hooks-useimagehover.json#/components/hooks-useimagehover"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/hooks-useimagehover.json#/components/hooks-useimagehover"
+      }
+    },
     "hooks-useintersectionobserver": {
       "id": "hooks-useintersectionobserver",
       "name": "useIntersectionObserver",

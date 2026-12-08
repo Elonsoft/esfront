@@ -1,0 +1,1 @@
+import{r as s}from"./iframe-DthC5g-h.js";import{u}from"./useForceUpdate-BSuokDNp.js";const n=(o=null)=>{const e=s.useRef(o),r=u(),c=s.useCallback(t=>{e.current!==t&&(e.current=t,r())},[r]);return[e,c]};export{n as u};

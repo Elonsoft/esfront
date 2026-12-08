@@ -620,7 +620,7 @@
 <header>
   <div class="wrap">
     <h1>Manifest Debugger</h1>
-    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><a class="filter-pill err" data-k="errors" href="#filter-errors">36/121 API errors</a><a class="filter-pill info" data-k="infos" href="#filter-infos">37/121 infos</a><span class="filter-pill ok" aria-disabled="true">163 stories ok</span><a class="filter-pill ok" data-k="docs" href="#filter-docs">21 docs ok</a></div>
+    <div class="summary"><a class="filter-pill all" data-k="all" href="#filter-all">All</a><a class="filter-pill err" data-k="errors" href="#filter-errors">37/122 API errors</a><a class="filter-pill info" data-k="infos" href="#filter-infos">38/122 infos</a><span class="filter-pill ok" aria-disabled="true">164 stories ok</span><a class="filter-pill ok" data-k="docs" href="#filter-docs">21 docs ok</a></div>
   </div>
 </header>
 <main>
@@ -4046,7 +4046,7 @@ key?: Key | null | undefined
 /**
  * Text for the hide button.
  */
-labelHide?: ReactNode
+labelHide?: string
 
 /**
  * Text for the show button aria-label and tooltip.
@@ -19471,6 +19471,165 @@ export const Demo: Story = {
   </div>
 </article>
 <article
+  id="hooks-useimagehover"
+  class="card 
+  has-error
+  has-info
+  no-story-error
+  no-story-warning
+  
+  no-doc-error"
+  role="listitem"
+  aria-label="useImageHover">
+  <div class="head">
+    <div class="title">
+      <h2><span class="status-dot dot-err"></span> useImageHover</h2>
+      <div class="badges">
+        <label for="c-97-hooks-useimagehover-err" class="badge err as-toggle">API error</label>
+        <label for="c-97-hooks-useimagehover-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-97-hooks-useimagehover-stories" class="badge ok as-toggle">1 story</label>
+        
+        
+      </div>
+    </div>
+    <div class="meta" title="./src/hooks/useImageHover/useImageHover.stories.tsx">hooks-useimagehover · ./src/hooks/useImageHover/useImageHover.stories.tsx</div>
+    
+    
+    
+  </div>
+
+  <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
+  <input id="c-97-hooks-useimagehover-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-97-hooks-useimagehover-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-97-hooks-useimagehover-stories" class="tg tg-stories" type="checkbox" hidden />
+  
+  
+  
+
+  <div class="panels">
+    
+        <div class="panel panel-err">
+          
+    <div class="note err">
+      <div class="note-title">API error</div>
+      <div class="note-body"><pre><code>We could not detect the component from your story file. Specify meta.component.
+src/hooks/useImageHover/useImageHover.stories.tsx: (7:0)
+&gt; 7 | const meta: Meta = {
+    | ^
+
+./src/hooks/useImageHover/useImageHover.stories.tsx:
+import { Meta, StoryObj } from &#39;@storybook/react-vite&#39;;
+
+import { useImageHover } from &#39;./useImageHover&#39;;
+
+type Args = { reset?: number };
+
+const meta: Meta = {
+  tags: [&#39;autodocs&#39;],
+  title: &#39;Hooks/useImageHover&#39;,
+  parameters: {
+    references: [&#39;useImageHover&#39;],
+  },
+  argTypes: {
+    reset: {
+      control: {
+        type: &#39;number&#39;,
+      },
+    },
+  },
+};
+
+export default meta;
+
+type Story = StoryObj&lt;Args&gt;;
+
+const IMAGES = [&#39;./swiper/1.png&#39;, &#39;./swiper/2.png&#39;, &#39;./swiper/3.png&#39;, &#39;./swiper/4.png&#39;];
+
+export const Demo: Story = {
+  render: function Render(args) {
+    const { index, onMouseMove, onMouseLeave } = useImageHover&lt;HTMLDivElement&gt;(IMAGES.length, {
+      reset: args.reset,
+    });
+
+    return (
+      &lt;div className=&quot;flex flex-col gap-16&quot; style={{ maxWidth: &#39;400px&#39; }}&gt;
+        &lt;div
+          style={{ position: &#39;relative&#39;, overflow: &#39;hidden&#39;, borderRadius: &#39;8px&#39;, aspectRatio: &#39;4 / 3&#39; }}
+          onMouseLeave={onMouseLeave}
+          onMouseMove={onMouseMove}
+        &gt;
+          &lt;img
+            alt=&quot;&quot;
+            src={IMAGES[index]}
+            style={{ display: &#39;block&#39;, width: &#39;100%&#39;, height: &#39;100%&#39;, objectFit: &#39;cover&#39; }}
+          /&gt;
+        &lt;/div&gt;
+        &lt;div className=&quot;body100&quot;&gt;Move the pointer across the card to preview the images. Current index: {index}.&lt;/div&gt;
+      &lt;/div&gt;
+    );
+  },
+};
+</code></pre></div>
+    </div>
+        </div>
+    
+        <div class="panel panel-info">
+          
+    <div class="note info">
+      <div class="note-title">Info</div>
+      <div class="note-body">No description found. Write a jsdoc comment such as /** Component description */.</div>
+    </div>
+    <div class="note info">
+      <div class="note-title">Info</div>
+      <div class="note-body">Specify an @import jsdoc tag on your component or your stories meta such as @import import { useImageHover } from &#39;my-design-system&#39;;</div>
+    </div>
+        </div>
+    
+    
+        <div class="panel panel-stories">
+          
+          
+          
+          
+          
+          
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Demo</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Demo = function Render(args) {
+  const { index, onMouseMove, onMouseLeave } = useImageHover&lt;HTMLDivElement&gt;(IMAGES.length, {
+    reset: args.reset,
+  });
+
+  return (
+    &lt;div className=&quot;flex flex-col gap-16&quot; style={{ maxWidth: &#39;400px&#39; }}&gt;
+      &lt;div
+        style={{ position: &#39;relative&#39;, overflow: &#39;hidden&#39;, borderRadius: &#39;8px&#39;, aspectRatio: &#39;4 / 3&#39; }}
+        onMouseLeave={onMouseLeave}
+        onMouseMove={onMouseMove}
+      &gt;
+        &lt;img
+          alt=&quot;&quot;
+          src={IMAGES[index]}
+          style={{ display: &#39;block&#39;, width: &#39;100%&#39;, height: &#39;100%&#39;, objectFit: &#39;cover&#39; }}
+        /&gt;
+      &lt;/div&gt;
+      &lt;div className=&quot;body100&quot;&gt;Move the pointer across the card to preview the images. Current index: {index}.&lt;/div&gt;
+    &lt;/div&gt;
+  );
+};</code></pre>
+              
+            </div>
+        </div>
+    
+    
+  </div>
+</article>
+<article
   id="hooks-useintersectionobserver"
   class="card 
   has-error
@@ -19485,9 +19644,9 @@ export const Demo: Story = {
     <div class="title">
       <h2><span class="status-dot dot-err"></span> useIntersectionObserver</h2>
       <div class="badges">
-        <label for="c-97-hooks-useintersectionobserver-err" class="badge err as-toggle">API error</label>
-        <label for="c-97-hooks-useintersectionobserver-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-97-hooks-useintersectionobserver-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-98-hooks-useintersectionobserver-err" class="badge err as-toggle">API error</label>
+        <label for="c-98-hooks-useintersectionobserver-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-98-hooks-useintersectionobserver-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -19499,9 +19658,9 @@ export const Demo: Story = {
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-97-hooks-useintersectionobserver-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-97-hooks-useintersectionobserver-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-97-hooks-useintersectionobserver-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-98-hooks-useintersectionobserver-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-98-hooks-useintersectionobserver-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-98-hooks-useintersectionobserver-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -19647,9 +19806,9 @@ export const Demo: Story = {
     <div class="title">
       <h2><span class="status-dot dot-err"></span> useLatest</h2>
       <div class="badges">
-        <label for="c-98-hooks-uselatest-err" class="badge err as-toggle">API error</label>
-        <label for="c-98-hooks-uselatest-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-98-hooks-uselatest-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-99-hooks-uselatest-err" class="badge err as-toggle">API error</label>
+        <label for="c-99-hooks-uselatest-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-99-hooks-uselatest-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -19661,9 +19820,9 @@ export const Demo: Story = {
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-98-hooks-uselatest-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-98-hooks-uselatest-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-98-hooks-uselatest-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-99-hooks-uselatest-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-99-hooks-uselatest-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-99-hooks-uselatest-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -19803,9 +19962,9 @@ export const Demo: Story = {
     <div class="title">
       <h2><span class="status-dot dot-err"></span> useLocalStorage</h2>
       <div class="badges">
-        <label for="c-99-hooks-uselocalstorage-err" class="badge err as-toggle">API error</label>
-        <label for="c-99-hooks-uselocalstorage-info" class="badge info as-toggle">1 info</label>
-        <label for="c-99-hooks-uselocalstorage-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-100-hooks-uselocalstorage-err" class="badge err as-toggle">API error</label>
+        <label for="c-100-hooks-uselocalstorage-info" class="badge info as-toggle">1 info</label>
+        <label for="c-100-hooks-uselocalstorage-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -19817,9 +19976,9 @@ export const Demo: Story = {
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-99-hooks-uselocalstorage-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-99-hooks-uselocalstorage-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-99-hooks-uselocalstorage-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-100-hooks-uselocalstorage-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-100-hooks-uselocalstorage-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-100-hooks-uselocalstorage-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -19951,9 +20110,9 @@ export const Demo: Story = {
     <div class="title">
       <h2><span class="status-dot dot-err"></span> useMediaQuery</h2>
       <div class="badges">
-        <label for="c-100-hooks-usemediaquery-err" class="badge err as-toggle">API error</label>
-        <label for="c-100-hooks-usemediaquery-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-100-hooks-usemediaquery-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-101-hooks-usemediaquery-err" class="badge err as-toggle">API error</label>
+        <label for="c-101-hooks-usemediaquery-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-101-hooks-usemediaquery-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -19965,9 +20124,9 @@ export const Demo: Story = {
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-100-hooks-usemediaquery-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-100-hooks-usemediaquery-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-100-hooks-usemediaquery-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-101-hooks-usemediaquery-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-101-hooks-usemediaquery-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-101-hooks-usemediaquery-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -20085,9 +20244,9 @@ export const Demo: Story = {
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> useMenu</h2>
       <div class="badges">
-        <label for="c-101-hooks-usemenu-props" class="badge ok as-toggle">30 prop types</label>
+        <label for="c-102-hooks-usemenu-props" class="badge ok as-toggle">30 prop types</label>
         
-        <label for="c-101-hooks-usemenu-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-102-hooks-usemenu-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -20101,10 +20260,10 @@ export const Demo: Story = {
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-101-hooks-usemenu-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-102-hooks-usemenu-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-101-hooks-usemenu-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-102-hooks-usemenu-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -20344,9 +20503,9 @@ variant?: &quot;menu&quot; | &quot;selectedMenu&quot; = &#39;selectedMenu&#39;</
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> useMenuVisibility</h2>
       <div class="badges">
-        <label for="c-102-hooks-usemenuvisibility-props" class="badge ok as-toggle">30 prop types</label>
+        <label for="c-103-hooks-usemenuvisibility-props" class="badge ok as-toggle">30 prop types</label>
         
-        <label for="c-102-hooks-usemenuvisibility-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-103-hooks-usemenuvisibility-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -20360,10 +20519,10 @@ variant?: &quot;menu&quot; | &quot;selectedMenu&quot; = &#39;selectedMenu&#39;</
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-102-hooks-usemenuvisibility-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-103-hooks-usemenuvisibility-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-102-hooks-usemenuvisibility-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-103-hooks-usemenuvisibility-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -20604,9 +20763,9 @@ variant?: &quot;menu&quot; | &quot;selectedMenu&quot; = &#39;selectedMenu&#39;</
     <div class="title">
       <h2><span class="status-dot dot-err"></span> useMutationObserver</h2>
       <div class="badges">
-        <label for="c-103-hooks-usemutationobserver-err" class="badge err as-toggle">API error</label>
-        <label for="c-103-hooks-usemutationobserver-info" class="badge info as-toggle">1 info</label>
-        <label for="c-103-hooks-usemutationobserver-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-104-hooks-usemutationobserver-err" class="badge err as-toggle">API error</label>
+        <label for="c-104-hooks-usemutationobserver-info" class="badge info as-toggle">1 info</label>
+        <label for="c-104-hooks-usemutationobserver-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -20618,9 +20777,9 @@ variant?: &quot;menu&quot; | &quot;selectedMenu&quot; = &#39;selectedMenu&#39;</
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-103-hooks-usemutationobserver-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-103-hooks-usemutationobserver-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-103-hooks-usemutationobserver-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-104-hooks-usemutationobserver-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-104-hooks-usemutationobserver-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-104-hooks-usemutationobserver-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -20781,9 +20940,9 @@ export const Demo: Story = {
     <div class="title">
       <h2><span class="status-dot dot-err"></span> useOnLine</h2>
       <div class="badges">
-        <label for="c-104-hooks-useonline-err" class="badge err as-toggle">API error</label>
-        <label for="c-104-hooks-useonline-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-104-hooks-useonline-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-105-hooks-useonline-err" class="badge err as-toggle">API error</label>
+        <label for="c-105-hooks-useonline-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-105-hooks-useonline-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -20795,9 +20954,9 @@ export const Demo: Story = {
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-104-hooks-useonline-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-104-hooks-useonline-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-104-hooks-useonline-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-105-hooks-useonline-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-105-hooks-useonline-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-105-hooks-useonline-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -20903,9 +21062,9 @@ export const Demo: Story = {
     <div class="title">
       <h2><span class="status-dot dot-err"></span> useOverflow</h2>
       <div class="badges">
-        <label for="c-105-hooks-useoverflow-err" class="badge err as-toggle">API error</label>
-        <label for="c-105-hooks-useoverflow-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-105-hooks-useoverflow-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-106-hooks-useoverflow-err" class="badge err as-toggle">API error</label>
+        <label for="c-106-hooks-useoverflow-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-106-hooks-useoverflow-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -20917,9 +21076,9 @@ export const Demo: Story = {
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-105-hooks-useoverflow-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-105-hooks-useoverflow-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-105-hooks-useoverflow-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-106-hooks-useoverflow-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-106-hooks-useoverflow-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-106-hooks-useoverflow-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -21096,9 +21255,9 @@ export const Demo: Story = {
     <div class="title">
       <h2><span class="status-dot dot-err"></span> usePermission</h2>
       <div class="badges">
-        <label for="c-106-hooks-usepermission-err" class="badge err as-toggle">API error</label>
-        <label for="c-106-hooks-usepermission-info" class="badge info as-toggle">1 info</label>
-        <label for="c-106-hooks-usepermission-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-107-hooks-usepermission-err" class="badge err as-toggle">API error</label>
+        <label for="c-107-hooks-usepermission-info" class="badge info as-toggle">1 info</label>
+        <label for="c-107-hooks-usepermission-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -21110,9 +21269,9 @@ export const Demo: Story = {
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-106-hooks-usepermission-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-106-hooks-usepermission-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-106-hooks-usepermission-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-107-hooks-usepermission-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-107-hooks-usepermission-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-107-hooks-usepermission-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -21262,9 +21421,9 @@ export const Demo: Story = {
     <div class="title">
       <h2><span class="status-dot dot-err"></span> useRefState</h2>
       <div class="badges">
-        <label for="c-107-hooks-userefstate-err" class="badge err as-toggle">API error</label>
-        <label for="c-107-hooks-userefstate-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-107-hooks-userefstate-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-108-hooks-userefstate-err" class="badge err as-toggle">API error</label>
+        <label for="c-108-hooks-userefstate-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-108-hooks-userefstate-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -21276,9 +21435,9 @@ export const Demo: Story = {
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-107-hooks-userefstate-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-107-hooks-userefstate-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-107-hooks-userefstate-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-108-hooks-userefstate-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-108-hooks-userefstate-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-108-hooks-userefstate-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -21446,9 +21605,9 @@ export const Demo: Story = {
     <div class="title">
       <h2><span class="status-dot dot-err"></span> useResizeObserver</h2>
       <div class="badges">
-        <label for="c-108-hooks-useresizeobserver-err" class="badge err as-toggle">API error</label>
-        <label for="c-108-hooks-useresizeobserver-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-108-hooks-useresizeobserver-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-109-hooks-useresizeobserver-err" class="badge err as-toggle">API error</label>
+        <label for="c-109-hooks-useresizeobserver-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-109-hooks-useresizeobserver-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -21460,9 +21619,9 @@ export const Demo: Story = {
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-108-hooks-useresizeobserver-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-108-hooks-useresizeobserver-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-108-hooks-useresizeobserver-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-109-hooks-useresizeobserver-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-109-hooks-useresizeobserver-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-109-hooks-useresizeobserver-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -21596,9 +21755,9 @@ export const Demo: Story = {
     <div class="title">
       <h2><span class="status-dot dot-err"></span> useScrollDirection</h2>
       <div class="badges">
-        <label for="c-109-hooks-usescrolldirection-err" class="badge err as-toggle">API error</label>
-        <label for="c-109-hooks-usescrolldirection-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-109-hooks-usescrolldirection-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-110-hooks-usescrolldirection-err" class="badge err as-toggle">API error</label>
+        <label for="c-110-hooks-usescrolldirection-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-110-hooks-usescrolldirection-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -21610,9 +21769,9 @@ export const Demo: Story = {
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-109-hooks-usescrolldirection-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-109-hooks-usescrolldirection-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-109-hooks-usescrolldirection-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-110-hooks-usescrolldirection-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-110-hooks-usescrolldirection-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-110-hooks-usescrolldirection-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -21736,9 +21895,9 @@ export const Demo: Story = {
     <div class="title">
       <h2><span class="status-dot dot-err"></span> useScrollPosition</h2>
       <div class="badges">
-        <label for="c-110-hooks-usescrollposition-err" class="badge err as-toggle">API error</label>
-        <label for="c-110-hooks-usescrollposition-info" class="badge info as-toggle">1 info</label>
-        <label for="c-110-hooks-usescrollposition-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-111-hooks-usescrollposition-err" class="badge err as-toggle">API error</label>
+        <label for="c-111-hooks-usescrollposition-info" class="badge info as-toggle">1 info</label>
+        <label for="c-111-hooks-usescrollposition-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -21750,9 +21909,9 @@ export const Demo: Story = {
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-110-hooks-usescrollposition-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-110-hooks-usescrollposition-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-110-hooks-usescrollposition-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-111-hooks-usescrollposition-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-111-hooks-usescrollposition-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-111-hooks-usescrollposition-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -21961,9 +22120,9 @@ export const Demo: Story = {
     <div class="title">
       <h2><span class="status-dot dot-err"></span> useScrollSpy</h2>
       <div class="badges">
-        <label for="c-111-hooks-usescrollspy-err" class="badge err as-toggle">API error</label>
-        <label for="c-111-hooks-usescrollspy-info" class="badge info as-toggle">1 info</label>
-        <label for="c-111-hooks-usescrollspy-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-112-hooks-usescrollspy-err" class="badge err as-toggle">API error</label>
+        <label for="c-112-hooks-usescrollspy-info" class="badge info as-toggle">1 info</label>
+        <label for="c-112-hooks-usescrollspy-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -21975,9 +22134,9 @@ export const Demo: Story = {
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-111-hooks-usescrollspy-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-111-hooks-usescrollspy-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-111-hooks-usescrollspy-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-112-hooks-usescrollspy-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-112-hooks-usescrollspy-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-112-hooks-usescrollspy-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -22172,9 +22331,9 @@ export const Demo: Story = {
     <div class="title">
       <h2><span class="status-dot dot-err"></span> useSessionStorage</h2>
       <div class="badges">
-        <label for="c-112-hooks-usesessionstorage-err" class="badge err as-toggle">API error</label>
-        <label for="c-112-hooks-usesessionstorage-info" class="badge info as-toggle">1 info</label>
-        <label for="c-112-hooks-usesessionstorage-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-113-hooks-usesessionstorage-err" class="badge err as-toggle">API error</label>
+        <label for="c-113-hooks-usesessionstorage-info" class="badge info as-toggle">1 info</label>
+        <label for="c-113-hooks-usesessionstorage-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -22186,9 +22345,9 @@ export const Demo: Story = {
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-112-hooks-usesessionstorage-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-112-hooks-usesessionstorage-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-112-hooks-usesessionstorage-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-113-hooks-usesessionstorage-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-113-hooks-usesessionstorage-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-113-hooks-usesessionstorage-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -22320,9 +22479,9 @@ export const Demo: Story = {
     <div class="title">
       <h2><span class="status-dot dot-err"></span> useThrottle</h2>
       <div class="badges">
-        <label for="c-113-hooks-usethrottle-err" class="badge err as-toggle">API error</label>
-        <label for="c-113-hooks-usethrottle-info" class="badge info as-toggle">1 info</label>
-        <label for="c-113-hooks-usethrottle-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-114-hooks-usethrottle-err" class="badge err as-toggle">API error</label>
+        <label for="c-114-hooks-usethrottle-info" class="badge info as-toggle">1 info</label>
+        <label for="c-114-hooks-usethrottle-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -22334,9 +22493,9 @@ export const Demo: Story = {
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-113-hooks-usethrottle-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-113-hooks-usethrottle-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-113-hooks-usethrottle-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-114-hooks-usethrottle-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-114-hooks-usethrottle-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-114-hooks-usethrottle-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -22489,9 +22648,9 @@ export const Demo: Story = {
     <div class="title">
       <h2><span class="status-dot dot-err"></span> useUpdateEffect</h2>
       <div class="badges">
-        <label for="c-114-hooks-useupdateeffect-err" class="badge err as-toggle">API error</label>
-        <label for="c-114-hooks-useupdateeffect-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-114-hooks-useupdateeffect-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-115-hooks-useupdateeffect-err" class="badge err as-toggle">API error</label>
+        <label for="c-115-hooks-useupdateeffect-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-115-hooks-useupdateeffect-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -22503,9 +22662,9 @@ export const Demo: Story = {
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-114-hooks-useupdateeffect-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-114-hooks-useupdateeffect-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-114-hooks-useupdateeffect-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-115-hooks-useupdateeffect-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-115-hooks-useupdateeffect-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-115-hooks-useupdateeffect-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -22651,9 +22810,9 @@ export const Demo: Story = {
     <div class="title">
       <h2><span class="status-dot dot-err"></span> useValueDebounce</h2>
       <div class="badges">
-        <label for="c-115-hooks-usevaluedebounce-err" class="badge err as-toggle">API error</label>
-        <label for="c-115-hooks-usevaluedebounce-info" class="badge info as-toggle">1 info</label>
-        <label for="c-115-hooks-usevaluedebounce-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-116-hooks-usevaluedebounce-err" class="badge err as-toggle">API error</label>
+        <label for="c-116-hooks-usevaluedebounce-info" class="badge info as-toggle">1 info</label>
+        <label for="c-116-hooks-usevaluedebounce-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -22665,9 +22824,9 @@ export const Demo: Story = {
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-115-hooks-usevaluedebounce-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-115-hooks-usevaluedebounce-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-115-hooks-usevaluedebounce-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-116-hooks-usevaluedebounce-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-116-hooks-usevaluedebounce-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-116-hooks-usevaluedebounce-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -22826,9 +22985,9 @@ export const Demo: Story = {
     <div class="title">
       <h2><span class="status-dot dot-err"></span> useValueGate</h2>
       <div class="badges">
-        <label for="c-116-hooks-usevaluegate-err" class="badge err as-toggle">API error</label>
-        <label for="c-116-hooks-usevaluegate-info" class="badge info as-toggle">1 info</label>
-        <label for="c-116-hooks-usevaluegate-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-117-hooks-usevaluegate-err" class="badge err as-toggle">API error</label>
+        <label for="c-117-hooks-usevaluegate-info" class="badge info as-toggle">1 info</label>
+        <label for="c-117-hooks-usevaluegate-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -22840,9 +22999,9 @@ export const Demo: Story = {
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-116-hooks-usevaluegate-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-116-hooks-usevaluegate-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-116-hooks-usevaluegate-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-117-hooks-usevaluegate-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-117-hooks-usevaluegate-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-117-hooks-usevaluegate-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -23019,9 +23178,9 @@ export const Demo: Story = {
     <div class="title">
       <h2><span class="status-dot dot-err"></span> useValueThrottle</h2>
       <div class="badges">
-        <label for="c-117-hooks-usevaluethrottle-err" class="badge err as-toggle">API error</label>
-        <label for="c-117-hooks-usevaluethrottle-info" class="badge info as-toggle">1 info</label>
-        <label for="c-117-hooks-usevaluethrottle-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-118-hooks-usevaluethrottle-err" class="badge err as-toggle">API error</label>
+        <label for="c-118-hooks-usevaluethrottle-info" class="badge info as-toggle">1 info</label>
+        <label for="c-118-hooks-usevaluethrottle-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -23033,9 +23192,9 @@ export const Demo: Story = {
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-117-hooks-usevaluethrottle-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-117-hooks-usevaluethrottle-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-117-hooks-usevaluethrottle-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-118-hooks-usevaluethrottle-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-118-hooks-usevaluethrottle-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-118-hooks-usevaluethrottle-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -23174,9 +23333,9 @@ export const Demo: Story = {
     <div class="title">
       <h2><span class="status-dot dot-err"></span> useVibration</h2>
       <div class="badges">
-        <label for="c-118-hooks-usevibration-err" class="badge err as-toggle">API error</label>
-        <label for="c-118-hooks-usevibration-info" class="badge info as-toggle">1 info</label>
-        <label for="c-118-hooks-usevibration-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-119-hooks-usevibration-err" class="badge err as-toggle">API error</label>
+        <label for="c-119-hooks-usevibration-info" class="badge info as-toggle">1 info</label>
+        <label for="c-119-hooks-usevibration-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -23188,9 +23347,9 @@ export const Demo: Story = {
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-118-hooks-usevibration-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-118-hooks-usevibration-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-118-hooks-usevibration-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-119-hooks-usevibration-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-119-hooks-usevibration-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-119-hooks-usevibration-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -23311,9 +23470,9 @@ export const Demo: Story = {
     <div class="title">
       <h2><span class="status-dot dot-err"></span> useWindowEventListener</h2>
       <div class="badges">
-        <label for="c-119-hooks-usewindoweventlistener-err" class="badge err as-toggle">API error</label>
-        <label for="c-119-hooks-usewindoweventlistener-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-119-hooks-usewindoweventlistener-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-120-hooks-usewindoweventlistener-err" class="badge err as-toggle">API error</label>
+        <label for="c-120-hooks-usewindoweventlistener-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-120-hooks-usewindoweventlistener-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -23325,9 +23484,9 @@ export const Demo: Story = {
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-119-hooks-usewindoweventlistener-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-119-hooks-usewindoweventlistener-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-119-hooks-usewindoweventlistener-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-120-hooks-usewindoweventlistener-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-120-hooks-usewindoweventlistener-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-120-hooks-usewindoweventlistener-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -23443,9 +23602,9 @@ export const Demo: Story = {
     <div class="title">
       <h2><span class="status-dot dot-ok"></span> Zoom</h2>
       <div class="badges">
-        <label for="c-120-components-zoom-props" class="badge ok as-toggle">17 prop types</label>
+        <label for="c-121-components-zoom-props" class="badge ok as-toggle">17 prop types</label>
         
-        <label for="c-120-components-zoom-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-121-components-zoom-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -23459,10 +23618,10 @@ export const Demo: Story = {
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
   
   
-  <input id="c-120-components-zoom-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-121-components-zoom-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
-  <input id="c-120-components-zoom-props" class="tg tg-props" type="checkbox" hidden />
+  <input id="c-121-components-zoom-props" class="tg tg-props" type="checkbox" hidden />
 
   <div class="panels">
     
@@ -23631,7 +23790,7 @@ unmountOnExit?: boolean</code></pre>
           <label for="no-component-found-toggle" class="group-header">
             <span class="caret">▸</span>
             <span class="group-title">No component found</span>
-            <span class="group-count">36</span>
+            <span class="group-count">37</span>
           </label>
           <div class="group-cards">
 <article
@@ -25903,14 +26062,173 @@ export const Demo: Story = {
   
   no-doc-error"
   role="listitem"
+  aria-label="useImageHover">
+  <div class="head">
+    <div class="title">
+      <h2><span class="status-dot dot-err"></span> useImageHover</h2>
+      <div class="badges">
+        <label for="c-error-15-hooks-useimagehover-err" class="badge err as-toggle">API error</label>
+        <label for="c-error-15-hooks-useimagehover-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-error-15-hooks-useimagehover-stories" class="badge ok as-toggle">1 story</label>
+        
+        
+      </div>
+    </div>
+    <div class="meta" title="./src/hooks/useImageHover/useImageHover.stories.tsx">hooks-useimagehover · ./src/hooks/useImageHover/useImageHover.stories.tsx</div>
+    
+    
+    
+  </div>
+
+  <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
+  <input id="c-error-15-hooks-useimagehover-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-error-15-hooks-useimagehover-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-error-15-hooks-useimagehover-stories" class="tg tg-stories" type="checkbox" hidden />
+  
+  
+  
+
+  <div class="panels">
+    
+        <div class="panel panel-err">
+          
+    <div class="note err">
+      <div class="note-title">API error</div>
+      <div class="note-body"><pre><code>We could not detect the component from your story file. Specify meta.component.
+src/hooks/useImageHover/useImageHover.stories.tsx: (7:0)
+&gt; 7 | const meta: Meta = {
+    | ^
+
+./src/hooks/useImageHover/useImageHover.stories.tsx:
+import { Meta, StoryObj } from &#39;@storybook/react-vite&#39;;
+
+import { useImageHover } from &#39;./useImageHover&#39;;
+
+type Args = { reset?: number };
+
+const meta: Meta = {
+  tags: [&#39;autodocs&#39;],
+  title: &#39;Hooks/useImageHover&#39;,
+  parameters: {
+    references: [&#39;useImageHover&#39;],
+  },
+  argTypes: {
+    reset: {
+      control: {
+        type: &#39;number&#39;,
+      },
+    },
+  },
+};
+
+export default meta;
+
+type Story = StoryObj&lt;Args&gt;;
+
+const IMAGES = [&#39;./swiper/1.png&#39;, &#39;./swiper/2.png&#39;, &#39;./swiper/3.png&#39;, &#39;./swiper/4.png&#39;];
+
+export const Demo: Story = {
+  render: function Render(args) {
+    const { index, onMouseMove, onMouseLeave } = useImageHover&lt;HTMLDivElement&gt;(IMAGES.length, {
+      reset: args.reset,
+    });
+
+    return (
+      &lt;div className=&quot;flex flex-col gap-16&quot; style={{ maxWidth: &#39;400px&#39; }}&gt;
+        &lt;div
+          style={{ position: &#39;relative&#39;, overflow: &#39;hidden&#39;, borderRadius: &#39;8px&#39;, aspectRatio: &#39;4 / 3&#39; }}
+          onMouseLeave={onMouseLeave}
+          onMouseMove={onMouseMove}
+        &gt;
+          &lt;img
+            alt=&quot;&quot;
+            src={IMAGES[index]}
+            style={{ display: &#39;block&#39;, width: &#39;100%&#39;, height: &#39;100%&#39;, objectFit: &#39;cover&#39; }}
+          /&gt;
+        &lt;/div&gt;
+        &lt;div className=&quot;body100&quot;&gt;Move the pointer across the card to preview the images. Current index: {index}.&lt;/div&gt;
+      &lt;/div&gt;
+    );
+  },
+};
+</code></pre></div>
+    </div>
+        </div>
+    
+        <div class="panel panel-info">
+          
+    <div class="note info">
+      <div class="note-title">Info</div>
+      <div class="note-body">No description found. Write a jsdoc comment such as /** Component description */.</div>
+    </div>
+    <div class="note info">
+      <div class="note-title">Info</div>
+      <div class="note-body">Specify an @import jsdoc tag on your component or your stories meta such as @import import { useImageHover } from &#39;my-design-system&#39;;</div>
+    </div>
+        </div>
+    
+    
+        <div class="panel panel-stories">
+          
+          
+          
+          
+          
+          
+            <div class="note ok">
+              <div class="row">
+                <span class="ex-name">Demo</span>
+                <span class="badge ok">story ok</span>
+              </div>
+              
+              
+              <pre><code>const Demo = function Render(args) {
+  const { index, onMouseMove, onMouseLeave } = useImageHover&lt;HTMLDivElement&gt;(IMAGES.length, {
+    reset: args.reset,
+  });
+
+  return (
+    &lt;div className=&quot;flex flex-col gap-16&quot; style={{ maxWidth: &#39;400px&#39; }}&gt;
+      &lt;div
+        style={{ position: &#39;relative&#39;, overflow: &#39;hidden&#39;, borderRadius: &#39;8px&#39;, aspectRatio: &#39;4 / 3&#39; }}
+        onMouseLeave={onMouseLeave}
+        onMouseMove={onMouseMove}
+      &gt;
+        &lt;img
+          alt=&quot;&quot;
+          src={IMAGES[index]}
+          style={{ display: &#39;block&#39;, width: &#39;100%&#39;, height: &#39;100%&#39;, objectFit: &#39;cover&#39; }}
+        /&gt;
+      &lt;/div&gt;
+      &lt;div className=&quot;body100&quot;&gt;Move the pointer across the card to preview the images. Current index: {index}.&lt;/div&gt;
+    &lt;/div&gt;
+  );
+};</code></pre>
+              
+            </div>
+        </div>
+    
+    
+  </div>
+</article>
+<article
+  
+  class="card 
+  has-error
+  has-info
+  no-story-error
+  no-story-warning
+  
+  no-doc-error"
+  role="listitem"
   aria-label="useIntersectionObserver">
   <div class="head">
     <div class="title">
       <h2><span class="status-dot dot-err"></span> useIntersectionObserver</h2>
       <div class="badges">
-        <label for="c-error-15-hooks-useintersectionobserver-err" class="badge err as-toggle">API error</label>
-        <label for="c-error-15-hooks-useintersectionobserver-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-error-15-hooks-useintersectionobserver-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-error-16-hooks-useintersectionobserver-err" class="badge err as-toggle">API error</label>
+        <label for="c-error-16-hooks-useintersectionobserver-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-error-16-hooks-useintersectionobserver-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -25922,9 +26240,9 @@ export const Demo: Story = {
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-error-15-hooks-useintersectionobserver-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-error-15-hooks-useintersectionobserver-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-error-15-hooks-useintersectionobserver-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-error-16-hooks-useintersectionobserver-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-error-16-hooks-useintersectionobserver-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-error-16-hooks-useintersectionobserver-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -26070,9 +26388,9 @@ export const Demo: Story = {
     <div class="title">
       <h2><span class="status-dot dot-err"></span> useLatest</h2>
       <div class="badges">
-        <label for="c-error-16-hooks-uselatest-err" class="badge err as-toggle">API error</label>
-        <label for="c-error-16-hooks-uselatest-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-error-16-hooks-uselatest-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-error-17-hooks-uselatest-err" class="badge err as-toggle">API error</label>
+        <label for="c-error-17-hooks-uselatest-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-error-17-hooks-uselatest-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -26084,9 +26402,9 @@ export const Demo: Story = {
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-error-16-hooks-uselatest-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-error-16-hooks-uselatest-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-error-16-hooks-uselatest-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-error-17-hooks-uselatest-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-error-17-hooks-uselatest-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-error-17-hooks-uselatest-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -26226,9 +26544,9 @@ export const Demo: Story = {
     <div class="title">
       <h2><span class="status-dot dot-err"></span> useLocalStorage</h2>
       <div class="badges">
-        <label for="c-error-17-hooks-uselocalstorage-err" class="badge err as-toggle">API error</label>
-        <label for="c-error-17-hooks-uselocalstorage-info" class="badge info as-toggle">1 info</label>
-        <label for="c-error-17-hooks-uselocalstorage-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-error-18-hooks-uselocalstorage-err" class="badge err as-toggle">API error</label>
+        <label for="c-error-18-hooks-uselocalstorage-info" class="badge info as-toggle">1 info</label>
+        <label for="c-error-18-hooks-uselocalstorage-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -26240,9 +26558,9 @@ export const Demo: Story = {
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-error-17-hooks-uselocalstorage-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-error-17-hooks-uselocalstorage-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-error-17-hooks-uselocalstorage-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-error-18-hooks-uselocalstorage-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-error-18-hooks-uselocalstorage-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-error-18-hooks-uselocalstorage-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -26374,9 +26692,9 @@ export const Demo: Story = {
     <div class="title">
       <h2><span class="status-dot dot-err"></span> useMediaQuery</h2>
       <div class="badges">
-        <label for="c-error-18-hooks-usemediaquery-err" class="badge err as-toggle">API error</label>
-        <label for="c-error-18-hooks-usemediaquery-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-error-18-hooks-usemediaquery-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-error-19-hooks-usemediaquery-err" class="badge err as-toggle">API error</label>
+        <label for="c-error-19-hooks-usemediaquery-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-error-19-hooks-usemediaquery-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -26388,9 +26706,9 @@ export const Demo: Story = {
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-error-18-hooks-usemediaquery-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-error-18-hooks-usemediaquery-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-error-18-hooks-usemediaquery-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-error-19-hooks-usemediaquery-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-error-19-hooks-usemediaquery-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-error-19-hooks-usemediaquery-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -26508,9 +26826,9 @@ export const Demo: Story = {
     <div class="title">
       <h2><span class="status-dot dot-err"></span> useMutationObserver</h2>
       <div class="badges">
-        <label for="c-error-19-hooks-usemutationobserver-err" class="badge err as-toggle">API error</label>
-        <label for="c-error-19-hooks-usemutationobserver-info" class="badge info as-toggle">1 info</label>
-        <label for="c-error-19-hooks-usemutationobserver-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-error-20-hooks-usemutationobserver-err" class="badge err as-toggle">API error</label>
+        <label for="c-error-20-hooks-usemutationobserver-info" class="badge info as-toggle">1 info</label>
+        <label for="c-error-20-hooks-usemutationobserver-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -26522,9 +26840,9 @@ export const Demo: Story = {
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-error-19-hooks-usemutationobserver-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-error-19-hooks-usemutationobserver-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-error-19-hooks-usemutationobserver-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-error-20-hooks-usemutationobserver-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-error-20-hooks-usemutationobserver-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-error-20-hooks-usemutationobserver-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -26685,9 +27003,9 @@ export const Demo: Story = {
     <div class="title">
       <h2><span class="status-dot dot-err"></span> useOnLine</h2>
       <div class="badges">
-        <label for="c-error-20-hooks-useonline-err" class="badge err as-toggle">API error</label>
-        <label for="c-error-20-hooks-useonline-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-error-20-hooks-useonline-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-error-21-hooks-useonline-err" class="badge err as-toggle">API error</label>
+        <label for="c-error-21-hooks-useonline-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-error-21-hooks-useonline-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -26699,9 +27017,9 @@ export const Demo: Story = {
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-error-20-hooks-useonline-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-error-20-hooks-useonline-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-error-20-hooks-useonline-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-error-21-hooks-useonline-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-error-21-hooks-useonline-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-error-21-hooks-useonline-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -26807,9 +27125,9 @@ export const Demo: Story = {
     <div class="title">
       <h2><span class="status-dot dot-err"></span> useOverflow</h2>
       <div class="badges">
-        <label for="c-error-21-hooks-useoverflow-err" class="badge err as-toggle">API error</label>
-        <label for="c-error-21-hooks-useoverflow-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-error-21-hooks-useoverflow-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-error-22-hooks-useoverflow-err" class="badge err as-toggle">API error</label>
+        <label for="c-error-22-hooks-useoverflow-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-error-22-hooks-useoverflow-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -26821,9 +27139,9 @@ export const Demo: Story = {
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-error-21-hooks-useoverflow-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-error-21-hooks-useoverflow-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-error-21-hooks-useoverflow-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-error-22-hooks-useoverflow-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-error-22-hooks-useoverflow-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-error-22-hooks-useoverflow-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -27000,9 +27318,9 @@ export const Demo: Story = {
     <div class="title">
       <h2><span class="status-dot dot-err"></span> usePermission</h2>
       <div class="badges">
-        <label for="c-error-22-hooks-usepermission-err" class="badge err as-toggle">API error</label>
-        <label for="c-error-22-hooks-usepermission-info" class="badge info as-toggle">1 info</label>
-        <label for="c-error-22-hooks-usepermission-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-error-23-hooks-usepermission-err" class="badge err as-toggle">API error</label>
+        <label for="c-error-23-hooks-usepermission-info" class="badge info as-toggle">1 info</label>
+        <label for="c-error-23-hooks-usepermission-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -27014,9 +27332,9 @@ export const Demo: Story = {
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-error-22-hooks-usepermission-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-error-22-hooks-usepermission-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-error-22-hooks-usepermission-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-error-23-hooks-usepermission-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-error-23-hooks-usepermission-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-error-23-hooks-usepermission-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -27166,9 +27484,9 @@ export const Demo: Story = {
     <div class="title">
       <h2><span class="status-dot dot-err"></span> useRefState</h2>
       <div class="badges">
-        <label for="c-error-23-hooks-userefstate-err" class="badge err as-toggle">API error</label>
-        <label for="c-error-23-hooks-userefstate-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-error-23-hooks-userefstate-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-error-24-hooks-userefstate-err" class="badge err as-toggle">API error</label>
+        <label for="c-error-24-hooks-userefstate-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-error-24-hooks-userefstate-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -27180,9 +27498,9 @@ export const Demo: Story = {
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-error-23-hooks-userefstate-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-error-23-hooks-userefstate-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-error-23-hooks-userefstate-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-error-24-hooks-userefstate-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-error-24-hooks-userefstate-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-error-24-hooks-userefstate-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -27350,9 +27668,9 @@ export const Demo: Story = {
     <div class="title">
       <h2><span class="status-dot dot-err"></span> useResizeObserver</h2>
       <div class="badges">
-        <label for="c-error-24-hooks-useresizeobserver-err" class="badge err as-toggle">API error</label>
-        <label for="c-error-24-hooks-useresizeobserver-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-error-24-hooks-useresizeobserver-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-error-25-hooks-useresizeobserver-err" class="badge err as-toggle">API error</label>
+        <label for="c-error-25-hooks-useresizeobserver-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-error-25-hooks-useresizeobserver-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -27364,9 +27682,9 @@ export const Demo: Story = {
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-error-24-hooks-useresizeobserver-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-error-24-hooks-useresizeobserver-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-error-24-hooks-useresizeobserver-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-error-25-hooks-useresizeobserver-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-error-25-hooks-useresizeobserver-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-error-25-hooks-useresizeobserver-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -27500,9 +27818,9 @@ export const Demo: Story = {
     <div class="title">
       <h2><span class="status-dot dot-err"></span> useScrollDirection</h2>
       <div class="badges">
-        <label for="c-error-25-hooks-usescrolldirection-err" class="badge err as-toggle">API error</label>
-        <label for="c-error-25-hooks-usescrolldirection-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-error-25-hooks-usescrolldirection-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-error-26-hooks-usescrolldirection-err" class="badge err as-toggle">API error</label>
+        <label for="c-error-26-hooks-usescrolldirection-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-error-26-hooks-usescrolldirection-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -27514,9 +27832,9 @@ export const Demo: Story = {
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-error-25-hooks-usescrolldirection-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-error-25-hooks-usescrolldirection-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-error-25-hooks-usescrolldirection-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-error-26-hooks-usescrolldirection-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-error-26-hooks-usescrolldirection-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-error-26-hooks-usescrolldirection-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -27640,9 +27958,9 @@ export const Demo: Story = {
     <div class="title">
       <h2><span class="status-dot dot-err"></span> useScrollPosition</h2>
       <div class="badges">
-        <label for="c-error-26-hooks-usescrollposition-err" class="badge err as-toggle">API error</label>
-        <label for="c-error-26-hooks-usescrollposition-info" class="badge info as-toggle">1 info</label>
-        <label for="c-error-26-hooks-usescrollposition-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-error-27-hooks-usescrollposition-err" class="badge err as-toggle">API error</label>
+        <label for="c-error-27-hooks-usescrollposition-info" class="badge info as-toggle">1 info</label>
+        <label for="c-error-27-hooks-usescrollposition-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -27654,9 +27972,9 @@ export const Demo: Story = {
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-error-26-hooks-usescrollposition-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-error-26-hooks-usescrollposition-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-error-26-hooks-usescrollposition-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-error-27-hooks-usescrollposition-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-error-27-hooks-usescrollposition-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-error-27-hooks-usescrollposition-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -27865,9 +28183,9 @@ export const Demo: Story = {
     <div class="title">
       <h2><span class="status-dot dot-err"></span> useScrollSpy</h2>
       <div class="badges">
-        <label for="c-error-27-hooks-usescrollspy-err" class="badge err as-toggle">API error</label>
-        <label for="c-error-27-hooks-usescrollspy-info" class="badge info as-toggle">1 info</label>
-        <label for="c-error-27-hooks-usescrollspy-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-error-28-hooks-usescrollspy-err" class="badge err as-toggle">API error</label>
+        <label for="c-error-28-hooks-usescrollspy-info" class="badge info as-toggle">1 info</label>
+        <label for="c-error-28-hooks-usescrollspy-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -27879,9 +28197,9 @@ export const Demo: Story = {
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-error-27-hooks-usescrollspy-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-error-27-hooks-usescrollspy-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-error-27-hooks-usescrollspy-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-error-28-hooks-usescrollspy-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-error-28-hooks-usescrollspy-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-error-28-hooks-usescrollspy-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -28076,9 +28394,9 @@ export const Demo: Story = {
     <div class="title">
       <h2><span class="status-dot dot-err"></span> useSessionStorage</h2>
       <div class="badges">
-        <label for="c-error-28-hooks-usesessionstorage-err" class="badge err as-toggle">API error</label>
-        <label for="c-error-28-hooks-usesessionstorage-info" class="badge info as-toggle">1 info</label>
-        <label for="c-error-28-hooks-usesessionstorage-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-error-29-hooks-usesessionstorage-err" class="badge err as-toggle">API error</label>
+        <label for="c-error-29-hooks-usesessionstorage-info" class="badge info as-toggle">1 info</label>
+        <label for="c-error-29-hooks-usesessionstorage-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -28090,9 +28408,9 @@ export const Demo: Story = {
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-error-28-hooks-usesessionstorage-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-error-28-hooks-usesessionstorage-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-error-28-hooks-usesessionstorage-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-error-29-hooks-usesessionstorage-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-error-29-hooks-usesessionstorage-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-error-29-hooks-usesessionstorage-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -28224,9 +28542,9 @@ export const Demo: Story = {
     <div class="title">
       <h2><span class="status-dot dot-err"></span> useThrottle</h2>
       <div class="badges">
-        <label for="c-error-29-hooks-usethrottle-err" class="badge err as-toggle">API error</label>
-        <label for="c-error-29-hooks-usethrottle-info" class="badge info as-toggle">1 info</label>
-        <label for="c-error-29-hooks-usethrottle-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-error-30-hooks-usethrottle-err" class="badge err as-toggle">API error</label>
+        <label for="c-error-30-hooks-usethrottle-info" class="badge info as-toggle">1 info</label>
+        <label for="c-error-30-hooks-usethrottle-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -28238,9 +28556,9 @@ export const Demo: Story = {
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-error-29-hooks-usethrottle-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-error-29-hooks-usethrottle-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-error-29-hooks-usethrottle-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-error-30-hooks-usethrottle-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-error-30-hooks-usethrottle-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-error-30-hooks-usethrottle-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -28393,9 +28711,9 @@ export const Demo: Story = {
     <div class="title">
       <h2><span class="status-dot dot-err"></span> useUpdateEffect</h2>
       <div class="badges">
-        <label for="c-error-30-hooks-useupdateeffect-err" class="badge err as-toggle">API error</label>
-        <label for="c-error-30-hooks-useupdateeffect-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-error-30-hooks-useupdateeffect-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-error-31-hooks-useupdateeffect-err" class="badge err as-toggle">API error</label>
+        <label for="c-error-31-hooks-useupdateeffect-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-error-31-hooks-useupdateeffect-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -28407,9 +28725,9 @@ export const Demo: Story = {
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-error-30-hooks-useupdateeffect-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-error-30-hooks-useupdateeffect-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-error-30-hooks-useupdateeffect-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-error-31-hooks-useupdateeffect-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-error-31-hooks-useupdateeffect-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-error-31-hooks-useupdateeffect-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -28555,9 +28873,9 @@ export const Demo: Story = {
     <div class="title">
       <h2><span class="status-dot dot-err"></span> useValueDebounce</h2>
       <div class="badges">
-        <label for="c-error-31-hooks-usevaluedebounce-err" class="badge err as-toggle">API error</label>
-        <label for="c-error-31-hooks-usevaluedebounce-info" class="badge info as-toggle">1 info</label>
-        <label for="c-error-31-hooks-usevaluedebounce-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-error-32-hooks-usevaluedebounce-err" class="badge err as-toggle">API error</label>
+        <label for="c-error-32-hooks-usevaluedebounce-info" class="badge info as-toggle">1 info</label>
+        <label for="c-error-32-hooks-usevaluedebounce-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -28569,9 +28887,9 @@ export const Demo: Story = {
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-error-31-hooks-usevaluedebounce-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-error-31-hooks-usevaluedebounce-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-error-31-hooks-usevaluedebounce-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-error-32-hooks-usevaluedebounce-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-error-32-hooks-usevaluedebounce-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-error-32-hooks-usevaluedebounce-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -28730,9 +29048,9 @@ export const Demo: Story = {
     <div class="title">
       <h2><span class="status-dot dot-err"></span> useValueGate</h2>
       <div class="badges">
-        <label for="c-error-32-hooks-usevaluegate-err" class="badge err as-toggle">API error</label>
-        <label for="c-error-32-hooks-usevaluegate-info" class="badge info as-toggle">1 info</label>
-        <label for="c-error-32-hooks-usevaluegate-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-error-33-hooks-usevaluegate-err" class="badge err as-toggle">API error</label>
+        <label for="c-error-33-hooks-usevaluegate-info" class="badge info as-toggle">1 info</label>
+        <label for="c-error-33-hooks-usevaluegate-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -28744,9 +29062,9 @@ export const Demo: Story = {
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-error-32-hooks-usevaluegate-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-error-32-hooks-usevaluegate-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-error-32-hooks-usevaluegate-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-error-33-hooks-usevaluegate-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-error-33-hooks-usevaluegate-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-error-33-hooks-usevaluegate-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -28923,9 +29241,9 @@ export const Demo: Story = {
     <div class="title">
       <h2><span class="status-dot dot-err"></span> useValueThrottle</h2>
       <div class="badges">
-        <label for="c-error-33-hooks-usevaluethrottle-err" class="badge err as-toggle">API error</label>
-        <label for="c-error-33-hooks-usevaluethrottle-info" class="badge info as-toggle">1 info</label>
-        <label for="c-error-33-hooks-usevaluethrottle-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-error-34-hooks-usevaluethrottle-err" class="badge err as-toggle">API error</label>
+        <label for="c-error-34-hooks-usevaluethrottle-info" class="badge info as-toggle">1 info</label>
+        <label for="c-error-34-hooks-usevaluethrottle-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -28937,9 +29255,9 @@ export const Demo: Story = {
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-error-33-hooks-usevaluethrottle-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-error-33-hooks-usevaluethrottle-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-error-33-hooks-usevaluethrottle-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-error-34-hooks-usevaluethrottle-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-error-34-hooks-usevaluethrottle-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-error-34-hooks-usevaluethrottle-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -29078,9 +29396,9 @@ export const Demo: Story = {
     <div class="title">
       <h2><span class="status-dot dot-err"></span> useVibration</h2>
       <div class="badges">
-        <label for="c-error-34-hooks-usevibration-err" class="badge err as-toggle">API error</label>
-        <label for="c-error-34-hooks-usevibration-info" class="badge info as-toggle">1 info</label>
-        <label for="c-error-34-hooks-usevibration-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-error-35-hooks-usevibration-err" class="badge err as-toggle">API error</label>
+        <label for="c-error-35-hooks-usevibration-info" class="badge info as-toggle">1 info</label>
+        <label for="c-error-35-hooks-usevibration-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -29092,9 +29410,9 @@ export const Demo: Story = {
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-error-34-hooks-usevibration-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-error-34-hooks-usevibration-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-error-34-hooks-usevibration-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-error-35-hooks-usevibration-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-error-35-hooks-usevibration-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-error-35-hooks-usevibration-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   
@@ -29215,9 +29533,9 @@ export const Demo: Story = {
     <div class="title">
       <h2><span class="status-dot dot-err"></span> useWindowEventListener</h2>
       <div class="badges">
-        <label for="c-error-35-hooks-usewindoweventlistener-err" class="badge err as-toggle">API error</label>
-        <label for="c-error-35-hooks-usewindoweventlistener-info" class="badge info as-toggle">2 infos</label>
-        <label for="c-error-35-hooks-usewindoweventlistener-stories" class="badge ok as-toggle">1 story</label>
+        <label for="c-error-36-hooks-usewindoweventlistener-err" class="badge err as-toggle">API error</label>
+        <label for="c-error-36-hooks-usewindoweventlistener-info" class="badge info as-toggle">2 infos</label>
+        <label for="c-error-36-hooks-usewindoweventlistener-stories" class="badge ok as-toggle">1 story</label>
         
         
       </div>
@@ -29229,9 +29547,9 @@ export const Demo: Story = {
   </div>
 
   <!-- ⬇️ Hidden toggles must be siblings BEFORE .panels -->
-  <input id="c-error-35-hooks-usewindoweventlistener-err" class="tg tg-err" type="checkbox" hidden />
-  <input id="c-error-35-hooks-usewindoweventlistener-info" class="tg tg-info" type="checkbox" hidden />
-  <input id="c-error-35-hooks-usewindoweventlistener-stories" class="tg tg-stories" type="checkbox" hidden />
+  <input id="c-error-36-hooks-usewindoweventlistener-err" class="tg tg-err" type="checkbox" hidden />
+  <input id="c-error-36-hooks-usewindoweventlistener-info" class="tg tg-info" type="checkbox" hidden />
+  <input id="c-error-36-hooks-usewindoweventlistener-stories" class="tg tg-stories" type="checkbox" hidden />
   
   
   

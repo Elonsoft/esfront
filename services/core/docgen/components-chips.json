@@ -93,7 +93,7 @@
             "name": "labelHide",
             "required": false,
             "type": {
-              "name": "ReactNode"
+              "name": "string"
             },
             "description": "Text for the hide button.",
             "defaultValue": null,
@@ -287,12 +287,11 @@
           "description": "Text for the hide button.",
           "type": {
             "required": false,
-            "name": "other",
-            "value": "ReactNode"
+            "name": "string"
           },
           "table": {
             "type": {
-              "summary": "ReactNode"
+              "summary": "string"
             }
           }
         },

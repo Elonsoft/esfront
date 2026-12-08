@@ -1,1 +1,0 @@
-import{j as o}from"./iframe-BXfFBSsg.js";import{S as e}from"./SvgIcon-C5ShdeSA.js";const i=r=>o.jsx(e,{size:"24px",viewBox:"0 0 24 24",...r,children:o.jsx("path",{d:"M19 6L20.5 7.5L10.5 17.5L4.5 11.5L6 10L10.5 14.5L19 6Z",fill:"currentColor"})});export{i as I};

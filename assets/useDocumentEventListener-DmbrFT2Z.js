@@ -1,0 +1,1 @@
+import{b as s,r as m}from"./iframe-DthC5g-h.js";const v=(t,c,e)=>{const n=s(c),a=!!(e!=null&&e.capture);m.useEffect(()=>{const r=u=>n.current(u);return document.addEventListener(t,r,e),()=>{document.removeEventListener(t,r,e)}},[t,a])};export{v as u};

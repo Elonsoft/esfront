@@ -1,0 +1,14 @@
+{
+  "components": {
+    "hooks-useimagehover": {
+      "id": "hooks-useimagehover",
+      "path": "./src/hooks/useImageHover/useImageHover.stories.tsx",
+      "name": "useImageHover",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\nsrc/hooks/useImageHover/useImageHover.stories.tsx: (7:0)\n> 7 | const meta: Meta = {\n    | ^\n\n./src/hooks/useImageHover/useImageHover.stories.tsx:\nimport { Meta, StoryObj } from '@storybook/react-vite';\n\nimport { useImageHover } from './useImageHover';\n\ntype Args = { reset?: number };\n\nconst meta: Meta = {\n  tags: ['autodocs'],\n  title: 'Hooks/useImageHover',\n  parameters: {\n    references: ['useImageHover'],\n  },\n  argTypes: {\n    reset: {\n      control: {\n        type: 'number',\n      },\n    },\n  },\n};\n\nexport default meta;\n\ntype Story = StoryObj<Args>;\n\nconst IMAGES = ['./swiper/1.png', './swiper/2.png', './swiper/3.png', './swiper/4.png'];\n\nexport const Demo: Story = {\n  render: function Render(args) {\n    const { index, onMouseMove, onMouseLeave } = useImageHover<HTMLDivElement>(IMAGES.length, {\n      reset: args.reset,\n    });\n\n    return (\n      <div className=\"flex flex-col gap-16\" style={{ maxWidth: '400px' }}>\n        <div\n          style={{ position: 'relative', overflow: 'hidden', borderRadius: '8px', aspectRatio: '4 / 3' }}\n          onMouseLeave={onMouseLeave}\n          onMouseMove={onMouseMove}\n        >\n          <img\n            alt=\"\"\n            src={IMAGES[index]}\n            style={{ display: 'block', width: '100%', height: '100%', objectFit: 'cover' }}\n          />\n        </div>\n        <div className=\"body100\">Move the pointer across the card to preview the images. Current index: {index}.</div>\n      </div>\n    );\n  },\n};\n"
+      }
+    }
+  }
+}

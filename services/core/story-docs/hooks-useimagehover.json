@@ -1,0 +1,20 @@
+{
+  "components": {
+    "hooks-useimagehover": {
+      "id": "hooks-useimagehover",
+      "name": "useImageHover",
+      "path": "./src/hooks/useImageHover/useImageHover.stories.tsx",
+      "stories": {
+        "hooks-useimagehover--demo": {
+          "id": "hooks-useimagehover--demo",
+          "name": "Demo",
+          "snippet": "const Demo = function Render(args) {\n  const { index, onMouseMove, onMouseLeave } = useImageHover<HTMLDivElement>(IMAGES.length, {\n    reset: args.reset,\n  });\n\n  return (\n    <div className=\"flex flex-col gap-16\" style={{ maxWidth: '400px' }}>\n      <div\n        style={{ position: 'relative', overflow: 'hidden', borderRadius: '8px', aspectRatio: '4 / 3' }}\n        onMouseLeave={onMouseLeave}\n        onMouseMove={onMouseMove}\n      >\n        <img\n          alt=\"\"\n          src={IMAGES[index]}\n          style={{ display: 'block', width: '100%', height: '100%', objectFit: 'cover' }}\n        />\n      </div>\n      <div className=\"body100\">Move the pointer across the card to preview the images. Current index: {index}.</div>\n    </div>\n  );\n};",
+          "template": [
+            "const Demo = function Render(args) {\n  const { index, onMouseMove, onMouseLeave } = useImageHover<HTMLDivElement>(IMAGES.length, {\n    reset: args.reset,\n  });\n\n  return (\n    <div className=\"flex flex-col gap-16\" style={{ maxWidth: '400px' }}>\n      <div\n        style={{ position: 'relative', overflow: 'hidden', borderRadius: '8px', aspectRatio: '4 / 3' }}\n        onMouseLeave={onMouseLeave}\n        onMouseMove={onMouseMove}\n      >\n        <img\n          alt=\"\"\n          src={IMAGES[index]}\n          style={{ display: 'block', width: '100%', height: '100%', objectFit: 'cover' }}\n        />\n      </div>\n      <div className=\"body100\">Move the pointer across the card to preview the images. Current index: {index}.</div>\n    </div>\n  );\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,5 +1,0 @@
-import{j as i}from"./iframe-BXfFBSsg.js";import{C as a}from"./Checkbox-NqCPlGX-.js";import"./preload-helper-Dp1pzeXC.js";import"./clsx.m-CH7BE6MN.js";import"./useDefaultProps-BU5bs4XQ.js";import"./SwitchBase-CRBzNQjc.js";import"./useControlled-BAPC8uO3.js";import"./FormField.context-CWAmeWSN.js";import"./ButtonBase-BuIFCeeh.js";import"./useForkRef-264y7rVk.js";import"./SvgIcon-C5ShdeSA.js";const f={tags:["autodocs"],component:a,parameters:{references:["Checkbox","CheckboxIcon","SwitchBase"]},argTypes:{checkedIcon:{table:{disable:!0}},icon:{table:{disable:!0}},indeterminateIcon:{table:{disable:!0}},inputProps:{table:{disable:!0}},inputRef:{table:{disable:!0}},value:{table:{disable:!0}}},args:{color:"primary"}},e={render:s=>i.jsx(a,{...s})},k=["Demo"];var r,t,o;e.parameters={...e.parameters,docs:{...(r=e.parameters)==null?void 0:r.docs,source:{originalSource:`{
-  render: (args) => {
-    return <Checkbox {...args} />;
-  },
-}`,...(o=(t=e.parameters)==null?void 0:t.docs)==null?void 0:o.source}}};export{e as Demo,k as __namedExportsOrder,f as default};

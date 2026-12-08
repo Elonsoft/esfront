@@ -1,5 +1,0 @@
-import{j as i}from"./iframe-BXfFBSsg.js";import{R as a}from"./Radio-opxfcuZG.js";import"./preload-helper-Dp1pzeXC.js";import"./clsx.m-CH7BE6MN.js";import"./useDefaultProps-BU5bs4XQ.js";import"./createChainedFunction-Cp_t5fpS.js";import"./SwitchBase-CRBzNQjc.js";import"./useControlled-BAPC8uO3.js";import"./FormField.context-CWAmeWSN.js";import"./ButtonBase-BuIFCeeh.js";import"./useForkRef-264y7rVk.js";const x={tags:["autodocs"],component:a,parameters:{references:["Radio"]},argTypes:{checkedIcon:{table:{disable:!0}},icon:{table:{disable:!0}},inputProps:{table:{disable:!0}},inputRef:{table:{disable:!0}},value:{table:{disable:!0}}},args:{color:"primary"}},r={render:s=>i.jsx(a,{...s})},j=["Demo"];var e,t,o;r.parameters={...r.parameters,docs:{...(e=r.parameters)==null?void 0:e.docs,source:{originalSource:`{
-  render: (args) => {
-    return <Radio {...args} />;
-  },
-}`,...(o=(t=r.parameters)==null?void 0:t.docs)==null?void 0:o.source}}};export{r as Demo,j as __namedExportsOrder,x as default};
