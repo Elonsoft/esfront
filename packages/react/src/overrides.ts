@@ -105,6 +105,7 @@ import { LinkProps } from './components/Link';
 import { ListItemIconProps, ListItemOwnProps, ListItemTextProps } from './components/ListItem';
 import { LoadingButtonProps } from './components/LoadingButton';
 import { MadeByProps } from './components/MadeBy';
+import { MasonryProps } from './components/Masonry';
 import { MenuListProps, MenuProps } from './components/Menu';
 import { MenuGroupProps } from './components/MenuGroup';
 import { MenuItemProps } from './components/MenuItem';
@@ -296,6 +297,7 @@ declare module './theming/DefaultPropsProvider/DefaultPropsProvider.types' {
     ESMenuGroup: MenuGroupProps;
     ESMenuList: MenuListProps;
     ESMadeBy: MadeByProps;
+    ESMasonry: MasonryProps;
     ESModal: ModalProps;
     ESNoSsr: NoSsrProps;
     ESPageHGroup: PageHGroupProps;
