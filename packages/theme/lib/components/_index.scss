@@ -46,6 +46,7 @@
 @use './list-item';
 @use './loading-button';
 @use './made-by';
+@use './masonry';
 @use './menu';
 @use './menu-group';
 @use './menu-item';
@@ -133,6 +134,7 @@
   @include list-item.include;
   @include loading-button.include;
   @include made-by.include;
+  @include masonry.include;
   @include menu.include;
   @include menu-group.include;
   @include menu-item.include;

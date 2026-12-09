@@ -1,0 +1,14 @@
+@mixin include() {
+  .es-masonry {
+    align-items: start;
+    /* stylelint-disable declaration-block-no-duplicate-properties, declaration-property-value-no-unknown */
+    display: grid;
+    display: grid-lanes;
+    /* stylelint-enable declaration-block-no-duplicate-properties, declaration-property-value-no-unknown */
+    /* stylelint-disable-next-line property-no-unknown */
+    fit-tolerance: var(--es-masonry-tolerance, normal);
+    /* stylelint-disable-next-line property-no-unknown */
+    flow-tolerance: var(--es-masonry-tolerance, normal);
+    grid-template-columns: repeat(var(--es-masonry-columns, 4), minmax(0, 1fr));
+  }
+}
