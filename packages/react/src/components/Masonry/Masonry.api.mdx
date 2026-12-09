@@ -1,0 +1,27 @@
+import { TableInterface } from '~storybook/components/TableInterface';
+
+```js
+import { Masonry } from '@esfront/react';
+```
+
+## Usage
+
+- Set `columns` to choose the number of lanes, for example `2`, `3`, or `4`.
+- Set `gapX` and `gapY` to apply inline `column-gap` and `row-gap`.
+- Omit the gap props to use the `gap-x-*` and `gap-y-*` utilities, including responsive variants.
+- Each child keeps its natural height, and DOM order is preserved.
+
+## Browser support
+
+- Uses CSS Grid Level 3 grid lanes (`display: grid-lanes`).
+- Supported in Safari 26.4+ and iOS 26.4+ at the time of writing.
+- Chromium and Firefox implementations are still behind flags.
+- Browsers without grid lanes fall back to `display: grid`.
+
+## Component name
+
+The name `ESMasonry` can be used when providing default props.
+
+## Props
+
+<TableInterface name="MasonryProps" variant="props" />

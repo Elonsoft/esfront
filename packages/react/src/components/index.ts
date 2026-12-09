@@ -57,6 +57,7 @@ export * from './ListItem';
 export * from './LoadingButton';
 export * from './locale';
 export * from './MadeBy';
+export * from './Masonry';
 export * from './Menu';
 export * from './MenuGroup';
 export * from './MenuItem';
