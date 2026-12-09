@@ -72,7 +72,7 @@ export const useCookie = <T extends string | null = null>(
     writeInitialValue?: boolean;
     writeInitialValueAttributes?: Attributes;
   }
-): [string | T, (data: string, attributes?: Attributes) => void, () => void] => {
+): [string | T, (data: string, attributes?: Attributes) => void, (attributes?: Attributes) => void] => {
   const { writeInitialValue, writeInitialValueAttributes } = options || {};
 
   const initializer = useMemo((): string | T => {
@@ -119,15 +119,22 @@ export const useCookie = <T extends string | null = null>(
     [name]
   );
 
-  const remove = useCallback(() => {
-    writeCookie(name, '', { expires: new Date(0).toUTCString() });
+  const remove = useCallback(
+    (attributes?: Attributes) => {
+      writeCookie(name, '', {
+        ...attributes,
+        expires: new Date(0).toUTCString(),
+        maxAge: undefined,
+      });
 
-    if (initialValue !== null && initialValue !== undefined && writeInitialValue) {
-      writeCookie(name, initialValue, writeInitialValueAttributes);
-    }
+      if (initialValue !== null && initialValue !== undefined && writeInitialValue) {
+        writeCookie(name, initialValue, writeInitialValueAttributes);
+      }
 
-    setState({ name, value: (initialValue ?? null) as T });
-  }, [name, initialValue, writeInitialValue, writeInitialValueAttributes]);
+      setState({ name, value: (initialValue ?? null) as T });
+    },
+    [name, initialValue, writeInitialValue, writeInitialValueAttributes]
+  );
 
   return [value, update, remove];
 };
