@@ -10,6 +10,7 @@ export default {
       entryFileNames: '[name].cjs',
       chunkFileNames: '[name].cjs',
       exports: 'named',
+      esModule: true,
       sourcemap: true,
       preserveModules: true,
       preserveModulesRoot: 'src',

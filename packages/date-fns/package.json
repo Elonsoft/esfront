@@ -31,9 +31,9 @@
   "devDependencies": {
     "date-fns": "^4.1.0",
     "rimraf": "^3.0.2",
-    "rollup": "^2.62.0",
+    "rollup": "^4.70.0",
     "rollup-plugin-peer-deps-external": "^2.2.4",
-    "rollup-plugin-typescript2": "^0.31.1"
+    "rollup-plugin-typescript2": "^0.37.0"
   },
   "peerDependencies": {
     "date-fns": "^4.1.0"
