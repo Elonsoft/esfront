@@ -32,8 +32,16 @@ export type IPermissionDescriptor =
  */
 export const usePermission = (permissionDesc: IPermissionDescriptor): IState => {
   const [state, setState] = useState<IState>('');
+  const { name } = permissionDesc;
+  const userVisibleOnly = 'userVisibleOnly' in permissionDesc ? permissionDesc.userVisibleOnly : undefined;
+  const sysex = 'sysex' in permissionDesc ? permissionDesc.sysex : undefined;
+  const deviceId = 'deviceId' in permissionDesc ? permissionDesc.deviceId : undefined;
 
   useEffect(() => {
+    if (!navigator.permissions) {
+      return;
+    }
+
     let mounted = true;
     let permissionStatus: PermissionStatus | null = null;
 
@@ -45,21 +53,32 @@ export const usePermission = (permissionDesc: IPermissionDescriptor): IState => 
       setState(() => permissionStatus?.state ?? '');
     };
 
-    navigator.permissions.query(permissionDesc as any).then((status) => {
-      permissionStatus = status;
-      permissionStatus.addEventListener('change', onChange);
-      onChange();
-    });
+    navigator.permissions
+      .query(permissionDesc as any)
+      .then((status) => {
+        if (!mounted) {
+          return;
+        }
+
+        permissionStatus = status;
+        permissionStatus.addEventListener('change', onChange);
+        onChange();
+      })
+      .catch(() => {
+        if (mounted) {
+          setState('');
+        }
+      });
 
     return () => {
+      mounted = false;
+
       if (permissionStatus) {
         permissionStatus.removeEventListener('change', onChange);
+        permissionStatus = null;
       }
-
-      mounted = false;
-      permissionStatus = null;
     };
-  }, [permissionDesc]);
+  }, [name, userVisibleOnly, sysex, deviceId]);
 
   return state;
 };
