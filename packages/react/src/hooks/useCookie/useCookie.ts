@@ -1,6 +1,8 @@
 'use client';
 
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useState } from 'react';
+
+import { useLatest } from '../useLatest';
 
 interface Attributes {
   expires?: string;
@@ -56,6 +58,15 @@ function readCookie(name: string) {
   return decodeURIComponent(cookie.slice(cookie.indexOf('=') + 1));
 }
 
+const readCookieValue = <T extends string | null>(name: string, initialValue: T | undefined): string | T => {
+  try {
+    const cookie = readCookie(name);
+    return cookie ?? ((initialValue ?? null) as T);
+  } catch {
+    return (initialValue ?? null) as T;
+  }
+};
+
 /**
  * The hook that returns the current value of a cookie, a callback to update the cookie and a callback to remove the cookie.
  * @param name The name of the cookie.
@@ -74,28 +85,25 @@ export const useCookie = <T extends string | null = null>(
   }
 ): [string | T, (data: string, attributes?: Attributes) => void, (attributes?: Attributes) => void] => {
   const { writeInitialValue, writeInitialValueAttributes } = options || {};
+  const writeInitialValueAttributesRef = useLatest(writeInitialValueAttributes);
 
-  const initializer = useMemo((): string | T => {
-    try {
-      const cookie = readCookie(name);
-
-      if (cookie !== null) {
-        return cookie;
-      }
-
-      return (initialValue ?? null) as T;
-    } catch {
-      return (initialValue ?? null) as T;
-    }
-  }, [name]);
-
-  const [state, setState] = useState(() => ({ name, value: initializer }));
+  const [state, setState] = useState<{ name: string; value: string | T }>(() => ({
+    name,
+    value: (initialValue ?? null) as T,
+  }));
 
   if (state.name !== name) {
-    setState({ name, value: initializer });
+    setState({ name, value: (initialValue ?? null) as T });
   }
 
-  const value = state.name === name ? state.value : initializer;
+  const value = state.name === name ? state.value : ((initialValue ?? null) as T);
+
+  useEffect(() => {
+    const nextValue = readCookieValue(name, initialValue);
+
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    setState((prev) => (prev.name === name && Object.is(prev.value, nextValue) ? prev : { name, value: nextValue }));
+  }, [name, initialValue]);
 
   useEffect(() => {
     if (initialValue === null || initialValue === undefined || !writeInitialValue) {
@@ -104,12 +112,12 @@ export const useCookie = <T extends string | null = null>(
 
     try {
       if (readCookie(name) === null) {
-        writeCookie(name, initialValue, writeInitialValueAttributes);
+        writeCookie(name, initialValue, writeInitialValueAttributesRef.current);
       }
     } catch {
       // The cookie is not accessible, nothing to write.
     }
-  }, [name]);
+  }, [name, initialValue, writeInitialValue, writeInitialValueAttributesRef]);
 
   const update = useCallback(
     (data: string, attributes?: Attributes) => {
