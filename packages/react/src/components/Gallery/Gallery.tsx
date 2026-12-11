@@ -11,7 +11,6 @@ import { GalleryPanelsProvider } from './GalleryPanel';
 import { GallerySwiperProvider } from './GallerySwiper';
 import { GalleryThumbnailsProvider } from './GalleryThumbnails';
 
-import { useDocumentEventListener } from '../../hooks';
 import { useDefaultProps } from '../../theming';
 import { duration } from '../../transitions';
 import { Fade } from '../Fade';
@@ -40,12 +39,6 @@ export const Gallery = ({ ref, ...inProps }: GalleryProps & RefAttributes<HTMLDi
   const contentRef = useRef<HTMLDivElement>(null);
 
   const [item, setItem] = useState(0);
-
-  useDocumentEventListener('keyup', (event) => {
-    if (event.key === 'Escape' && onClose) {
-      onClose();
-    }
-  });
 
   const value = useMemo(() => {
     return {
