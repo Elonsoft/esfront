@@ -1,6 +1,12 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import { useEffect, useState, useSyncExternalStore } from 'react';
+
+const subscribe = () => () => {};
+
+const getSnapshot = () => !!navigator.geolocation;
+
+const getServerSnapshot = () => false;
 
 /**
  * The hook that that tracks user's geographic location.
@@ -8,7 +14,7 @@ import { useEffect, useState } from 'react';
  * @returns Current position or position error, loading state and whether the Geolocation API is available.
  */
 export const useGeolocation = (options?: PositionOptions) => {
-  const isSupported = typeof navigator !== 'undefined' && !!navigator.geolocation;
+  const isSupported = useSyncExternalStore(subscribe, getSnapshot, getServerSnapshot);
   const { enableHighAccuracy, maximumAge, timeout } = options ?? {};
   const key = JSON.stringify([enableHighAccuracy, maximumAge, timeout]);
 
