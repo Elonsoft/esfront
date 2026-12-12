@@ -1,12 +1,20 @@
 'use client';
 
-import { useCallback } from 'react';
+import { useCallback, useSyncExternalStore } from 'react';
+
+const subscribe = () => () => {};
+
+const getSnapshot = () => !!navigator.clipboard?.readText;
+
+const getServerSnapshot = () => false;
 
 /**
  * The hook that wraps a Clipboard API and exposes read and write methods.
  * @returns The methods for reading from and writing to clipboard.
  */
 export const useClipboard = () => {
+  const isReadSupported = useSyncExternalStore(subscribe, getSnapshot, getServerSnapshot);
+
   const writeText = useCallback((data: string) => {
     return window.navigator.clipboard.writeText(data);
   }, []);
@@ -28,6 +36,6 @@ export const useClipboard = () => {
     write,
     readText,
     read,
-    isReadSupported: typeof window !== 'undefined' && !!window?.navigator?.clipboard?.readText,
+    isReadSupported,
   };
 };
