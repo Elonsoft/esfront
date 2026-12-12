@@ -79,12 +79,20 @@ export const PaginationPages = memo(function PaginationPages({
   };
 
   useDocumentEventListener('keydown', (event) => {
-    if (event.metaKey || event.ctrlKey) {
-      if (event.key === 'ArrowLeft') {
-        onPageChange(Math.max(1, page - 1));
-      } else if (event.key === 'ArrowRight') {
-        onPageChange(Math.min(Math.ceil(count / itemsPerPage), page + 1));
-      }
+    if (!event.metaKey && !event.ctrlKey) {
+      return;
+    }
+
+    const target = event.target as HTMLElement;
+
+    if (target.isContentEditable || ['INPUT', 'TEXTAREA', 'SELECT'].includes(target.tagName)) {
+      return;
+    }
+
+    if (event.key === 'ArrowLeft') {
+      onPageChange(Math.max(1, page - 1));
+    } else if (event.key === 'ArrowRight') {
+      onPageChange(Math.min(Math.ceil(count / itemsPerPage), page + 1));
     }
   });
 
