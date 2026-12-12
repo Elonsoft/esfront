@@ -7,6 +7,7 @@ import { PaginationPagesProps } from './PaginationPages.types';
 import clsx from 'clsx';
 
 import { useDocumentEventListener, usePagination } from '../../../hooks';
+import { useIsMacintosh } from '../../../hooks/useIsMacintosh';
 import {
   IconArrowLeft2LineW300,
   IconArrowRight2LineW300,
@@ -22,10 +23,6 @@ import { Tooltip } from '../../Tooltip';
 import { usePaginationContext } from '../Pagination.context';
 
 const REGEX = /^[0-9]*$/;
-
-const isMacintosh = () => {
-  return navigator.userAgent.indexOf('Macintosh') > 0;
-};
 
 /**
  * @see `Pagination`
@@ -56,6 +53,7 @@ export const PaginationPages = memo(function PaginationPages({
   });
 
   const { count, itemsPerPage, page, onPageChange } = usePaginationContext();
+  const isMacintosh = useIsMacintosh();
 
   const [state, setState] = useState('');
 
@@ -136,7 +134,7 @@ export const PaginationPages = memo(function PaginationPages({
                   slotProps={{ popper: { className: 'es-pagination-pages__tooltip' } }}
                   title={
                     <>
-                      {iconTooltipPrevPage} {isMacintosh() ? '⌘' : 'Ctrl'} {iconTooltipNextPage}
+                      {iconTooltipPrevPage} {isMacintosh ? '⌘' : 'Ctrl'} {iconTooltipNextPage}
                     </>
                   }
                 >
