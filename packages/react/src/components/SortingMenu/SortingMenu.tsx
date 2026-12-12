@@ -9,6 +9,7 @@ import { useOverlayScrollbars } from 'overlayscrollbars-react';
 import clsx from 'clsx';
 
 import { useMediaQuery } from '../../hooks';
+import { useIsMacintosh } from '../../hooks/useIsMacintosh';
 import { IconSortAscendingLineW200, IconSortDescendingLineW200 } from '../../icons';
 import { useDefaultProps } from '../../theming';
 import { Button } from '../Button';
@@ -23,10 +24,6 @@ import { OVERLAY_SCROLLBARS_OPTIONS } from '../OverlayScrollbars';
 import { Popover } from '../Popover';
 import { Switch } from '../Switch';
 import { Tooltip } from '../Tooltip';
-
-const isMacintosh = () => {
-  return navigator.userAgent.indexOf('Macintosh') > 0;
-};
 
 const getNextItem = (elem: HTMLLIElement): HTMLLIElement | undefined => {
   if (elem.nextElementSibling && (elem.nextElementSibling as HTMLLIElement).getAttribute('aria-disabled') === 'true') {
@@ -74,6 +71,7 @@ export const SortingMenu = memo(function SortingMenu({
   const values = props.multiple ? props.value : props.value ? [props.value] : [];
 
   const isTouchScreen = useMediaQuery('(hover: none) and (pointer: coarse)');
+  const isMacintosh = useIsMacintosh();
   const [isMultiple, setMultiple] = useState(props.multiple && values.length > 1);
 
   const paperRef = useRef<HTMLDivElement | null>(null);
@@ -315,13 +313,13 @@ export const SortingMenu = memo(function SortingMenu({
               </span>
             ) : (
               <>
-                <Kbd variant="outlined">{isMacintosh() ? '⌘' : 'Ctrl'}</Kbd>
+                <Kbd variant="outlined">{isMacintosh ? '⌘' : 'Ctrl'}</Kbd>
                 <span className="es-sorting-menu__plus-sign caption">+</span>
                 <Kbd variant="outlined">{labelMultisortLMB}</Kbd>
                 <span className="es-sorting-menu__caption caption">{labelMultisortTitle}</span>
                 <Tooltip
                   className="es-sorting-menu__information-icon"
-                  title={isMacintosh() ? labelMultisortTooltipMacintosh : labelMultisortTooltip}
+                  title={isMacintosh ? labelMultisortTooltipMacintosh : labelMultisortTooltip}
                 >
                   <InformationIcon variant="question" />
                 </Tooltip>
