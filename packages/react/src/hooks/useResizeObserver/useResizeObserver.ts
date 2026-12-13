@@ -13,9 +13,10 @@ import { useLatest } from '../useLatest';
 export const useResizeObserver = (
   element: RefObject<Element | null>,
   callback: (entries: ResizeObserverEntry[]) => void,
-  options?: ResizeObserverOptions
+  options: ResizeObserverOptions = {}
 ) => {
   const latestCallback = useLatest(callback);
+  const { box } = options;
 
   useEffect(() => {
     if (element.current) {
@@ -23,11 +24,11 @@ export const useResizeObserver = (
         latestCallback.current(entries);
       });
 
-      resizeObserver.observe(element.current, options);
+      resizeObserver.observe(element.current, { box });
 
       return () => {
         resizeObserver.disconnect();
       };
     }
-  }, [element.current]);
+  }, [element.current, box]);
 };

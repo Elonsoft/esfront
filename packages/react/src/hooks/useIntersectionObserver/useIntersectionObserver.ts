@@ -13,15 +13,20 @@ import { useLatest } from '../useLatest';
 export const useIntersectionObserver = (
   element: RefObject<Element | null>,
   callback: (entries: IntersectionObserverEntry[]) => void,
-  options?: IntersectionObserverInit
+  options: IntersectionObserverInit = {}
 ) => {
   const latestCallback = useLatest(callback);
+  const { root, rootMargin, threshold } = options;
+  const thresholdKey = JSON.stringify(threshold);
 
   useEffect(() => {
     if (element.current) {
-      const intersectionObserver = new IntersectionObserver((entries: IntersectionObserverEntry[]) => {
-        latestCallback.current(entries);
-      }, options);
+      const intersectionObserver = new IntersectionObserver(
+        (entries: IntersectionObserverEntry[]) => {
+          latestCallback.current(entries);
+        },
+        { root, rootMargin, threshold }
+      );
 
       intersectionObserver.observe(element.current);
 
@@ -29,5 +34,5 @@ export const useIntersectionObserver = (
         intersectionObserver.disconnect();
       };
     }
-  }, [element.current, options?.rootMargin]);
+  }, [element.current, root, rootMargin, thresholdKey]);
 };

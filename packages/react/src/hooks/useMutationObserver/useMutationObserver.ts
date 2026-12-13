@@ -13,9 +13,12 @@ import { useLatest } from '../useLatest';
 export const useMutationObserver = (
   element: RefObject<Element | null>,
   callback: (entries: MutationRecord[]) => void,
-  options?: MutationObserverInit
+  options: MutationObserverInit = {}
 ) => {
   const latestCallback = useLatest(callback);
+  const { attributes, attributeFilter, attributeOldValue, characterData, characterDataOldValue, childList, subtree } =
+    options;
+  const attributeFilterKey = JSON.stringify(attributeFilter);
 
   useEffect(() => {
     if (element.current) {
@@ -23,11 +26,28 @@ export const useMutationObserver = (
         latestCallback.current(entries);
       });
 
-      mutationObserver.observe(element.current, options);
+      mutationObserver.observe(element.current, {
+        attributes,
+        attributeFilter,
+        attributeOldValue,
+        characterData,
+        characterDataOldValue,
+        childList,
+        subtree,
+      });
 
       return () => {
         mutationObserver.disconnect();
       };
     }
-  }, [element.current, options]);
+  }, [
+    element.current,
+    attributes,
+    attributeFilterKey,
+    attributeOldValue,
+    characterData,
+    characterDataOldValue,
+    childList,
+    subtree,
+  ]);
 };
