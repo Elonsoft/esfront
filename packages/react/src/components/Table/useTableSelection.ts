@@ -28,14 +28,11 @@ export const useTableSelection = <T extends object, K extends keyof T>(
 
   const toggle = useCallback(
     (value: V, isSelected?: boolean) => {
-      const index = selected.indexOf(value);
+      const isCurrSelected = selected.includes(value);
+      const isNextSelected = isSelected ?? !isCurrSelected;
 
-      if (isSelected ?? index === -1) {
-        setSelected(selected.concat(value));
-      } else {
-        const newSelected = selected.slice();
-        newSelected.splice(index, 1);
-        setSelected(newSelected);
+      if (isNextSelected !== isCurrSelected) {
+        setSelected(isNextSelected ? selected.concat(value) : selected.filter((item) => item !== value));
       }
     },
     [selected]
