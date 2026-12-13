@@ -66,14 +66,13 @@ The same levels are available inside a component's SCSS through `level($name)` i
 
 ### Scrollbars
 
-`scrollbar-{size}-{color}` — all twelve combinations exist, as classes and as same-named mixins in
+`scrollbar-{size}-{color}` — all eight combinations exist, as classes and as same-named mixins in
 `@esfront/theme/helpers/scrollbars`.
 
-| Size      | Track                                                                                 |
-| --------- | ------------------------------------------------------------------------------------- |
-| `normal`  | 16px, with arrow buttons and a visible track background.                              |
-| `thin`    | The same as `normal` at 10px.                                                         |
-| `overlay` | 14px, transparent track, thumb on hover; sits over the content rather than beside it. |
+| Size     | Track                                                    |
+| -------- | -------------------------------------------------------- |
+| `normal` | 16px, with arrow buttons and a visible track background. |
+| `thin`   | The same as `normal` at 10px.                            |
 
 | Color              | Use for                                       |
 | ------------------ | --------------------------------------------- |
