@@ -63,6 +63,7 @@
   }
 }
 
+// @deprecated Use the OverlayScrollbars component instead.
 @mixin scrollbar-overlay($color) {
   @supports not selector(::-webkit-scrollbar) {
     scrollbar-width: thin;
@@ -132,18 +133,22 @@
   @include scrollbar(10, 1, 'white');
 }
 
+// @deprecated Use the OverlayScrollbars component instead.
 @mixin scrollbar-overlay-mono-a() {
   @include scrollbar-overlay('mono-a');
 }
 
+// @deprecated Use the OverlayScrollbars component instead.
 @mixin scrollbar-overlay-mono-b() {
   @include scrollbar-overlay('mono-b');
 }
 
+// @deprecated Use the OverlayScrollbars component instead.
 @mixin scrollbar-overlay-black() {
   @include scrollbar-overlay('black');
 }
 
+// @deprecated Use the OverlayScrollbars component instead.
 @mixin scrollbar-overlay-white() {
   @include scrollbar-overlay('white');
 }

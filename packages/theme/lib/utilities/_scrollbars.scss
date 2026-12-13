@@ -33,18 +33,22 @@
     @include scrollbars.scrollbar-thin-white;
   }
 
+  // @deprecated Use the OverlayScrollbars component instead.
   .scrollbar-overlay-mono-a {
     @include scrollbars.scrollbar-overlay-mono-a;
   }
 
+  // @deprecated Use the OverlayScrollbars component instead.
   .scrollbar-overlay-mono-b {
     @include scrollbars.scrollbar-overlay-mono-b;
   }
 
+  // @deprecated Use the OverlayScrollbars component instead.
   .scrollbar-overlay-black {
     @include scrollbars.scrollbar-overlay-black;
   }
 
+  // @deprecated Use the OverlayScrollbars component instead.
   .scrollbar-overlay-white {
     @include scrollbars.scrollbar-overlay-white;
   }
