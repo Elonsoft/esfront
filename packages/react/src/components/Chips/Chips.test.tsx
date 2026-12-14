@@ -1,4 +1,4 @@
-import { render } from '@testing-library/react';
+import { render, waitFor } from '@testing-library/react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 
 import { Chips } from './Chips';
@@ -27,7 +27,7 @@ describe('Chips', () => {
     vi.restoreAllMocks();
   });
 
-  it('collapses chips into the allowed number of lines', () => {
+  it('collapses chips into the allowed number of lines', async () => {
     const getComputedStyle = window.getComputedStyle.bind(window);
 
     vi.spyOn(window, 'getComputedStyle').mockImplementation((element: Element, pseudoElement?: string | null) => {
@@ -54,7 +54,7 @@ describe('Chips', () => {
       return rect(0);
     });
 
-    const { container } = render(
+    const { container, rerender } = render(
       <Chips maxLines={1}>
         {[1, 2, 3, 4].map((chip) => (
           <Chip key={chip}>{chip}</Chip>
@@ -62,10 +62,26 @@ describe('Chips', () => {
       </Chips>
     );
 
-    const chips = container.querySelectorAll<HTMLElement>('.es-chip');
+    {
+      const chips = container.querySelectorAll<HTMLElement>('.es-chip');
 
-    expect(container.querySelector('.es-chips__button')?.textContent).toBe('+2');
-    expect(chips[1].style.display).not.toBe('none');
-    expect(chips[2].style.display).toBe('none');
+      expect(container.querySelector('.es-chips__button')?.textContent).toBe('+2');
+      expect(chips[1].style.display).not.toBe('none');
+      expect(chips[2].style.display).toBe('none');
+    }
+
+    rerender(
+      <Chips maxLines={1}>
+        <Chip>1</Chip>
+      </Chips>
+    );
+
+    await waitFor(() => {
+      const chips = container.querySelectorAll<HTMLElement>('.es-chip');
+
+      expect(chips).toHaveLength(1);
+      expect(chips[0].style.display).not.toBe('none');
+      expect(container.querySelector<HTMLElement>('.es-chips__button')?.style.display).toBe('none');
+    });
   });
 });

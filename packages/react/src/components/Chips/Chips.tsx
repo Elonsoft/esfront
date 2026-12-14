@@ -6,11 +6,13 @@ import { ChipsProps } from './Chips.types';
 
 import clsx from 'clsx';
 
-import { useBoolean, useEnhancedEffect, useForkRef, useId, useResizeObserver } from '../../hooks';
+import { useBoolean, useEnhancedEffect, useForkRef, useId, useMutationObserver, useResizeObserver } from '../../hooks';
 import { IconChevronDownLineW200, IconChevronUpLineW200 } from '../../icons';
 import { useDefaultProps } from '../../theming';
 import { Button } from '../Button';
 import { Tooltip } from '../Tooltip';
+
+const MUTATION_OBSERVER_OPTIONS: MutationObserverInit = { childList: true, subtree: true, characterData: true };
 
 /**
  * Lays out a collection of chips clamped to a number of lines, with a button that reveals the hidden ones.
@@ -132,6 +134,7 @@ export const Chips = ({ ref: inRef, ...inProps }: ChipsProps & RefAttributes<HTM
   const rootRef = useForkRef(ref, inRef);
 
   useResizeObserver(ref, onResize);
+  useMutationObserver(ref, onResize, MUTATION_OBSERVER_OPTIONS);
 
   useEnhancedEffect(() => {
     onResize();
