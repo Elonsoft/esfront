@@ -6,7 +6,7 @@ import { AutocompleteProps } from './Autocomplete.types';
 
 import clsx from 'clsx';
 
-import { useControlled, useEnhancedEffect, useForkRef, usePreviousValue } from '../../hooks';
+import { useControlled, useEnhancedEffect, useEvent, useForkRef, usePreviousValue } from '../../hooks';
 import { useDefaultProps } from '../../theming';
 import { setRef } from '../../utils';
 import { AutocompleteMenu, AutocompleteMenuImperativeActions } from '../AutocompleteMenu';
@@ -129,7 +129,7 @@ export const Autocomplete = <T,>({ ref: inRef, ...inProps }: AutocompleteProps<T
     formField.setAdornedStart(!!startAdornment);
   }, [!!startAdornment]);
 
-  const onMenuOpen = useCallback((disableAutoFocus?: boolean) => {
+  const onMenuOpen = useEvent((disableAutoFocus?: boolean) => {
     if (ref.current) {
       setMenuWidthState(ref.current.clientWidth);
       setOpen(true);
@@ -149,29 +149,26 @@ export const Autocomplete = <T,>({ ref: inRef, ...inProps }: AutocompleteProps<T
         }, 0);
       }
     }
-  }, []);
+  });
 
-  const onMenuClose = useCallback(
-    (event: unknown, reason: 'escapeKeyDown' | 'clickAway') => {
-      if (reason === 'escapeKeyDown') {
-        isInputFocusRequested.current = true;
+  const onMenuClose = useEvent((event: unknown, reason: 'escapeKeyDown' | 'clickAway') => {
+    if (reason === 'escapeKeyDown') {
+      isInputFocusRequested.current = true;
 
-        requestAnimationFrame(() => {
-          if (inputRef.current) {
-            inputRef.current.focus();
-          }
-        });
-      }
+      requestAnimationFrame(() => {
+        if (inputRef.current) {
+          inputRef.current.focus();
+        }
+      });
+    }
 
-      if (inlineSearch && reason === 'clickAway' && ref.current?.contains((event as any).target)) {
-        return;
-      }
+    if (inlineSearch && reason === 'clickAway' && ref.current?.contains((event as any).target)) {
+      return;
+    }
 
-      setOpen(false);
-      onClose?.();
-    },
-    [inlineSearch]
-  );
+    setOpen(false);
+    onClose?.();
+  });
 
   // eslint-disable-next-line
   // @ts-ignore
