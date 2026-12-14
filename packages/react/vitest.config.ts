@@ -11,7 +11,18 @@ const themePath = path.resolve(dirname, '../theme/lib');
 
 export default defineConfig({
   optimizeDeps: {
-    include: ['react', 'react-dom', 'react-dom/client', 'react/jsx-dev-runtime', 'react/jsx-runtime'],
+    include: [
+      '@date-io/date-fns',
+      '@storybook-community/storybook-dark-mode',
+      'date-fns/locale',
+      'libphonenumber-js/max/metadata',
+      'react',
+      'react-dom',
+      'react-dom/client',
+      'react/jsx-dev-runtime',
+      'react/jsx-runtime',
+      'storybook/theming',
+    ],
   },
   resolve: {
     alias: {
