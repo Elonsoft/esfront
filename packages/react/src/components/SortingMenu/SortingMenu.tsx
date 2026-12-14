@@ -157,7 +157,9 @@ export const SortingMenu = memo(function SortingMenu({
     e.stopPropagation();
 
     const newValues = [...values];
-    newValues[sortMap[value].i].direction = newValues[sortMap[value].i].direction === 'asc' ? 'desc' : 'asc';
+    const i = sortMap[value].i;
+
+    newValues[i] = { ...newValues[i], direction: newValues[i].direction === 'asc' ? 'desc' : 'asc' };
     onSortChange(newValues);
   };
 
