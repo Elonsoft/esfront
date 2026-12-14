@@ -43,7 +43,7 @@ export const Gallery = ({ ref, ...inProps }: GalleryProps & RefAttributes<HTMLDi
   const value = useMemo(() => {
     return {
       items,
-      item,
+      item: items.length > 0 ? Math.min(item, items.length - 1) : 0,
       setItem,
       onClose,
     };

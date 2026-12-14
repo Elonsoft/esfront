@@ -102,7 +102,7 @@ export const GalleryPanel = ({ ref: inRef, ...inProps }: GalleryPanelProps & Ref
           )}
           style={{ flexDirection: direction }}
         >
-          {children(items[item], item)}
+          {items.length > 0 && children(items[item], item)}
         </div>
       </div>
     </GalleryPanelContext.Provider>
