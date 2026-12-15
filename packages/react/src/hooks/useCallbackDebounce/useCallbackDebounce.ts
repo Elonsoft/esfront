@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useRef } from 'react';
+import { useCallback, useEffect, useRef } from 'react';
 
 import { useLatest } from '../useLatest';
 
@@ -23,7 +23,11 @@ export const useCallbackDebounce = <T extends any[]>(
   const timeout = useRef<ReturnType<typeof setTimeout> | null>(null);
   const isLeading = useRef(true);
 
-  const debouncedCallback = useLatest((...args: T) => {
+  const latest = useLatest({ callback, delay, leading, trailing });
+
+  const debouncedCallback = useCallback((...args: T) => {
+    const { callback, delay, leading, trailing } = latest.current;
+
     if (timeout.current) {
       clearTimeout(timeout.current);
     }
@@ -43,7 +47,7 @@ export const useCallbackDebounce = <T extends any[]>(
         callback(...args);
       }
     }, delay);
-  });
+  }, []);
 
   useEffect(() => {
     return () => {
@@ -53,5 +57,5 @@ export const useCallbackDebounce = <T extends any[]>(
     };
   }, []);
 
-  return debouncedCallback.current;
+  return debouncedCallback;
 };
