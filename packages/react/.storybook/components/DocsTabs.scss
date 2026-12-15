@@ -1,5 +1,19 @@
+.sb-docs-page__title {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
 .sb-docs-page__title h1 {
   font-family: monospace;
+  margin-bottom: 0;
+}
+
+@media (width >= 600px) {
+  .sb-docs-page__title {
+    margin-bottom: 16px;
+  }
 }
 
 .sb-docs-tabs__list {
