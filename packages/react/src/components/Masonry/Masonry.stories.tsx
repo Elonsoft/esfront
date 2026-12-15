@@ -26,7 +26,7 @@ const items = HEIGHTS.map((height, index) => (
 ));
 
 const meta: Meta<typeof Masonry> = {
-  tags: ['autodocs'],
+  tags: ['autodocs', 'experimental'],
   component: Masonry,
   parameters: {
     references: ['Masonry'],
