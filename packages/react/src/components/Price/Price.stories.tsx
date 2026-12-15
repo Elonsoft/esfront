@@ -3,7 +3,7 @@ import { Meta, StoryObj } from '@storybook/react-vite';
 import { Price } from '.';
 
 const meta: Meta<typeof Price> = {
-  tags: ['autodocs'],
+  tags: ['autodocs', 'deprecated'],
   component: Price,
   parameters: {
     references: ['Price'],

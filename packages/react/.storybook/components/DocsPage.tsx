@@ -4,6 +4,8 @@ import { Controls, Description, Primary, Stories, Subtitle, Title, useOf } from 
 
 import { DocsTabs } from './DocsTabs';
 
+import { MDXBadges } from 'storybook-addon-tag-badges/manager-helpers';
+
 interface DocsPageProps {
   children?: ReactNode;
 }
@@ -15,8 +17,9 @@ export const DocsPage = ({ children }: DocsPageProps) => {
 
   return (
     <>
-      <div className="sb-docs-page__title">
+      <div className="sb-docs-page__title sb-unstyled">
         <Title />
+        <MDXBadges />
       </div>
       <Subtitle />
       <DocsTabs key={references?.join('|')} references={references}>
