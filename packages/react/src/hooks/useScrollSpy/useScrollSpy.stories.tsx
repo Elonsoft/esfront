@@ -1,10 +1,9 @@
-import { useRef } from 'react';
-
 import { Meta, StoryObj } from '@storybook/react-vite';
 
 import { useScrollSpy } from './useScrollSpy';
 
 import { Button } from '../../components';
+import { useRefState } from '../useRefState';
 
 const sections = ['1', '2', '3', '4', '5'];
 
@@ -22,7 +21,7 @@ type Story = StoryObj;
 
 export const Demo: Story = {
   render: function Render() {
-    const containerRef = useRef<HTMLDivElement | null>(null);
+    const [containerRef, setContainerRef] = useRefState<HTMLDivElement>();
 
     const isDocsPage = window.location.href.includes('docs');
 
@@ -53,7 +52,7 @@ export const Demo: Story = {
             </Button>
           ))}
         </div>
-        <div ref={containerRef}>
+        <div ref={setContainerRef}>
           {sections.map((section, index) => (
             <section
               key={section}
