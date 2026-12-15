@@ -20,8 +20,11 @@ export const useScrollSpy = (items: string[], options?: IntersectionObserverInit
     }, throttleDelay)
   );
 
+  const { root, rootMargin, threshold } = options ?? {};
+  const thresholdKey = JSON.stringify(threshold);
+
   useEffect(() => {
-    const observer = new IntersectionObserver(callback, options);
+    const observer = new IntersectionObserver(callback, { root, rootMargin, threshold });
 
     items.forEach((id) => {
       const element = document.getElementById(id);
@@ -34,7 +37,7 @@ export const useScrollSpy = (items: string[], options?: IntersectionObserverInit
     return () => {
       observer.disconnect();
     };
-  }, [items]);
+  }, [items, root, rootMargin, thresholdKey]);
 
   return activeElementId;
 };
