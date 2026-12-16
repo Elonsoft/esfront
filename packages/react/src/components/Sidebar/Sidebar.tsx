@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useMemo, useRef, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 
 import { SidebarProps } from './Sidebar.types';
 
@@ -66,8 +66,9 @@ export const Sidebar = ({ ref: inRef, ...inProps }: SidebarProps & React.RefAttr
       onMouseMove.current = (event: React.TouchEvent) => {
         if (ref.current && screenX.current !== null) {
           const width = ref.current.getBoundingClientRect().width + (event.touches[0].screenX - screenX.current);
-          ref.current.style.width = `${Math.min(maxWidth, Math.max(width, minWidth))}px`;
-          onWidthChangeLatest.current(width);
+          const clampedWidth = Math.min(maxWidth, Math.max(width, minWidth));
+          ref.current.style.width = `${clampedWidth}px`;
+          onWidthChangeLatest.current(clampedWidth);
           screenX.current = event.touches[0].screenX;
         }
 
@@ -99,8 +100,9 @@ export const Sidebar = ({ ref: inRef, ...inProps }: SidebarProps & React.RefAttr
       onMouseMove.current = (event: MouseEvent) => {
         if (ref.current && screenX.current !== null) {
           const width = ref.current.getBoundingClientRect().width + (event.screenX - screenX.current);
-          ref.current.style.width = `${Math.min(maxWidth, Math.max(width, minWidth))}px`;
-          onWidthChangeLatest.current(width);
+          const clampedWidth = Math.min(maxWidth, Math.max(width, minWidth));
+          ref.current.style.width = `${clampedWidth}px`;
+          onWidthChangeLatest.current(clampedWidth);
           screenX.current = event.screenX;
         }
 
@@ -125,6 +127,16 @@ export const Sidebar = ({ ref: inRef, ...inProps }: SidebarProps & React.RefAttr
 
   useWindowEventListener('selectstart', (e) => isActive.current && e.preventDefault());
 
+  useEffect(() => {
+    return () => {
+      if (onMouseMove.current) {
+        document.removeEventListener('touchmove', onMouseMove.current);
+        document.removeEventListener('mousemove', onMouseMove.current);
+        onMouseMove.current = null;
+      }
+    };
+  }, []);
+
   return (
     <SidebarContext.Provider value={value}>
       <div
@@ -137,7 +149,7 @@ export const Sidebar = ({ ref: inRef, ...inProps }: SidebarProps & React.RefAttr
         )}
         style={style}
       >
-        {(onWidthChange || onWidthChangeCommitLatest) && (
+        {(onWidthChange || onWidthChangeCommit) && (
           // eslint-disable-next-line jsx-a11y/no-static-element-interactions -- a drag handle is pointer-only
           <div
             className={clsx(
