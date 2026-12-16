@@ -391,7 +391,7 @@ export const Swiper = (inProps: SwiperProps) => {
           ) {
             container.current.scrollTo({ [mapping.start]: 0, behavior: 'smooth' });
           } else {
-            const step = getStep(1, autoPlayCount);
+            const step = latestGetStep.current(1, autoPlayCount);
             container.current.scrollBy({ [mapping.start]: step, behavior: 'smooth' });
           }
         }
@@ -401,7 +401,7 @@ export const Swiper = (inProps: SwiperProps) => {
         clearInterval(interval);
       };
     }
-  }, [autoPlay, autoPlayCount, isMouseDown, isMouseOver, isTouchDown, direction, alignment]);
+  }, [autoPlay, autoPlayCount, isMouseDown, isMouseOver, isTouchDown, direction, alignment, latestGetStep]);
 
   const value = useMemo(() => {
     return {
