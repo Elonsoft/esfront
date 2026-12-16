@@ -288,7 +288,7 @@ export function useSlider(parameters: UseSliderParameters): UseSliderReturnValue
     if (range) {
       // Bound the new value to the thumb's neighbors.
       if (disableSwap) {
-        newValue = clamp(newValue, values[index - 1] || -Infinity, values[index + 1] || Infinity);
+        newValue = clamp(newValue, values[index - 1] ?? -Infinity, values[index + 1] ?? Infinity);
       }
 
       const previousValue = newValue;
@@ -433,7 +433,7 @@ export function useSlider(parameters: UseSliderParameters): UseSliderReturnValue
 
       // Bound the new value to the thumb's neighbors.
       if (disableSwap) {
-        newValue = clamp(newValue, values[activeIndex - 1] || -Infinity, values[activeIndex + 1] || Infinity);
+        newValue = clamp(newValue, values[activeIndex - 1] ?? -Infinity, values[activeIndex + 1] ?? Infinity);
       }
 
       const previousValue = newValue;
