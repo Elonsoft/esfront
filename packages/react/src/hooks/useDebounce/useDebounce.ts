@@ -44,5 +44,5 @@ export const useDebounce = (
     return () => {
       clearTimeout(id);
     };
-  }, dependencies);
+  }, [...dependencies, delay, leading, trailing]);
 };
