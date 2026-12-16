@@ -60,7 +60,6 @@ export const PaginationRange = memo(function PaginationRange({
 
       <Button
         aria-expanded={open ? 'true' : undefined}
-        className={clsx('es-pagination-range__button', className)}
         color="tertiary"
         endIcon={iconItemsPerPage}
         size="400"
@@ -71,7 +70,7 @@ export const PaginationRange = memo(function PaginationRange({
 
       <Menu anchorEl={anchorEl} open={open} onClose={onClose}>
         {options.map((option, index) => (
-          <MenuItem key={option} selected={index === itemsPerPage} onClick={(event) => onMenuItemClick(event, index)}>
+          <MenuItem key={option} selected={option === itemsPerPage} onClick={(event) => onMenuItemClick(event, index)}>
             <span className="caption">{option}</span>
           </MenuItem>
         ))}
