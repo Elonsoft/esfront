@@ -33,5 +33,5 @@ export const useThrottle = (callback: () => void, delay: number, dependencies: D
 
       return () => clearTimeout(timerId);
     }
-  }, dependencies);
+  }, [...dependencies, delay]);
 };
