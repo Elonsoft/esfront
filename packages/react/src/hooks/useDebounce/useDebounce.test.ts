@@ -73,4 +73,37 @@ describe('useDebounce', () => {
 
     expect(callback).toHaveBeenCalledTimes(1);
   });
+
+  it('reschedules with the new delay and options when they change', () => {
+    const callback = vi.fn();
+    const { rerender } = renderHook(({ delay, options }) => useDebounce(callback, delay, [], options), {
+      initialProps: { delay: DELAY, options: { leading: true, trailing: false } },
+    });
+
+    expect(callback).toHaveBeenCalledTimes(1);
+
+    act(() => {
+      vi.advanceTimersByTime(PARTIAL_DELAY);
+    });
+
+    rerender({ delay: DELAY * 2, options: { leading: false, trailing: true } });
+
+    act(() => {
+      vi.advanceTimersByTime(DELAY);
+    });
+
+    expect(callback).toHaveBeenCalledTimes(1);
+
+    act(() => {
+      vi.advanceTimersByTime(DELAY - 1);
+    });
+
+    expect(callback).toHaveBeenCalledTimes(1);
+
+    act(() => {
+      vi.advanceTimersByTime(1);
+    });
+
+    expect(callback).toHaveBeenCalledTimes(2);
+  });
 });
