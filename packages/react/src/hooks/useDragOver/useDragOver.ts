@@ -14,7 +14,7 @@ export const useDragOver = () => {
   }, []);
 
   const onDragLeave = useCallback(() => {
-    setCount((c) => c - 1);
+    setCount((c) => Math.max(0, c - 1));
   }, []);
 
   const onDrop = useCallback(() => {
