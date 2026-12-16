@@ -48,6 +48,14 @@ export const Sidenav = ({ ref, ...inProps }: SidenavProps & React.RefAttributes<
     return () => document.removeEventListener('keydown', onKeyDown);
   }, [open, disableEscapeKeyDown]);
 
+  useEffect(() => {
+    return () => {
+      if (timeout.current) {
+        clearTimeout(timeout.current);
+      }
+    };
+  }, []);
+
   const onHoverItem = (id?: string) => {
     if (timeout.current) {
       clearTimeout(timeout.current);
@@ -70,8 +78,7 @@ export const Sidenav = ({ ref, ...inProps }: SidenavProps & React.RefAttributes<
     }
 
     const activeItem = document.activeElement;
-    const sidenavDrawer = document.querySelector(`.es-sidenav__drawer`);
-    const isContainsActiveItems = sidenavDrawer?.contains(activeItem);
+    const isContainsActiveItems = sidenavRef.current?.contains(activeItem);
 
     if (!isContainsActiveItems || activeItem?.tagName !== 'INPUT') {
       if (!isMouseDown) {
