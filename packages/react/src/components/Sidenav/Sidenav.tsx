@@ -36,7 +36,7 @@ export const Sidenav = ({ ref, ...inProps }: SidenavProps & React.RefAttributes<
 
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
-      if (e.key === 'Escape' && onClose) {
+      if (e.key === 'Escape' && !!onClose) {
         onCloseLatest.current();
       }
     };
@@ -46,7 +46,7 @@ export const Sidenav = ({ ref, ...inProps }: SidenavProps & React.RefAttributes<
     }
 
     return () => document.removeEventListener('keydown', onKeyDown);
-  }, [open, disableEscapeKeyDown]);
+  }, [open, disableEscapeKeyDown, !!onClose, onCloseLatest]);
 
   useEffect(() => {
     return () => {
@@ -131,8 +131,16 @@ export const Sidenav = ({ ref, ...inProps }: SidenavProps & React.RefAttributes<
   const { onMouseMove, onMouseOver, onMouseLeave } = useMenuAim(root, 'right', hover, activate);
 
   const value = useMemo(() => {
-    return { open, hover, setHover, setItemId, itemId, disableItemHover, onClose };
-  }, [open, hover, setHover, setItemId, itemId, disableItemHover]);
+    return {
+      open,
+      hover,
+      setHover,
+      setItemId,
+      itemId,
+      disableItemHover,
+      onClose: () => onCloseLatest.current(),
+    };
+  }, [open, hover, setHover, setItemId, itemId, disableItemHover, onCloseLatest]);
 
   return (
     <SidenavContext.Provider value={value}>
