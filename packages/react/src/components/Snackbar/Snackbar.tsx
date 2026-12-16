@@ -6,7 +6,7 @@ import { SnackbarProps, SnackbarPropsColor, SnackbarPropsSeverity } from './Snac
 
 import clsx from 'clsx';
 
-import { useForkRef } from '../../hooks';
+import { useForkRef, useLatest } from '../../hooks';
 import { IconAlertFillW500, IconCheckCircleFillW500, IconErrorFillW500, IconInformation2FillW500 } from '../../icons';
 import { useDefaultProps } from '../../theming';
 
@@ -58,10 +58,11 @@ export const Snackbar = ({ ref, ...inProps }: SnackbarProps & RefAttributes<HTML
 
   const rootRef = useRef<HTMLDivElement | null>(null);
   const handleRef = useForkRef(rootRef, ref);
+  const onCloseLatest = useLatest(onClose);
 
   useEffect(() => {
     if (!persist && autoHideDuration) {
-      setTimeout(() => {
+      const progressTimer = setTimeout(() => {
         if (rootRef.current) {
           rootRef.current.style.setProperty('--es-snackbar-transition', `${autoHideDuration}ms linear`);
           rootRef.current.style.setProperty('--es-snackbar-progress', `0%`);
@@ -69,8 +70,8 @@ export const Snackbar = ({ ref, ...inProps }: SnackbarProps & RefAttributes<HTML
       }, 1);
 
       const timer = setTimeout(() => {
-        if (onClose) {
-          onClose();
+        if (onCloseLatest.current) {
+          onCloseLatest.current();
         }
       }, autoHideDuration);
 
@@ -80,6 +81,7 @@ export const Snackbar = ({ ref, ...inProps }: SnackbarProps & RefAttributes<HTML
           rootRef.current.style.setProperty('--es-snackbar-progress', '100%');
         }
 
+        clearTimeout(progressTimer);
         clearTimeout(timer);
       };
     }
