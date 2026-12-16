@@ -53,9 +53,10 @@ export const AudioPlayerProvider = ({ children, volumeStorage = DEFAULT_VOLUME_S
   const [volume, setVolumeState] = useState(DEFAULT_VOLUME);
 
   useEffect(() => {
-    const storedVolume = +volumeStorage.get();
+    const rawVolume = volumeStorage.get();
+    const storedVolume = Number(rawVolume);
 
-    if (storedVolume) {
+    if (rawVolume.trim() !== '' && Number.isFinite(storedVolume)) {
       // eslint-disable-next-line react-hooks/set-state-in-effect
       setVolumeState(storedVolume);
     }
