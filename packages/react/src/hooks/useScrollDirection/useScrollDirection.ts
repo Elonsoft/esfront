@@ -20,7 +20,12 @@ const throttle = (callback: () => void, timeout: number) => {
     }, timeout);
   };
 
-  return perform;
+  const cancel = () => {
+    clearTimeout(timer);
+    timer = undefined;
+  };
+
+  return { perform, cancel };
 };
 
 /**
@@ -30,38 +35,57 @@ const throttle = (callback: () => void, timeout: number) => {
  * @param [params.container] The container whose scrolling direction should be tracked.
  * @returns A string 'up', 'down' or null if the page hasn't been scrolled.
  */
-export const useScrollDirection = (params?: { throttleTimeout?: number; container?: HTMLElement }): ScrollDirection => {
+export const useScrollDirection = (
+  params: { throttleTimeout?: number; container?: HTMLElement } = {}
+): ScrollDirection => {
   const [scrollDirection, setScrollDirection] = useState<ScrollDirection>(null);
 
-  const isTicking = useRef(false);
   const lastScroll = useRef(0);
+  const { throttleTimeout = 5, container } = params;
 
   const updateScrollDirection = useCallback(() => {
-    const scroll = params?.container ? params.container.scrollTop : window.scrollY;
+    const scroll = container ? container.scrollTop : window.scrollY;
 
     setScrollDirection(scroll > lastScroll.current ? 'down' : 'up');
     lastScroll.current = Math.max(0, scroll);
-
-    isTicking.current = false;
-  }, [params]);
+  }, [container]);
 
   useEffect(() => {
-    lastScroll.current = params?.container ? params.container.scrollTop : window.scrollY;
+    lastScroll.current = container ? container.scrollTop : window.scrollY;
+
+    let isTicking = false;
+    let frame: number | undefined;
+
+    const { perform, cancel } = throttle(() => {
+      updateScrollDirection();
+      isTicking = false;
+    }, throttleTimeout);
 
     const onScroll = () => {
-      if (!isTicking.current) {
-        window.requestAnimationFrame(throttle(updateScrollDirection, params?.throttleTimeout ?? 5));
+      if (!isTicking) {
+        frame = window.requestAnimationFrame(() => {
+          frame = undefined;
+          perform();
+        });
 
-        isTicking.current = true;
+        isTicking = true;
       }
     };
 
-    (params?.container || window).addEventListener('scroll', onScroll);
+    const target = container || window;
+
+    target.addEventListener('scroll', onScroll);
 
     return () => {
-      (params?.container || window).removeEventListener('scroll', onScroll);
+      target.removeEventListener('scroll', onScroll);
+
+      if (frame !== undefined) {
+        window.cancelAnimationFrame(frame);
+      }
+
+      cancel();
     };
-  }, [updateScrollDirection, params?.throttleTimeout, params?.container]);
+  }, [container, throttleTimeout, updateScrollDirection]);
 
   return scrollDirection;
 };
