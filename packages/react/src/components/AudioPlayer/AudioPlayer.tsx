@@ -118,14 +118,23 @@ export const AudioPlayer = ({ ref, ...inProps }: AudioPlayerProps & RefAttribute
   // below are the HTMLMediaElement API rather than state mutations. React Compiler freezes values that
   // reach it through `useState` and has no way to express "externally owned mutable handle", so those
   // assignments carry `react-hooks/immutability` suppressions.
-  const [audio] = useState(() => new Audio());
+  const [audio, setAudio] = useState<HTMLAudioElement | null>(null);
 
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    setAudio(new Audio());
+  }, []);
+
+  useEffect(() => {
+    if (!audio) {
+      return;
+    }
+
     // eslint-disable-next-line react-hooks/immutability
     audio.volume = volume / 100;
   }, [audio]);
 
-  useImperativeHandle(audioRef, () => audio, [audio]);
+  useImperativeHandle<HTMLAudioElement | null, HTMLAudioElement | null>(audioRef, () => audio, [audio]);
 
   const [isPlaying, setPlaying] = useState(false);
   const [isMuted, setMuted] = useState(false);
@@ -229,6 +238,10 @@ export const AudioPlayer = ({ ref, ...inProps }: AudioPlayerProps & RefAttribute
   };
 
   const onTogglePlay = () => {
+    if (!audio) {
+      return;
+    }
+
     if (isPlaying) {
       audio.pause();
     } else {
@@ -237,6 +250,10 @@ export const AudioPlayer = ({ ref, ...inProps }: AudioPlayerProps & RefAttribute
   };
 
   const onToggleMute = () => {
+    if (!audio) {
+      return;
+    }
+
     if (audio.muted || volume === 0) {
       if (volume === 0) {
         // eslint-disable-next-line react-hooks/immutability
@@ -268,6 +285,10 @@ export const AudioPlayer = ({ ref, ...inProps }: AudioPlayerProps & RefAttribute
   };
 
   const onTimeChangeCommitted = (event: React.SyntheticEvent | Event, value: number | number[]) => {
+    if (!audio) {
+      return;
+    }
+
     if (onSeeked) {
       onSeeked();
     }
@@ -280,12 +301,20 @@ export const AudioPlayer = ({ ref, ...inProps }: AudioPlayerProps & RefAttribute
   };
 
   const onVolumeInputChange = (_: unknown, value: number | number[]) => {
+    if (!audio) {
+      return;
+    }
+
     // eslint-disable-next-line react-hooks/immutability
     audio.muted = false;
     audio.volume = (value as number) / 100;
   };
 
   const onRateInputChange = (value: number) => () => {
+    if (!audio) {
+      return;
+    }
+
     audio.playbackRate = value;
   };
 
@@ -328,8 +357,11 @@ export const AudioPlayer = ({ ref, ...inProps }: AudioPlayerProps & RefAttribute
   });
 
   const onEndedLatest = useLatest((event: Event) => {
-    // eslint-disable-next-line react-hooks/immutability
-    audio.currentTime = 0;
+    if (audio) {
+      // eslint-disable-next-line react-hooks/immutability
+      audio.currentTime = 0;
+    }
+
     setPlaying(false);
     setCurrentVisible(false);
 
@@ -441,6 +473,10 @@ export const AudioPlayer = ({ ref, ...inProps }: AudioPlayerProps & RefAttribute
   });
 
   useEffect(() => {
+    if (!audio) {
+      return;
+    }
+
     const onAudioAbort = (event: Event) => {
       onAbortLatest.current(event);
     };
@@ -567,21 +603,37 @@ export const AudioPlayer = ({ ref, ...inProps }: AudioPlayerProps & RefAttribute
   }, [audio]);
 
   useEffect(() => {
+    if (!audio) {
+      return;
+    }
+
     // eslint-disable-next-line react-hooks/immutability
     audio.volume = volume / 100;
   }, [audio, volume]);
 
   useEffect(() => {
+    if (!audio) {
+      return;
+    }
+
     // eslint-disable-next-line react-hooks/immutability
     audio.src = src;
   }, [audio, src]);
 
   useEffect(() => {
+    if (!audio) {
+      return;
+    }
+
     // eslint-disable-next-line react-hooks/immutability
     audio.loop = !!loop;
   }, [audio, loop]);
 
   useEffect(() => {
+    if (!audio) {
+      return;
+    }
+
     return () => {
       audio.pause();
     };
