@@ -12,7 +12,8 @@
     "packages/configs/stylelint-config",
     "packages/date-fns",
     "packages/react",
-    "packages/theme"
+    "packages/theme",
+    "packages/utils"
   ],
   "scripts": {
     "eslint": "eslint .",
@@ -22,8 +23,8 @@
     "stylelint": "stylelint '**/*.{css,scss}'",
     "cspell": "cspell --no-progress .",
     "depcruise": "depcruise packages/react/src",
-    "typecheck": "npm run typecheck --workspace=packages/react",
-    "test": "npm run test --workspace=packages/react",
+    "typecheck": "npm run typecheck --workspace=packages/utils && npm run typecheck --workspace=packages/react",
+    "test": "npm run test --workspace=packages/utils && npm run test --workspace=packages/react",
     "husky": "husky install",
     "release": "lerna version --no-push"
   },

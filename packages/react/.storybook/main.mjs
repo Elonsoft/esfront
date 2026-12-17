@@ -52,6 +52,7 @@ export default {
         alias: {
           '~storybook': __dirname,
           '@esfront/theme': resolve(__dirname, '../../theme/lib'),
+          '@esfront/utils': resolve(__dirname, '../../utils/src'),
         },
       },
     });

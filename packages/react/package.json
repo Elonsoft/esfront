@@ -42,6 +42,7 @@
   "devDependencies": {
     "@date-io/date-fns": "^3.2.1",
     "@esfront/date-fns": "^0.0.1",
+    "@esfront/utils": "^0.0.1",
     "@rollup/plugin-commonjs": "^29.1.0",
     "@rollup/plugin-node-resolve": "^16.0.3",
     "@storybook-community/storybook-dark-mode": "8.0.0",

@@ -27,6 +27,7 @@ export default defineConfig({
   resolve: {
     alias: {
       '@esfront/theme': themePath,
+      '@esfront/utils': path.resolve(dirname, '../utils/src'),
     },
   },
   test: {
