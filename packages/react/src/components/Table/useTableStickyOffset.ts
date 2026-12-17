@@ -2,6 +2,18 @@
 
 import { RefObject, useEffect } from 'react';
 
+const getPin = (className: string | null) => {
+  if (className?.includes('es-table-cell--pin--left')) {
+    return 'left';
+  }
+
+  if (className?.includes('es-table-cell--pin--right')) {
+    return 'right';
+  }
+
+  return null;
+};
+
 const getStickyOffset = (element: HTMLElement | null, pin: 'left' | 'right') => {
   let width = 0;
 
@@ -41,7 +53,7 @@ const getStickyOffset = (element: HTMLElement | null, pin: 'left' | 'right') => 
 export const useTableStickyOffset = (ref: RefObject<HTMLDivElement | null>) => {
   useEffect(() => {
     if (ref.current) {
-      const resizeObserver = new ResizeObserver(() => {
+      const updateOffsets = () => {
         if (ref.current) {
           ref.current.querySelectorAll('.es-table-cell--pin--left').forEach((cell) => {
             (cell as HTMLElement).style.left = getStickyOffset(cell as HTMLElement, 'left');
@@ -51,7 +63,9 @@ export const useTableStickyOffset = (ref: RefObject<HTMLDivElement | null>) => {
             (cell as HTMLElement).style.right = getStickyOffset(cell as HTMLElement, 'right');
           });
         }
-      });
+      };
+
+      const resizeObserver = new ResizeObserver(updateOffsets);
 
       const observe = () => {
         if (ref.current) {
@@ -61,7 +75,23 @@ export const useTableStickyOffset = (ref: RefObject<HTMLDivElement | null>) => {
         }
       };
 
-      const mutationObserver = new MutationObserver(() => {
+      const mutationObserver = new MutationObserver((mutations) => {
+        const hasRelevantMutation = mutations.some((mutation) => {
+          if (mutation.type === 'childList') {
+            return true;
+          }
+
+          if (!(mutation.target instanceof HTMLElement) || !mutation.target.classList.contains('es-table-cell')) {
+            return false;
+          }
+
+          return getPin(mutation.oldValue) !== getPin(mutation.target.className);
+        });
+
+        if (!hasRelevantMutation) {
+          return;
+        }
+
         resizeObserver.disconnect();
 
         if (ref.current) {
@@ -71,19 +101,20 @@ export const useTableStickyOffset = (ref: RefObject<HTMLDivElement | null>) => {
           });
 
           observe();
+          updateOffsets();
         }
       });
 
-      ref.current.querySelectorAll('.es-table-row__content').forEach((element) => {
-        mutationObserver.observe(element, { childList: true });
-      });
-
-      ref.current.querySelectorAll('.es-table-cell').forEach((element) => {
-        // TODO: ResizeObserver reconnected on every class change. We want to reconnect only when .es-table-cell--pin--left or .es-table-cell--pin--right classes are changing.
-        mutationObserver.observe(element, { attributeFilter: ['class'] });
+      mutationObserver.observe(ref.current, {
+        childList: true,
+        subtree: true,
+        attributes: true,
+        attributeFilter: ['class'],
+        attributeOldValue: true,
       });
 
       observe();
+      updateOffsets();
 
       return () => {
         resizeObserver.disconnect();
