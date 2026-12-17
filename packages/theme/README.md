@@ -84,6 +84,10 @@ All groups except scrollbars are generated once per breakpoint in `settings.$bre
 - Every other breakpoint produces a `{name}:` prefix inside a `min-width` query.
 - Default breakpoints are `sm` (640px) and `lg` (1280px).
 
+For JavaScript media queries, use `createBreakpoints` from
+[`@esfront/utils`](https://github.com/Elonsoft/esfront/tree/master/packages/utils). Keep the JavaScript map in sync with
+`$breakpoints` when customizing the breakpoint scale.
+
 For example, `hidden sm:flex` hides an element on mobile and displays it as flex from 640px.
 
 ### Display

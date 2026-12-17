@@ -1,6 +1,12 @@
+import { createBreakpoints } from '@esfront/utils';
 import { Meta, StoryObj } from '@storybook/react-vite';
 
 import { useMediaQuery } from './useMediaQuery';
+
+const breakpoints = createBreakpoints({
+  sm: 640,
+  lg: 1280,
+});
 
 const meta: Meta = {
   tags: ['autodocs'],
@@ -14,7 +20,14 @@ export default meta;
 
 type Story = StoryObj;
 
-const QUERIES = ['(min-width: 640px)', '(min-width: 1280px)', '(hover: none) and (pointer: coarse)'];
+const QUERIES = [
+  breakpoints.up('sm'),
+  breakpoints.up('lg'),
+  breakpoints.down('lg'),
+  breakpoints.between('sm', 'lg'),
+  breakpoints.only('sm'),
+  '(hover: none) and (pointer: coarse)',
+];
 
 const Query = ({ query }: { query: string }) => {
   const matches = useMediaQuery(query);

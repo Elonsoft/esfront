@@ -1,0 +1,45 @@
+{
+  "name": "@esfront/utils",
+  "version": "0.0.1",
+  "description": "",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./lib/node/index.cjs",
+  "module": "./lib/index.js",
+  "types": "./lib/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/index.d.ts",
+      "import": "./lib/index.js",
+      "require": "./lib/node/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "build": "rimraf ./lib && rollup -c rollup.config.js",
+    "prepare": "npm run build",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Elonsoft/esfront.git"
+  },
+  "author": "",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/Elonsoft/esfront/issues"
+  },
+  "homepage": "https://github.com/Elonsoft/esfront#readme",
+  "devDependencies": {
+    "rimraf": "^3.0.2",
+    "rollup": "^4.70.0",
+    "rollup-plugin-typescript2": "^0.37.0",
+    "vitest": "4.1.12"
+  },
+  "files": [
+    "README.md",
+    "LICENSE",
+    "lib"
+  ]
+}

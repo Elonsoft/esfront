@@ -13,7 +13,9 @@ export default [
             ['^react'],
             ['^\\.\\./\\.\\./testing'],
             ['^.+\\.types$'],
-            ['^(@testing-library|@storybook|@vitest|@date-io|@esfront/date-fns|date-fns|overlayscrollbars|vitest)'],
+            [
+              '^(@testing-library|@storybook|@vitest|@date-io|@esfront/date-fns|@esfront/utils|date-fns|overlayscrollbars|vitest)',
+            ],
             ['^clsx'],
             ['^\\./(?=.*/)(?!/?$)', '^\\.(?!/?$)', '^\\./?$'],
             ['^\\.\\.(?!/?$)', '^\\.\\./?$'],
