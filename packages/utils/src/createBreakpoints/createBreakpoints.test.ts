@@ -35,6 +35,22 @@ describe('createBreakpoints', () => {
     expect(breakpoints.only('lg')).toBe('(width >= 1280px)');
   });
 
+  it('orders only ranges by ascending breakpoint value', () => {
+    const breakpoints = createBreakpoints({
+      sm: 640,
+      xl: 1280,
+      lg: 900,
+      md: 640,
+      xs: 0,
+    });
+
+    expect(breakpoints.only('xs')).toBe('(width < 640px)');
+    expect(breakpoints.only('md')).toBe('(640px <= width < 900px)');
+    expect(breakpoints.only('sm')).toBe('(640px <= width < 900px)');
+    expect(breakpoints.only('lg')).toBe('(900px <= width < 1280px)');
+    expect(breakpoints.only('xl')).toBe('(width >= 1280px)');
+  });
+
   it('infers breakpoint names from custom values', () => {
     const breakpoints = createBreakpoints({
       0: 0,
