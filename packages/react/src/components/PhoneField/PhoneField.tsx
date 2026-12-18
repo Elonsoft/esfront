@@ -66,6 +66,7 @@ export const PhoneField = memo(function PhoneField({
 
     countries,
     defaultCountry,
+    preferredCountries,
     whitelist: whitelistProp,
 
     getCountryFlag = getDefaultCountryFlag,
@@ -146,6 +147,8 @@ export const PhoneField = memo(function PhoneField({
   }, [codes]);
 
   const countriesData = useMemo(() => {
+    const preferred = preferredCountries ?? [];
+
     return countries
       .map((country) => ({
         country,
@@ -153,9 +156,18 @@ export const PhoneField = memo(function PhoneField({
         callingCode: getCountryCallingCode(country, metadata),
       }))
       .sort((a, b) => {
+        const aIndex = preferred.indexOf(a.country);
+        const bIndex = preferred.indexOf(b.country);
+        const aOrder = aIndex === -1 ? Number.POSITIVE_INFINITY : aIndex;
+        const bOrder = bIndex === -1 ? Number.POSITIVE_INFINITY : bIndex;
+
+        if (aOrder !== bOrder) {
+          return aOrder - bOrder;
+        }
+
         return (a.displayName || '').toLowerCase().localeCompare((b.displayName || '').toLowerCase());
       });
-  }, [countries]);
+  }, [countries, preferredCountries]);
 
   const countriesOptions = useMemo(() => {
     const s = search.toLowerCase();
@@ -566,6 +578,10 @@ export const PhoneField = memo(function PhoneField({
         )}
         getOptionValue={(option) => option}
         groupBy={(option) => {
+          if (preferredCountries?.includes(option)) {
+            return '';
+          }
+
           return (getCountryDisplayName(option) || '')[0];
         }}
         open={!!anchorEl}

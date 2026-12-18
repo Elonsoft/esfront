@@ -218,17 +218,19 @@ export const AutocompleteMenu = (({ ref, ...inProps }: AutocompleteMenuProps<any
         );
       }
 
-      groupedOptions.push(
-        <MenuGroup
-          key={`${value}-${group}`}
-          aria-disabled
-          tabIndex={-1}
-          {...MenuGroupProps}
-          className={clsx('es-autocomplete-menu__menu-group', MenuGroupProps?.className)}
-        >
-          {group}
-        </MenuGroup>
-      );
+      if (group !== '') {
+        groupedOptions.push(
+          <MenuGroup
+            key={`${value}-${group}`}
+            aria-disabled
+            tabIndex={-1}
+            {...MenuGroupProps}
+            className={clsx('es-autocomplete-menu__menu-group', MenuGroupProps?.className)}
+          >
+            {group}
+          </MenuGroup>
+        );
+      }
     }
 
     const getMenuItem =

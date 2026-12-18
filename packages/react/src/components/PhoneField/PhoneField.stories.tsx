@@ -37,9 +37,7 @@ const meta: Meta<typeof PhoneField> = {
       control: false,
     },
     preferredCountries: {
-      table: {
-        disable: true,
-      },
+      control: false,
     },
     getCountryFlag: {
       control: false,
@@ -151,6 +149,20 @@ export const AllCountries: Story = {
         countries={COUNTRIES}
         getCountryFlag={getCountryFlag}
         label={getLabel(context)}
+        style={{ width: '250px', marginTop: '30px' }}
+      />
+    );
+  },
+};
+
+export const PreferredCountries: Story = {
+  render: (args, context) => {
+    return (
+      <PhoneField
+        {...args}
+        getCountryFlag={getDemoCountryFlag}
+        label={getLabel(context)}
+        preferredCountries={['RU', 'US']}
         style={{ width: '250px', marginTop: '30px' }}
       />
     );
