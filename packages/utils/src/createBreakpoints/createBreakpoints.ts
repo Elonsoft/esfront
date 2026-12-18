@@ -29,6 +29,8 @@ export const createBreakpoints = <Values extends BreakpointValues>(values: Value
     return normalized[name];
   };
 
+  const sortedNames = [...names].sort((a, b) => resolve(a) - resolve(b));
+
   const up = (name: keyof Values) => `(width >= ${resolve(name)}px)`;
 
   const down = (name: keyof Values) => `(width < ${resolve(name)}px)`;
@@ -37,7 +39,7 @@ export const createBreakpoints = <Values extends BreakpointValues>(values: Value
 
   const only = (name: keyof Values) => {
     const value = resolve(name);
-    const next = names[names.findIndex((key) => String(key) === String(name)) + 1];
+    const next = sortedNames.find((key) => resolve(key) > value);
 
     if (next === undefined) {
       return up(name);
