@@ -16,7 +16,8 @@ npx install-peerdeps --dev @esfront/cspell-config
 
 ## Usage
 
-Create a `cspell.json` file with the following contents:
+The shared config imports the bundled Russian (`ru-ru`) dictionary. Configure `cspell.json` to import the shared config
+alongside your own project-specific `words` and `ignorePaths`:
 
 ```json
 {
