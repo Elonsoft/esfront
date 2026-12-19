@@ -52,6 +52,8 @@ export const ButtonBase = (({ ref, ...inProps }: ButtonBaseProps) => {
     onPointerUp,
     onPointerLeave,
     onKeyDown,
+    onKeyUp,
+    onBlur,
     TouchRippleProps,
     ...props
   } = useDefaultProps({
@@ -64,6 +66,7 @@ export const ButtonBase = (({ ref, ...inProps }: ButtonBaseProps) => {
 
   const buttonRef = useRef<HTMLButtonElement | HTMLLinkElement | null>(null);
   const handleRef = useForkRef(ref, buttonRef);
+  const spaceKeyDownCancelled = useRef(false);
 
   const isNonNativeButton = () => {
     const button = buttonRef.current;
@@ -75,21 +78,62 @@ export const ButtonBase = (({ ref, ...inProps }: ButtonBaseProps) => {
     return Component && Component !== 'button' && !(button.tagName === 'A' && (button as HTMLLinkElement).href);
   };
 
-  const handleKeyDown = (event: React.KeyboardEvent<HTMLButtonElement>) => {
-    if (event.target === event.currentTarget && isNonNativeButton() && event.key === ' ') {
-      event.preventDefault();
-    }
+  const isActivationTarget = (event: React.KeyboardEvent<HTMLButtonElement>) =>
+    event.target === event.currentTarget &&
+    isNonNativeButton() &&
+    !event.altKey &&
+    !event.ctrlKey &&
+    !event.metaKey &&
+    !event.shiftKey;
 
+  const activate = (event: React.KeyboardEvent<HTMLButtonElement>) => {
+    event.preventDefault();
+
+    if (onClick) {
+      onClick(event as never);
+    }
+  };
+
+  const handleBlur = (event: React.FocusEvent<HTMLButtonElement>) => {
+    spaceKeyDownCancelled.current = true;
+
+    if (onBlur) {
+      onBlur(event);
+    }
+  };
+
+  const handleKeyDown = (event: React.KeyboardEvent<HTMLButtonElement>) => {
     if (onKeyDown) {
       onKeyDown(event);
     }
 
-    // Keyboard accessibility for non interactive elements
-    if (event.target === event.currentTarget && isNonNativeButton() && event.key === 'Enter' && !disabled) {
-      event.preventDefault();
+    if (event.key === ' ') {
+      const canActivate = isActivationTarget(event);
+      spaceKeyDownCancelled.current = !canActivate || event.defaultPrevented;
 
-      if (onClick) {
-        onClick(event as never);
+      if (canActivate && !event.defaultPrevented) {
+        event.preventDefault();
+      }
+
+      return;
+    }
+
+    if (event.key === 'Enter' && isActivationTarget(event) && !disabled && !event.defaultPrevented) {
+      activate(event);
+    }
+  };
+
+  const handleKeyUp = (event: React.KeyboardEvent<HTMLButtonElement>) => {
+    if (onKeyUp) {
+      onKeyUp(event);
+    }
+
+    if (event.key === ' ') {
+      const cancelled = spaceKeyDownCancelled.current || event.defaultPrevented;
+      spaceKeyDownCancelled.current = false;
+
+      if (isActivationTarget(event) && !disabled && !cancelled) {
+        activate(event);
       }
     }
   };
@@ -124,6 +168,8 @@ export const ButtonBase = (({ ref, ...inProps }: ButtonBaseProps) => {
       type={type}
       {...props}
       {...bind}
+      onBlur={handleBlur}
+      onKeyUp={handleKeyUp}
     >
       <Wrapper className="es-button-base__wrapper">{children}</Wrapper>
       <TouchRipple ref={touchRippleRef} />
