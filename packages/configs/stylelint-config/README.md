@@ -16,11 +16,20 @@ npx install-peerdeps --dev @esfront/stylelint-config
 
 ## Usage
 
-Create a `stylelint.config.js` file with the following contents:
+Create a `stylelint.config.mjs` file, or use `stylelint.config.js` in a project with `"type": "module"` set in
+`package.json`, with the following contents:
 
 ```js
 /** @type {import('stylelint').Config} */
 export default {
+  extends: ['@esfront/stylelint-config'],
+};
+```
+
+For CommonJS use `stylelint.config.cjs` file with the following contents:
+
+```js
+module.exports = {
   extends: ['@esfront/stylelint-config'],
 };
 ```
