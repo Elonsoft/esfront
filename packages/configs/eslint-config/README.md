@@ -16,7 +16,7 @@ npx install-peerdeps --dev @esfront/eslint-config
 
 ## Usage
 
-Create a `eslintrc.config.js` file with the following contents:
+Create an `eslint.config.js` file with the following contents:
 
 ```js
 import config from '@esfront/eslint-config';
