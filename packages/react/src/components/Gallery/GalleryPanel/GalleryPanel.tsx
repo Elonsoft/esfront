@@ -57,7 +57,7 @@ export const GalleryPanel = ({ ref: inRef, ...inProps }: GalleryPanelProps & Ref
         setRectBottom(null);
       }
     };
-  }, []);
+  }, [position]);
 
   useEffect(() => {
     setVisible(isHovered || isFocused);
