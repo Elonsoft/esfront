@@ -122,7 +122,7 @@ export const BottomSheet = ({ ref, ...inProps }: BottomSheetProps & RefAttribute
     }
   };
 
-  const onResize = (index?: number) => {
+  const onResize = (index = snapPointIndex) => {
     const { innerHeight, innerWidth } = window;
 
     const activeSnapPoints = snapPoints.filter((s) => {
@@ -152,7 +152,7 @@ export const BottomSheet = ({ ref, ...inProps }: BottomSheetProps & RefAttribute
       return true;
     });
 
-    setSnapPointIndex(Math.min(index || snapPointIndex, activeSnapPoints.length - 1));
+    setSnapPointIndex(Math.min(index, activeSnapPoints.length - 1));
     setActiveSnapPoints(activeSnapPoints);
   };
 
