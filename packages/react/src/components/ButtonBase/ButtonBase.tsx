@@ -100,7 +100,8 @@ export const ButtonBase = (({ ref, ...inProps }: ButtonBaseProps) => {
     bind,
   } = useTouchRipple({
     ...TouchRippleProps,
-    disabled: disabled || disableTouchRipple,
+    disabled,
+    disableTouchRipple,
     onClick,
     onContextMenu,
     onPointerCancel,
