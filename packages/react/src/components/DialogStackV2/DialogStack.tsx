@@ -25,7 +25,7 @@ export const DialogStack = () => {
         }
 
         return (
-          <Fragment key={dialog.id}>
+          <Fragment key={dialog.key}>
             {cloneElement(dialog.component, {
               open: dialog.open,
               BackdropProps: {
