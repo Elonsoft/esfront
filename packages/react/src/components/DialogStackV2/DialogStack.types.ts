@@ -6,6 +6,7 @@ export type DialogStackComponentInterface = Pick<DialogProps, 'open' | 'Backdrop
 
 export type DialogData = {
   id: number | string;
+  key: number;
   open: boolean;
   onExited: () => void;
   component: ReactElement<DialogStackComponentInterface>;

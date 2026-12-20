@@ -10,6 +10,7 @@ export class DialogStackState {
   private subscribers = new Set<() => void>();
   private resolvers = new Map<number | string, (data?: any) => void>();
   private dialogId = 1;
+  private dialogKey = 1;
 
   /**
    * Store contract for `useSyncExternalStore`. The callback takes no arguments,
@@ -49,9 +50,9 @@ export class DialogStackState {
   }
 
   public closeDialogById = (id: number | string, data?: any) => {
-    const index = this._dialogs.findIndex((e) => e.id === id);
+    const index = this._dialogs.findIndex((e) => e.id === id && e.open);
 
-    if (index === -1 || !this._dialogs[index].open) {
+    if (index === -1) {
       return;
     }
 
@@ -73,15 +74,18 @@ export class DialogStackState {
   public open: DialogStackValue['open'] = (dialog, params) => {
     const dialogId = params?.id ?? this.dialogId++;
 
-    if (this._dialogs.some((e) => e.id === dialogId)) {
-      // Duplicate ids collide on the render key and leave both dialogs
-      // impossible to close independently, so fail loudly instead of
-      // corrupting the stack.
+    if (this._dialogs.some((e) => e.id === dialogId && e.open)) {
       throw new Error(`DialogStack: a dialog with the id "${dialogId}" is already open.`);
     }
 
+    const dialogKey = this.dialogKey++;
+
     const close = (data?: any) => {
-      this.closeDialogById(dialogId, data);
+      const entry = this._dialogs.find((e) => e.key === dialogKey);
+
+      if (entry?.open) {
+        this.closeDialogById(dialogId, data);
+      }
     };
 
     // The executor runs synchronously, so the resolver is registered before the
@@ -91,14 +95,17 @@ export class DialogStackState {
     });
 
     const onExited = () => {
-      const newValue = this._dialogs.filter((e) => e.id !== dialogId);
+      const newValue = this._dialogs.filter((e) => e.key !== dialogKey);
 
       if (newValue.length !== this._dialogs.length) {
         this.setDialogs(newValue.length === 0 ? EMPTY_DIALOGS : newValue);
       }
     };
 
-    this.setDialogs([...this._dialogs, { id: dialogId, open: true, onExited, component: dialog({ close }) }]);
+    this.setDialogs([
+      ...this._dialogs,
+      { id: dialogId, key: dialogKey, open: true, onExited, component: dialog({ close }) },
+    ]);
 
     return { id: dialogId, close, afterClosed };
   };
