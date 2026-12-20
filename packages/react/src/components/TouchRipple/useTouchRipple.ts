@@ -65,6 +65,7 @@ const TOUCH_DELAY_MS = 150;
 export const useTouchRipple = ({
   center,
   disabled,
+  disableTouchRipple,
 
   pressGrowDuration = PRESS_GROW_MS,
   minimumPressDuration = MINIMUM_PRESS_MS,
@@ -74,6 +75,8 @@ export const useTouchRipple = ({
   const ref = useRef<HTMLSpanElement | null>(null);
 
   const [pressed, setPressed] = useState(false);
+
+  const rippleDisabled = disabled || disableTouchRipple;
 
   const initialSize = useRef(0);
   const rippleSize = useRef('');
@@ -91,7 +94,7 @@ export const useTouchRipple = ({
   };
 
   const shouldReactToEvent = (event: React.PointerEvent<HTMLElement>) => {
-    if (disabled || !event.isPrimary) {
+    if (rippleDisabled || !event.isPrimary) {
       return false;
     }
 
@@ -310,10 +313,14 @@ export const useTouchRipple = ({
   };
 
   const onClick = (event: React.MouseEvent<HTMLElement>) => {
-    rest.onClick?.(event);
-
     // Click is a MouseEvent in Firefox and Safari, so we cannot use `shouldReactToEvent`
     if (disabled) {
+      return;
+    }
+
+    rest.onClick?.(event);
+
+    if (rippleDisabled) {
       return;
     }
 
@@ -330,9 +337,13 @@ export const useTouchRipple = ({
   };
 
   const onContextMenu = (event: React.MouseEvent<HTMLElement>) => {
+    if (disabled) {
+      return;
+    }
+
     rest.onContextMenu?.(event);
 
-    if (disabled) {
+    if (rippleDisabled) {
       return;
     }
 
@@ -350,6 +361,10 @@ export const useTouchRipple = ({
 
   const onKeyDown = (event: React.KeyboardEvent<HTMLElement>) => {
     rest.onKeyDown?.(event);
+
+    if (rippleDisabled) {
+      return;
+    }
 
     if (event.key === ' ' || event.key === 'Enter') {
       shouldReactToKeyboard.current = true;

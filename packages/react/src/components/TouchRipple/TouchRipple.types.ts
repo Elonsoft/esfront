@@ -10,8 +10,10 @@ export interface TouchRippleProps {
 export interface TouchRippleParams {
   /** If true, the ripple starts from the center. */
   center?: boolean;
-  /** If true, the ripple is disabled. */
+  /** If true, the component is disabled. */
   disabled?: boolean;
+  /** If true, the touch ripple effect is disabled. */
+  disableTouchRipple?: boolean;
 
   /** The duration for the ripple animation, in milliseconds. */
   pressGrowDuration?: number;
