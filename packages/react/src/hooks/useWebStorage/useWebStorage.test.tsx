@@ -1,7 +1,7 @@
 import { hydrateRoot } from 'react-dom/client';
 import { renderToString } from 'react-dom/server';
 
-import { act, waitFor } from '@testing-library/react';
+import { act, renderHook, waitFor } from '@testing-library/react';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 
 import { useWebStorage } from './useWebStorage';
@@ -70,4 +70,32 @@ describe('useWebStorage', () => {
       container.remove();
     }
   );
+
+  it('updates and resets state when storage writes fail', () => {
+    vi.spyOn(window.localStorage, 'setItem').mockImplementation(() => {
+      throw new DOMException('Quota exceeded', 'QuotaExceededError');
+    });
+
+    vi.spyOn(window.localStorage, 'removeItem').mockImplementation(() => {
+      throw new DOMException('Quota exceeded', 'QuotaExceededError');
+    });
+
+    const { result, unmount } = renderHook(() => useWebStorage<string>('localStorage', KEY, 'initial', undefined));
+
+    expect(result.current[0]).toBe('initial');
+
+    act(() => {
+      result.current[1]('next');
+    });
+
+    expect(result.current[0]).toBe('next');
+
+    act(() => {
+      result.current[2]();
+    });
+
+    expect(result.current[0]).toBe('initial');
+
+    unmount();
+  });
 });

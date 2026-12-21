@@ -92,19 +92,28 @@ export const useWebStorage = <T = null>(
 
   const update = useCallback(
     (storageValue: T) => {
-      getStorage(storage).setItem(key, raw ? (storageValue as unknown as string) : serializer(storageValue));
+      try {
+        getStorage(storage).setItem(key, raw ? (storageValue as unknown as string) : serializer(storageValue));
+      } catch {
+        // Keep the in-memory value in sync when storage is unavailable or full.
+      }
+
       setState({ key, value: storageValue });
     },
     [storage, key, raw, serializer]
   );
 
   const remove = useCallback(() => {
-    const webStorage = getStorage(storage);
+    try {
+      const webStorage = getStorage(storage);
 
-    webStorage.removeItem(key);
+      webStorage.removeItem(key);
 
-    if (initialValue !== null && initialValue !== undefined && writeInitialValue) {
-      webStorage.setItem(key, raw ? (initialValue as unknown as string) : serializer(initialValue));
+      if (initialValue !== null && initialValue !== undefined && writeInitialValue) {
+        webStorage.setItem(key, raw ? (initialValue as unknown as string) : serializer(initialValue));
+      }
+    } catch {
+      // Keep the in-memory value in sync when storage is unavailable or full.
     }
 
     setState({ key, value: (initialValue ?? null) as unknown as T });
