@@ -6,8 +6,34 @@
 
 @use '../settings';
 
+@function -sorted-breakpoints() {
+  $result: ();
+
+  @each $name, $value in settings.$breakpoints {
+    $next: ();
+    $inserted: false;
+
+    @each $sorted-name, $sorted-value in $result {
+      @if not $inserted and $value < $sorted-value {
+        $next: map.set($next, $name, $value);
+        $inserted: true;
+      }
+
+      $next: map.set($next, $sorted-name, $sorted-value);
+    }
+
+    @if not $inserted {
+      $next: map.set($next, $name, $value);
+    }
+
+    $result: $next;
+  }
+
+  @return $result;
+}
+
 @function breakpoint-next($name) {
-  $breakpoint-names: map.keys(settings.$breakpoints);
+  $breakpoint-names: map.keys(-sorted-breakpoints());
   $n: list.index($breakpoint-names, $name);
 
   @if not $n {
@@ -22,7 +48,7 @@
 }
 
 @mixin adaptive-classes() {
-  @each $name, $value in settings.$breakpoints {
+  @each $name, $value in -sorted-breakpoints() {
     @if $value == 0 {
       @content ('');
     } @else {
