@@ -5,6 +5,7 @@
   - [Baseline](#baseline)
 - [Utilities](#utilities)
   - [Breakpoints](#breakpoints)
+  - [Colors](#colors)
   - [Display](#display)
   - [Flex](#flex)
   - [Spacing](#spacing)
@@ -72,7 +73,7 @@ body {
 
 ## Utilities
 
-The `utilities` layer generates display, flex, spacing, typography and scrollbar classes.
+The `utilities` layer generates color, display, flex, spacing, typography and scrollbar classes.
 
 Include it once from the root stylesheet, as shown in [Usage](#usage).
 
@@ -89,6 +90,19 @@ For JavaScript media queries, use `createBreakpoints` from
 `$breakpoints` when customizing the breakpoint scale.
 
 For example, `hidden sm:flex` hides an element on mobile and displays it as flex from 640px.
+
+### Colors
+
+Color classes set `color` to a theme custom property, never a hardcoded value, so they follow the active color scheme
+and runtime overrides.
+
+Alpha classes are generated from `settings.$alphas`. Solid classes use the `500` level. Names match the token names
+without the `--es-` prefix:
+
+- `mono-a-a{level}` and `mono-a-500` set `color` from `--es-mono-a-a{level}` and `--es-mono-a-500`.
+- `mono-b-a{level}` and `mono-b-500` set `color` from `--es-mono-b-a{level}` and `--es-mono-b-500`.
+
+Default alpha levels are defined in [settings](/packages/theme/lib/settings/_settings-default-alphas.scss).
 
 ### Display
 
@@ -151,7 +165,7 @@ Unlike the other groups, these classes are not breakpoint-prefixed.
 
 ### How overrides become classes
 
-The spacing, typography and breakpoint scales are configured through `settings.$overrides`. See the
+The spacing, typography, breakpoint and alpha scales are configured through `settings.$overrides`. See the
 [settings example](#settings-for-color-alphas-breakpoints-typography-and-utilities) for the full shape.
 
 #### `utilities`
