@@ -1,0 +1,28 @@
+/* stylelint-disable at-rule-empty-line-before */
+
+@use 'sass:map';
+
+@use '../settings';
+@use '../helpers/breakpoints';
+
+@mixin include() {
+  @include breakpoints.adaptive-classes() using ($prefix) {
+    @each $level in map.keys(settings.$alphas) {
+      .#{$prefix}mono-a-#{$level} {
+        color: var(--es-mono-a-#{$level});
+      }
+
+      .#{$prefix}mono-b-#{$level} {
+        color: var(--es-mono-b-#{$level});
+      }
+    }
+
+    .#{$prefix}mono-a-500 {
+      color: var(--es-mono-a-500);
+    }
+
+    .#{$prefix}mono-b-500 {
+      color: var(--es-mono-b-500);
+    }
+  }
+}
