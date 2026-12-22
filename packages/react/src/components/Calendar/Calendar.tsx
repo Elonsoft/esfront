@@ -106,11 +106,11 @@ export const Calendar = ({ ref, ...inProps }: CalendarProps & RefAttributes<HTML
     <div ref={ref} className={clsx('es-calendar', `es-calendar--rows--${rows}`, className)} style={style}>
       {prevDates.map((date) =>
         showPrevMonth ? (
-          <CalendarButton key={date} inactive {...getButtonProps(year, month - 1, date)}>
+          <CalendarButton key={`prev-${date}`} inactive {...getButtonProps(year, month - 1, date)}>
             {date}
           </CalendarButton>
         ) : (
-          <span key={date} />
+          <span key={`prev-${date}`} />
         )
       )}
       {dates.map((date) => (
@@ -120,11 +120,11 @@ export const Calendar = ({ ref, ...inProps }: CalendarProps & RefAttributes<HTML
       ))}
       {nextDates.map((date) =>
         showNextMonth ? (
-          <CalendarButton key={date} inactive {...getButtonProps(year, month + 1, date)}>
+          <CalendarButton key={`next-${date}`} inactive {...getButtonProps(year, month + 1, date)}>
             {date}
           </CalendarButton>
         ) : (
-          <span key={date} />
+          <span key={`next-${date}`} />
         )
       )}
     </div>
