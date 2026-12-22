@@ -101,6 +101,7 @@ export interface TooltipProps {
   leaveDelay?: number;
   /**
    * The number of milliseconds after the user stops touching an element before hiding the tooltip.
+   * Use `Infinity` to keep the tooltip open until it is closed explicitly.
    * @default 1500
    */
   leaveTouchDelay?: number;
