@@ -6,9 +6,13 @@ export class Timeout {
 
   currentId: ReturnType<typeof setTimeout> | null = null;
 
-  /** Executes `fn` after `delay`, clearing any previously scheduled call. */
+  /** Executes `fn` after `delay`, clearing any previously scheduled call. Non-finite delays never execute. */
   start(delay: number, fn: () => void) {
     this.clear();
+
+    if (!Number.isFinite(delay)) {
+      return;
+    }
 
     this.currentId = setTimeout(() => {
       this.currentId = null;

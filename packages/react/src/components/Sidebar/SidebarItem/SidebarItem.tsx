@@ -11,6 +11,7 @@ import { IconChevronLeftLineW200 } from '../../../icons';
 import { useDefaultProps } from '../../../theming';
 import { OverridableComponent } from '../../../types';
 import { Button } from '../../Button';
+import { ClickAwayListener } from '../../ClickAwayListener';
 import { Collapse } from '../../Collapse';
 import { Divider } from '../../Divider';
 import { ListItem, ListItemIcon, ListItemText } from '../../ListItem';
@@ -176,55 +177,70 @@ export const SidebarItem: OverridableComponent<SidebarItemTypeMap> = ({ ref: inR
         },
       }}
       title={
-        <OverlayScrollbars
-          className={clsx('es-sidebar-item__tooltip-title', !!children && 'es-sidebar-item__tooltip-title--children')}
+        <ClickAwayListener
+          onClickAway={(event) => {
+            if (!refItem.current?.contains(event.target as Node)) {
+              onTooltipClose();
+            }
+          }}
         >
-          <MenuList ref={refTooltip} disablePadding onKeyDown={onTooltipKeyDown} onMouseDown={onMouseDown}>
-            <MenuItem
-              className="es-sidebar-item__tooltip-item"
-              component={component}
-              disabled={!onClick}
-              size="100"
-              tabIndex={-1}
-              {...props}
-              selected={false}
-              onClick={(e: React.MouseEvent<HTMLLIElement>) => {
-                onClick?.(e);
-
-                if (closePopoverAfterClick) {
-                  onTooltipClose();
-                }
-              }}
+          <div>
+            <OverlayScrollbars
+              className={clsx(
+                'es-sidebar-item__tooltip-title',
+                !!children && 'es-sidebar-item__tooltip-title--children'
+              )}
             >
-              <span className="body100">{text}</span>
-            </MenuItem>
+              <MenuList ref={refTooltip} disablePadding onKeyDown={onTooltipKeyDown} onMouseDown={onMouseDown}>
+                <MenuItem
+                  className="es-sidebar-item__tooltip-item"
+                  component={component}
+                  disabled={!onClick}
+                  size="100"
+                  tabIndex={-1}
+                  {...props}
+                  selected={false}
+                  onClick={(e: React.MouseEvent<HTMLLIElement>) => {
+                    onClick?.(e);
 
-            {!!children && <Divider className="es-sidebar-item__tooltip-divider" component="li" role="presentation" />}
-            {!!children &&
-              React.Children.map(children, (child: any, idx: number) => {
-                const { text, inset, onClick, ...rest } = child.props;
+                    if (closePopoverAfterClick) {
+                      onTooltipClose();
+                    }
+                  }}
+                >
+                  <span className="body100">{text}</span>
+                </MenuItem>
 
-                return (
-                  <MenuItem
-                    key={idx}
-                    className="es-sidebar-item__tooltip-item"
-                    size="100"
-                    tabIndex={idx}
-                    {...rest}
-                    onClick={(e: React.MouseEvent<HTMLLIElement>) => {
-                      onClick?.(e);
+                {!!children && (
+                  <Divider className="es-sidebar-item__tooltip-divider" component="li" role="presentation" />
+                )}
+                {!!children &&
+                  React.Children.map(children, (child: any, idx: number) => {
+                    const { text, inset, onClick, ...rest } = child.props;
 
-                      if (closePopoverAfterClick) {
-                        onTooltipClose();
-                      }
-                    }}
-                  >
-                    <span className="body100">{text}</span>
-                  </MenuItem>
-                );
-              })}
-          </MenuList>
-        </OverlayScrollbars>
+                    return (
+                      <MenuItem
+                        key={idx}
+                        className="es-sidebar-item__tooltip-item"
+                        size="100"
+                        tabIndex={idx}
+                        {...rest}
+                        onClick={(e: React.MouseEvent<HTMLLIElement>) => {
+                          onClick?.(e);
+
+                          if (closePopoverAfterClick) {
+                            onTooltipClose();
+                          }
+                        }}
+                      >
+                        <span className="body100">{text}</span>
+                      </MenuItem>
+                    );
+                  })}
+              </MenuList>
+            </OverlayScrollbars>
+          </div>
+        </ClickAwayListener>
       }
       onClose={onTooltipClose}
       onOpen={onTooltipOpen}
