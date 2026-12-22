@@ -9,27 +9,56 @@ import { useLatest } from '../useLatest';
  * @param ...refs The refs of the elements.
  */
 export const useScrollSync = (...refs: Array<{ current?: HTMLElement | null }>) => {
-  const ignoreScroll = useRef(0);
+  const pendingScrolls = useRef(new Map<HTMLElement, number>());
+  const animationFrames = useRef(new Set<number>());
 
   const onScrollLatest = useLatest((event: Event) => {
-    if (ignoreScroll.current > 0) {
-      ignoreScroll.current -= 1;
-      return;
+    const target = event.target as HTMLElement;
+    const expectedScrollLeft = pendingScrolls.current.get(target);
+
+    if (expectedScrollLeft !== undefined) {
+      pendingScrolls.current.delete(target);
+
+      if (target.scrollLeft === expectedScrollLeft) {
+        return;
+      }
     }
 
-    ignoreScroll.current = refs.length - 1;
+    const targetScrollLeft = target.scrollLeft;
+    const syncedRefs = refs.filter((ref) => ref.current && ref.current !== target);
 
-    const syncedRefs = refs.filter((ref) => ref.current !== event.target);
-    const targetScrollLeft = (event.target as HTMLElement).scrollLeft;
+    const frame = requestAnimationFrame(() => {
+      animationFrames.current.delete(frame);
 
-    requestAnimationFrame(() => {
       syncedRefs.forEach((ref) => {
-        if (ref.current) {
-          ref.current.scrollLeft = targetScrollLeft;
+        const element = ref.current;
+
+        if (!element || element.scrollLeft === targetScrollLeft) {
+          return;
+        }
+
+        const previousScrollLeft = element.scrollLeft;
+        element.scrollLeft = targetScrollLeft;
+
+        if (element.scrollLeft !== previousScrollLeft) {
+          pendingScrolls.current.set(element, element.scrollLeft);
         }
       });
     });
+
+    animationFrames.current.add(frame);
   });
+
+  useLayoutEffect(() => {
+    return () => {
+      animationFrames.current.forEach((frame) => {
+        cancelAnimationFrame(frame);
+      });
+
+      animationFrames.current.clear();
+      pendingScrolls.current.clear();
+    };
+  }, []);
 
   useLayoutEffect(
     () => {
