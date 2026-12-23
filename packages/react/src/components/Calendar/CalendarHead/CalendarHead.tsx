@@ -24,7 +24,7 @@ export const CalendarHead = ({ ref, ...inProps }: CalendarHeadProps & RefAttribu
   });
 
   const days = useMemo(() => {
-    const names = getWeekDays!();
+    const names = [...getWeekDays!()];
 
     for (let i = 0; i < weekStart; i++) {
       names.push(names.shift() || '');
