@@ -152,11 +152,18 @@ export const BottomSheet = ({ ref, ...inProps }: BottomSheetProps & RefAttribute
       return true;
     });
 
-    setSnapPointIndex(Math.min(index, activeSnapPoints.length - 1));
-    setActiveSnapPoints(activeSnapPoints);
+    if (activeSnapPoints.length > 0) {
+      setSnapPointIndex(Math.min(index, activeSnapPoints.length - 1));
+      setActiveSnapPoints(activeSnapPoints);
+    }
   };
 
   useWindowEventListener('resize', () => onResize());
+
+  useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- snap points are filtered against live measurements after commit
+    onResize();
+  }, [snapPoints]);
 
   useResizeObserver(contentRef, () => {
     if (contentRef.current) {
