@@ -62,18 +62,22 @@ export const Chip = (({ ref, ...inProps }: ChipProps) => {
   const chipRef = useRef<HTMLDivElement | null>(null);
   const handleRef = useForkRef(chipRef, ref);
 
-  const disabledProp =
-    clickable && disabled ? (focusableWhenDisabled ? { 'aria-disabled': true } : { disabled: true }) : {};
+  const disabledProp = disabled
+    ? focusableWhenDisabled
+      ? { 'aria-disabled': true }
+      : clickable
+        ? { disabled: true }
+        : {}
+    : {};
 
   const onStopRipple = (e: React.MouseEvent | React.TouchEvent) => {
     e.stopPropagation();
   };
 
   const handleDeleteIconClick = (event: React.MouseEvent) => {
-    // Stop the event from bubbling up to the `Chip`
     event.stopPropagation();
 
-    if (onDelete) {
+    if (!disabled && onDelete) {
       onDelete();
     }
   };
@@ -99,7 +103,7 @@ export const Chip = (({ ref, ...inProps }: ChipProps) => {
   const handleKeyUp = (event: React.KeyboardEvent<HTMLDivElement>) => {
     // Ignore events from children of `Chip`.
     if (event.currentTarget === event.target) {
-      if (onDelete && isDeleteKeyboardEvent(event)) {
+      if (!disabled && onDelete && isDeleteKeyboardEvent(event)) {
         onDelete();
       } else if (event.key === 'Escape' && chipRef.current) {
         chipRef.current.blur();
@@ -139,8 +143,10 @@ export const Chip = (({ ref, ...inProps }: ChipProps) => {
             })
           ) : (
             <Button
+              aria-disabled={disabled || undefined}
               className="es-chip__delete-icon"
               component="div"
+              disabled={disabled}
               size="300"
               tabIndex={-1}
               onClick={handleDeleteIconClick}
@@ -186,7 +192,7 @@ export const Chip = (({ ref, ...inProps }: ChipProps) => {
       )}
       {...disabledProp}
       tabIndex={!focusableWhenDisabled && disabled ? -1 : tabIndex}
-      onClick={onClick}
+      onClick={disabled ? undefined : onClick}
       onKeyDown={handleKeyDown}
       onKeyUp={handleKeyUp}
       {...moreProps}
