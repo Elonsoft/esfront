@@ -75,6 +75,9 @@ export const ButtonBase = (({ ref, ...inProps }: ButtonBaseProps) => {
     return Component && Component !== 'button' && !(button.tagName === 'A' && (button as HTMLLinkElement).href);
   };
 
+  const ariaDisabled = props['aria-disabled'];
+  const isAriaDisabled = ariaDisabled === true || ariaDisabled === 'true';
+
   const handleKeyDown = (event: React.KeyboardEvent<HTMLButtonElement>) => {
     if (event.target === event.currentTarget && isNonNativeButton() && event.key === ' ') {
       event.preventDefault();
@@ -85,7 +88,14 @@ export const ButtonBase = (({ ref, ...inProps }: ButtonBaseProps) => {
     }
 
     // Keyboard accessibility for non interactive elements
-    if (event.target === event.currentTarget && isNonNativeButton() && event.key === 'Enter' && !disabled) {
+    if (
+      event.target === event.currentTarget &&
+      isNonNativeButton() &&
+      event.key === 'Enter' &&
+      !disabled &&
+      !isAriaDisabled &&
+      !event.defaultPrevented
+    ) {
       event.preventDefault();
 
       if (onClick) {
@@ -100,7 +110,7 @@ export const ButtonBase = (({ ref, ...inProps }: ButtonBaseProps) => {
     bind,
   } = useTouchRipple({
     ...TouchRippleProps,
-    disabled,
+    disabled: disabled || isAriaDisabled,
     disableTouchRipple,
     onClick,
     onContextMenu,
