@@ -1,6 +1,6 @@
 'use client';
 
-import { RefAttributes, useState } from 'react';
+import { RefAttributes, useEffect, useState } from 'react';
 
 import { ConfirmationDialogProps } from './ConfirmationDialog.types';
 
@@ -39,6 +39,7 @@ export const ConfirmationDialog = ({ ref, ...inProps }: ConfirmationDialogProps 
     close,
     fullWidth = true,
     maxWidth = '480px',
+    open,
     ...props
   } = useDefaultProps({
     props: inProps,
@@ -46,6 +47,13 @@ export const ConfirmationDialog = ({ ref, ...inProps }: ConfirmationDialogProps 
   });
 
   const [loading, setLoading] = useState(false);
+
+  useEffect(() => {
+    if (open) {
+      // eslint-disable-next-line react-hooks/set-state-in-effect -- keep the button disabled during exit
+      setLoading(false);
+    }
+  }, [open]);
 
   const onClose = () => {
     if (!loading) {
@@ -73,6 +81,7 @@ export const ConfirmationDialog = ({ ref, ...inProps }: ConfirmationDialogProps 
       className={clsx('es-confirmation-dialog', `es-confirmation-dialog--severity--${severity}`, className)}
       fullWidth={fullWidth}
       maxWidth={maxWidth}
+      open={open}
       onClose={onClose}
       {...props}
     >
