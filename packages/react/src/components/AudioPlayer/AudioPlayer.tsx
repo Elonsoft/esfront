@@ -275,7 +275,7 @@ export const AudioPlayer = ({ ref, ...inProps }: AudioPlayerProps & RefAttribute
       onSeeking();
     }
 
-    if (event.type === 'input') {
+    if (event.type === 'input' || event.type === 'keydown') {
       setCurrentChanging(value as number);
     } else {
       setCurrentChanging(duration * hover);
@@ -294,7 +294,7 @@ export const AudioPlayer = ({ ref, ...inProps }: AudioPlayerProps & RefAttribute
     }
 
     // eslint-disable-next-line react-hooks/immutability
-    audio.currentTime = event.type === 'change' ? (value as number) : currentChanging;
+    audio.currentTime = event.type === 'change' || event.type === 'keydown' ? (value as number) : currentChanging;
     setChanging(false);
     setCurrent(audio.currentTime);
     setCurrentVisible(true);
