@@ -8,10 +8,10 @@ assuming a class exists.
 
 ## Naming
 
-Color, display, flex, spacing and typography utilities are generated once per breakpoint in `settings.$breakpoints`. The
-breakpoint whose value is `0` produces the unprefixed class; every other produces a `{name}:` prefix wrapped in a
-min-width query — mobile-first, later breakpoints win. With the default breakpoints: `flex` always, `sm:flex` from
-640px, `lg:flex` from 1280px.
+Color, display, flex, spacing, text alignment and typography utilities are generated once per breakpoint in
+`settings.$breakpoints`. The breakpoint whose value is `0` produces the unprefixed class; every other produces a
+`{name}:` prefix wrapped in a min-width query — mobile-first, later breakpoints win. With the default breakpoints:
+`flex` always, `sm:flex` from 640px, `lg:flex` from 1280px.
 
 Scrollbar utilities are **not** prefixed — there is no `sm:scrollbar-thin-mono-a`.
 
@@ -61,6 +61,17 @@ Values are raw pixels, not a step scale: `pt-16` is `padding-top: 16px`. The lit
 | `gap-` `gap-x-` `gap-y-`            | `gap`, `column-gap`, `row-gap` | 2, 4, 6, 8, 12, 16, 20, 24, 32, 40                                |
 
 The three scales are configured separately, so `gap` has no `auto` or `0` by default.
+
+### Text alignment
+
+| Class               | `text-align` |
+| ------------------- | ------------ |
+| `text-align-left`   | `left`       |
+| `text-align-right`  | `right`      |
+| `text-align-center` | `center`     |
+
+Classes follow the breakpoint prefix convention, for example `text-align-left`, `sm:text-align-center` and
+`lg:text-align-right`.
 
 ### Typography
 

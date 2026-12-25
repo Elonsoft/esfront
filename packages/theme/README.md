@@ -9,6 +9,7 @@
   - [Display](#display)
   - [Flex](#flex)
   - [Spacing](#spacing)
+  - [Text alignment](#text-alignment)
   - [Typography](#typography)
   - [Scrollbars](#scrollbars)
   - [How overrides become classes](#how-overrides-become-classes)
@@ -73,7 +74,7 @@ body {
 
 ## Utilities
 
-The `utilities` layer generates color, display, flex, spacing, typography and scrollbar classes.
+The `utilities` layer generates color, display, flex, spacing, text alignment, typography and scrollbar classes.
 
 Include it once from the root stylesheet, as shown in [Usage](#usage).
 
@@ -134,6 +135,14 @@ The literal `auto` produces `auto` in the padding and margin classes.
 | `pt-` `pb-` `pl-` `pr-` `px-` `py-` | `padding`                      | `auto`, 0, 2, 4, 6, 8, 12, 16, 20, 24, 32, 40, 48, 56, 64, 72, 80 |
 | `mt-` `mb-` `ml-` `mr-` `mx-` `my-` | `margin`                       | `auto`, 0, 2, 4, 6, 8, 12, 16, 20, 24, 32, 40, 48, 56, 64, 72, 80 |
 | `gap-` `gap-x-` `gap-y-`            | `gap`, `column-gap`, `row-gap` | 2, 4, 6, 8, 12, 16, 20, 24, 32, 40                                |
+
+### Text alignment
+
+| Class               | `text-align` |
+| ------------------- | ------------ |
+| `text-align-left`   | `left`       |
+| `text-align-right`  | `right`      |
+| `text-align-center` | `center`     |
 
 ### Typography
 

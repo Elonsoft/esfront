@@ -3,6 +3,7 @@
 @use './flex';
 @use './scrollbars';
 @use './spacing';
+@use './text-align';
 @use './typography';
 
 @mixin include() {
@@ -11,5 +12,6 @@
   @include flex.include;
   @include scrollbars.include;
   @include spacing.include;
+  @include text-align.include;
   @include typography.include;
 }
