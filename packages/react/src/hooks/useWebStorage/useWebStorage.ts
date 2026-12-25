@@ -2,6 +2,8 @@
 
 import { useCallback, useEffect, useState } from 'react';
 
+import { useLatest } from '../useLatest';
+
 type WebStorageName = 'localStorage' | 'sessionStorage';
 
 interface WebStorageOptions<T> {
@@ -43,6 +45,8 @@ export const useWebStorage = <T = null>(
 ): [T, (storageValue: T) => void, () => void] => {
   const { raw = true, writeInitialValue, serializer = JSON.stringify, deserializer = JSON.parse } = options || {};
 
+  const initialValueRef = useLatest(initialValue);
+
   const [state, setState] = useState(() => ({ key, value: (initialValue ?? null) as unknown as T }));
 
   if (state.key !== key) {
@@ -53,7 +57,7 @@ export const useWebStorage = <T = null>(
 
   useEffect(() => {
     const sync = () => {
-      const nextValue = readStorageValue(storage, key, raw, deserializer, initialValue);
+      const nextValue = readStorageValue(storage, key, raw, deserializer, initialValueRef.current);
 
       // eslint-disable-next-line react-hooks/set-state-in-effect
       setState((prev) => (prev.key === key && Object.is(prev.value, nextValue) ? prev : { key, value: nextValue }));
@@ -72,7 +76,7 @@ export const useWebStorage = <T = null>(
     return () => {
       window.removeEventListener('storage', onStorage);
     };
-  }, [storage, key, raw, deserializer, initialValue]);
+  }, [storage, key, raw, deserializer, initialValueRef]);
 
   useEffect(() => {
     if (initialValue === null || initialValue === undefined || !writeInitialValue) {
