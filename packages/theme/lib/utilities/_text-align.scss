@@ -1,0 +1,17 @@
+@use '../helpers/breakpoints';
+
+@mixin include() {
+  @include breakpoints.adaptive-classes() using ($prefix) {
+    .#{$prefix}text-align-left {
+      text-align: left;
+    }
+
+    .#{$prefix}text-align-right {
+      text-align: right;
+    }
+
+    .#{$prefix}text-align-center {
+      text-align: center;
+    }
+  }
+}
