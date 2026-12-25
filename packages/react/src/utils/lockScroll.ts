@@ -16,6 +16,46 @@ const getPaddingRight = (element: Element) => {
   return parseFloat(ownerWindow(element).getComputedStyle(element).paddingRight) || 0;
 };
 
+interface ScrollLock {
+  count: number;
+  restore: () => void;
+}
+
+const scrollLocks = new WeakMap<HTMLElement, ScrollLock>();
+
+const createRelease = (target: HTMLElement, lock: ScrollLock) => {
+  let released = false;
+
+  return () => {
+    if (released) {
+      return;
+    }
+
+    released = true;
+    lock.count -= 1;
+
+    if (lock.count === 0) {
+      scrollLocks.delete(target);
+      lock.restore();
+    }
+  };
+};
+
+const getScrollContainer = (container: HTMLElement): HTMLElement => {
+  if (container.parentNode instanceof DocumentFragment) {
+    return ownerDocument(container).body;
+  }
+
+  // Support html overflow-y: auto for scroll stability between pages
+  // https://css-tricks.com/snippets/css/force-vertical-scrollbar/
+  const parent = container.parentElement;
+  const containerWindow = ownerWindow(container);
+
+  return parent?.nodeName === 'HTML' && containerWindow.getComputedStyle(parent).overflowY === 'scroll'
+    ? parent
+    : container;
+};
+
 /**
  * Prevents the container from scrolling and compensates the width of the scrollbar that disappears.
  *
@@ -25,6 +65,14 @@ const getPaddingRight = (element: Element) => {
  * @returns A function restoring the styles that have been changed.
  */
 export const lockScroll = (container: HTMLElement): (() => void) => {
+  const scrollContainer = getScrollContainer(container);
+  const existingLock = scrollLocks.get(scrollContainer);
+
+  if (existingLock) {
+    existingLock.count += 1;
+    return createRelease(scrollContainer, existingLock);
+  }
+
   const restoreStyle: Array<{ value: string; property: string; el: HTMLElement | SVGElement }> = [];
 
   if (isOverflowing(container)) {
@@ -53,22 +101,6 @@ export const lockScroll = (container: HTMLElement): (() => void) => {
     });
   }
 
-  let scrollContainer: HTMLElement;
-
-  if (container.parentNode instanceof DocumentFragment) {
-    scrollContainer = ownerDocument(container).body;
-  } else {
-    // Support html overflow-y: auto for scroll stability between pages
-    // https://css-tricks.com/snippets/css/force-vertical-scrollbar/
-    const parent = container.parentElement;
-    const containerWindow = ownerWindow(container);
-
-    scrollContainer =
-      parent?.nodeName === 'HTML' && containerWindow.getComputedStyle(parent).overflowY === 'scroll'
-        ? parent
-        : container;
-  }
-
   // Block the scroll even if no scrollbar is visible to account for mobile keyboard screen size shrink.
   restoreStyle.push(
     {
@@ -90,13 +122,20 @@ export const lockScroll = (container: HTMLElement): (() => void) => {
 
   scrollContainer.style.overflow = 'hidden';
 
-  return () => {
-    restoreStyle.forEach(({ value, el, property }) => {
-      if (value) {
-        el.style.setProperty(property, value);
-      } else {
-        el.style.removeProperty(property);
-      }
-    });
+  const lock: ScrollLock = {
+    count: 1,
+    restore: () => {
+      restoreStyle.forEach(({ value, el, property }) => {
+        if (value) {
+          el.style.setProperty(property, value);
+        } else {
+          el.style.removeProperty(property);
+        }
+      });
+    },
   };
+
+  scrollLocks.set(scrollContainer, lock);
+
+  return createRelease(scrollContainer, lock);
 };
