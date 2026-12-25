@@ -1,6 +1,6 @@
 'use client';
 
-import { RefAttributes, useImperativeHandle, useRef } from 'react';
+import { RefAttributes, useEffect, useImperativeHandle, useRef } from 'react';
 
 import { ImageZoomProps } from './ImageZoom.types';
 
@@ -57,6 +57,9 @@ export const ImageZoom = ({ ref: inRef, ...inProps }: ImageZoomProps & RefAttrib
   const transformRef = useRef<HTMLDivElement>(null);
 
   const timer = useRef<NodeJS.Timeout | null>(null);
+  const raf = useRef<number | null>(null);
+
+  const doubleTapResetTimer = useRef<NodeJS.Timeout | null>(null);
   const doubleTapped = useRef(false);
 
   const [style, api] = useSpring(() => ({
@@ -64,6 +67,23 @@ export const ImageZoom = ({ ref: inRef, ...inProps }: ImageZoomProps & RefAttrib
     y: 0,
     scale: 1,
   }));
+
+  useEffect(
+    () => () => {
+      if (timer.current) {
+        clearTimeout(timer.current);
+      }
+
+      if (doubleTapResetTimer.current) {
+        clearTimeout(doubleTapResetTimer.current);
+      }
+
+      if (raf.current !== null) {
+        cancelAnimationFrame(raf.current);
+      }
+    },
+    []
+  );
 
   const getBounds = (ratio = 1) => {
     if (ref.current && transformRef.current) {
@@ -126,7 +146,12 @@ export const ImageZoom = ({ ref: inRef, ...inProps }: ImageZoomProps & RefAttrib
 
             doubleTapped.current = true;
 
-            setTimeout(() => {
+            if (doubleTapResetTimer.current) {
+              clearTimeout(doubleTapResetTimer.current);
+            }
+
+            doubleTapResetTimer.current = setTimeout(() => {
+              doubleTapResetTimer.current = null;
               doubleTapped.current = false;
             });
 
@@ -180,8 +205,18 @@ export const ImageZoom = ({ ref: inRef, ...inProps }: ImageZoomProps & RefAttrib
           return;
         }
 
-        requestAnimationFrame(() => {
-          const rect = ref.current!.getBoundingClientRect();
+        if (raf.current !== null) {
+          cancelAnimationFrame(raf.current);
+        }
+
+        raf.current = requestAnimationFrame(() => {
+          raf.current = null;
+
+          if (!ref.current) {
+            return;
+          }
+
+          const rect = ref.current.getBoundingClientRect();
 
           const bounds = getBounds(magnifyScale / style.scale.get());
 
