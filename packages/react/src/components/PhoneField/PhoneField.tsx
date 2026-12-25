@@ -54,6 +54,29 @@ const getDefaultCountryDisplayName = (code: CountryCode) => {
   return regionNames.of(code);
 };
 
+const renderCountryOption = (
+  option: CountryCode,
+  {
+    getCountryFlag,
+    getCountryDisplayName,
+    metadata,
+  }: {
+    getCountryFlag: (code: CountryCode | null) => React.ReactNode;
+    getCountryDisplayName: (code: CountryCode) => string | undefined;
+    metadata: ReturnType<typeof usePhoneFieldContext>;
+  }
+) => {
+  return (
+    <div className="es-phone-field__item">
+      <div className="es-phone-field__item-primary">
+        {getCountryFlag(option)}
+        <div className="es-phone-field__country-display-name subtitle1">{getCountryDisplayName(option)}</div>
+      </div>
+      <div className="es-phone-field__country-calling-code caption">+{getCountryCallingCode(option, metadata)}</div>
+    </div>
+  );
+};
+
 /**
  * A text field for entering a phone number, with a country selector and per-country formatting.
  */
@@ -103,7 +126,7 @@ export const PhoneField = memo(function PhoneField({
   );
 
   const [value, setValue] = useControlled(
-    '+' + (country ? getCountryCallingCode(country, metadata) : ''),
+    `+${country ? getCountryCallingCode(country, metadata) : ''}`,
     inValue as string
   );
 
@@ -565,17 +588,7 @@ export const PhoneField = memo(function PhoneField({
           },
         }}
         anchorEl={ref.current}
-        getOptionLabel={(option) => (
-          <div className="es-phone-field__item">
-            <div className="es-phone-field__item-primary">
-              {getCountryFlag(option)}
-              <div className="es-phone-field__country-display-name subtitle1">{getCountryDisplayName(option)}</div>
-            </div>
-            <div className="es-phone-field__country-calling-code caption">
-              +{getCountryCallingCode(option, metadata)}
-            </div>
-          </div>
-        )}
+        getOptionLabel={(option) => renderCountryOption(option, { getCountryFlag, getCountryDisplayName, metadata })}
         getOptionValue={(option) => option}
         groupBy={(option) => {
           if (preferredCountries?.includes(option)) {

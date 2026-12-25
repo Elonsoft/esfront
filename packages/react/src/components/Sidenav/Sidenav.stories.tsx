@@ -229,7 +229,7 @@ export const Demo: Story = {
                                 <SidebarMenuItem
                                   key={idx}
                                   inset
-                                  text={(locale === 'en' ? 'Document' : 'Документ') + ' №' + idx}
+                                  text={`${locale === 'en' ? 'Document' : 'Документ'} №${idx}`}
                                   onClick={onProjectClick(() => console.info(`Project ${idx}`))}
                                 />
                               ))}
@@ -244,7 +244,7 @@ export const Demo: Story = {
                                 <SidebarMenuItem
                                   key={idx}
                                   inset
-                                  text={(locale === 'en' ? 'New project' : 'Новый проект') + ' №' + idx}
+                                  text={`${locale === 'en' ? 'New project' : 'Новый проект'} №${idx}`}
                                   onClick={onProjectClick(() => console.info(`Project ${idx}`))}
                                 />
                               ))}
@@ -257,7 +257,7 @@ export const Demo: Story = {
                               <SidebarMenuItem
                                 key={idx}
                                 icon={<IconAtLineW500 />}
-                                text={(locale === 'en' ? 'Current project' : 'Текущий проект') + ' №' + idx}
+                                text={`${locale === 'en' ? 'Current project' : 'Текущий проект'} №${idx}`}
                                 onClick={onProjectClick(() => console.info(`Current project ${idx}`))}
                               />
                             ))}
@@ -305,7 +305,7 @@ export const Demo: Story = {
                                 <SidebarMenuItem
                                   key={idx}
                                   inset
-                                  text={(locale === 'en' ? 'Saved report' : 'Сохраненный отчет') + ' №' + idx}
+                                  text={`${locale === 'en' ? 'Saved report' : 'Сохраненный отчет'} №${idx}`}
                                   onClick={onReportClick(() => console.info(`Saved report ${idx}`))}
                                 />
                               ))}
@@ -320,7 +320,7 @@ export const Demo: Story = {
                                 <SidebarMenuItem
                                   key={idx}
                                   inset
-                                  text={(locale === 'en' ? 'Scheduled report' : 'Запланированный отчет') + ' №' + idx}
+                                  text={`${locale === 'en' ? 'Scheduled report' : 'Запланированный отчет'} №${idx}`}
                                   onClick={onReportClick(() => console.info(`Report ${idx}`))}
                                 />
                               ))}
@@ -333,7 +333,7 @@ export const Demo: Story = {
                               <SidebarMenuItem
                                 key={idx}
                                 icon={<IconAtLineW500 />}
-                                text={(locale === 'en' ? 'Current report' : 'Текущий отчет') + ' №' + idx}
+                                text={`${locale === 'en' ? 'Current report' : 'Текущий отчет'} №${idx}`}
                                 onClick={onReportClick(() => console.info(`Current report ${idx}`))}
                               />
                             ))}

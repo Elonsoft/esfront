@@ -45,7 +45,7 @@ export const Calendar = ({ ref, ...inProps }: CalendarProps & RefAttributes<HTML
   const getButtonProps = (year: number, month: number, date: number) => {
     const current = new Date(year, month, date);
 
-    let position: CalendarButtonProps['position'] = undefined;
+    let position: CalendarButtonProps['position'];
     let selected = false;
     let hovered = false;
 

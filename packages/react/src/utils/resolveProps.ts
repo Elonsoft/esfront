@@ -8,7 +8,7 @@ export const resolveProps = <Props extends object>(defaultProps: Partial<Props>,
   const output = { ...props } as Record<string, unknown>;
 
   for (const key in defaultProps) {
-    if (!Object.prototype.hasOwnProperty.call(defaultProps, key)) {
+    if (!Object.hasOwn(defaultProps, key)) {
       continue;
     }
 
@@ -24,7 +24,7 @@ export const resolveProps = <Props extends object>(defaultProps: Partial<Props>,
         const merged: Record<string, object> = { ...slotProps };
 
         for (const slotKey in defaultSlotProps) {
-          if (Object.prototype.hasOwnProperty.call(defaultSlotProps, slotKey)) {
+          if (Object.hasOwn(defaultSlotProps, slotKey)) {
             merged[slotKey] = resolveProps(defaultSlotProps[slotKey], slotProps[slotKey] ?? {});
           }
         }

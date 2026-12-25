@@ -141,7 +141,7 @@ export const Demo: Story = {
                     key={i}
                     inset
                     selected={i === 2}
-                    text={(locale === 'en' ? 'Project' : 'Проект') + ' №' + i}
+                    text={`${locale === 'en' ? 'Project' : 'Проект'} №${i}`}
                     onClick={() => console.info(`Project ${i}`)}
                   />
                 ))}
@@ -156,7 +156,7 @@ export const Demo: Story = {
                   <SidebarItem
                     key={i}
                     inset
-                    text={(locale === 'en' ? 'File' : 'Файл') + ' №' + i}
+                    text={`${locale === 'en' ? 'File' : 'Файл'} №${i}`}
                     onClick={() => console.info(`File ${i}`)}
                   />
                 ))}

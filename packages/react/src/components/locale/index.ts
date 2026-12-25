@@ -161,7 +161,7 @@ export interface Localization {
       defaultProps: Pick<TableActionsProps, 'label'>;
     };
     ESTableCell: {
-      defaultProps: Pick<TableCellProps, 'labelResize' | 'labelEditAccept' | 'labelEditCancel'>;
+      defaultProps: Pick<TableCellProps, 'labelResize' | 'labelEdit' | 'labelEditAccept' | 'labelEditCancel'>;
     };
     ESMadeBy: {
       defaultProps: Pick<MadeByProps, 'text'>;
@@ -406,6 +406,7 @@ export const en: Localization = {
     ESTableCell: {
       defaultProps: {
         labelResize: 'Resize',
+        labelEdit: 'Edit',
         labelEditAccept: 'Accept',
         labelEditCancel: 'Cancel',
       },
@@ -655,6 +656,7 @@ export const ru: Localization = {
     ESTableCell: {
       defaultProps: {
         labelResize: 'Изменить ширину',
+        labelEdit: 'Редактировать',
         labelEditAccept: 'Принять',
         labelEditCancel: 'Отмена',
       },

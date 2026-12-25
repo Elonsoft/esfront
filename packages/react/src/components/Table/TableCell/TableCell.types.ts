@@ -85,6 +85,8 @@ export interface TableCellProps {
 
   /** Text for the resize button aria-label. */
   labelResize?: string;
+  /** Text for the edit button aria-label. */
+  labelEdit?: string;
   /** Text for the edit accept button aria-label. */
   labelEditAccept?: string;
   /** Text for the edit cancel button aria-label. */

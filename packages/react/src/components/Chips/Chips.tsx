@@ -59,7 +59,7 @@ export const Chips = ({ ref: inRef, ...inProps }: ChipsProps & RefAttributes<HTM
     chips.forEach((chip) => (chip as HTMLElement).style.removeProperty('display'));
 
     const containerWidth = ref.current.getBoundingClientRect().width;
-    const columnGap = parseInt(window.getComputedStyle(ref.current).columnGap);
+    const columnGap = parseInt(window.getComputedStyle(ref.current).columnGap, 10);
 
     const button = ref.current.querySelector('.es-chips__button') as HTMLButtonElement | null;
 
