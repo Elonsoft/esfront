@@ -17,3 +17,4 @@ export { resolveProps } from './resolveProps';
 export { setRef } from './setRef';
 export { Timeout } from './Timeout';
 export { visuallyHidden } from './visuallyHidden';
+export { WebStorage } from './WebStorage';
