@@ -114,21 +114,21 @@ export const useTouchRipple = ({
     return isTouch(event) || isPrimaryButton;
   };
 
-  const getNormalizedPointerEventCoords = (pointerEvent?: React.PointerEvent<HTMLElement>) => {
+  const getNormalizedPointerEventCoords = (element: HTMLElement, pointerEvent?: React.PointerEvent<HTMLElement>) => {
     if (!pointerEvent) {
       return { x: 0, y: 0 };
     }
 
     const { scrollX, scrollY } = window;
-    const { left, top } = ref.current!.getBoundingClientRect();
+    const { left, top } = element.getBoundingClientRect();
     const documentX = scrollX + left;
     const documentY = scrollY + top;
     const { pageX, pageY } = pointerEvent;
     return { x: pageX - documentX, y: pageY - documentY };
   };
 
-  const getTranslationCoordinates = (positionEvent?: React.PointerEvent<HTMLElement>) => {
-    const { height, width } = ref.current!.getBoundingClientRect();
+  const getTranslationCoordinates = (element: HTMLElement, positionEvent?: React.PointerEvent<HTMLElement>) => {
+    const { height, width } = element.getBoundingClientRect();
     // end in the center
     const endPoint = {
       x: (width - initialSize.current) / 2,
@@ -138,7 +138,7 @@ export const useTouchRipple = ({
     let startPoint;
 
     if (!!positionEvent && !center) {
-      startPoint = getNormalizedPointerEventCoords(positionEvent);
+      startPoint = getNormalizedPointerEventCoords(element, positionEvent);
     } else {
       startPoint = {
         x: width / 2,
@@ -174,16 +174,22 @@ export const useTouchRipple = ({
   };
 
   const startPressAnimation = (positionEvent?: React.PointerEvent<HTMLElement>) => {
+    const element = ref.current;
+
+    if (!element) {
+      return;
+    }
+
     shouldReactToKeyboard.current = false;
 
     setPressed(true);
     growAnimation.current?.cancel();
     determineRippleSize();
-    const { startPoint, endPoint } = getTranslationCoordinates(positionEvent);
+    const { startPoint, endPoint } = getTranslationCoordinates(element, positionEvent);
     const translateStart = `${startPoint.x}px, ${startPoint.y}px`;
     const translateEnd = `${endPoint.x}px, ${endPoint.y}px`;
 
-    growAnimation.current = ref.current!.animate(
+    growAnimation.current = element.animate(
       {
         top: [0, 0],
         left: [0, 0],
@@ -234,8 +240,14 @@ export const useTouchRipple = ({
   };
 
   const inBounds = (event: React.PointerEvent<HTMLElement>) => {
+    const element = ref.current;
+
+    if (!element) {
+      return false;
+    }
+
     const { pageX: x, pageY: y } = event;
-    const { top, left, bottom, right } = ref.current!.getBoundingClientRect();
+    const { top, left, bottom, right } = element.getBoundingClientRect();
     return x >= left && x <= right && y >= top && y <= bottom;
   };
 

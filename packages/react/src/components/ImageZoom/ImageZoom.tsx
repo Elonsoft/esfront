@@ -93,7 +93,13 @@ export const ImageZoom = ({ ref: inRef, ...inProps }: ImageZoomProps & RefAttrib
         }
 
         if (first) {
-          const { width, height, x, y } = transformRef.current!.getBoundingClientRect();
+          const transform = transformRef.current;
+
+          if (!transform) {
+            return;
+          }
+
+          const { width, height, x, y } = transform.getBoundingClientRect();
           const tx = ox - (x + width / 2);
           const ty = oy - (y + height / 2);
           memo = [style.x.get(), style.y.get(), tx, ty];
@@ -133,14 +139,18 @@ export const ImageZoom = ({ ref: inRef, ...inProps }: ImageZoomProps & RefAttrib
             const scale = style.scale.get();
 
             if (scale === 1) {
-              const rect = ref.current!.getBoundingClientRect();
-              const bounds = getBounds(doubleTapScale / scale);
+              const root = ref.current;
 
-              api.start({
-                x: clamp((rect.width / 2 - xy[0] + rect.left) * (doubleTapScale - 1), bounds.left, bounds.right),
-                y: clamp((rect.height / 2 - xy[1] + rect.top) * (doubleTapScale - 1), bounds.top, bounds.bottom),
-                scale: doubleTapScale,
-              });
+              if (root) {
+                const rect = root.getBoundingClientRect();
+                const bounds = getBounds(doubleTapScale / scale);
+
+                api.start({
+                  x: clamp((rect.width / 2 - xy[0] + rect.left) * (doubleTapScale - 1), bounds.left, bounds.right),
+                  y: clamp((rect.height / 2 - xy[1] + rect.top) * (doubleTapScale - 1), bounds.top, bounds.bottom),
+                  scale: doubleTapScale,
+                });
+              }
             } else {
               api.start({
                 x: 0,
@@ -181,7 +191,13 @@ export const ImageZoom = ({ ref: inRef, ...inProps }: ImageZoomProps & RefAttrib
         }
 
         requestAnimationFrame(() => {
-          const rect = ref.current!.getBoundingClientRect();
+          const root = ref.current;
+
+          if (!root) {
+            return;
+          }
+
+          const rect = root.getBoundingClientRect();
 
           const bounds = getBounds(magnifyScale / style.scale.get());
 
@@ -200,7 +216,13 @@ export const ImageZoom = ({ ref: inRef, ...inProps }: ImageZoomProps & RefAttrib
           return;
         }
 
-        const rect = ref.current!.getBoundingClientRect();
+        const root = ref.current;
+
+        if (!root) {
+          return;
+        }
+
+        const rect = root.getBoundingClientRect();
 
         const bounds = getBounds(magnifyScale / style.scale.get());
         const x = (rect.width / 2 - event.offsetX) * (magnifyScale - 1);
