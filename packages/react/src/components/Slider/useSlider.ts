@@ -410,7 +410,12 @@ export function useSlider(parameters: UseSliderParameters): UseSliderReturnValue
 
   const getFingerNewValue = ({ finger, move = false }: { finger: { x: number; y: number }; move?: boolean }) => {
     const { current: slider } = sliderRef;
-    const { width, height, bottom, left } = slider!.getBoundingClientRect();
+
+    if (!slider) {
+      return null;
+    }
+
+    const { width, height, bottom, left } = slider.getBoundingClientRect();
 
     const percent = axis === 'vertical' ? (bottom - finger.y) / height : (finger.x - left) / width;
 
@@ -467,7 +472,13 @@ export function useSlider(parameters: UseSliderParameters): UseSliderReturnValue
       return;
     }
 
-    const { newValue, activeIndex } = getFingerNewValue({ finger, move: true });
+    const fingerNewValue = getFingerNewValue({ finger, move: true });
+
+    if (!fingerNewValue) {
+      return;
+    }
+
+    const { newValue, activeIndex } = fingerNewValue;
 
     focusThumb({ sliderRef, activeIndex, setActive });
     setValueState(newValue);
@@ -489,7 +500,13 @@ export function useSlider(parameters: UseSliderParameters): UseSliderReturnValue
       return;
     }
 
-    const { newValue } = getFingerNewValue({ finger, move: true });
+    const fingerNewValue = getFingerNewValue({ finger, move: true });
+
+    if (!fingerNewValue) {
+      return;
+    }
+
+    const { newValue } = fingerNewValue;
 
     setActive(-1);
 
@@ -528,13 +545,18 @@ export function useSlider(parameters: UseSliderParameters): UseSliderReturnValue
     const finger = trackFinger(nativeEvent, touchId);
 
     if (finger !== false) {
-      const { newValue, activeIndex } = getFingerNewValue({ finger });
-      focusThumb({ sliderRef, activeIndex, setActive });
+      const fingerNewValue = getFingerNewValue({ finger });
 
-      setValueState(newValue);
+      if (fingerNewValue) {
+        const { newValue, activeIndex } = fingerNewValue;
 
-      if (handleChange && !areValuesEqual(newValue, valueDerived)) {
-        handleChange(nativeEvent, newValue, activeIndex);
+        focusThumb({ sliderRef, activeIndex, setActive });
+
+        setValueState(newValue);
+
+        if (handleChange && !areValuesEqual(newValue, valueDerived)) {
+          handleChange(nativeEvent, newValue, activeIndex);
+        }
       }
     }
 
@@ -555,10 +577,15 @@ export function useSlider(parameters: UseSliderParameters): UseSliderReturnValue
 
   useEffect(() => {
     const { current: slider } = sliderRef;
-    slider!.addEventListener('touchstart', handleTouchStart, { passive: doesSupportTouchActionNone() });
+
+    if (!slider) {
+      return;
+    }
+
+    slider.addEventListener('touchstart', handleTouchStart, { passive: doesSupportTouchActionNone() });
 
     return () => {
-      slider!.removeEventListener('touchstart', handleTouchStart);
+      slider.removeEventListener('touchstart', handleTouchStart);
 
       stopListening();
     };
@@ -588,13 +615,18 @@ export function useSlider(parameters: UseSliderParameters): UseSliderReturnValue
     const finger = trackFinger(event, touchId);
 
     if (finger !== false) {
-      const { newValue, activeIndex } = getFingerNewValue({ finger });
-      focusThumb({ sliderRef, activeIndex, setActive });
+      const fingerNewValue = getFingerNewValue({ finger });
 
-      setValueState(newValue);
+      if (fingerNewValue) {
+        const { newValue, activeIndex } = fingerNewValue;
 
-      if (handleChange && !areValuesEqual(newValue, valueDerived)) {
-        handleChange(event, newValue, activeIndex);
+        focusThumb({ sliderRef, activeIndex, setActive });
+
+        setValueState(newValue);
+
+        if (handleChange && !areValuesEqual(newValue, valueDerived)) {
+          handleChange(event, newValue, activeIndex);
+        }
       }
     }
 

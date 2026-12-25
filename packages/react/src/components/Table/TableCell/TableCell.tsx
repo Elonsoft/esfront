@@ -64,6 +64,7 @@ export const TableCell = memo(function TableCell({
     iconEditAccept = <IconCheckLineW400 container containerSize="20px" />,
     iconEditCancel = <IconCloseLineW350 container containerSize="20px" />,
     labelResize,
+    labelEdit,
     labelEditAccept,
     labelEditCancel,
   } = useDefaultProps({
@@ -223,7 +224,13 @@ export const TableCell = memo(function TableCell({
       onClick={onClick}
     >
       {editable && (
-        <button className="es-table-cell__edit-enter-link" tabIndex={editing ? -1 : 0} type="button" onFocus={onClick}>
+        <button
+          aria-label={labelEdit}
+          className="es-table-cell__edit-enter-link"
+          tabIndex={editing ? -1 : 0}
+          type="button"
+          onFocus={onClick}
+        >
           <span />
         </button>
       )}

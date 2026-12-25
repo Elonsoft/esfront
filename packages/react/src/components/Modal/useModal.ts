@@ -19,7 +19,7 @@ const getContainer = (container: UseModalParameters['container']) => {
 };
 
 const getHasTransition = (children: UseModalParameters['children']) => {
-  return children ? Object.prototype.hasOwnProperty.call(children.props, 'in') : false;
+  return children ? Object.hasOwn(children.props, 'in') : false;
 };
 
 const noop = () => {};

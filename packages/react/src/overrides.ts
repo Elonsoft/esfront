@@ -381,5 +381,3 @@ declare module './theming/DefaultPropsProvider/DefaultPropsProvider.types' {
     ESZoom: ZoomProps;
   }
 }
-
-export {};
