@@ -23,7 +23,7 @@ export const RibbonBadge: OverridableComponent<RibbonBadgeTypeMap> = ({ ref, ...
     name: 'ESRibbonBadge',
   });
 
-  const component = clickable ? ButtonBase : 'div';
+  const component = clickable ? 'button' : 'div';
 
   return (
     <ButtonBase

@@ -23,7 +23,7 @@ export const Badge: OverridableComponent<BadgeTypeMap> = ({ ref, ...inProps }: B
     name: 'ESBadge',
   });
 
-  const component = clickable ? ButtonBase : 'span';
+  const component = clickable ? 'button' : 'span';
 
   return (
     <ButtonBase
