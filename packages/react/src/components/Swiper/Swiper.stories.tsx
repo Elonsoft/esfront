@@ -167,18 +167,18 @@ export const Demo: Story = {
           />
         }
       >
-        <Image src="./swiper/1.png" />
-        <Image src="./swiper/2.png" width="320px" />
-        <Image src="./swiper/3.png" />
-        <Image src="./swiper/4.png" />
-        <Image src="./swiper/1.png" />
-        <Image src="./swiper/2.png" width="320px" />
-        <Image src="./swiper/3.png" />
-        <Image src="./swiper/4.png" />
-        <Image src="./swiper/1.png" />
-        <Image src="./swiper/2.png" />
-        <Image src="./swiper/3.png" />
-        <Image src="./swiper/4.png" />
+        <Image src="./swiper/1.webp" />
+        <Image src="./swiper/2.webp" width="320px" />
+        <Image src="./swiper/3.webp" />
+        <Image src="./swiper/4.webp" />
+        <Image src="./swiper/1.webp" />
+        <Image src="./swiper/2.webp" width="320px" />
+        <Image src="./swiper/3.webp" />
+        <Image src="./swiper/4.webp" />
+        <Image src="./swiper/1.webp" />
+        <Image src="./swiper/2.webp" />
+        <Image src="./swiper/3.webp" />
+        <Image src="./swiper/4.webp" />
       </Swiper>
     );
   },
@@ -207,18 +207,18 @@ export const Vertical: Story = {
             />
           }
         >
-          <Image src="./swiper/1.png" />
-          <Image src="./swiper/2.png" />
-          <Image src="./swiper/3.png" />
-          <Image src="./swiper/4.png" />
-          <Image src="./swiper/1.png" />
-          <Image src="./swiper/2.png" />
-          <Image src="./swiper/3.png" />
-          <Image src="./swiper/4.png" />
-          <Image src="./swiper/1.png" />
-          <Image src="./swiper/2.png" />
-          <Image src="./swiper/3.png" />
-          <Image src="./swiper/4.png" />
+          <Image src="./swiper/1.webp" />
+          <Image src="./swiper/2.webp" />
+          <Image src="./swiper/3.webp" />
+          <Image src="./swiper/4.webp" />
+          <Image src="./swiper/1.webp" />
+          <Image src="./swiper/2.webp" />
+          <Image src="./swiper/3.webp" />
+          <Image src="./swiper/4.webp" />
+          <Image src="./swiper/1.webp" />
+          <Image src="./swiper/2.webp" />
+          <Image src="./swiper/3.webp" />
+          <Image src="./swiper/4.webp" />
         </Swiper>
       </div>
     );
@@ -280,33 +280,33 @@ export const Customization: Story = {
 
     return (
       <Swiper {...args} buttonNext={<CustomizationButtonNext />} buttonPrev={<CustomizationButtonPrev />} gap={8}>
-        <Image src="./swiper/2-1.png" />
-        <Image src="./swiper/2-2.png" />
-        <Image src="./swiper/2-3.png" />
-        <Image src="./swiper/2-4.png" />
-        <Image src="./swiper/2-5.png" />
-        <Image src="./swiper/2-6.png" />
-        <Image src="./swiper/2-7.png" />
-        <Image src="./swiper/2-8.png" />
-        <Image src="./swiper/2-9.png" />
-        <Image src="./swiper/2-1.png" />
-        <Image src="./swiper/2-2.png" />
-        <Image src="./swiper/2-3.png" />
-        <Image src="./swiper/2-4.png" />
-        <Image src="./swiper/2-5.png" />
-        <Image src="./swiper/2-6.png" />
-        <Image src="./swiper/2-7.png" />
-        <Image src="./swiper/2-8.png" />
-        <Image src="./swiper/2-9.png" />
-        <Image src="./swiper/2-1.png" />
-        <Image src="./swiper/2-2.png" />
-        <Image src="./swiper/2-3.png" />
-        <Image src="./swiper/2-4.png" />
-        <Image src="./swiper/2-5.png" />
-        <Image src="./swiper/2-6.png" />
-        <Image src="./swiper/2-7.png" />
-        <Image src="./swiper/2-8.png" />
-        <Image src="./swiper/2-9.png" />
+        <Image src="./swiper/2-1.webp" />
+        <Image src="./swiper/2-2.webp" />
+        <Image src="./swiper/2-3.webp" />
+        <Image src="./swiper/2-4.webp" />
+        <Image src="./swiper/2-5.webp" />
+        <Image src="./swiper/2-6.webp" />
+        <Image src="./swiper/2-7.webp" />
+        <Image src="./swiper/2-8.webp" />
+        <Image src="./swiper/2-9.webp" />
+        <Image src="./swiper/2-1.webp" />
+        <Image src="./swiper/2-2.webp" />
+        <Image src="./swiper/2-3.webp" />
+        <Image src="./swiper/2-4.webp" />
+        <Image src="./swiper/2-5.webp" />
+        <Image src="./swiper/2-6.webp" />
+        <Image src="./swiper/2-7.webp" />
+        <Image src="./swiper/2-8.webp" />
+        <Image src="./swiper/2-9.webp" />
+        <Image src="./swiper/2-1.webp" />
+        <Image src="./swiper/2-2.webp" />
+        <Image src="./swiper/2-3.webp" />
+        <Image src="./swiper/2-4.webp" />
+        <Image src="./swiper/2-5.webp" />
+        <Image src="./swiper/2-6.webp" />
+        <Image src="./swiper/2-7.webp" />
+        <Image src="./swiper/2-8.webp" />
+        <Image src="./swiper/2-9.webp" />
       </Swiper>
     );
   },

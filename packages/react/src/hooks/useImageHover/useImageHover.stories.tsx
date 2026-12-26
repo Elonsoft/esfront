@@ -23,7 +23,7 @@ export default meta;
 
 type Story = StoryObj<Args>;
 
-const IMAGES = ['./swiper/1.png', './swiper/2.png', './swiper/3.png', './swiper/4.png'];
+const IMAGES = ['./swiper/1.webp', './swiper/2.webp', './swiper/3.webp', './swiper/4.webp'];
 
 export const Demo: Story = {
   render: function Render(args) {
