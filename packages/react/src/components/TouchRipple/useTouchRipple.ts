@@ -2,7 +2,7 @@
 
 // https://github.com/material-components/material-web/blob/main/ripple/internal/ripple.ts
 
-import { useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 
 import { TouchRippleParams } from './TouchRipple.types';
 
@@ -88,6 +88,26 @@ export const useTouchRipple = ({
   const rippleStartEvent = useRef<React.PointerEvent<HTMLElement> | undefined>(undefined);
 
   const growAnimation = useRef<Animation | null>(null);
+  const timers = useRef(new Set<ReturnType<typeof setTimeout>>());
+
+  const wait = (delay: number) =>
+    new Promise<void>((resolve) => {
+      const timer = setTimeout(() => {
+        timers.current.delete(timer);
+        resolve();
+      }, delay);
+
+      timers.current.add(timer);
+    });
+
+  useEffect(
+    () => () => {
+      timers.current.forEach((timer) => clearTimeout(timer));
+      timers.current.clear();
+      growAnimation.current?.cancel();
+    },
+    []
+  );
 
   const isTouch = ({ pointerType }: React.PointerEvent<HTMLElement>) => {
     return pointerType === 'touch';
@@ -174,6 +194,10 @@ export const useTouchRipple = ({
   };
 
   const startPressAnimation = (positionEvent?: React.PointerEvent<HTMLElement>) => {
+    if (!ref.current) {
+      return;
+    }
+
     shouldReactToKeyboard.current = false;
 
     setPressed(true);
@@ -220,11 +244,9 @@ export const useTouchRipple = ({
       return;
     }
 
-    await new Promise((resolve) => {
-      setTimeout(resolve, minimumPressDuration - pressAnimationPlayState);
-    });
+    await wait(minimumPressDuration - pressAnimationPlayState);
 
-    if (growAnimation.current !== animation) {
+    if (!ref.current || growAnimation.current !== animation) {
       // A new press animation was started. The old animation was canceled and
       // should not finish the pressed state.
       return;
@@ -267,11 +289,9 @@ export const useTouchRipple = ({
     // Wait for a hold after touch delay
     state.current = State.TOUCH_DELAY;
 
-    await new Promise((resolve) => {
-      setTimeout(resolve, TOUCH_DELAY_MS);
-    });
+    await wait(TOUCH_DELAY_MS);
 
-    if (state.current !== State.TOUCH_DELAY) {
+    if (!ref.current || state.current !== State.TOUCH_DELAY) {
       return;
     }
 
