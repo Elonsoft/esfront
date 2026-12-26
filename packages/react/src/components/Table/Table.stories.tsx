@@ -249,7 +249,7 @@ export const Demo: Story = {
 
                 <TableCell id={labelId}>
                   <TableItem
-                    avatar={<Avatar alt="John Sharp" src="./avatar/6.png" />}
+                    avatar={<Avatar alt="John Sharp" src="./avatar/6.webp" />}
                     primary={<TableText>{row.name}</TableText>}
                     secondary={<TableText>{row.city}</TableText>}
                   />

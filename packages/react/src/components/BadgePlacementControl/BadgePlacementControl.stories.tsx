@@ -55,7 +55,7 @@ export const Demo: Story = {
   render: (args) => {
     return (
       <BadgePlacementControl {...args}>
-        <Avatar outlined={false} src="./avatar/6.png" variant="square" />
+        <Avatar outlined={false} src="./avatar/6.webp" variant="square" />
       </BadgePlacementControl>
     );
   },
@@ -66,7 +66,7 @@ export const Circular: Story = {
   render: (args) => {
     return (
       <BadgePlacementControl {...args} overlap="circular">
-        <Avatar outlined={false} src="./avatar/6.png" variant="circle" />
+        <Avatar outlined={false} src="./avatar/6.webp" variant="circle" />
       </BadgePlacementControl>
     );
   },

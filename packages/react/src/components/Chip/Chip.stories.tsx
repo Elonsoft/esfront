@@ -57,14 +57,14 @@ export const Demo: Story = {
         {isChipDeleted || (
           <Chip
             component="button"
-            startIcon={<Avatar size={size} src="./avatar/6.png" variant="circle" />}
+            startIcon={<Avatar size={size} src="./avatar/6.webp" variant="circle" />}
             onDelete={() => setChipDeleted(true)}
             {...args}
           >
             {locale === 'ru' ? 'Петров Петр Петрович' : 'John Smith'}
           </Chip>
         )}
-        <Chip component="button" startIcon={<Avatar size={size} src="./avatar/6.png" variant="circle" />} {...args}>
+        <Chip component="button" startIcon={<Avatar size={size} src="./avatar/6.webp" variant="circle" />} {...args}>
           {locale === 'ru' ? 'Сергеев Сергей Сергеевич' : 'John Wick'}
         </Chip>
         <Chip

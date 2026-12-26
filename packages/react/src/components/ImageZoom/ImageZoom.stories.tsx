@@ -39,7 +39,7 @@ export const Demo: Story = {
           width: '100%',
         }}
       >
-        <img alt="" src="./image-zoom/1.jpg" />
+        <img alt="" src="./image-zoom/1.webp" />
       </ImageZoom>
     );
   },
@@ -76,7 +76,7 @@ export const ImperativeActions: Story = {
             width: '100%',
           }}
         >
-          <img alt="" src="./image-zoom/1.jpg" />
+          <img alt="" src="./image-zoom/1.webp" />
         </ImageZoom>
       </div>
     );

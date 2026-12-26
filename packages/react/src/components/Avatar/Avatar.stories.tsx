@@ -23,7 +23,7 @@ const meta: Meta<typeof Avatar> = {
     },
   },
   args: {
-    src: './avatar/6.png',
+    src: './avatar/6.webp',
     size: 40,
     variant: 'square',
     outlined: false,
