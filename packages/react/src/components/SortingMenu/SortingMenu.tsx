@@ -1,6 +1,6 @@
 'use client';
 
-import React, { memo, RefAttributes, useRef, useState } from 'react';
+import React, { memo, RefAttributes, useEffect, useRef, useState } from 'react';
 
 import { SortingMenuDirection, SortingMenuOptionMap, SortingMenuProps, SortingMenuValue } from './SortingMenu.types';
 
@@ -73,6 +73,11 @@ export const SortingMenu = memo(function SortingMenu({
   const isTouchScreen = useMediaQuery('(hover: none) and (pointer: coarse)');
   const isMacintosh = useIsMacintosh();
   const [isMultiple, setMultiple] = useState(props.multiple && values.length > 1);
+
+  useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    setMultiple(props.multiple && values.length > 1);
+  }, [props.multiple, values.length]);
 
   const paperRef = useRef<HTMLDivElement | null>(null);
   const menuListRef = useRef<HTMLUListElement | null>(null);
