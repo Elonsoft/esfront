@@ -8,12 +8,23 @@ import { DependencyList, EffectCallback, useEffect, useRef } from 'react';
  * @param deps If present, effect will only activate if the values in the list change.
  */
 export const useUpdateEffect = (effect: EffectCallback, deps?: DependencyList) => {
-  const isFirst = useRef(true);
+  const render = useRef(0);
+  const lastRender = useRef(0);
+
+  // The render counter changes on every real render but stays stable across StrictMode's effect remount.
+  /* eslint-disable react-hooks/refs */
+  render.current += 1;
+  /* eslint-enable react-hooks/refs */
 
   useEffect(() => {
-    if (isFirst.current) {
-      isFirst.current = false;
-    } else {
+    if (lastRender.current === render.current) {
+      return;
+    }
+
+    const isFirst = lastRender.current === 0;
+    lastRender.current = render.current;
+
+    if (!isFirst) {
       return effect();
     }
   }, deps);
