@@ -36,6 +36,7 @@ export const ConfirmationDialog = ({ ref, ...inProps }: ConfirmationDialogProps 
     labelEscapeKey,
     disabled = false,
     action,
+    onError,
     close,
     fullWidth = true,
     maxWidth = '480px',
@@ -61,17 +62,16 @@ export const ConfirmationDialog = ({ ref, ...inProps }: ConfirmationDialogProps 
     }
   };
 
-  const onConfirm = () => {
+  const onConfirm = async () => {
     setLoading(true);
 
-    action()
-      .then((data) => {
-        close(data);
-      })
-      .catch((error: unknown) => {
-        setLoading(false);
-        return Promise.reject(error);
-      });
+    try {
+      const data = await action();
+      close(data);
+    } catch (error) {
+      setLoading(false);
+      onError?.(error);
+    }
   };
 
   return (
