@@ -29,6 +29,9 @@ type Args = ComponentProps<typeof RadioGroup>;
 const meta: Meta<Args> = {
   tags: ['autodocs'],
   component: RadioGroup,
+  parameters: {
+    references: ['RadioGroup', 'useRadioGroup'],
+  },
 };
 
 export default meta;
