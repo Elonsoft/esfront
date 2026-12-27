@@ -22,7 +22,7 @@ export interface ConfirmationDialogProps extends Omit<DialogProps, 'before' | 'a
 
   /**
    * The operation to perform when the user confirms. The dialog shows a loading state until the returned promise
-   * settles, then closes with its value. A rejection keeps the dialog open and is rethrown.
+   * settles, then closes with its value. A failure keeps the dialog open and is passed to `onError`.
    */
   action: () => Promise<unknown>;
   /** Callback fired when the dialog requests to be closed, either with the value of `action` or without a value. */
@@ -52,4 +52,7 @@ export interface ConfirmationDialogProps extends Omit<DialogProps, 'before' | 'a
   labelClose?: string;
   /** Text for the escape key hint next to the close button. */
   labelEscapeKey?: string;
+
+  /** Callback fired when `action` throws or rejects. */
+  onError?: (error: unknown) => void;
 }
