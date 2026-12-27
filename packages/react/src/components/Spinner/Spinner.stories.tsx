@@ -11,14 +11,7 @@ const meta: Meta<typeof SpinnerDashRing> = {
   tags: ['autodocs'],
   component: SpinnerDashRing,
   parameters: {
-    references: [
-      'SpinnerDashRing',
-      'SpinnerFadingBars',
-      'SpinnerFadingDots',
-      'SpinnerFadingDoubleRing',
-      'SpinnerFadingRing',
-      'SpinnerRing',
-    ],
+    references: ['Spinner'],
   },
 };
 
