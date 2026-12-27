@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useState } from 'react';
 
+import { WebStorage } from '../../utils';
 import { useLatest } from '../useLatest';
 
 type WebStorageName = 'localStorage' | 'sessionStorage';
@@ -13,10 +14,6 @@ interface WebStorageOptions<T> {
   deserializer?: (value: string) => T;
 }
 
-const getStorage = (name: WebStorageName) => {
-  return name === 'localStorage' ? window.localStorage : window.sessionStorage;
-};
-
 const readStorageValue = <T>(
   storage: WebStorageName,
   key: string,
@@ -24,13 +21,13 @@ const readStorageValue = <T>(
   deserializer: (value: string) => T,
   initialValue: T | undefined
 ): T => {
+  const storageValue = new WebStorage(storage, key).getItem();
+
+  if (storageValue === null) {
+    return (initialValue ?? null) as unknown as T;
+  }
+
   try {
-    const storageValue = getStorage(storage).getItem(key);
-
-    if (storageValue === null) {
-      return (initialValue ?? null) as unknown as T;
-    }
-
     return raw ? (storageValue as unknown as T) : deserializer(storageValue);
   } catch {
     return (initialValue ?? null) as unknown as T;
@@ -84,10 +81,10 @@ export const useWebStorage = <T = null>(
     }
 
     try {
-      const webStorage = getStorage(storage);
+      const webStorage = new WebStorage(storage, key);
 
-      if (webStorage.getItem(key) === null) {
-        webStorage.setItem(key, raw ? (initialValue as unknown as string) : serializer(initialValue));
+      if (webStorage.getItem() === null) {
+        webStorage.setItem(raw ? (initialValue as unknown as string) : serializer(initialValue));
       }
     } catch {
       // The storage is not accessible, nothing to write.
@@ -97,7 +94,7 @@ export const useWebStorage = <T = null>(
   const update = useCallback(
     (storageValue: T) => {
       try {
-        getStorage(storage).setItem(key, raw ? (storageValue as unknown as string) : serializer(storageValue));
+        new WebStorage(storage, key).setItem(raw ? (storageValue as unknown as string) : serializer(storageValue));
       } catch {
         // Keep the in-memory value in sync when storage is unavailable or full.
       }
@@ -109,12 +106,12 @@ export const useWebStorage = <T = null>(
 
   const remove = useCallback(() => {
     try {
-      const webStorage = getStorage(storage);
+      const webStorage = new WebStorage(storage, key);
 
-      webStorage.removeItem(key);
+      webStorage.removeItem();
 
       if (initialValue !== null && initialValue !== undefined && writeInitialValue) {
-        webStorage.setItem(key, raw ? (initialValue as unknown as string) : serializer(initialValue));
+        webStorage.setItem(raw ? (initialValue as unknown as string) : serializer(initialValue));
       }
     } catch {
       // Keep the in-memory value in sync when storage is unavailable or full.
