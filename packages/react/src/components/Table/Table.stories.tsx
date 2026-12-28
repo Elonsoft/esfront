@@ -104,6 +104,8 @@ const meta: Meta<Args> = {
       'TableRow',
       'TableScrollbar',
       'TableText',
+      'useTableResize',
+      'useTableSelection',
     ],
   },
   argTypes: {
