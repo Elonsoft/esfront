@@ -15,7 +15,7 @@ export const DialogStack = () => {
     dialogStackState.getServerSnapshot
   );
 
-  const openCount = dialogs.filter((dialog) => dialog.open).length;
+  const lastOpenIndex = dialogs.reduce((lastOpenIndex, dialog, index) => (dialog.open ? index : lastOpenIndex), -1);
 
   return (
     <>
@@ -31,7 +31,7 @@ export const DialogStack = () => {
               BackdropProps: {
                 ...dialog.component.props.BackdropProps,
                 style: {
-                  opacity: index < openCount - 1 ? '0' : '',
+                  opacity: index < lastOpenIndex ? '0' : '',
                   ...dialog.component.props.BackdropProps?.style,
                 },
               },
