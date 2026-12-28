@@ -47,7 +47,7 @@ export const useTableSelection = <T extends object, K extends keyof T>(
           newSelected = newSelected.concat(data.map((row) => row[options.key]));
         }
 
-        setSelected(newSelected);
+        setSelected(Array.from(new Set(newSelected)));
       }
     },
     [data, selected, isAllSelected, options.key]
