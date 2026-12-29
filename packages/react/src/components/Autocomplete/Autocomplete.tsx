@@ -104,7 +104,7 @@ export const Autocomplete = <T,>({ ref: inRef, ...inProps }: AutocompleteProps<T
     }
 
     return valueArray.map((v) => getOptionLabel(v)).join(', ');
-  }, [props.value, valueArray]);
+  }, [props.value, props.multiple, props.getDisplayValue, valueArray, getOptionLabel]);
 
   // The value lives in the menu rather than in a text input, so the filled state is reported by hand.
   useEffect(() => {
