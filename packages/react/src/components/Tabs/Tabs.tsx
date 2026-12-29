@@ -121,7 +121,7 @@ const moveFocus = (
   traversalFunction: (list: HTMLDivElement, item: HTMLElement) => HTMLElement | null
 ) => {
   let wrappedOnce = false;
-  let nextFocus = currentFocus && traversalFunction(list, currentFocus);
+  let nextFocus = traversalFunction(list, currentFocus ?? list);
 
   while (nextFocus) {
     // Prevent infinite loop.
@@ -133,7 +133,7 @@ const moveFocus = (
       wrappedOnce = true;
     }
 
-    const nextFocusDisabled = nextFocus.getAttribute('aria-disabled') === 'true';
+    const nextFocusDisabled = nextFocus.matches(':disabled, [aria-disabled="true"]');
 
     if (!nextFocus.hasAttribute('tabindex') || nextFocusDisabled) {
       // Move to the next element.

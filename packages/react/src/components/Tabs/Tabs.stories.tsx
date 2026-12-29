@@ -148,3 +148,21 @@ export const Demo: Story = {
     );
   },
 };
+
+export const DisabledEdges: Story = {
+  args: {
+    selectionFollowsFocus: true,
+  },
+  render: function Render(args, context) {
+    const [value, setValue] = useState(2);
+    const labels = context.globals.locale === 'ru' ? tabsData.ru : tabsData.en;
+
+    return (
+      <Tabs {...args} value={value} onChange={(_, next) => setValue(next)}>
+        {labels.slice(0, 5).map((label, index) => (
+          <Tab key={label} disabled={index === 0 || index === 4} label={label} />
+        ))}
+      </Tabs>
+    );
+  },
+};
