@@ -1,0 +1,47 @@
+import { TableInterface } from '~storybook/components/TableInterface';
+
+```js
+import { ClickAwayListener } from '@esfront/react';
+```
+
+## Component name
+
+The name `ESClickAwayListener` can be used when providing default props.
+
+## Usage
+
+`ClickAwayListener` clones its single child and passes it a forked `ref` and event handlers.
+
+The child has to accept a ref and spread the props it receives.
+
+```tsx
+import { useState } from 'react';
+import { Button, ClickAwayListener } from '@esfront/react';
+
+export function Example() {
+  const [open, setOpen] = useState(false);
+
+  return (
+    <ClickAwayListener onClickAway={() => setOpen(false)}>
+      <div>
+        <Button onClick={() => setOpen((value) => !value)}>Toggle</Button>
+        {open && <p>Click outside to close.</p>}
+      </div>
+    </ClickAwayListener>
+  );
+}
+```
+
+The listener is attached to both the document and the child React tree.
+
+Clicks inside portaled content rendered below the child count as inside clicks while `disableReactTree` is `false`.
+
+Set `disableReactTree` to `true` to ignore the React tree and check only the DOM tree.
+
+Use `mouseEvent` and `touchEvent` to change the listened event prop names.
+
+Set either of them to `false` to disable that listener.
+
+## Props
+
+<TableInterface name="ClickAwayListenerProps" variant="props" />

@@ -1,0 +1,62 @@
+```js
+import { OverlayScrollbars } from '@esfront/react';
+```
+
+## Usage
+
+`OverlayScrollbars` renders an `OverlayScrollbarsComponent` from `overlayscrollbars-react`.
+
+It applies the library theme to the scrollbars.
+
+```tsx
+import { OverlayScrollbars } from '@esfront/react';
+
+export function Example() {
+  return (
+    <OverlayScrollbars color="mono-a" style={{ width: 240, height: 160 }}>
+      <div style={{ height: 480 }}>Scrollable content</div>
+    </OverlayScrollbars>
+  );
+}
+```
+
+## Colors
+
+The `color` prop selects the scrollbar handle colors:
+
+- `mono-a` (default): neutral color matching the `mono-a` palette.
+- `mono-b`: neutral color matching the `mono-b` palette.
+- `white`: white scrollbar handle.
+- `black`: black scrollbar handle.
+
+## Options
+
+Every `OverlayScrollbarsComponentProps` prop is forwarded to `OverlayScrollbarsComponent`.
+
+This includes `options`, `events`, `defer`, `className`, `style`, and regular element attributes.
+
+The `options` prop is merged over the defaults exported as `OVERLAY_SCROLLBARS_OPTIONS`:
+
+- `showNativeOverlaidScrollbars` is always `true`.
+- `scrollbars.autoHide` defaults to `'leave'` and `scrollbars.autoHideDelay` to `0`.
+- Fields provided in `options` override the defaults.
+- Fields in `options.scrollbars` override the default scrollbars options.
+
+`OVERLAY_SCROLLBARS_OPTIONS` can also be used directly with `useOverlayScrollbars`.
+
+It is useful when working with a manually managed DOM element.
+
+## Deprecated scrollbars
+
+The overlay scrollbar mixins and utility classes in `@esfront/theme` are deprecated.
+
+The `scrollbar-overlay-*` mixins and `.scrollbar-overlay-*` classes are replaced by `OverlayScrollbars`.
+
+Use the matching `color` value instead of switching between those classes.
+
+## Props
+
+- `color`: `'mono-a'` (default), `'mono-b'`, `'white'`, or `'black'`. Sets the color of the scrollbar handle.
+- `ref`: forwards a `Ref<OverlayScrollbarsComponentRef>` to the underlying `overlayscrollbars-react` component.
+
+All other props are forwarded to `OverlayScrollbarsComponent` from `overlayscrollbars-react`.
