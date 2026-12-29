@@ -1,0 +1,42 @@
+import { TableInterface } from '~storybook/components/TableInterface';
+
+```js
+import { TooltipEllipsis } from '@esfront/react';
+```
+
+## Usage
+
+`TooltipEllipsis` enables a `Tooltip` only when the content of its child overflows with an ellipsis.
+
+The `children` prop is a render function that receives two refs:
+
+- `ref`: attach it to the outer element that is clipped with an ellipsis or constrains the available width.
+- `childrenRef`: attach it to an inner text element when the overflow is measured on a nested node.
+
+The tooltip is enabled when either of the observed elements overflows horizontally or vertically.
+
+```tsx
+import { RefObject } from 'react';
+import { TooltipEllipsis } from '@esfront/react';
+
+export function Example() {
+  return (
+    <TooltipEllipsis title="A long title that does not fit">
+      {({ ref, childrenRef }) => (
+        <div
+          ref={ref as RefObject<HTMLDivElement | null>}
+          style={{ width: 120, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}
+        >
+          <span ref={childrenRef as RefObject<HTMLSpanElement | null>}>A long title that does not fit</span>
+        </div>
+      )}
+    </TooltipEllipsis>
+  );
+}
+```
+
+The component accepts all `Tooltip` props except `children`, which is replaced by the render function.
+
+## Props
+
+<TableInterface name="TooltipEllipsisProps" variant="props" />

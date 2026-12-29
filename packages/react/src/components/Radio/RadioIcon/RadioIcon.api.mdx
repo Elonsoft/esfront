@@ -1,0 +1,27 @@
+import { TableInterface } from '~storybook/components/TableInterface';
+
+```js
+import { RadioIcon } from '@esfront/react';
+```
+
+## Component name
+
+The name `ESRadioIcon` can be used when providing default props.
+
+## Usage
+
+`RadioIcon` renders the default radio indicator used by `Radio`.
+
+Pass it to the `icon` or `checkedIcon` props to build custom radio icons.
+
+```tsx
+import { Radio, RadioIcon } from '@esfront/react';
+
+export function Example() {
+  return <Radio icon={<RadioIcon />} checkedIcon={<RadioIcon className="custom-radio-icon" />} />;
+}
+```
+
+## Props
+
+<TableInterface name="RadioIconProps" variant="props" />

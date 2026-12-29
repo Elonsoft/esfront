@@ -10,7 +10,7 @@ const meta: Meta<Args> = {
   tags: ['autodocs'],
   component: Radio,
   parameters: {
-    references: ['Radio'],
+    references: ['Radio', 'RadioIcon'],
   },
   argTypes: {
     checkedIcon: {
