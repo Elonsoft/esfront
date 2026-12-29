@@ -18,7 +18,7 @@ import type { EventListeners as OverlayScrollbarsEventListeners } from 'overlays
 
 import clsx from 'clsx';
 
-import { useForkRef, useIntersectionObserver, useRefState, useScrollLock } from '../../hooks';
+import { useEvent, useForkRef, useIntersectionObserver, useRefState, useScrollLock } from '../../hooks';
 import { IconCloseLineW350, IconMagnify2LineW400 } from '../../icons';
 import { useDefaultProps } from '../../theming';
 import { Button } from '../Button';
@@ -132,7 +132,7 @@ export const AutocompleteMenu = (({ ref, ...inProps }: AutocompleteMenuProps<any
       acc[getOptionValue(v)] = true;
       return acc;
     }, {});
-  }, [valueArray]);
+  }, [valueArray, getOptionValue]);
 
   useIntersectionObserver(sentinelRef, (entries) => {
     if (onLoadMore && entries[0].isIntersecting) {
@@ -140,24 +140,21 @@ export const AutocompleteMenu = (({ ref, ...inProps }: AutocompleteMenuProps<any
     }
   });
 
-  const onMenuItemClick = useCallback(
-    (option: any) => () => {
-      if (props.onChange) {
-        if (props.multiple) {
-          const index = props.value.findIndex((v) => getOptionValue(v) === getOptionValue(option));
+  const onMenuItemClick = useEvent((option: any) => {
+    if (props.onChange) {
+      if (props.multiple) {
+        const index = props.value.findIndex((v) => getOptionValue(v) === getOptionValue(option));
 
-          if (index === -1) {
-            props.onChange(props.value.concat(option));
-          } else {
-            props.onChange(props.value.filter((_, i) => i !== index));
-          }
+        if (index === -1) {
+          props.onChange(props.value.concat(option));
         } else {
-          props.onChange(option);
+          props.onChange(props.value.filter((_, i) => i !== index));
         }
+      } else {
+        props.onChange(option);
       }
-    },
-    [props.multiple, props.value, props.onChange]
-  );
+    }
+  });
 
   const onMenuKeyDown = (e: KeyboardEvent<HTMLDivElement>) => {
     if (e.key === 'Escape' && open && !disableEscapeKeyDown) {
@@ -250,7 +247,7 @@ export const AutocompleteMenu = (({ ref, ...inProps }: AutocompleteMenuProps<any
           disabled={disabled}
           selected={selected}
           tabIndex={!disabled && tabIndex ? 0 : -1}
-          onClick={disabled ? undefined : onMenuItemClick(option)}
+          onClick={disabled ? undefined : () => onMenuItemClick(option)}
         >
           {!!props.multiple && (
             <Checkbox
