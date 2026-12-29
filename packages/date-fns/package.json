@@ -30,7 +30,7 @@
   "homepage": "https://github.com/Elonsoft/esfront#readme",
   "devDependencies": {
     "date-fns": "^4.1.0",
-    "rimraf": "^3.0.2",
+    "rimraf": "^6.1.6",
     "rollup": "^4.70.0",
     "rollup-plugin-peer-deps-external": "^2.2.4",
     "rollup-plugin-typescript2": "^0.37.0"
