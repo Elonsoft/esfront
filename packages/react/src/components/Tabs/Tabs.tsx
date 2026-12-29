@@ -91,7 +91,7 @@ const ScrollbarSize = ({
   );
 };
 
-const nextItem = (list: HTMLDivElement, item: HTMLElement) => {
+const nextItem = (list: HTMLDivElement, item: HTMLElement | null) => {
   if (list === item) {
     return list.firstChild as HTMLElement;
   }
@@ -103,7 +103,7 @@ const nextItem = (list: HTMLDivElement, item: HTMLElement) => {
   return list.firstChild as HTMLElement;
 };
 
-const previousItem = (list: HTMLDivElement, item: HTMLElement) => {
+const previousItem = (list: HTMLDivElement, item: HTMLElement | null) => {
   if (list === item) {
     return list.lastChild as HTMLElement;
   }
@@ -118,10 +118,10 @@ const previousItem = (list: HTMLDivElement, item: HTMLElement) => {
 const moveFocus = (
   list: HTMLDivElement,
   currentFocus: HTMLElement | null,
-  traversalFunction: (list: HTMLDivElement, item: HTMLElement) => HTMLElement | null
+  traversalFunction: (list: HTMLDivElement, item: HTMLElement | null) => HTMLElement | null
 ) => {
   let wrappedOnce = false;
-  let nextFocus = currentFocus && traversalFunction(list, currentFocus);
+  let nextFocus = traversalFunction(list, currentFocus);
 
   while (nextFocus) {
     // Prevent infinite loop.
