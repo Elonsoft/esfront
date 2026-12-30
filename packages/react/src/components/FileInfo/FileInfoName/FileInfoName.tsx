@@ -27,16 +27,10 @@ export const FileInfoName = ({ ref, ...inProps }: FileInfoNameProps & RefAttribu
   });
 
   return (
-    <div ref={ref} className={clsx(className, 'es-file-info-name')}>
+    <div ref={ref} className={clsx(className, 'es-file-info-name')} style={style}>
       {children}
       {!!onDelete && (
-        <Button
-          aria-label={labelDelete}
-          className="es-file-info-name__button"
-          size="300"
-          style={style}
-          onClick={onDelete}
-        >
+        <Button aria-label={labelDelete} className="es-file-info-name__button" size="300" onClick={onDelete}>
           {iconDelete}
         </Button>
       )}
