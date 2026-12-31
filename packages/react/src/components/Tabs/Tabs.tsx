@@ -227,6 +227,8 @@ export const Tabs = ({ ref, ...inProps }: TabsProps & RefAttributes<HTMLDivEleme
   const rootRef = useRef<HTMLDivElement>(null);
   const tabsRef = useRef<HTMLDivElement>(null);
   const tabListRef = useRef<HTMLDivElement>(null);
+  const scrollAnimationRef = useRef<(() => void) | null>(null);
+  const scrollTargetRef = useRef<number | null>(null);
   const handleRootRef = useForkRef(rootRef, ref);
 
   const getTabsMeta = () => {
@@ -354,10 +356,24 @@ export const Tabs = ({ ref, ...inProps }: TabsProps & RefAttributes<HTMLDivEleme
   });
 
   const scroll = (scrollValue: number, { animation = true }: { animation?: unknown | boolean } = {}) => {
+    scrollAnimationRef.current?.();
+    scrollAnimationRef.current = null;
+    scrollTargetRef.current = null;
+
     if (animation && tabsRef.current) {
-      animate(scrollStart, tabsRef.current, scrollValue, {
-        duration: 300,
-      });
+      const element = tabsRef.current;
+
+      if (element[scrollStart] !== scrollValue) {
+        scrollTargetRef.current = scrollValue;
+
+        scrollAnimationRef.current = animate(scrollStart, element, scrollValue, {
+          duration: 300,
+          onComplete: () => {
+            scrollAnimationRef.current = null;
+            scrollTargetRef.current = null;
+          },
+        });
+      }
     } else if (tabsRef.current) {
       tabsRef.current[scrollStart] = scrollValue;
     }
@@ -365,9 +381,7 @@ export const Tabs = ({ ref, ...inProps }: TabsProps & RefAttributes<HTMLDivEleme
 
   const moveTabsScroll = (delta: number) => {
     if (tabsRef.current) {
-      let scrollValue = tabsRef.current[scrollStart];
-
-      scrollValue += delta;
+      const scrollValue = (scrollTargetRef.current ?? tabsRef.current[scrollStart]) + delta;
 
       scroll(scrollValue);
     }
@@ -618,6 +632,14 @@ export const Tabs = ({ ref, ...inProps }: TabsProps & RefAttributes<HTMLDivEleme
     // Don't animate on the first render.
     scrollSelectedIntoView(defaultIndicatorStyle !== indicatorStyle);
   }, [scrollSelectedIntoView, indicatorStyle]);
+
+  useEffect(() => {
+    return () => {
+      scrollAnimationRef.current?.();
+      scrollAnimationRef.current = null;
+      scrollTargetRef.current = null;
+    };
+  }, []);
 
   useImperativeHandle(
     action,

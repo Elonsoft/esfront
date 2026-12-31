@@ -6,15 +6,21 @@ export const animate = (
   property: 'scrollTop' | 'scrollLeft',
   element: HTMLElement,
   to: number,
-  options: { ease?: (time: number) => number; duration?: number }
+  options: { ease?: (time: number) => number; duration?: number; onComplete?: () => void }
 ) => {
-  const { ease = easeInOutSin, duration = 300 } = options;
+  const { ease = easeInOutSin, duration = 300, onComplete } = options;
   let start: number | null = null;
   const from = element[property];
   let cancelled = false;
+  let requestId: number | null = null;
 
   const cancel = () => {
     cancelled = true;
+
+    if (requestId !== null) {
+      cancelAnimationFrame(requestId);
+      requestId = null;
+    }
   };
 
   const step = (timestamp: number) => {
@@ -30,7 +36,10 @@ export const animate = (
     element[property] = ease(time) * (to - from) + from;
 
     if (time < 1) {
-      requestAnimationFrame(step);
+      requestId = requestAnimationFrame(step);
+    } else {
+      requestId = null;
+      onComplete?.();
     }
   };
 
@@ -38,6 +47,6 @@ export const animate = (
     return cancel;
   }
 
-  requestAnimationFrame(step);
+  requestId = requestAnimationFrame(step);
   return cancel;
 };
