@@ -138,7 +138,7 @@ export const Chips = ({ ref: inRef, ...inProps }: ChipsProps & RefAttributes<HTM
 
   useEnhancedEffect(() => {
     onResize();
-  }, [open]);
+  }, [open, maxLines]);
 
   const onTooltipOpen = () => {
     if (!open) {
