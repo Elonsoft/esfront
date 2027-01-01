@@ -37,7 +37,7 @@ export const ClickAwayListener = (inProps: ClickAwayListenerProps) => {
   const movedRef = useRef(false);
   const nodeRef = useRef<HTMLElement>(null);
   const activatedRef = useRef(false);
-  const syntheticEventRef = useRef(false);
+  const syntheticEventRef = useRef<Event | null>(null);
 
   useEffect(() => {
     // The listener must not be activated synchronously, otherwise the very click that mounted the component would be
@@ -57,9 +57,8 @@ export const ClickAwayListener = (inProps: ClickAwayListenerProps) => {
   // The listener is attached to the document, which only knows about `Event`, but it is only ever registered for mouse
   // and touch events.
   const handleClickAway = useEvent((event: Event) => {
-    // Developers can stop the propagation of the synthetic event, so only a positive value is trustworthy.
-    const insideReactTree = syntheticEventRef.current;
-    syntheticEventRef.current = false;
+    const insideReactTree = syntheticEventRef.current === event;
+    syntheticEventRef.current = null;
 
     const doc = ownerDocument(nodeRef.current);
 
@@ -91,15 +90,19 @@ export const ClickAwayListener = (inProps: ClickAwayListenerProps) => {
     }
   });
 
-  // Keep track of mouse/touch events that bubbled up through a portal.
-  const createHandleSynthetic = (handlerName: string) => (event: unknown) => {
-    syntheticEventRef.current = true;
+  const handleSyntheticEvent = useEvent((handlerName: string, event: unknown) => {
+    syntheticEventRef.current = (event as { nativeEvent: Event }).nativeEvent;
 
     const childrenPropsHandler = children.props[handlerName];
 
     if (childrenPropsHandler) {
       childrenPropsHandler(event);
     }
+  });
+
+  // Keep track of mouse/touch events that bubbled up through a portal.
+  const createHandleSynthetic = (handlerName: string) => (event: unknown) => {
+    handleSyntheticEvent(handlerName, event);
   };
 
   const childrenProps: Record<string, unknown> = { ref: handleRef };
