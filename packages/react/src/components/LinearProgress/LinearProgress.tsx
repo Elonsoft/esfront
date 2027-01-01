@@ -14,10 +14,20 @@ export const LinearProgress = ({ ref, ...inProps }: LinearProgressProps & RefAtt
 
   const { className, width = 4, color = 'primary', value, valueBuffer, variant = 'indeterminate', ...other } = props;
 
-  const rootProps = {};
+  const rootProps: {
+    'aria-valuenow'?: number;
+    'aria-valuemin'?: number;
+    'aria-valuemax'?: number;
+  } = {};
   const inlineStyles = { bar1: {}, bar2: {}, dashed: {} };
 
   if (variant === 'determinate' || variant === 'buffer') {
+    if (value !== undefined && Number.isFinite(value)) {
+      rootProps['aria-valuenow'] = Math.min(100, Math.max(0, value));
+      rootProps['aria-valuemin'] = 0;
+      rootProps['aria-valuemax'] = 100;
+    }
+
     if (value !== undefined) {
       if (value <= 100) {
         const transform = value - 100;
