@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useId, useState } from 'react';
 
 import { Meta, StoryContext, StoryObj } from '@storybook/react-vite';
 
@@ -65,6 +65,7 @@ type Story = StoryObj<typeof BottomSheet>;
 
 export const Demo: Story = {
   render: function Render(args, context) {
+    const titleId = useId();
     const [isOpen, setOpen] = useState(false);
 
     const onOpen = () => {
@@ -80,8 +81,10 @@ export const Demo: Story = {
         <Button color="primary" variant="contained" onClick={onOpen}>
           {getOpenButtonText(context)}
         </Button>
-        <BottomSheet {...args} open={isOpen} onClose={onClose}>
-          <DialogTitle sticky>{getHeadingText(context)}</DialogTitle>
+        <BottomSheet aria-labelledby={titleId} {...args} open={isOpen} onClose={onClose}>
+          <DialogTitle sticky>
+            <span id={titleId}>{getHeadingText(context)}</span>
+          </DialogTitle>
           <DialogContent>
             <div className="body200">
               Cras mattis consectetur purus sit amet fermentum. Cras justo odio, dapibus ac facilisis in, egestas eget

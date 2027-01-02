@@ -6,7 +6,6 @@ import { DialogProps } from './Dialog.types';
 
 import clsx from 'clsx';
 
-import { useId } from '../../hooks';
 import { useDefaultProps } from '../../theming';
 import { duration } from '../../transitions';
 import { Backdrop } from '../Backdrop';
@@ -22,7 +21,7 @@ export const Dialog = ({ ref, ...inProps }: DialogProps & RefAttributes<HTMLDivE
   const props = useDefaultProps({ props: inProps, name: 'ESDialog' });
   const {
     'aria-describedby': ariaDescribedby,
-    'aria-labelledby': ariaLabelledbyProp,
+    'aria-labelledby': ariaLabelledby,
     children,
     before,
     after,
@@ -67,8 +66,6 @@ export const Dialog = ({ ref, ...inProps }: DialogProps & RefAttributes<HTMLDivE
       onClose(event, 'backdropClick');
     }
   };
-
-  const ariaLabelledby = useId(ariaLabelledbyProp);
 
   return (
     <Modal

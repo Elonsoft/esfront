@@ -8,7 +8,7 @@ import clsx from 'clsx';
 
 import { BottomSheetContext } from './BottomSheet.context';
 
-import { useId, useIntersectionObserver, useResizeObserver, useWindowEventListener } from '../../hooks';
+import { useIntersectionObserver, useResizeObserver, useWindowEventListener } from '../../hooks';
 import { useDefaultProps } from '../../theming';
 import { duration } from '../../transitions';
 import { Backdrop } from '../Backdrop';
@@ -57,7 +57,7 @@ export const BottomSheet = ({ ref, ...inProps }: BottomSheetProps & RefAttribute
   const props = useDefaultProps({ props: inProps, name: 'ESBottomSheet' });
   const {
     'aria-describedby': ariaDescribedby,
-    'aria-labelledby': ariaLabelledbyProp,
+    'aria-labelledby': ariaLabelledby,
     children,
     className,
     disableEscapeKeyDown = false,
@@ -86,8 +86,6 @@ export const BottomSheet = ({ ref, ...inProps }: BottomSheetProps & RefAttribute
   const contentRef = useRef<HTMLDivElement | null>(null);
   const paperRef = useRef<HTMLDivElement | null>(null);
   const sentinelRef = useRef<HTMLDivElement | null>(null);
-
-  const ariaLabelledby = useId(ariaLabelledbyProp);
 
   const isLastSnapPoint = snapPointIndex >= activeSnapPoints.length - 1;
   const duration = typeof transitionDuration === 'number' ? transitionDuration : transitionDuration.enter || 0;
