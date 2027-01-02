@@ -42,7 +42,7 @@ export const FiltersFilter = ({ ref, ...inProps }: FiltersFilterProps & RefAttri
           <div className="es-filters-filter__title body200-w40" onClick={toggleOpen}>
             {title}
             {!!children && (
-              <button aria-label={open ? labelHide : labelShow} className="es-filters-filter__toggle">
+              <button aria-label={open ? labelHide : labelShow} className="es-filters-filter__toggle" type="button">
                 {open ? iconHide : iconShow}
               </button>
             )}

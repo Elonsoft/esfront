@@ -268,6 +268,7 @@ export const TableCell = memo(function TableCell({
             <button
               aria-label={labelResize}
               className={clsx('es-table-cell__resize', isResizing && 'es-table-cell__resize--resizing')}
+              type="button"
               onKeyDown={onKeyDown}
               onKeyUp={onKeyUp}
               onMouseDown={onMouseDown}
