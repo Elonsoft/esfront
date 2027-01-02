@@ -27,7 +27,7 @@ export type UseScrollPositionResult = {
   isAtBottom: boolean;
 };
 
-const MUTATION_OBSERVER_OPTIONS: MutationObserverInit = { childList: true, subtree: true };
+const MUTATION_OBSERVER_OPTIONS: MutationObserverInit = { childList: true, subtree: true, characterData: true };
 
 const SCROLL_LISTENER_OPTIONS: AddEventListenerOptions = { passive: true };
 
