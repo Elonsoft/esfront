@@ -1,4 +1,4 @@
-import { ComponentProps } from 'react';
+import { ComponentProps, useId } from 'react';
 
 import { Meta, StoryContext, StoryObj } from '@storybook/react-vite';
 
@@ -80,6 +80,7 @@ type Story = StoryObj<Args>;
 
 export const Demo: Story = {
   render: function Render(args, context) {
+    const titleId = useId();
     const dialogStack = useDialogStackV2();
 
     const onOpen = () => {
@@ -88,13 +89,16 @@ export const Demo: Story = {
           <Dialog
             fullWidth
             align="center"
+            aria-labelledby={titleId}
             before={<DialogClose onClick={() => close()} />}
             maxWidth="700px"
             onClose={() => close()}
           >
             <DialogArrow direction="prev" />
             <DialogArrow direction="next" />
-            <DialogTitle sticky={args.DialogTitleSticky}>{getHeadingText(context)}</DialogTitle>
+            <DialogTitle sticky={args.DialogTitleSticky}>
+              <span id={titleId}>{getHeadingText(context)}</span>
+            </DialogTitle>
             <DialogContent>
               <div className="body200">
                 Cras mattis consectetur purus sit amet fermentum. Cras justo odio, dapibus ac facilisis in, egestas eget
