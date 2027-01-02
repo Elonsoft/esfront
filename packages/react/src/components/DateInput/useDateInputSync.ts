@@ -23,21 +23,24 @@ export interface UseDateInputSyncParams {
  */
 export const useDateInputSync = ({ time, valueTime, onReceive, onSend }: UseDateInputSyncParams) => {
   const syncedTime = useRef(valueTime ?? null);
+  const previousValueTime = useRef(valueTime);
 
   const receive = useEvent(onReceive);
   const send = useEvent(onSend);
 
   useEffect(() => {
-    if (valueTime !== undefined && valueTime !== syncedTime.current) {
+    const valueChanged = valueTime !== previousValueTime.current;
+    previousValueTime.current = valueTime;
+
+    if (valueChanged && valueTime !== undefined && valueTime !== syncedTime.current) {
       syncedTime.current = valueTime;
       receive(valueTime);
+      return;
     }
-  }, [valueTime]);
 
-  useEffect(() => {
     if (time !== syncedTime.current) {
       syncedTime.current = time;
       send(time);
     }
-  }, [time]);
+  }, [time, valueTime]);
 };
